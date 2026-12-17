@@ -7,7 +7,7 @@ reads `pack.toml` here on every launch and brings the instance up to date (mods 
 1. Add Instance > Minecraft 1.21.1, then Edit > Version > Install Loader > NeoForge 21.1.268.
 2. Put `packwiz-installer-bootstrap.jar` (from github.com/packwiz/packwiz-installer-bootstrap/releases) in the instance's `minecraft` folder.
 3. Edit > Settings > Custom commands > Pre-launch command:
-   `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/OWNER/REPO/main/pack.toml`
+   `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/ChooseClarity/circles-and-cogs/main/pack.toml`
 4. Launch. The first launch downloads everything. Nine mods do not allow automatic downloads; the installer lists them with links.
 
 Spoilers: everything under `kubejs/` and `config/ftbquests/` gives the progression away.
