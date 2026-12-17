@@ -25,7 +25,7 @@ let GATES = {
   'create:rose_quartz': [/^circles_cogs:crossmod\/rose_quartz_mana$/],
   'thaumaturge:mechanism_simple': [/^circles_cogs:crossmod\/mechanism_simple_assembly$/],
   'thaumaturge:fabric': [/^circles_cogs:crossmod\/fabric_spinning$/, /^thaumaturgicbases:crucible\/clean_bloody_cloth$/],
-  'thaumaturge:nitor_yellow': [/^circles_cogs:crossmod\/nitor_runic$/],
+  'thaumaturge:nitor_yellow': [/^circles_cogs:crossmod\/nitor_runic$/, /^thaumaturge:crucible\/nitor_yellow$/],
   'botania:rune_water': [/^circles_cogs:crossmod\/rune_water_crucible$/],
   'botania:rune_fire': [/^circles_cogs:crossmod\/rune_fire_crucible$/],
   'botania:rune_earth': [/^circles_cogs:crossmod\/rune_earth_crucible$/],

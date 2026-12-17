@@ -646,7 +646,7 @@ hash = "4a6e9594d92c65dded4341da438e5b39f9c338f729f70f5c58a7a8552079ae04"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/crossmod.js"
-hash = "5ccc81b4a203466780351d1f4daf331f0c9fbcd9bdd7a1bdb3820e70abf92141"
+hash = "5e2371b881abeae19647b21e3db93ef30ceebfe14109bfbafddc5bcff41a094a"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/crossmod_products.js"
@@ -726,7 +726,7 @@ hash = "8e37d58bf5f25c9a8c07b0522633338833b27bac9f9ba99db19b1e98b8e3e53f"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zz_audit.js"
-hash = "405bbed20fd6066e505180b5474ded42d0afcfc35143c95f0120a7ff763c650b"
+hash = "133d489ace2c88e6040c099a909ca42704d3884e119c3fbc125e19f9231f3031"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"

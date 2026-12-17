@@ -19,8 +19,7 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'thaumaturge:arcane_workbench/fabric' })
   event.custom({"type": "witchery:spinning_wheel", "altar_power": 5, "cooking_time": 100, "input_items": [{"count": 1, "id": "minecraft:white_wool"}, {"count": 4, "id": "minecraft:string"}], "output_item": {"count": 2, "id": "thaumaturge:fabric"}}).id("circles_cogs:crossmod/fabric_spinning")
 
-  // thaumaturge:nitor_yellow: bound on a Botania runic altar around a rune of fire
-  event.remove({ id: 'thaumaturge:crucible/nitor_yellow' })
+  // thaumaturge:nitor_yellow: bound on a Botania runic altar around a rune of fire (2); the crucible recipe stays, since Alchemy needs a nitor before runes open
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:rune_fire"}, {"tag": "c:dusts/glowstone"}, {"tag": "c:dusts/glowstone"}, {"item": "minecraft:blaze_powder"}], "mana": 3000, "output": {"count": 2, "id": "thaumaturge:nitor_yellow"}}).id("circles_cogs:crossmod/nitor_runic")
 
   // botania:rune_water: brewed in a Thaumaturge crucible (fishing rod as catalyst)
