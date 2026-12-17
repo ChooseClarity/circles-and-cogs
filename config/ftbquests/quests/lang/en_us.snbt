@@ -241,7 +241,7 @@
 	quest.06A8D09FEA2014E6.quest_desc: ["The offerings of an infusion are set out on pedestals around the altar. The arrangement matters as much as the offerings.", "", "&8Candle path"]
 	quest.43744B404A45436A.title: "&dNitor"
 	quest.43744B404A45436A.quest_subtitle: "A little sun in a jar"
-	quest.43744B404A45436A.quest_desc: ["Nitor is a captive flame, bound on the runic altar around a rune of fire. It lights a room and powers the brighter recipes of the thaumaturge.", "", "&8Candle path"]
+	quest.43744B404A45436A.quest_desc: ["Nitor is a captive flame. Your first comes from the crucible (glowstone with potentia, ignis and lux); once runes open, the runic altar binds two at a time around a rune of fire. It lights a room and powers the brighter recipes of the thaumaturge.", "", "&8Candle path"]
 	quest.6EA312692806736D.title: "&e&lThe Infusion Matrix"
 	quest.6EA312692806736D.quest_subtitle: "A mechanism at its crown"
 	quest.6EA312692806736D.quest_desc: ["Infusion pulls its ingredients into one centre, and the infusion matrix is that centre. The matrix needs a precision mechanism as its heart.", "", "&8Braid path"]
