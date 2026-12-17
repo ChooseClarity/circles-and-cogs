@@ -298,9 +298,6 @@ ServerEvents.recipes(event => {
   // create:linked_controller: Linked Controller: built on mechanical crafters
   event.remove({ id: 'create:crafting/appliances/linked_controller' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"P": {"item": "create:redstone_link"}, "S": {"tag": "minecraft:wooden_buttons"}}, "pattern": ["SSS", " P ", "SSS"], "result": {"id": "create:linked_controller", "count": 1}}).id("circles_cogs:ov/create/clockwork/create_linked_controller")
-  // create:schedule: Train Schedule: built on mechanical crafters
-  event.remove({ id: 'create:crafting/kinetics/schedule' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"tag": "c:plates/obsidian"}, "B": {"item": "minecraft:paper"}}, "pattern": ["AB"], "result": {"id": "create:schedule", "count": 4}}).id("circles_cogs:ov/create/clockwork/create_schedule")
   // create:clipboard: Clipboard: built on mechanical crafters
   event.remove({ id: 'create:crafting/appliances/clipboard' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:andesite_alloy"}, "G": {"tag": "minecraft:planks"}, "P": {"item": "minecraft:paper"}}, "pattern": ["A", "P", "G"], "result": {"id": "create:clipboard", "count": 1}}).id("circles_cogs:ov/create/clockwork/create_clipboard")
@@ -532,9 +529,9 @@ ServerEvents.recipes(event => {
   // createbigcannons:impact_fuze: Impact Fuze: a deployer fits dusts redstone to impact fuze head
   event.remove({ id: 'createbigcannons:impact_fuze' })
   event.custom({"type": "create:deploying", "ingredients": [{"tag": "createbigcannons:impact_fuze_head"}, {"tag": "createbigcannons:dusts_redstone"}], "results": [{"id": "createbigcannons:impact_fuze", "count": 4}]}).id("circles_cogs:ov/create/clockwork/createbigcannons_impact_fuze")
-  // createbigcannons:timed_fuze: Timed Fuze: built on an assembly line: clock on the belt, deployers fit iron sheet, dusts redstone, then pressed
+  // createbigcannons:timed_fuze: Timed Fuze: built on an assembly line: clock on the belt, deployers fit dusts redstone, iron sheet, then pressed
   event.remove({ id: 'createbigcannons:timed_fuze' })
-  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:clock"}, "loops": 1, "results": [{"id": "createbigcannons:timed_fuze", "count": 4}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:clock"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:clock"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:clock"}, {"tag": "createbigcannons:dusts_redstone"}], "results": [{"id": "minecraft:clock"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:clock"}], "results": [{"id": "minecraft:clock"}]}], "transitional_item": {"id": "minecraft:clock"}}).id("circles_cogs:ov/create/clockwork/createbigcannons_timed_fuze")
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:clock"}, "loops": 1, "results": [{"id": "createbigcannons:timed_fuze", "count": 4}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:clock"}, {"tag": "createbigcannons:dusts_redstone"}], "results": [{"id": "minecraft:clock"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:clock"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:clock"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:clock"}], "results": [{"id": "minecraft:clock"}]}], "transitional_item": {"id": "minecraft:clock"}}).id("circles_cogs:ov/create/clockwork/createbigcannons_timed_fuze")
   // createbigcannons:gas_mask: Gas Mask: stirred together in a mixer
   event.remove({ id: 'createbigcannons:gas_mask' })
   event.custom({"type": "create:mixing", "ingredients": [{"item": "minecraft:leather"}, {"item": "minecraft:leather"}, {"item": "minecraft:leather"}, {"tag": "createbigcannons:glass"}, {"tag": "minecraft:wool"}], "results": [{"id": "createbigcannons:gas_mask"}]}).id("circles_cogs:ov/create/clockwork/createbigcannons_gas_mask")
@@ -583,11 +580,6 @@ ServerEvents.recipes(event => {
   // create_connected:kinetic_bridge: Kinetic Bridge: built on mechanical crafters
   event.remove({ id: 'create_connected:crafting/kinetics/kinetic_bridge' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"b": {"item": "create:brass_casing"}, "c": {"item": "create:clutch"}, "s": {"item": "create:shaft"}}, "pattern": [" b ", "scs", " b "], "result": {"id": "create_connected:kinetic_bridge", "count": 1}}).id("circles_cogs:ov/create/clockwork/create_connected_kinetic_bridge")
-  // create_connected:kinetic_battery: Kinetic Battery: built on mechanical crafters
-  event.remove({ id: 'create_connected:crafting/kinetics/kinetic_battery' })
-  event.remove({ id: 'create_connected:crafting/kinetics/kinetic_battery_discharge' })
-  event.remove({ id: 'create_connected:crafting/kinetics/kinetic_battery_from_charged' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"b": {"item": "create:brass_casing"}, "i": {"item": "create:iron_sheet"}, "p": {"item": "create:precision_mechanism"}, "r": {"item": "minecraft:redstone"}}, "pattern": [" p ", " b ", "iri"], "result": {"id": "create_connected:kinetic_battery", "count": 8}}).id("circles_cogs:ov/create/clockwork/create_connected_kinetic_battery")
   // create_connected:item_silo: Item Silo: built on mechanical crafters
   event.remove({ id: 'create_connected:crafting/kinetics/item_silo' })
   event.remove({ id: 'create_connected:crafting/kinetics/item_silo_from_conversion' })
@@ -596,9 +588,6 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'create_connected:crafting/kinetics/fluid_vessel' })
   event.remove({ id: 'create_connected:crafting/kinetics/fluid_vessel_from_conversion' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"B": {"item": "create:copper_sheet"}, "C": {"tag": "c:barrels/wooden"}}, "pattern": ["BCB"], "result": {"id": "create_connected:fluid_vessel", "count": 1}}).id("circles_cogs:ov/create/clockwork/create_connected_fluid_vessel")
-  // create_connected:inventory_bridge: Inventory Bridge: made at the arcane workbench
-  event.remove({ id: 'create_connected:crafting/kinetics/inventory_bridge' })
-  event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"A": {"item": "create_connected:inventory_access_port"}}, "pattern": ["AA"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "create_connected:inventory_bridge", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/create_connected_inventory_bridge")
   // create_connected:inventory_access_port: Inventory Access Port: built on mechanical crafters
   event.remove({ id: 'create_connected:crafting/kinetics/inventory_access_port' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"B": {"item": "create:brass_casing"}, "C": {"item": "create:chute"}, "E": {"item": "create:electron_tube"}}, "pattern": ["B", "C", "E"], "result": {"id": "create_connected:inventory_access_port", "count": 2}}).id("circles_cogs:ov/create/clockwork/create_connected_inventory_access_port")
@@ -608,18 +597,9 @@ ServerEvents.recipes(event => {
   // create_connected:sequenced_pulse_generator: Sequenced Pulse Generator: made at the arcane workbench
   event.remove({ id: 'create_connected:crafting/kinetics/sequenced_pulse_generator' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"B": {"item": "create:brass_sheet"}, "C": {"item": "create_connected:control_chip"}, "E": {"item": "create:electron_tube"}, "S": {"tag": "c:stones"}, "T": {"item": "minecraft:redstone_torch"}}, "pattern": ["EC ", "EBT", "SSS"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "create_connected:sequenced_pulse_generator", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/create_connected_sequenced_pulse_generator")
-  // create_connected:dashboard: Dashboard: made at the arcane workbench
-  event.remove({ id: 'create_connected:crafting/kinetics/dashboard' })
-  event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"B": {"item": "create:display_board"}, "C": {"item": "create:brass_casing"}}, "pattern": ["B", "C"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "create_connected:dashboard", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/create_connected_dashboard")
   // create_connected:redstone_link_wildcard: Redstone Link Wildcard: built on mechanical crafters
   event.remove({ id: 'create_connected:crafting/kinetics/redstone_link_wildcard' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:transmitter"}, "B": {"item": "create:crafter_slot_cover"}}, "pattern": ["AB"], "result": {"id": "create_connected:redstone_link_wildcard", "count": 1}}).id("circles_cogs:ov/create/clockwork/create_connected_redstone_link_wildcard")
-  // dndesires:industrial_fan: Industrial Fan: built on mechanical crafters
-  event.remove({ id: 'dndesires:crafting/industrial_fan' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"C": {"item": "create:cogwheel"}, "I": {"item": "dndesires:industrial_casing"}, "P": {"item": "create:propeller"}}, "pattern": ["C", "I", "P"], "result": {"id": "dndesires:industrial_fan", "count": 1}}).id("circles_cogs:ov/create/clockwork/dndesires_industrial_fan")
-  // dndesires:hydraulic_press: Hydraulic Press: built on mechanical crafters
-  event.remove({ id: 'dndesires:crafting/hydraulic_press' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:fluid_tank"}, "B": {"item": "create:mechanical_press"}, "C": {"item": "minecraft:copper_block"}}, "pattern": ["A", "B", "C"], "result": {"id": "dndesires:hydraulic_press", "count": 1}}).id("circles_cogs:ov/create/clockwork/dndesires_hydraulic_press")
   // dndesires:gold_mixer: Golden Mixer: made at the arcane workbench
   event.remove({ id: 'dndesires:crafting/gold_mixer' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"A": {"item": "create:precision_mechanism"}, "B": {"item": "create:brass_casing"}, "C": {"item": "dndesires:gold_whisk"}}, "pattern": ["A", "B", "C"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "dndesires:gold_mixer", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/dndesires_gold_mixer")
@@ -635,9 +615,6 @@ ServerEvents.recipes(event => {
   // dndesires:omni_speed_controller: Omni Speed Controller: built on mechanical crafters
   event.remove({ id: 'dndesires:crafting/omni_speed_controller' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"B": {"item": "create:rotation_speed_controller"}, "C": {"item": "create:large_cogwheel"}}, "pattern": ["CBC"], "result": {"id": "dndesires:omni_speed_controller", "count": 1}}).id("circles_cogs:ov/create/clockwork/dndesires_omni_speed_controller")
-  // dndesires:handheld_drill: Handheld Drill: built on mechanical crafters
-  event.remove({ id: 'dndesires:crafting/handheld_drill' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:andesite_alloy"}, "B": {"tag": "c:ingots/brass"}, "C": {"item": "create:brass_casing"}, "G": {"item": "create:cogwheel"}}, "pattern": ["BGA", "CA "], "result": {"id": "dndesires:handheld_drill", "count": 1}}).id("circles_cogs:ov/create/clockwork/dndesires_handheld_drill")
   // dndesires:handheld_saw: Handheld Saw: built on mechanical crafters
   event.remove({ id: 'dndesires:crafting/handheld_saw' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:andesite_alloy"}, "C": {"item": "create:andesite_casing"}, "G": {"item": "create:cogwheel"}, "S": {"tag": "c:plates/iron"}}, "pattern": ["AGS", "CSS"], "result": {"id": "dndesires:handheld_saw", "count": 1}}).id("circles_cogs:ov/create/clockwork/dndesires_handheld_saw")
@@ -650,12 +627,6 @@ ServerEvents.recipes(event => {
   // createdieselgenerators:bulk_fermenter: Bulk Fermenter: made at the arcane workbench
   event.remove({ id: 'createdieselgenerators:crafting/bulk_fermenter' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"B": {"tag": "c:barrels/wooden"}, "A": {"item": "create:andesite_alloy"}}, "pattern": ["ABA"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "createdieselgenerators:bulk_fermenter", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/createdieselgenerators_bulk_fermenter")
-  // createdieselgenerators:distillation_controller: Distillation Controller: made at the arcane workbench
-  event.remove({ id: 'createdieselgenerators:crafting/distillation_controller' })
-  event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"A": {"item": "create:andesite_alloy"}, "I": {"tag": "c:plates/iron"}, "C": {"item": "minecraft:clock"}, "P": {"item": "create:fluid_pipe"}}, "pattern": ["PCP", "AIA"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "createdieselgenerators:distillation_controller", "count": 4}, "vis": 40}).id("circles_cogs:ov/create/clockwork/createdieselgenerators_distillation_controller")
-  // createdieselgenerators:oil_scanner: Oil Scanner: built on mechanical crafters
-  event.remove({ id: 'createdieselgenerators:crafting/oil_scanner' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:andesite_alloy"}, "S": {"tag": "c:plates/iron"}, "I": {"tag": "c:ingots/iron"}, "C": {"item": "minecraft:clock"}}, "pattern": ["ACA", "SIS", " I "], "result": {"id": "createdieselgenerators:oil_scanner", "count": 1}}).id("circles_cogs:ov/create/clockwork/createdieselgenerators_oil_scanner")
   // createdieselgenerators:entity_filter: Entity Filter: built on mechanical crafters
   event.remove({ id: 'createdieselgenerators:crafting/entity_filter' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"tag": "c:nuggets/copper"}, "S": {"tag": "minecraft:wool"}}, "pattern": ["ASA"], "result": {"id": "createdieselgenerators:entity_filter", "count": 1}}).id("circles_cogs:ov/create/clockwork/createdieselgenerators_entity_filter")
@@ -787,9 +758,6 @@ ServerEvents.recipes(event => {
   // createpropulsion:solid_burner: Solid Burner: built on mechanical crafters
   event.remove({ id: 'createpropulsion:crafting/solid_burner' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:andesite_alloy"}, "C": {"item": "create:copper_sheet"}, "B": {"item": "minecraft:blast_furnace"}, "I": {"item": "create:iron_sheet"}}, "pattern": ["CCC", "ABA", "III"], "result": {"id": "createpropulsion:solid_burner", "count": 1}}).id("circles_cogs:ov/create/clockwork/createpropulsion_solid_burner")
-  // createpropulsion:liquid_burner: Liquid Burner: made at the arcane workbench
-  event.remove({ id: 'createpropulsion:crafting/liquid_burner' })
-  event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"H": {"item": "create:chute"}, "R": {"item": "create:propeller"}, "I": {"item": "create:iron_sheet"}, "C": {"item": "create:copper_sheet"}, "B": {"item": "create:blaze_burner"}, "P": {"item": "create:fluid_pipe"}}, "pattern": ["CCC", "HBR", "IPI"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "createpropulsion:liquid_burner", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/createpropulsion_liquid_burner")
   // createpropulsion:stirling_engine: Stirling Engine: made at the arcane workbench
   event.remove({ id: 'createpropulsion:crafting/stirling_engine' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"I": {"item": "create:iron_sheet"}, "C": {"item": "create:copper_sheet"}, "G": {"item": "create:precision_mechanism"}, "S": {"item": "create:shaft"}, "A": {"item": "create:andesite_alloy"}}, "pattern": ["ISI", "AGA", "CCC"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "createpropulsion:stirling_engine", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/createpropulsion_stirling_engine")
@@ -814,15 +782,9 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'createpropulsion:crafting/platinum_fluid_vessel_compat' })
   event.remove({ id: 'createpropulsion:crafting/platinum_fluid_vessel_from_tank' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"P": {"item": "createpropulsion:platinum_sheet"}, "F": {"item": "create:fluid_tank"}}, "pattern": ["PFP"], "result": {"id": "createpropulsion:platinum_fluid_vessel", "count": 1}}).id("circles_cogs:ov/create/clockwork/createpropulsion_platinum_fluid_vessel")
-  // create_radar:monitor: Monitor: made at the arcane workbench
-  event.remove({ id: 'create_radar:crafting/monitor' })
-  event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"A": {"item": "create:brass_casing"}, "B": {"item": "create:electron_tube"}, "C": {"item": "create:precision_mechanism"}}, "pattern": ["BBB", " A ", " C "], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "create_radar:monitor", "count": 3}, "vis": 40}).id("circles_cogs:ov/create/clockwork/create_radar_monitor")
   // create_radar:data_link: Data Link: made at the arcane workbench
   event.remove({ id: 'create_radar:crafting/data_link' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"A": {"item": "minecraft:redstone_torch"}, "B": {"item": "create:brass_casing"}, "C": {"item": "create:transmitter"}}, "pattern": ["A", "B", "C"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "create_radar:data_link", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/create_radar_data_link")
-  // create_radar:binoculars: Binoculars: built on mechanical crafters
-  event.remove({ id: 'create_radar:crafting/binoculars' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"C": {"item": "minecraft:copper_ingot"}, "G": {"item": "minecraft:glass_pane"}, "S": {"item": "minecraft:string"}}, "pattern": ["G G", "C C", " S "], "result": {"id": "create_radar:binoculars", "count": 1}}).id("circles_cogs:ov/create/clockwork/create_radar_binoculars")
   // create_radar:radar_filter_item: Detection Filter: built on mechanical crafters
   event.remove({ id: 'create_radar:crafting/radar_filter_item' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"E": {"item": "create:electron_tube"}, "P": {"item": "minecraft:paper"}, "R": {"item": "minecraft:redstone"}}, "pattern": [" R ", "EPE", " R "], "result": {"id": "create_radar:radar_filter_item", "count": 1}}).id("circles_cogs:ov/create/clockwork/create_radar_radar_filter_item")
@@ -835,15 +797,9 @@ ServerEvents.recipes(event => {
   // create_things_and_misc:radar: Radar: built on mechanical crafters
   event.remove({ id: 'create_things_and_misc:radar_craft' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"0": {"item": "create:andesite_alloy"}, "1": {"item": "create:display_board"}, "2": {"item": "create:andesite_alloy"}, "3": {"item": "create:andesite_alloy"}, "4": {"item": "create_things_and_misc:vibration_mechanism"}, "5": {"item": "create:andesite_alloy"}, "6": {"item": "create:andesite_alloy"}, "7": {"item": "create:andesite_alloy"}, "8": {"item": "create:andesite_alloy"}}, "pattern": ["012", "345", "678"], "result": {"id": "create_things_and_misc:radar", "count": 1}}).id("circles_cogs:ov/create/clockwork/create_things_and_misc_radar")
-  // create_things_and_misc:brass_speaker: Brass Speaker: built on mechanical crafters
-  event.remove({ id: 'create_things_and_misc:brass_speaker_craft' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"1": {"item": "create:railway_casing"}, "3": {"item": "create:filter"}, "4": {"item": "create_things_and_misc:vibration_mechanism"}, "5": {"item": "create:filter"}, "7": {"item": "create:railway_casing"}}, "pattern": [" 1 ", "345", " 7 "], "result": {"id": "create_things_and_misc:brass_speaker", "count": 2}}).id("circles_cogs:ov/create/clockwork/create_things_and_misc_brass_speaker")
   // create_things_and_misc:portable_whistle: Portable Whistle: built on mechanical crafters
   event.remove({ id: 'create_things_and_misc:portable_whistle_craft' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"1": {"item": "create:golden_sheet"}, "2": {"item": "create:golden_sheet"}, "3": {"item": "minecraft:copper_ingot"}, "4": {"item": "minecraft:gold_ingot"}}, "pattern": [" 12", "34 "], "result": {"id": "create_things_and_misc:portable_whistle", "count": 1}}).id("circles_cogs:ov/create/clockwork/create_things_and_misc_portable_whistle")
-  // create_things_and_misc:blaze_ballon: Blaze Ballon: made at the arcane workbench
-  event.remove({ id: 'create_things_and_misc:blaze_burner_craft' })
-  event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"0": {"item": "create:white_sail"}, "1": {"item": "create:blaze_burner"}}, "pattern": ["0", "1"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "create_things_and_misc:blaze_ballon", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/create_things_and_misc_blaze_ballon")
   // bellsandwhistles:metro_casing: Metro Casing: built on mechanical crafters
   event.remove({ id: 'bellsandwhistles:metro/metro_sheet' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:iron_sheet"}, "B": {"item": "minecraft:green_dye"}}, "pattern": ["AB"], "result": {"id": "bellsandwhistles:metro_casing", "count": 4}}).id("circles_cogs:ov/create/clockwork/bellsandwhistles_metro_casing")
@@ -877,25 +833,9 @@ ServerEvents.recipes(event => {
   // create_sa:block_picker: §eBlock Picker: built on mechanical crafters
   event.remove({ id: 'create_sa:block_picker_recipe' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"0": {"tag": "c:ingots/copper"}, "1": {"item": "create:cogwheel"}, "2": {"item": "create_sa:hydraulic_engine"}, "3": {"item": "create_sa:copper_magnet"}}, "pattern": [" 0 ", "121", " 3 "], "result": {"id": "create_sa:block_picker", "count": 1}}).id("circles_cogs:ov/create/clockwork/create_sa_block_picker")
-  // create_pattern_schematics:empty_pattern_schematic: Empty Pattern Schematic: built on mechanical crafters
-  event.remove({ id: 'create_pattern_schematics:pattern_schematic' })
-  event.remove({ id: 'create_pattern_schematics:pattern_schematic_from_substitute' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:iron_sheet"}, "B": {"item": "minecraft:paper"}, "C": {"tag": "c:dyes/pink"}}, "pattern": ["AB", "C "], "result": {"id": "create_pattern_schematics:empty_pattern_schematic", "count": 1}}).id("circles_cogs:ov/create/clockwork/create_pattern_schematics_empty_pattern_schematic")
-  // createestrogen:centrifuge: Centrifuge: made at the arcane workbench
-  event.remove({ id: 'createestrogen:centrifuge' })
-  event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"C": {"tag": "c:plates/copper"}, "M": {"item": "create:precision_mechanism"}, "P": {"item": "create:mechanical_pump"}, "T": {"item": "create:fluid_tank"}}, "pattern": ["CTC", "PMP", "CTC"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "createestrogen:centrifuge", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/createestrogen_centrifuge")
-  // alconautics:condenser_base: Condenser: built on mechanical crafters
-  event.remove({ id: 'alconautics:crafting/condenser_base' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"C": {"item": "create:fluid_pipe"}, "I": {"item": "create:iron_sheet"}, "P": {"item": "create:basin"}, "B": {"item": "create:copper_sheet"}}, "pattern": [" C ", "IPI", " B "], "result": {"id": "alconautics:condenser_base", "count": 1}}).id("circles_cogs:ov/create/clockwork/alconautics_condenser_base")
-  // alconautics:distillation_head: Distillation Head: built on mechanical crafters
-  event.remove({ id: 'alconautics:crafting/distillation_head' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"P": {"item": "create:fluid_pipe"}, "C": {"item": "minecraft:compass"}}, "pattern": ["P", "C"], "result": {"id": "alconautics:distillation_head", "count": 1}}).id("circles_cogs:ov/create/clockwork/alconautics_distillation_head")
   // alconautics:dry_chamber: Dry Chamber: built on mechanical crafters
   event.remove({ id: 'alconautics:crafting/dry_chamber' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"P": {"item": "create:fluid_pipe"}, "C": {"item": "create:copper_sheet"}, "B": {"item": "minecraft:glass_bottle"}}, "pattern": [" P ", "CBC"], "result": {"id": "alconautics:dry_chamber", "count": 1}}).id("circles_cogs:ov/create/clockwork/alconautics_dry_chamber")
-  // sliceanddice:slicer: Slicer: built on mechanical crafters
-  event.remove({ id: 'sliceanddice:slicer' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:cogwheel"}, "B": {"item": "create:andesite_casing"}, "C": {"item": "create:turntable"}}, "pattern": ["A", "B", "C"], "result": {"id": "sliceanddice:slicer", "count": 1}}).id("circles_cogs:ov/create/clockwork/sliceanddice_slicer")
   // create_sa:medium_filling_tank: Medium Filling Tank: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'create_sa:medium_filling_tank_recipe' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"0": {"tag": "c:ingots/copper"}, "1": {"item": "create_sa:small_filling_tank"}, "X": {"item": "create:precision_mechanism"}}, "pattern": [" 0 ", "010", " 0 ", " X "], "result": {"id": "create_sa:medium_filling_tank", "count": 1}}).id("circles_cogs:ov/create/clockwork/create_sa_medium_filling_tank")
@@ -932,9 +872,6 @@ ServerEvents.recipes(event => {
   // createbigcannons:cast_iron_sliding_breechblock: Cast Iron Sliding Breechblock: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'createbigcannons:cast_iron_sliding_breechblock' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"C": {"item": "create:cogwheel"}, "I": {"tag": "c:ingots/cast_iron"}, "X": {"item": "create:precision_mechanism"}}, "pattern": [" I ", "CIC", " I ", " X "], "result": {"id": "createbigcannons:cast_iron_sliding_breechblock", "count": 1}}).id("circles_cogs:ov/create/clockwork/createbigcannons_cast_iron_sliding_breechblock")
-  // createpropulsion:thruster: Thruster: built on mechanical crafters around Precision Mechanism
-  event.remove({ id: 'createpropulsion:crafting/thruster' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"I": {"item": "create:iron_sheet"}, "F": {"item": "create:portable_fluid_interface"}, "P": {"item": "create:copper_sheet"}, "T": {"item": "create:fluid_tank"}, "C": {"item": "create:chute"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["PFP", "ITI", "ICI", " X "], "result": {"id": "createpropulsion:thruster", "count": 1}}).id("circles_cogs:ov/create/clockwork/createpropulsion_thruster")
   // createpropulsion:rcs_thruster: Full RCS Thruster: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'createpropulsion:crafting/rcs_thruster' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"I": {"item": "create:iron_sheet"}, "C": {"item": "create:chute"}, "R": {"item": "minecraft:redstone_block"}, "L": {"item": "create:redstone_link"}, "P": {"item": "create:copper_sheet"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["III", "CRC", "LPL", " X "], "result": {"id": "createpropulsion:rcs_thruster", "count": 1}}).id("circles_cogs:ov/create/clockwork/createpropulsion_rcs_thruster")
@@ -944,9 +881,6 @@ ServerEvents.recipes(event => {
   // createpropulsion:solid_fuel_thruster: Solid Fuel Thruster: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'createpropulsion:crafting/solid_fuel_thruster' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"C": {"item": "create:copper_sheet"}, "I": {"item": "create:iron_sheet"}, "A": {"item": "create:andesite_alloy"}, "B": {"item": "create:chute"}, "P": {"item": "create:fluid_pipe"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["CIC", "ABA", "IPI", " X "], "result": {"id": "createpropulsion:solid_fuel_thruster", "count": 1}}).id("circles_cogs:ov/create/clockwork/createpropulsion_solid_fuel_thruster")
-  // createpropulsion:lidar: Lidar: built on mechanical crafters around Precision Mechanism
-  event.remove({ id: 'createpropulsion:crafting/lidar' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"G": {"item": "minecraft:tinted_glass"}, "S": {"item": "simulated:optical_sensor"}, "M": {"item": "create:precision_mechanism"}, "P": {"item": "createpropulsion:platinum_sheet"}, "R": {"item": "createpropulsion:cable_relay"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["GSG", "SMS", "PRP", " X "], "result": {"id": "createpropulsion:lidar", "count": 1}}).id("circles_cogs:ov/create/clockwork/createpropulsion_lidar")
   // createpropulsion:hush_kit: Hush Kit: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'createpropulsion:crafting/hush_kit' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"N": {"item": "minecraft:iron_nugget"}, "I": {"item": "create:iron_sheet"}, "W": {"tag": "minecraft:wool"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["NI ", " WI", "NI ", " X "], "result": {"id": "createpropulsion:hush_kit", "count": 1}}).id("circles_cogs:ov/create/clockwork/createpropulsion_hush_kit")
@@ -1019,15 +953,6 @@ ServerEvents.recipes(event => {
   // tfmg:blast_furnace_hatch: Blast Furnace Hatch: made at the arcane workbench
   event.remove({ id: 'tfmg:crafting/materials/blast_furnace_hatch' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"F": {"item": "tfmg:fireproof_bricks"}, "I": {"tag": "c:plates/cast_iron"}, "P": {"item": "tfmg:cast_iron_pipe"}, "T": {"item": "tfmg:cast_iron_fluid_tank"}}, "pattern": ["FIF", "PTP", "FIF"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "tfmg:blast_furnace_hatch", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/tfmg_blast_furnace_hatch")
-  // tfmg:blast_stove: Blast Stove: built on mechanical crafters
-  event.remove({ id: 'tfmg:crafting/materials/blast_stove' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"C": {"item": "tfmg:cast_iron_pipe"}, "F": {"item": "tfmg:fireproof_bricks"}, "T": {"item": "tfmg:cast_iron_fluid_tank"}}, "pattern": ["CC ", "TT ", "FF "], "result": {"id": "tfmg:blast_stove", "count": 2}}).id("circles_cogs:ov/create/clockwork/tfmg_blast_stove")
-  // tfmg:coke_oven: Coke Oven: built on mechanical crafters
-  event.remove({ id: 'tfmg:crafting/materials/coke_oven' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"C": {"tag": "c:ingots/cast_iron"}, "I": {"item": "create:industrial_iron_block"}}, "pattern": [" C ", "CIC", " C "], "result": {"id": "tfmg:coke_oven", "count": 2}}).id("circles_cogs:ov/create/clockwork/tfmg_coke_oven")
-  // tfmg:casting_basin: Casting Basin: built on mechanical crafters
-  event.remove({ id: 'tfmg:crafting/materials/casting_basin' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"B": {"item": "tfmg:fireproof_brick"}, "C": {"tag": "c:ingots/cast_iron"}, "P": {"item": "tfmg:cast_iron_pipe"}}, "pattern": ["BPB", "CBC", "CCC"], "result": {"id": "tfmg:casting_basin", "count": 1}}).id("circles_cogs:ov/create/clockwork/tfmg_casting_basin")
   // tfmg:fireclay: Fireclay: made at the arcane workbench
   event.remove({ id: 'tfmg:crafting/materials/fireclay' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"B": {"item": "tfmg:fireclay_ball"}}, "pattern": ["BB ", "BB ", "   "], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "tfmg:fireclay", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/tfmg_fireclay")
@@ -1081,9 +1006,6 @@ ServerEvents.recipes(event => {
   // tfmg:copper_truss: Copper Truss: made at the arcane workbench
   event.remove({ id: 'tfmg:crafting/materials/copper_truss' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"N": {"tag": "c:nuggets/copper"}}, "pattern": ["N N", "NNN", "N N"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "tfmg:copper_truss", "count": 4}, "vis": 40}).id("circles_cogs:ov/create/clockwork/tfmg_copper_truss")
-  // tfmg:copper_spool: Copper Spool: built on mechanical crafters
-  event.remove({ id: 'tfmg:crafting/copper_spool' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"S": {"item": "tfmg:empty_spool"}, "W": {"tag": "c:wires/copper"}}, "pattern": ["WWW", "WSW", "WWW"], "result": {"id": "tfmg:copper_spool", "count": 1}}).id("circles_cogs:ov/create/clockwork/tfmg_copper_spool")
   // tfmg:machine_input: Machine Input: built on mechanical crafters
   event.remove({ id: 'tfmg:crafting/materials/machine_input' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"H": {"item": "tfmg:heavy_machinery_casing"}, "M": {"item": "tfmg:steel_mechanism"}, "S": {"item": "create:shaft"}}, "pattern": [" S ", " H ", " M "], "result": {"id": "tfmg:machine_input", "count": 1}}).id("circles_cogs:ov/create/clockwork/tfmg_machine_input")
@@ -1112,9 +1034,6 @@ ServerEvents.recipes(event => {
   // tfmg:oil_can: Oil Can: built on mechanical crafters
   event.remove({ id: 'tfmg:crafting/materials/oil_can' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"B": {"tag": "c:plates/brass"}, "O": {"tag": "c:nuggets/steel"}}, "pattern": [" OO", "BBB", " BB"], "result": {"id": "tfmg:oil_can", "count": 1}}).id("circles_cogs:ov/create/clockwork/tfmg_oil_can")
-  // tfmg:rebar: Rebar: built on mechanical crafters
-  event.remove({ id: 'tfmg:crafting/materials/rebar' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "tfmg:rebar_pile"}}, "pattern": ["A"], "result": {"id": "tfmg:rebar", "count": 9}}).id("circles_cogs:ov/create/clockwork/tfmg_rebar")
   // tfmg:rebar_pile: Rebar Pile: made at the arcane workbench
   event.remove({ id: 'tfmg:crafting/materials/rebar_pile' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"O": {"item": "tfmg:rebar"}}, "pattern": ["OOO", "OOO", "OOO"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "tfmg:rebar_pile", "count": 1}, "vis": 40}).id("circles_cogs:ov/create/clockwork/tfmg_rebar_pile")
@@ -1130,18 +1049,12 @@ ServerEvents.recipes(event => {
   // tfmg:electricians_wrench: Configuration Wrench: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'tfmg:crafting/materials/electricians_wrench' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"tag": "c:plates/aluminum"}, "C": {"item": "tfmg:steel_cogwheel"}, "O": {"tag": "c:plates/steel"}, "R": {"item": "tfmg:rebar"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["OA ", "OCA", " R ", " X "], "result": {"id": "tfmg:electricians_wrench", "count": 1}}).id("circles_cogs:ov/create/clockwork/tfmg_electricians_wrench")
-  // tfmg:steel_chemical_vat: Steel Chemical Vat: built on mechanical crafters around Precision Mechanism
-  event.remove({ id: 'tfmg:crafting/materials/steel_chemical_vat' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"N": {"tag": "c:plates/nickel"}, "P": {"item": "tfmg:heavy_plate"}, "T": {"item": "tfmg:steel_fluid_tank"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["PPP", "NTN", "PPP", " X "], "result": {"id": "tfmg:steel_chemical_vat", "count": 2}}).id("circles_cogs:ov/create/clockwork/tfmg_steel_chemical_vat")
   // tfmg:steel_cogwheel: Steel Cogwheel: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'tfmg:steel_cogwheel' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:shaft"}, "B": {"tag": "c:ingots/steel"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["AB", "X "], "result": {"id": "tfmg:steel_cogwheel", "count": 4}}).id("circles_cogs:ov/create/clockwork/tfmg_steel_cogwheel")
   // tfmg:large_steel_cogwheel: Large Steel Cogwheel: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'tfmg:large_steel_cogwheel' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:shaft"}, "B": {"tag": "c:ingots/steel"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["AB", "B ", "X "], "result": {"id": "tfmg:large_steel_cogwheel", "count": 2}}).id("circles_cogs:ov/create/clockwork/tfmg_large_steel_cogwheel")
-  // tfmg:steel_distillation_output: Steel Distillation Output: built on mechanical crafters around Precision Mechanism
-  event.remove({ id: 'tfmg:crafting/materials/steel_distillation_output' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"B": {"item": "tfmg:heavy_machinery_casing"}, "P": {"item": "tfmg:steel_pipe"}, "T": {"item": "tfmg:steel_fluid_tank"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["PTP", "TBT", "PTP", " X "], "result": {"id": "tfmg:steel_distillation_output", "count": 1}}).id("circles_cogs:ov/create/clockwork/tfmg_steel_distillation_output")
   // tfmg:steel_fluid_tank: Steel Fluid Tank: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'tfmg:crafting/materials/steel_fluid_tank' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"B": {"item": "minecraft:barrel"}, "P": {"item": "tfmg:heavy_plate"}, "X": {"item": "create:precision_mechanism"}}, "pattern": [" P ", " B ", " P ", " X "], "result": {"id": "tfmg:steel_fluid_tank", "count": 2}}).id("circles_cogs:ov/create/clockwork/tfmg_steel_fluid_tank")
@@ -1231,16 +1144,10 @@ ServerEvents.recipes(event => {
   // tfmg:freezer: Freezer: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'tfmg:crafting/materials/freezer' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"C": {"item": "tfmg:compressor"}, "P": {"item": "create:fluid_pipe"}, "R": {"item": "tfmg:lpg_bucket"}, "W": {"item": "tfmg:electromagnetic_coil"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["PWP", "WCW", "RWR", " X "], "result": {"id": "tfmg:freezer", "count": 1}}).id("circles_cogs:ov/create/clockwork/tfmg_freezer")
-  // tfmg:flarestack: Flarestack: built on mechanical crafters around Precision Mechanism
-  event.remove({ id: 'tfmg:crafting/materials/flarestack' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"B": {"item": "minecraft:iron_bars"}, "C": {"tag": "c:ingots/steel"}, "P": {"item": "tfmg:cast_iron_pipe"}, "S": {"item": "minecraft:flint_and_steel"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["SPS", "BPB", "CPC", " X "], "result": {"id": "tfmg:flarestack", "count": 1}}).id("circles_cogs:ov/create/clockwork/tfmg_flarestack")
   // tfmg:accumulator: Accumulator: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'tfmg:crafting/materials/accumulator' })
   event.remove({ id: 'tfmg:crafting/materials/accumulatorfrom_lithium' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"B": {"tag": "c:storage_blocks/lead"}, "C": {"item": "tfmg:industrial_aluminum_casing"}, "L": {"tag": "c:plates/lead"}, "S": {"item": "tfmg:sulfuric_acid_bucket"}, "W": {"tag": "c:wires/copper"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["LWL", "SBS", "LCL", " X "], "result": {"id": "tfmg:accumulator", "count": 1}}).id("circles_cogs:ov/create/clockwork/tfmg_accumulator")
-  // tfmg:cable_connector: Cable Insulator: built on mechanical crafters around Precision Mechanism
-  event.remove({ id: 'tfmg:crafting/materials/cable_connector' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"C": {"item": "tfmg:unfinished_insulator"}, "N": {"item": "minecraft:copper_ingot"}, "O": {"tag": "c:nuggets/steel"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["OOO", " C ", " N ", " X "], "result": {"id": "tfmg:cable_connector", "count": 1}}).id("circles_cogs:ov/create/clockwork/tfmg_cable_connector")
   // tfmg:cable_tube: Cable Tube: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'tfmg:crafting/materials/cable_tube' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"C": {"tag": "c:wires/copper"}, "N": {"tag": "c:nuggets/steel"}, "R": {"item": "tfmg:rubber_sheet"}, "X": {"item": "create:precision_mechanism"}}, "pattern": [" N ", "CRC", " N ", " X "], "result": {"id": "tfmg:cable_tube", "count": 8}}).id("circles_cogs:ov/create/clockwork/tfmg_cable_tube")
@@ -1310,12 +1217,6 @@ ServerEvents.recipes(event => {
   // tfmg:crankshaft: Crankshaft: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'tfmg:crafting/materials/crankshaft' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "tfmg:rebar"}, "B": {"tag": "c:plates/aluminum"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["ABA", "BAB", "   ", " X "], "result": {"id": "tfmg:crankshaft", "count": 1}}).id("circles_cogs:ov/create/clockwork/tfmg_crankshaft")
-  // tfmg:regular_engine: Regular Engine: built on mechanical crafters around Precision Mechanism
-  event.remove({ id: 'tfmg:crafting/materials/regular_engine' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"C": {"item": "tfmg:heavy_machinery_casing"}, "I": {"item": "tfmg:heavy_plate"}, "O": {"tag": "c:ingots/steel"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["   ", "OIO", "ICI", " X "], "result": {"id": "tfmg:regular_engine", "count": 2}}).id("circles_cogs:ov/create/clockwork/tfmg_regular_engine")
-  // tfmg:radial_engine: Radial Engine: built on mechanical crafters around Precision Mechanism
-  event.remove({ id: 'tfmg:crafting/materials/radial_engine' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"C": {"item": "tfmg:heavy_machinery_casing"}, "I": {"tag": "c:nuggets/steel"}, "O": {"tag": "c:ingots/steel"}, "S": {"item": "create:shaft"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["IOI", "OCO", "ISI", " X "], "result": {"id": "tfmg:radial_engine", "count": 1}}).id("circles_cogs:ov/create/clockwork/tfmg_radial_engine")
   // tfmg:plastic_pipe: Plastic Pipe: built on mechanical crafters around Precision Mechanism
   event.remove({ id: 'tfmg:plastic_pipe' })
   event.remove({ id: 'tfmg:plastic_pipe_vertical' })

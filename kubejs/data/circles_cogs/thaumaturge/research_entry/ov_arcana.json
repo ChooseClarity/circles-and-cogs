@@ -32,6 +32,7 @@
     {
       "text": "research.circles_cogs.ov_arcana.stage_1",
       "recipes": [
+        "circles_cogs:ov/magic/arcana/handmade_vein_finder",
         "circles_cogs:ov/magic/arcana/thaumaturge_scribing_tools",
         "circles_cogs:ov/magic/arcana/thaumaturge_phial",
         "circles_cogs:ov/magic/arcana/thaumaturge_label",

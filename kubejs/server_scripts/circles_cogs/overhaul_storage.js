@@ -303,10 +303,6 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'sophisticatedbackpacks:stack_upgrade_tier_1_from_starter' })
   event.remove({ id: 'sophisticatedstorage:backpack_stack_upgrade_tier_1_from_storage_stack_upgrade_tier_2' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"B": {"item": "sophisticatedbackpacks:upgrade_base"}, "I": {"item": "create:andesite_casing"}}, "pattern": ["III", "IBI", "III"], "result": {"id": "sophisticatedbackpacks:stack_upgrade_tier_1", "count": 1}}).id("circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_1")
-  // sophisticatedstorage:compacting_upgrade: Compacting Upgrade: built on mechanical crafters
-  event.remove({ id: 'sophisticatedstorage:compacting_upgrade' })
-  event.remove({ id: 'sophisticatedstorage:storage_compacting_upgrade_from_backpack_compacting_upgrade' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"B": {"item": "sophisticatedstorage:upgrade_base"}, "I": {"tag": "c:plates/iron"}, "P": {"item": "minecraft:piston"}, "R": {"tag": "c:dusts/redstone"}}, "pattern": ["IPI", "PBP", "RPR"], "result": {"id": "sophisticatedstorage:compacting_upgrade", "count": 1}}).id("circles_cogs:ov/storage/storage/sophisticatedstorage_compacting_upgrade")
   // sophisticatedbackpacks:compacting_upgrade: Compacting Upgrade: built on mechanical crafters
   event.remove({ id: 'sophisticatedbackpacks:compacting_upgrade' })
   event.remove({ id: 'sophisticatedstorage:backpack_compacting_upgrade_from_storage_compacting_upgrade' })
@@ -663,24 +659,6 @@ ServerEvents.recipes(event => {
   // sophisticatedstorage:stack_upgrade_tier_4_to_tier_5_conversion: Stack Upgrade Conversion: Tier 4 to Tier 5: infused on the infusion altar around a void-laced core
   event.remove({ id: 'sophisticatedstorage:stack_upgrade_tier_4_to_tier_5_conversion' })
   event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 48}, {"aspect": "thaumaturge:ordo", "amount": 24}, {"aspect": "thaumaturge:fabrico", "amount": 24}], "catalyst": {"tag": "minecraft:planks"}, "components": [{"tag": "c:ingots/netherite"}, {"tag": "c:ingots/netherite"}, {"tag": "c:ingots/netherite"}, {"tag": "c:ingots/netherite"}, {"tag": "c:ingots/netherite"}, {"tag": "c:ingots/netherite"}, {"tag": "c:storage_blocks/netherite"}, {"item": "kubejs:void_core"}], "instability": 7, "research": {"entry": "circles_cogs:ov_storage_inf"}, "result": {"id": "sophisticatedstorage:stack_upgrade_tier_4_to_tier_5_conversion", "count": 1}}).id("circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_4_to_tier_5_conversion")
-  // easy_villagers:trader: Trader: built on mechanical crafters
-  event.remove({ id: 'easy_villagers:trader' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"G": {"tag": "c:glass_panes/colorless"}, "I": {"tag": "c:ingots/iron"}, "R": {"tag": "c:dusts/redstone"}}, "pattern": ["GGG", "GRG", "III"], "result": {"id": "easy_villagers:trader", "count": 1}}).id("circles_cogs:ov/storage/household/easy_villagers_trader")
-  // trading_floor:trading_depot: Trading Depot: built on mechanical crafters
-  event.remove({ id: 'trading_floor:trading_depot' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"T": {"item": "create:electron_tube"}, "D": {"item": "create:depot"}}, "pattern": ["TDT"], "result": {"id": "trading_floor:trading_depot", "count": 1}}).id("circles_cogs:ov/storage/household/trading_floor_trading_depot")
-  // animal_feeding_trough:feeding_trough: Feeding Trough: built on mechanical crafters
-  event.remove({ id: 'animal_feeding_trough:feeding_trough' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"#": {"tag": "minecraft:wooden_slabs"}}, "pattern": ["   ", "# #", "###"], "result": {"id": "animal_feeding_trough:feeding_trough", "count": 1}}).id("circles_cogs:ov/storage/household/animal_feeding_trough_feeding_trough")
-  // easy_villagers:auto_trader: Auto Trader: built on mechanical crafters around Precision Mechanism
-  event.remove({ id: 'easy_villagers:auto_trader' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"G": {"tag": "c:glass_panes/colorless"}, "I": {"tag": "c:ingots/iron"}, "R": {"tag": "c:dusts/redstone"}, "N": {"tag": "c:ingots/netherite"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["GGG", "GRG", "INI", " X "], "result": {"id": "easy_villagers:auto_trader", "count": 1}}).id("circles_cogs:ov/storage/household/easy_villagers_auto_trader")
-  // createoreexcavation:drill: Iron Drill: built on mechanical crafters around Precision Mechanism
-  event.remove({ id: 'createoreexcavation:drill' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"b": {"tag": "c:storage_blocks/iron"}, "i": {"tag": "c:ingots/iron"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["bi ", "ibi", " ii", " X "], "result": {"id": "createoreexcavation:drill", "count": 1}}).id("circles_cogs:ov/storage/household/createoreexcavation_drill")
-  // createoreexcavation:vein_finder: Ore Vein Finder: built on mechanical crafters around Precision Mechanism
-  event.remove({ id: 'createoreexcavation:vein_finder' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"a": {"tag": "c:gems/amethyst"}, "e": {"item": "minecraft:ender_eye"}, "r": {"tag": "c:ores/redstone"}, "s": {"tag": "c:rods/wooden"}, "X": {"item": "create:precision_mechanism"}}, "pattern": ["ea ", "rs ", "  s", " X "], "result": {"id": "createoreexcavation:vein_finder", "count": 1}}).id("circles_cogs:ov/storage/household/createoreexcavation_vein_finder")
   // createoreexcavation:diamond_drill: Diamond Drill: built on mechanical crafters around Elven Circuit
   event.remove({ id: 'createoreexcavation:diamond_drill' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"b": {"tag": "c:storage_blocks/diamond"}, "d": {"item": "createoreexcavation:drill"}, "i": {"tag": "c:gems/diamond"}, "X": {"item": "kubejs:elven_circuit"}}, "pattern": ["bi ", "idi", " ii", " X "], "result": {"id": "createoreexcavation:diamond_drill", "count": 1}}).id("circles_cogs:ov/storage/household/createoreexcavation_diamond_drill")
@@ -690,10 +668,6 @@ ServerEvents.recipes(event => {
   // create_power_loader:empty_andesite_chunk_loader: a chunk loader is a Steel & Sky build: andesite casing, a precision mechanism and an ender eye on mechanical crafters
   event.remove({ id: 'create_power_loader:empty_andesite_chunk_loader' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"E": {"item": "minecraft:ender_eye"}, "C": {"item": "create:andesite_casing"}, "P": {"item": "create:precision_mechanism"}}, "pattern": [" E ", "CPC", " C "], "result": {"id": "create_power_loader:empty_andesite_chunk_loader", "count": 1}}).id("circles_cogs:ov/storage/household/andesite_chunk_loader")
-  // supplementaries:sack: Sack: laid out on mechanical crafters
-  event.remove({ id: 'supplementaries:sack' })
-  event.remove({ id: 'supplementaries:sack_3' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"1": {"tag": "c:crops/flax"}, "2": {"tag": "c:strings"}}, "pattern": ["121", "1 1", "111"], "result": {"id": "supplementaries:sack", "count": 1}}).id("circles_cogs:ov/storage/household/supplementaries_sack")
   // supplementaries:slingshot: Slingshot: built on an assembly line: rabbit hide on the belt, deployers fit slime ball, wooden, string, then trimmed on a saw
   event.remove({ id: 'supplementaries:slingshot' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:rabbit_hide"}, "loops": 1, "results": [{"id": "supplementaries:slingshot"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:rabbit_hide"}, {"tag": "c:slime_balls"}], "results": [{"id": "minecraft:rabbit_hide"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:rabbit_hide"}, {"tag": "c:rods/wooden"}], "results": [{"id": "minecraft:rabbit_hide"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:rabbit_hide"}, {"tag": "c:rods/wooden"}], "results": [{"id": "minecraft:rabbit_hide"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:rabbit_hide"}, {"tag": "c:strings"}], "results": [{"id": "minecraft:rabbit_hide"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:rabbit_hide"}, {"tag": "c:strings"}], "results": [{"id": "minecraft:rabbit_hide"}]}, {"type": "create:cutting", "ingredients": [{"item": "minecraft:rabbit_hide"}], "results": [{"id": "minecraft:rabbit_hide"}]}], "transitional_item": {"id": "minecraft:rabbit_hide"}}).id("circles_cogs:ov/storage/household/supplementaries_slingshot")
@@ -756,18 +730,9 @@ ServerEvents.recipes(event => {
   // farmerstoolkit:watering_can: Watering Can: pressed into shape in a compactor
   event.remove({ id: 'farmerstoolkit:watering_can' })
   event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}], "results": [{"id": "farmerstoolkit:watering_can"}]}).id("circles_cogs:ov/storage/household/farmerstoolkit_watering_can")
-  // farmerstoolkit:fish_trap: Fish Trap: laid out on mechanical crafters
-  event.remove({ id: 'farmerstoolkit:fish_trap' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"X": {"tag": "minecraft:planks"}, "I": {"tag": "c:plates/iron"}}, "pattern": ["XXX", "XIX", "X X"], "result": {"id": "farmerstoolkit:fish_trap", "count": 1}}).id("circles_cogs:ov/storage/household/farmerstoolkit_fish_trap")
-  // farmerstoolkit:rabbit_trap: Rabbit Trap: laid out on mechanical crafters
-  event.remove({ id: 'farmerstoolkit:rabbit_trap' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"X": {"tag": "minecraft:planks"}, "I": {"item": "minecraft:stick"}}, "pattern": ["XXX", "XIX", "X I"], "result": {"id": "farmerstoolkit:rabbit_trap", "count": 1}}).id("circles_cogs:ov/storage/household/farmerstoolkit_rabbit_trap")
   // farmerstoolkit:sickle: Sickle: pressed into shape in a compactor
   event.remove({ id: 'farmerstoolkit:sickle' })
   event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"item": "minecraft:stick"}], "results": [{"id": "farmerstoolkit:sickle"}]}).id("circles_cogs:ov/storage/household/farmerstoolkit_sickle")
-  // easy_villagers:breeder: Breeder: built on mechanical crafters
-  event.remove({ id: 'easy_villagers:breeder' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"G": {"tag": "c:glass_panes/colorless"}, "I": {"tag": "c:ingots/iron"}, "B": {"tag": "minecraft:beds"}, "W": {"tag": "minecraft:planks"}}, "pattern": ["GGG", "GBG", "IWI"], "result": {"id": "easy_villagers:breeder", "count": 1}}).id("circles_cogs:ov/storage/household/easy_villagers_breeder")
   // easy_villagers:farmer: Farmer: built on mechanical crafters
   event.remove({ id: 'easy_villagers:farmer' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"G": {"tag": "c:glass_panes/colorless"}, "I": {"tag": "c:ingots/iron"}, "D": {"item": "minecraft:dirt"}, "W": {"item": "minecraft:water_bucket"}}, "pattern": ["GGG", "GWG", "IDI"], "result": {"id": "easy_villagers:farmer", "count": 1}}).id("circles_cogs:ov/storage/household/easy_villagers_farmer")

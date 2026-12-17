@@ -407,6 +407,30 @@ burner cages, whisks, propellers, the brass hand). Compacting went from 234 buil
 Witchery ritual names: Witchery titles a ritual by looking its recipe id up as a translation key. gen/ritual_names.py gives each
 of our rituals "Binding of the <result>" plus a tooltip, in kubejs/assets/circles_cogs/lang/en_us.json (runs after research_gen).
 
+## Hand-made recipes, batch 1 (gen/ov_handmade.py)
+The review found that only about 20 recipes were truly designed; everything else reused its old crafting grid on a new
+machine. Batch 1 rewrites the 52 items the quest book actually asks for that were still on a rule route. They are
+imported at the top of ov_sections.py, so they claim their items before the routing tables (which then skip them).
+- Hearth: wooden household goods (cutting board, traps, cheese form, feeding trough) are carved from any log at the
+  woodcutter, so the first chapter needs no brass. Herbal cauldron = stick set in a cauldron by hand; tea kettle =
+  iron sheets pressed around a stick; sack = flax spun with string. Slicer = andesite casing + turntable + a knife.
+  Trading depot = depot + emerald + electron tube. Villager booths are glass/emerald/bed layouts on crafters; the
+  auto trader is a trader booth fitted with a precision mechanism, hopper and netherite.
+- Rails and sky: schedule = obsidian plate pressed onto paper (4); binoculars = two spyglasses; radar monitor, thruster,
+  liquid burner and lidar are assembly lines on the obvious base (brass casing, fluid tank, blaze burner, optical sensor).
+- Workshop: distillation controller and oil scanner are built on a pipe / a clock; the ore drill is a drill head
+  fitted with two iron blocks; the vein finder is an eye of ender steeped in the crucible (terra, sensus, metallum).
+- Factory (TFMG): coke oven and blast stove are lined with fireproof brick and cast iron; the casting basin is filled
+  with molten cast iron; copper spools are wound (8 loops of copper wire); rebar is sawn from a rebar pile; engines and
+  the chemical vat are built on heavy machinery casings / steel tanks.
+- Bench: hydraulic press = mechanical press + tank + copper block ram; industrial fan = industrial casing + propeller;
+  handheld drill = drill head + brass grip; blaze balloon = sail tied over a blaze burner; centrifuge = tank + 2 pumps;
+  pattern schematic = empty schematic inked pink; dashboard = display board in a brass casing.
+- Arcana: iron witch's oven = furnace cased in molten iron; gravitite chest/sword = zanite piece infused with enchanted
+  gravitite around a skyforged frame (Gravitite Infusions research); void chest/sword = thaumium piece infused with void
+  metal around a void-laced core (Gifts from Below).
+Every deployer start is checked against the live pack and claimed (no clashes); tiercheck stays clean.
+
 ## EMC values (kubejs/data/circles_cogs/pe_custom_conversions/circles_cogs_emc.json)
 
 Generated, do not hand-edit. Every item with a price is listed as a fixed ProjectE value (26,869 items). `kubejs/circles_cogs/emc_values.csv` lists each price and what set it.

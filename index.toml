@@ -378,7 +378,7 @@ hash = "a60aff91687b2303a4701e3510da87b542a696a3a55336be62fae700f3471172"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "c17489f0c49d103afdd3ed95f897d0fdd21510ef966f00377dbaa4b04dd83a2e"
+hash = "38eb55cf8498a003889ec4064bc2ceba9b916f49cc857908e681d72b81a34eb6"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -506,7 +506,7 @@ hash = "333cac3d720e2edf9e2f2941a8a3ea63b3102b974b436310e6cc9545c111bd57"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/ov_arcana.json"
-hash = "df3cc8b5183362ed51a6b5d2d9c50f95c657d772f7f5aae25af6a397e286bc8c"
+hash = "4a1faa8883e1d6ffa4da08f3dc160563a615d641b21b06cdb88918e02561df48"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/ov_arcana_inf.json"
@@ -522,7 +522,7 @@ hash = "cf3085f9fbbf952d49254b1b31afd7b0e7028880d62030425444086c6214c0d7"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/ov_clockwork.json"
-hash = "6c2e65b534b74724d3a19f948ee409dddbb4ee8fbb1c62e9384b06129c71104b"
+hash = "902bb885aca7a74a55846ee946c85b37821c4277965e56d599c587f52746f9b6"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/ov_redstone.json"
@@ -534,7 +534,7 @@ hash = "0102d725ad0cc4c99eed5cc28c3a70d6dd862880427ae98b25910e1c808095d1"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/ov_sky_inf.json"
-hash = "ab0dcca57a45c1dad95f6f768b2e64ce5f6460f5815b410b46be86c6a3751388"
+hash = "64d2f3c50d7a74b5e4f44fcb2375f568c01c5e9597a1bfdf1551277f95722507"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/ov_storage_inf.json"
@@ -542,11 +542,11 @@ hash = "18146d981d8d3978ec0e6cf6d740c293e121ee3174f762f913b707b1d9fc7b41"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/ov_void_inf.json"
-hash = "29530fa1ce630f1219c50ea1f4437906e75a8e439b050cbcda9099771c7fc708"
+hash = "44365e7a6859fef20bc9d3431b62d162e1b72aef7dba4a2660e059dc60824e7e"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/ov_witch.json"
-hash = "7292372fa4d5896991b2c59ea67440e2d3311398d0a6c26e3ff4fc44eccc84e7"
+hash = "4f3b305d692b69eea4ae77b96ccd04b828ff6e27ed2ac11fc993cae7aec932b6"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/skyward.json"
@@ -674,23 +674,27 @@ hash = "417a36f7d8b864d9b3f175581b30f1e015dfc83130d760accaf218a4ff998561"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_create.js"
-hash = "f9c43bc0c162d4b932b08b93bf08b97bd12a01df5768f86f087c1b0421ef8c53"
+hash = "e1efbfe3717ab09c184e35d38d17369bab42fec884391c0e8727b25beb71da18"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_foundry.js"
 hash = "2bb7f6a8b74ccedf8dab9bd381a29b1934f0125846ec27cb18144b26e42d5048"
 
 [[files]]
+file = "kubejs/server_scripts/circles_cogs/overhaul_handmade.js"
+hash = "57fe5f57b00e933fb346d522dba02b970ba3e78f2afa9b87c1b5f4fe26faad95"
+
+[[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_kitchen.js"
-hash = "3603001512b94ce673f7028f86ee88e6b6d5ae2dcb95826330d191755b5616ee"
+hash = "e8898db7c6fb5344a64b3bf581fe779ce98603df390123e45bc7652c91b2e80a"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_magic.js"
-hash = "b1b41d333b66c8e75dca43e819de4b9a820d1da97e2fab4d3454cefdb591c490"
+hash = "b5574bf736f450ec1693a3650cc7bb44fd28e53f19d06f69f6d8b472843b2ac5"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_storage.js"
-hash = "6e1be440c08cfef7b0d4fbd6f028c1878621923c2390777f1e9398b0b833513d"
+hash = "8f2ebf93e43e66e2c633ecdb98db67ae18aeda033243557cd8cf02a783766a3e"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_vanilla.js"
@@ -722,7 +726,7 @@ hash = "8e37d58bf5f25c9a8c07b0522633338833b27bac9f9ba99db19b1e98b8e3e53f"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zz_audit.js"
-hash = "052034e81b786ca65064bf682be16b118b53a4167c98499b7c318175c846ec68"
+hash = "405bbed20fd6066e505180b5474ded42d0afcfc35143c95f0120a7ff763c650b"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
