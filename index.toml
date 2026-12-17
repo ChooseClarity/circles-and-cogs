@@ -178,7 +178,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/lang/en_us.json"
-hash = "4323e104ce8a60968acaec0ff2ef4c1bfe7bbc065f25f92bc5f53b2ec9295871"
+hash = "b3772b6468c570430da206defcca0cbb6f6be806f59d29e4c7b47141aab1504f"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner.png"
@@ -506,7 +506,7 @@ hash = "333cac3d720e2edf9e2f2941a8a3ea63b3102b974b436310e6cc9545c111bd57"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/ov_arcana.json"
-hash = "4a1faa8883e1d6ffa4da08f3dc160563a615d641b21b06cdb88918e02561df48"
+hash = "11c467cb0bb9b12421d6f3cff74f38eea90e5d7f29458fd05762602becb1cfcc"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/ov_arcana_inf.json"
@@ -690,7 +690,7 @@ hash = "e8898db7c6fb5344a64b3bf581fe779ce98603df390123e45bc7652c91b2e80a"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_magic.js"
-hash = "b5574bf736f450ec1693a3650cc7bb44fd28e53f19d06f69f6d8b472843b2ac5"
+hash = "92c6722b51e4f5711df6f22e72fca983cd6e0553a29f911ff684c36793ef2b31"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_storage.js"
