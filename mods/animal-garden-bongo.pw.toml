@@ -1,0 +1,13 @@
+name = "Animal Garden - Bongo"
+filename = "animalgarden-bongo-1.0.1-neoforge-1.21.1.234.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fa184ed392c555f52b978ddd169d3b2a7aeaf16f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8324336
+project-id = 1579816

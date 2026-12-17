@@ -1,0 +1,13 @@
+name = "Animal Garden - Western Gorilla"
+filename = "animalgarden-westerngorilla-1.0.0-neoforge-1.21.1-21.1.216.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0f5815680d655df5fc4e9bafe3873c28841bfb49"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7284191
+project-id = 1396258

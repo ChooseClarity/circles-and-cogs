@@ -1,0 +1,13 @@
+name = "Animal Garden - Sugar Glider"
+filename = "animalgarden-sugargilder-1.0.0-neoforge-1.21.1-21.1.214.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "38056787d20cfb87d3f9854aa73f507c7eeac733"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7203914
+project-id = 1381696

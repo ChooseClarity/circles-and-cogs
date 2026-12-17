@@ -1,0 +1,72 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.artifacts.title",
+  "parents": [
+    "circles_cogs:dark_matter"
+  ],
+  "column": 10,
+  "row": 2,
+  "icons": [
+    "projecte:black_hole_band"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.artifacts.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 2
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "projecte:dark_matter"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.artifacts.stage_1",
+      "recipes": [
+        "circles_cogs:projecte/swiftwolf_rending_gale",
+        "circles_cogs:projecte/black_hole_band",
+        "circles_cogs:projecte/ignition_ring",
+        "circles_cogs:projecte/zero_ring",
+        "circles_cogs:projecte/archangel_smite",
+        "circles_cogs:projecte/harvest_goddess_band",
+        "circles_cogs:projecte/void_ring",
+        "circles_cogs:projecte/arcana_ring",
+        "circles_cogs:projecte/body_stone",
+        "circles_cogs:projecte/soul_stone",
+        "circles_cogs:projecte/mind_stone",
+        "circles_cogs:projecte/life_stone",
+        "circles_cogs:projecte/gem_of_eternal_density",
+        "circles_cogs:projecte/mercurial_eye",
+        "circles_cogs:projecte/repair_talisman",
+        "circles_cogs:projecte/destruction_catalyst",
+        "circles_cogs:projecte/hyperkinetic_lens",
+        "circles_cogs:projecte/catalytic_lens",
+        "circles_cogs:projecte/interdiction_torch",
+        "circles_cogs:projecte/interdiction_lantern"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}

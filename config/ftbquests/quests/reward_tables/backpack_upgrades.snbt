@@ -1,0 +1,129 @@
+{
+	id: "18885C0B27458C76"
+	empty_weight: 0.0f
+	loot_size: 1
+	hide_tooltip: false
+	use_title: true
+	rewards: [
+		{
+			id: "3100651A7864AA50"
+			type: "item"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:magnet_upgrade"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "16C3C5250A3352DC"
+			type: "item"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:pickup_upgrade"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "3F8CAFE18FBF972C"
+			type: "item"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:feeding_upgrade"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "1EB0A8306A5F6F26"
+			type: "item"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:refill_upgrade"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "2F147652FE1C9DCF"
+			type: "item"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:compacting_upgrade"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "416305ADD6F8BEBE"
+			type: "item"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:deposit_upgrade"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "54C7F1A2D53A6347"
+			type: "item"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:restock_upgrade"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "293F6178A46F063B"
+			type: "item"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:crafting_upgrade"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "5D4138868937B867"
+			type: "item"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:smelting_upgrade"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "4C8D550DCA3EE41D"
+			type: "item"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:stack_upgrade_tier_1"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "28DB59B34BDC85DA"
+			type: "item"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:jukebox_upgrade"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "7E0C1BEB793271CB"
+			type: "item"
+			item: {
+				count: 1
+				id: "sophisticatedbackpacks:sleeping_upgrade"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

@@ -1,0 +1,13 @@
+name = "Animal Garden - Platypus"
+filename = "animalgarden-platypus-1.0.0-neoforge-1.21.1.265.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cd66bac6467baafce3b6c256c58acb03758e963a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9339919
+project-id = 1768358

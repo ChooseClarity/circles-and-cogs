@@ -1,0 +1,13 @@
+name = "Thaumaturgic Concilium"
+filename = "thaumaturgicconcilium-1.21.1-0.10.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c095d4e0fefd141480d5c55d28927ea56d42b8d8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10198493
+project-id = 1802963

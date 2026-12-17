@@ -1,0 +1,13 @@
+name = "Animal Garden - Spectacled Bear"
+filename = "animalgarden-spectacledbear-1.0.0-neoforge-1.21.1.262.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ae1e8bec7c79a8e623def1d447766e96f98e5c3b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9242592
+project-id = 1752432

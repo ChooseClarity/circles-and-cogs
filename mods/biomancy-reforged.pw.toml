@@ -1,0 +1,13 @@
+name = "Biomancy Reforged"
+filename = "biomancy-1.21.1-neoforge-2.9.11.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "63fa7ef9ebb6ed22c37a2ac77ad2689cce8fc88c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10299030
+project-id = 1782601

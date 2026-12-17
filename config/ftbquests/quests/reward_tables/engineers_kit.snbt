@@ -1,0 +1,89 @@
+{
+	id: "7C1624C34E8A9069"
+	empty_weight: 0.0f
+	loot_size: 1
+	hide_tooltip: false
+	use_title: true
+	rewards: [
+		{
+			id: "123642C5C3459435"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:wrench"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0425F7A5A552A9D7"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:goggles"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "32CE7F1B54EFBD51"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:belt_connector"
+			}
+			count: 16
+			weight: 1.0f
+		}
+		{
+			id: "3B5687DADA0404D3"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:mechanical_drill"
+			}
+			count: 2
+			weight: 1.0f
+		}
+		{
+			id: "38E40C32DF38ED5E"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:mechanical_saw"
+			}
+			count: 2
+			weight: 1.0f
+		}
+		{
+			id: "0190F6EACF2531EC"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:encased_fan"
+			}
+			count: 2
+			weight: 1.0f
+		}
+		{
+			id: "672D446B35A6B1F6"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:depot"
+			}
+			count: 4
+			weight: 1.0f
+		}
+		{
+			id: "64821C5775E85BC6"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:fluid_pipe"
+			}
+			count: 32
+			weight: 1.0f
+		}
+	]
+}

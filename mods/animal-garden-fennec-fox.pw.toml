@@ -1,0 +1,13 @@
+name = "Animal Garden - Fennec Fox"
+filename = "animalgarden-fennecfox-1.0.1-neoforge-1.21.1-21.1.215.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f72eaf9f141ebb4a11fd24a01f576f562fc5fb26"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7283116
+project-id = 1389805

@@ -1,0 +1,13 @@
+name = "Thaumaturgic Bases"
+filename = "thaumaturgicbases-1.21.1-0.7.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4285e5eb5db8edbebb0824348fdc58dc652b2d84"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10039541
+project-id = 1802953

@@ -1,0 +1,13 @@
+name = "Animal Garden - Northern Cardinal"
+filename = "animalgarden-northerncardinal-1.0.0-neoforge-1.21.1.252.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "700208de9af189c094e6203b78f84dbce54e9a8c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9023192
+project-id = 1719974

@@ -1,0 +1,120 @@
+{
+	id: "1E2565AF26F1E4D6"
+	empty_weight: 0.0f
+	loot_size: 1
+	hide_tooltip: false
+	use_title: true
+	rewards: [
+		{
+			id: "71A59DA8F327B480"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 8
+			weight: 8.0f
+		}
+		{
+			id: "786BB8B218CBEC31"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:gunpowder"
+			}
+			count: 8
+			weight: 8.0f
+		}
+		{
+			id: "4E7C267BE61EB1A6"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:arrow"
+			}
+			count: 32
+			weight: 8.0f
+		}
+		{
+			id: "3A2CAFDC743632F5"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:bone"
+			}
+			count: 8
+			weight: 6.0f
+		}
+		{
+			id: "095058D8AF4B5DA5"
+			type: "item"
+			item: {
+				count: 1
+				id: "kubejs:hex_plate"
+			}
+			count: 2
+			weight: 3.0f
+		}
+		{
+			id: "24C8A362FADD8BAF"
+			type: "item"
+			item: {
+				count: 1
+				id: "createbigcannons:cast_iron_ingot"
+			}
+			count: 4
+			weight: 4.0f
+		}
+		{
+			id: "79DEED5595CE82EF"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 4
+			weight: 5.0f
+		}
+		{
+			id: "43C95B658187ABFE"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:golden_apple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "294FC71EA4DD2300"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "2D4A09C2D4EC0C2B"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			count: 4
+			weight: 4.0f
+		}
+	]
+	loot_crate: {
+		string_id: "horde_spoils"
+		item_name: "Horde Spoils"
+		color: 11742509
+		glow: false
+		drops: {
+			passive: 0
+			monster: 0
+			boss: 0
+		}
+	}
+}

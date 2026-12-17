@@ -1,0 +1,13 @@
+name = "Animal Garden - Red River Hog"
+filename = "animalgarden-redriverhog-1.0.0-neoforge-1.21.1-21.1.222.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b52b23e8de23368a91911d93d4090ba3af722ce0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7841647
+project-id = 1498928

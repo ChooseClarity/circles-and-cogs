@@ -1,0 +1,15 @@
+{
+  "item.kubejs.arcane_cog": "Arcane Cog",
+  "item.kubejs.mana_gear": "Mana-Tempered Gear",
+  "item.kubejs.glyphed_plate": "Glyphed Plate",
+  "item.kubejs.hex_plate": "Hexwrought Plate",
+  "item.kubejs.vis_capacitor": "Vis Capacitor",
+  "item.kubejs.sanguine_ingot": "Sanguine Ingot",
+  "item.kubejs.skyforged_frame": "Skyforged Frame",
+  "item.kubejs.vital_gel": "Vital Gel",
+  "item.kubejs.elven_circuit": "Elven Circuitry",
+  "item.kubejs.void_core": "Void-Laced Core",
+  "item.kubejs.incomplete_glyphed_plate": "Incomplete Glyphed Plate",
+  "item.kubejs.incomplete_vis_capacitor": "Incomplete Vis Capacitor",
+  "item.kubejs.incomplete_arcane_mechanism": "Incomplete Simple Mechanism"
+}

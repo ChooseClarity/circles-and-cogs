@@ -1,0 +1,13 @@
+name = "Loot Integrations: Valhelsia Structures"
+filename = "lootintegrations_valhelsia-1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cd3c56be2639d3877ada124db202cfc752da0078"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10121687
+project-id = 1152735

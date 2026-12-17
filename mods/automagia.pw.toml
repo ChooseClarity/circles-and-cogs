@@ -1,0 +1,13 @@
+name = "Automagia"
+filename = "automagia-1.21.1-0.10.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "453395fe46811e4359e300678473f2c16bbbc373"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10054353
+project-id = 1796732

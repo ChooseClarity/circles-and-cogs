@@ -1,0 +1,60 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.gem_armor.title",
+  "parents": [
+    "circles_cogs:artifacts",
+    "circles_cogs:klein"
+  ],
+  "column": 11,
+  "row": 5,
+  "icons": [
+    "projecte:gem_chestplate"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.gem_armor.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 3
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "projecte:klein_star_omega"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.gem_armor.stage_1",
+      "recipes": [
+        "circles_cogs:projecte/gem_helmet",
+        "circles_cogs:projecte/gem_chestplate",
+        "circles_cogs:projecte/gem_leggings",
+        "circles_cogs:projecte/gem_boots"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 3
+    }
+  ],
+  "complexity": 3,
+  "meta": [
+    "spiky"
+  ]
+}

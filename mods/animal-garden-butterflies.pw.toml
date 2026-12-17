@@ -1,0 +1,13 @@
+name = "Animal Garden - Butterflies"
+filename = "animalgarden-butterflies-1.0.0-neoforge-1.21.1.265.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "984774935b428306d01956833dfb7e44be84a7c3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9520243
+project-id = 1793169

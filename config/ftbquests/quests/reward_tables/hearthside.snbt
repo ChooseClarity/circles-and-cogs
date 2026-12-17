@@ -1,0 +1,89 @@
+{
+	id: "5EB483B696C458D7"
+	empty_weight: 0.0f
+	loot_size: 1
+	hide_tooltip: false
+	use_title: true
+	rewards: [
+		{
+			id: "4AB35A2F1B6817E2"
+			type: "item"
+			item: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "4EF1936765BD6004"
+			type: "item"
+			item: {
+				count: 1
+				id: "farmersdelight:cutting_board"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "1C864E3C43F6B129"
+			type: "item"
+			item: {
+				count: 1
+				id: "meadow:cheese_wheel"
+			}
+			count: 2
+			weight: 1.0f
+		}
+		{
+			id: "4A8F200D5C60A4A8"
+			type: "item"
+			item: {
+				count: 1
+				id: "brewery:beer_wheat"
+			}
+			count: 4
+			weight: 1.0f
+		}
+		{
+			id: "79CCB42C673BE2FE"
+			type: "item"
+			item: {
+				count: 1
+				id: "vinery:apple_cider"
+			}
+			count: 4
+			weight: 1.0f
+		}
+		{
+			id: "6D8379FB650E5BBB"
+			type: "item"
+			item: {
+				count: 1
+				id: "farm_and_charm:farmers_breakfast"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "5A65E465D14F7EF1"
+			type: "item"
+			item: {
+				count: 1
+				id: "farmersdelight:honey_glazed_ham_block"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "649E83CA296045B7"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:cake"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

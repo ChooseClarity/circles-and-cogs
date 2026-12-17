@@ -1,0 +1,100 @@
+{
+	id: "7F59C3D9DEBCDCB0"
+	empty_weight: 0.0f
+	loot_size: 1
+	hide_tooltip: false
+	use_title: true
+	rewards: [
+		{
+			id: "735875535D173856"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:diamond"
+			}
+			count: 4
+			weight: 6.0f
+		}
+		{
+			id: "6E51BA88713E74D5"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:netherite_scrap"
+			}
+			count: 1
+			weight: 3.0f
+		}
+		{
+			id: "54F1636E8B665262"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "066EBBE7554F1627"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 8
+			weight: 5.0f
+		}
+		{
+			id: "6546DD0D85DF6640"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 16
+			weight: 6.0f
+		}
+		{
+			id: "4B4B1C28A3A388F9"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:totem_of_undying"
+			}
+			count: 1
+			weight: 2.0f
+		}
+		{
+			id: "514D5C09B7B2F016"
+			type: "item"
+			item: {
+				count: 1
+				id: "botania:mana_diamond"
+			}
+			count: 2
+			weight: 4.0f
+		}
+		{
+			id: "2D64FE94D3BBAFDD"
+			type: "item"
+			item: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			count: 16
+			weight: 5.0f
+		}
+	]
+	loot_crate: {
+		string_id: "relic_coffer"
+		item_name: "Relic Coffer"
+		color: 16761159
+		glow: true
+		drops: {
+			passive: 0
+			monster: 0
+			boss: 0
+		}
+	}
+}

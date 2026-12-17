@@ -1,0 +1,13 @@
+name = "Animal Garden - Prairie Dog"
+filename = "animalgarden-prairiedog-1.0.1-neoforge-1.21.1-21.1.217.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "821fe1520ac1f3d772b048652ae75f09052513fe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7525024
+project-id = 1419826

@@ -1,0 +1,58 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.ov_redstone.title",
+  "parents": [
+    "circles_cogs:the_braid"
+  ],
+  "column": 1,
+  "row": 1,
+  "icons": [
+    "minecraft:comparator"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.ov_redstone.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "minecraft:redstone"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.ov_redstone.stage_1",
+      "recipes": [
+        "circles_cogs:ov/vanilla/redstone/minecraft_observer",
+        "circles_cogs:ov/vanilla/redstone/minecraft_comparator",
+        "circles_cogs:ov/vanilla/redstone/minecraft_daylight_detector",
+        "circles_cogs:ov/vanilla/redstone/minecraft_compass",
+        "circles_cogs:ov/vanilla/redstone/minecraft_redstone_lamp",
+        "circles_cogs:ov/vanilla/redstone/minecraft_calibrated_sculk_sensor"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:sensus",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    }
+  ],
+  "complexity": 1
+}

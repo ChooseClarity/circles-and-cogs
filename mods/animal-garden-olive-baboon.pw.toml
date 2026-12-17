@@ -1,0 +1,13 @@
+name = "Animal Garden - Olive Baboon"
+filename = "animalgarden-olivebaboon-1.0.0-neoforge-1.21.1.249.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "adf44b08db15f162002a2131741113c41a1c8c48"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8795362
+project-id = 1679467

@@ -1,0 +1,2052 @@
+{
+	file.0000000000000001.title: "&e&lCircles and Cogs"
+	chapter_group.555AF82039152549.title: "&e&lThe Braid"
+	chapter_group.33DD2706D9DC058E.title: "&b&lSide Roads"
+	chapter.05943C81F399CF9E.title: "&e&lAlmanac"
+	chapter.05943C81F399CF9E.chapter_subtitle: ["How this book works, and where the side roads begin."]
+	image.2B13DE178D85299B.title: "&e&lAlmanac"
+	image.7764A2CF3DFA2571.title: "&7&oHow this book works, and where the side roads begin."
+	quest.70FED5F8F4B4FB7B.title: "&e&lHow to Read This Book"
+	quest.70FED5F8F4B4FB7B.quest_subtitle: "Start here, probably"
+	quest.70FED5F8F4B4FB7B.quest_desc: ["This book is laid out as a map. Each of the main chapters is read from the top to the bottom, and the quests further down the page ask more of you than the quests above them.", "Every quest belongs to one of five paths. The path of a quest is shown by the colour of the ring around it and the colour of its name:", "&6Hammer&r: making and machines", "&dCandle&r: lore and magic", "&cShield&r: defence and the long nights", "&bCompass&r: travel, dimensions, and places to find", "&eBraid&r: the gates, where the other paths meet", "{@pagebreak}", "The paths are suggestions rather than lanes. Quests on the Hammer path often wait on quests from the Candle path, and the Shield path borrows from all of the others.", "You are free to follow whichever path you like. When the paths meet at the &eBraid&r gear of a chapter, the next chapter is opened.", "", "&lQuest shapes:", "&6Gear&r: a milestone or the gate of a chapter", "&eHexagon&r: a keystone, unlocking a new machine", "&cHeart&r: a horde", "&cOctagon&r: a boss", "&bDiamond&r: a place to find", "Square: notes", "", "Every quest is shown on the map from the start. However, the details of a locked quest are hidden until you can start it.", "", "&8Braid path"]
+	quest.3ED7E262565BAC8A.title: "&6Trust the Recipe Viewer"
+	quest.3ED7E262565BAC8A.quest_subtitle: "Press U on anything"
+	quest.3ED7E262565BAC8A.quest_desc: ["Many of the things you make here are made with the tools of another craft. The runes of the flower mages come out of the crucible, and the turrets of the thaumaturge come off the mechanical crafters of the engineer.", "The old guidebooks don't know about these recipes, but JEI does. Press &eU&r on an item to see how it is made.", "", "&8Hammer path"]
+	quest.3B16DE4D4F83E72C.title: "&dThe Fourth Book"
+	quest.3B16DE4D4F83E72C.quest_subtitle: "A fourth book, technically"
+	quest.3B16DE4D4F83E72C.quest_desc: ["Once you finish &dFirst Steps&r, the &eCircles and Cogs&r tab is added to the Thaumonomicon.", "The recipes made at the arcane workbench, the crucible, and the infusion altar are unlocked through the research of this tab.", "{image:thaumaturge:textures/item/thaumonomicon.png width:48 height:48 align:center}", "", "&8Candle path"]
+	quest.3C2B4ED7898F52BD.title: "&cThe Horde Calendar"
+	quest.3C2B4ED7898F52BD.quest_subtitle: "The dead keep score, not a calendar"
+	quest.3C2B4ED7898F52BD.quest_desc: ["The dead do not keep a calendar. They listen for progress instead.", "Each time you finish the &eBraid&r gear that closes a chapter, a horde comes at the next sundown. Every chapter wakes a worse one, and from Chapter I on they break blocks.", "A bed will not help you on the night they are coming. Nothing else will come for you between chapters, so take as long as you like.", "", "The &cShield&r quests of each chapter are there to keep the defences of your base ahead of the hordes.", "", "&8Shield path"]
+	quest.7E24785B2857A381.title: "&eCrates and Coffers"
+	quest.7E24785B2857A381.quest_subtitle: "Rewards with a surprise inside"
+	quest.7E24785B2857A381.quest_desc: ["Many quests give you a &7Tinker's Satchel&r, &5Alchemist's Pouch&r, &cWarden's Cache&r, or &9Explorer's Cache&r as their reward. Right click one to open it.", "Monsters sometimes drop &cHorde Spoils&r, and bosses always drop a &6Relic Coffer&r.", "The rewards of some quests are chosen from a list instead, so pick whatever your base needs.", "", "&8Braid path"]
+	quest.0B7D181DCBB419BF.title: "&bA Note on the Sky"
+	quest.0B7D181DCBB419BF.quest_subtitle: "Skyborn Water"
+	quest.0B7D181DCBB419BF.quest_desc: ["The Aether is opened with a frame of glowstone and a vial of &bSkyborn Water&r.", "{image:kubejs:textures/item/skyborn_water.png width:32 height:32 align:center}", "&7You learn to make Skyborn Water in Chapter II.", "", "&8Compass path"]
+	quest.5143C1D74C011B98.title: "&e&lSide Roads"
+	quest.5143C1D74C011B98.quest_subtitle: "The long way round"
+	quest.5143C1D74C011B98.quest_desc: ["The main chapters visit the important places of the world. The side chapters below cover the rest of it in more depth:", "", "{\"text\": \"\\u00bb Hearth and Harvest: farming, cooking, and brewing\", \"color\": \"green\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4051C52AACABC56F\"}}", "{\"text\": \"\\u00bb Far Horizons: biomes and ruins\", \"color\": \"dark_green\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"737A8B8E04B8B806\"}}", "{\"text\": \"\\u00bb Atlas of Worlds: every dimension and what lives there\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6B2C6FF649C70D95\"}}", "{\"text\": \"\\u00bb Bestiary: friends, foes, and legends\", \"color\": \"red\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2023459C2DC10294\"}}", "{\"text\": \"\\u00bb Rails, Sails, and Skies: trains, airships, and flight\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4307526328C14F7F\"}}", "{\"text\": \"\\u00bb The Workshop: oil, power, and enchanting\", \"color\": \"yellow\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"71469D4D83C8818E\"}}", "{\"text\": \"\\u00bb The Addon Bench: the smaller machines of Create\", \"color\": \"yellow\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"477651F3D09463DF\"}}", "{\"text\": \"\\u00bb The Factory Must Grow: steel, oil, and electricity\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"269CCC43B1B1DB73\"}}", "{\"text\": \"\\u00bb Arcana Obscura: the deeper corners of magic\", \"color\": \"light_purple\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"34DD74EC40B5838C\"}}", "{\"text\": \"\\u00bb The Thaumic Annex: the lesser books of the thaumaturge\", \"color\": \"dark_purple\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"243FD37535012A77\"}}", "{\"text\": \"\\u00bb The Living Garden: more of Botania\", \"color\": \"green\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6D365C8FD5AA4B33\"}}", "{\"text\": \"\\u00bb The Field Journal: animals\", \"color\": \"dark_green\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"681764CAD407E911\"}}", "{\"text\": \"\\u00bb The Stable: horses\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"1E699F82593F3B46\"}}", "{\"text\": \"\\u00bb The Builder's Yard: decoration and storage\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"677385470CBB05B5\"}}", "{\"text\": \"\\u00bb Ruins and Relics: structures and loot\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"323B6AA534521235\"}}", "", "&7Click on a line to go to that chapter.", "", "&8Braid path"]
+	chapter.109231A9CCA1FF65.title: "&6Prologue&r - Hearth and Homestead"
+	chapter.109231A9CCA1FF65.chapter_subtitle: ["Find your feet, build a wheel, open the books, and light the Nether."]
+	image.695781526158D705.title: "&6Prologue&r - Hearth and Homestead"
+	image.66F8B543241FDC78.title: "&7&oFind your feet, build a wheel, open the books, and light the Nether."
+	quest.6C6AFDE589872B67.title: "&e&lCircles and Cogs"
+	quest.6C6AFDE589872B67.quest_subtitle: "Two crafts, one road"
+	quest.6C6AFDE589872B67.quest_desc: ["&7&oThe engineers say the world is a machine. The magicians say it is a spell. They are both right, and neither of them can finish anything without the other.", "This book follows the argument between them, from your first wooden cog to the philosopher's stone. Read it from the top to the bottom.", "{\"text\": \"\\u00bb New here? Read the Almanac first.\", \"color\": \"yellow\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"70FED5F8F4B4FB7B\"}}", "", "&8Braid path"]
+	quest.7AD0CA84C0169FFF.quest_subtitle: "The first cog"
+	quest.7AD0CA84C0169FFF.quest_desc: ["Andesite alloy is worked from andesite and iron. Every one of your early machines starts with it.", "A furnace only gets six nuggets out of a piece of raw iron. That is enough for alloy, and the engineers have a better way to make ingots later.", "", "&8Hammer path"]
+	quest.41E388EEB61B74A5.title: "&6First Motion"
+	quest.41E388EEB61B74A5.quest_subtitle: "Free power, no strings"
+	quest.41E388EEB61B74A5.quest_desc: ["The running water of a stream is free power. Put a water wheel in the current and the rotation is yours.", "", "&8Hammer path"]
+	quest.15AD4BF3790E1D9D.title: "&6Shafts and Cogs"
+	quest.15AD4BF3790E1D9D.quest_subtitle: "Round things go round"
+	quest.15AD4BF3790E1D9D.quest_desc: ["Rotation goes wherever you route it with shafts. Large and small cogs placed together change the speed of the rotation.", "", "&8Hammer path"]
+	quest.68B62E573E84625B.quest_subtitle: "Grind it all"
+	quest.68B62E573E84625B.quest_desc: ["The millstone grinds ores for more yield, as well as a few things that were never meant to be ground.", "", "&8Hammer path"]
+	quest.7E041A387FB11FC2.title: "&6Under Pressure"
+	quest.7E041A387FB11FC2.quest_subtitle: "Under pressure"
+	quest.7E041A387FB11FC2.quest_desc: ["The mechanical press makes sheets and plates, and compacts things in a basin. This press will stay busy for a long time.", "", "&8Hammer path"]
+	quest.55F89E5420B28D7A.title: "&6&lA Humble Basin"
+	quest.55F89E5420B28D7A.quest_subtitle: "Remember this one"
+	quest.55F89E5420B28D7A.quest_desc: ["The basin mixes, compacts, and holds the ingredients of an engineer's recipe.", "&7&oIt may matter to more than the engineers.", "", "&8Hammer path"]
+	quest.6BFE8CD5CBD336DB.title: "&dA Book of Flowers"
+	quest.6BFE8CD5CBD336DB.quest_subtitle: "Flower power"
+	quest.6BFE8CD5CBD336DB.quest_desc: ["Some flowers drink sunlight, and others drink stranger things. The craft of the flower mages begins with their lexicon.", "", "&8Candle path"]
+	quest.740632B8DDE68CDA.quest_subtitle: "Patience required"
+	quest.740632B8DDE68CDA.quest_desc: ["The pure daisy slowly purifies the stone and wood placed around it. Plant one and give it time.", "", "&8Candle path"]
+	quest.7EB5BCF37CE8E2C3.title: "&d&lA Pinch of Something"
+	quest.7EB5BCF37CE8E2C3.quest_subtitle: "Glittering dust"
+	quest.7EB5BCF37CE8E2C3.quest_desc: ["The thaumaturge's craft begins with a book you make yourself.", "&7&oSomething about bookshelves, and dust.", "", "&8Candle path"]
+	quest.183EBD3823F7DAD8.title: "&cWalls Before Night"
+	quest.183EBD3823F7DAD8.quest_subtitle: "Before the night, not after"
+	quest.183EBD3823F7DAD8.quest_desc: ["&7&oEvery tenth night, something stirs.", "Build stone walls, a door that locks, and light everywhere. The first horde comes after twenty quiet days, so start now.", "", "&8Shield path"]
+	quest.782DDA3DF02A6EFC.title: "&cIron Hide"
+	quest.782DDA3DF02A6EFC.quest_subtitle: "Not glamorous. Very effective."
+	quest.782DDA3DF02A6EFC.quest_desc: ["A shield and an iron breastplate are the first armour of the long nights. They will keep you standing while your walls go up.", "", "&8Shield path"]
+	quest.71561D4448434B06.title: "&cHold the Line"
+	quest.71561D4448434B06.quest_subtitle: "From behind the wall"
+	quest.71561D4448434B06.quest_desc: ["The dead are slow. A bow, a full quiver, and a wall between you and the horde are worth a dozen swords.", "", "&8Shield path"]
+	quest.3DD11F7E634E1C93.title: "&cThe First Long Night"
+	quest.3DD11F7E634E1C93.quest_subtitle: "They heard you"
+	quest.3DD11F7E634E1C93.quest_desc: ["Finish &eThe Road Ahead&r and the dead come at sundown, in numbers, and they come for &lyou&r. Survive the night and thin out their ranks.", "", "&8Shield path"]
+	quest.697CF317308F387C.title: "&bPack for the Road"
+	quest.697CF317308F387C.quest_subtitle: "A backpack for the backpack"
+	quest.697CF317308F387C.quest_desc: ["The backpack is the first of many upgrades to your inventory. The upgrades for the backpack come after it.", "", "&8Compass path"]
+	quest.5598793472E20AA5.title: "&bA Compass That Knows Flowers"
+	quest.5598793472E20AA5.quest_subtitle: "Points at flowers"
+	quest.5598793472E20AA5.quest_desc: ["Name a biome and the compass points the way to it. The world is very large.", "{\"text\": \"\\u00bb Far Horizons has a list of the places worth the walk.\", \"color\": \"dark_green\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"737A8B8E04B8B806\"}}", "", "&8Compass path"]
+	quest.42B0F8D5EBA5743A.title: "&bFire Below"
+	quest.42B0F8D5EBA5743A.quest_subtitle: "Fire below"
+	quest.42B0F8D5EBA5743A.quest_desc: ["Obsidian, a flint and steel, and some nerve will get you into the Nether. Your first engines will want a captive flame from down there.", "", "&8Compass path"]
+	quest.58426CEC7E8C0392.title: "&bA Nether Fortress"
+	quest.58426CEC7E8C0392.quest_subtitle: "Mind the halls"
+	quest.58426CEC7E8C0392.quest_desc: ["The dark brick halls of the Nether fortress are guarded, and the guards are not friendly.", "", "&8Compass path"]
+	quest.7B13204011EF26DF.title: "&cBlaze Rods"
+	quest.7B13204011EF26DF.quest_subtitle: "A flame worth keeping"
+	quest.7B13204011EF26DF.quest_desc: ["Blazes guard the fortresses of the Nether. Their rods are used for brewing, and later for something hungrier.", "", "&8Shield path"]
+	quest.16D3A32225B2D1D8.title: "&e&lThe Road Ahead"
+	quest.16D3A32225B2D1D8.quest_subtitle: "Opens Chapter I"
+	quest.16D3A32225B2D1D8.quest_desc: ["A basin, a flower, a book of dust, a fire from below, and walls that held through the night.", "The two crafts have noticed each other. &lChapter I opens.&r", "", "&8Braid path"]
+	chapter.6CC61508DABEEEB6.title: "&eI&r - The Spark"
+	chapter.6CC61508DABEEEB6.chapter_subtitle: ["Salis mundus, the crucible, brass, and the first arcane cog."]
+	image.39CEC13C4443D709.title: "&eI&r - The Spark"
+	image.048F6B9C52D78DFB.title: "&7&oSalis mundus, the crucible, brass, and the first arcane cog."
+	quest.0D8F2E31C462D327.title: "&d&lSalis Mundus"
+	quest.0D8F2E31C462D327.quest_subtitle: "The world's salt"
+	quest.0D8F2E31C462D327.quest_desc: ["Salis mundus is the salt of the world, used to wake up the magical blocks of the thaumaturge. Nearly everything you make in these early days needs it, so keep a steady supply on hand.", "{image:thaumaturge:textures/item/salis_mundus.png width:32 height:32 align:center}", "", "&8Candle path"]
+	quest.26A5E895006AC5D2.quest_subtitle: "It has been told a secret"
+	quest.26A5E895006AC5D2.quest_desc: ["The arcane workbench is the thaumaturge's crafting table, drawing on vis to finish its recipes. The recipes that join the two crafts are made here.", "", "&8Candle path"]
+	quest.1BB96943B4B43581.title: "&6Engineer's Goggles"
+	quest.1BB96943B4B43581.quest_subtitle: "Seeing is a kind of magic"
+	quest.1BB96943B4B43581.quest_desc: ["Engineer's goggles show the stress and speed of every machine you look at. They are drawn up at the arcane workbench.", "", "&8Hammer path"]
+	quest.11488E27C1FAAC27.title: "&e&lThe Crucible"
+	quest.11488E27C1FAAC27.quest_subtitle: "Circles meet cogs"
+	quest.11488E27C1FAAC27.quest_desc: ["The crucible is made by dusting an engineer's basin with salis mundus.", "{image:create:textures/item/andesite_alloy.png width:24 height:24 align:center}", "This is the first place where the two crafts meet. Your alchemy will go through the crucible from here to the end of the book.", "", "&8Braid path"]
+	quest.584F92DAA547A14A.title: "&bWhere Magic Pools"
+	quest.584F92DAA547A14A.quest_subtitle: "The trees are humming"
+	quest.584F92DAA547A14A.quest_desc: ["Silverwood and greatwood trees grow in the forests where magic is strong. The vis crystals of these forests are worth collecting while you are there.", "", "&8Compass path"]
+	quest.707948843C335AD1.title: "&dVis Crystals"
+	quest.707948843C335AD1.quest_subtitle: "Air, fire, earth, water, order, and entropy"
+	quest.707948843C335AD1.quest_desc: ["Vis crystals grow in the caves of the world and around magical places. Nearly every arcane recipe needs them.", "", "&8Candle path"]
+	quest.71E7136C072CCCF1.title: "&e&lBrass"
+	quest.71E7136C072CCCF1.quest_subtitle: "Twice made"
+	quest.71E7136C072CCCF1.quest_desc: ["Copper and zinc melt together in a heated basin, with a pinch of salis mundus to bind them. The molten brass is then cast into ingots at the foundry. The crucible has its own recipe for brass as well.", "", "&8Braid path"]
+	quest.55C1561C78781ABF.title: "&6Blaze Burner"
+	quest.55C1561C78781ABF.quest_subtitle: "A hungry little flame"
+	quest.55C1561C78781ABF.quest_desc: ["The blaze burner is the cage of a blaze. Catch the blaze in the Nether and feed it fuel, and the basin above the burner is heated by its flame.", "", "&8Hammer path"]
+	quest.77788F640BCCFE7D.title: "&6&lThe Foundry"
+	quest.77788F640BCCFE7D.quest_subtitle: "Hot metal, cold molds"
+	quest.77788F640BCCFE7D.quest_desc: ["Raw ore, crushed ore, and scrap all melt in a heated basin. A spout pours the molten metal onto a mold sitting on a casting depot, and an ingot comes out once it cools.", "This is the only way to get a proper ingot now. A furnace can only get six nuggets out of a piece of raw iron, copper, or gold, while the foundry gets more than an ingot out of the same piece.", "Clay molds are pressed from clay, cut to shape on a stonecutter, and fired into porcelain. Porcelain molds break after one cast. Sturdy molds come later and last forever.", "", "&8Hammer path"]
+	quest.423EE0118B184BE9.quest_subtitle: "Wood in a nice coat"
+	quest.423EE0118B184BE9.quest_desc: ["Brass casing is made by applying brass to stripped wood. The brass machines of the engineers are built on top of this casing.", "", "&8Hammer path"]
+	quest.092BCA9995D5239C.quest_subtitle: "What the daisy makes"
+	quest.092BCA9995D5239C.quest_desc: ["Livingrock is made by the pure daisy, which slowly turns the stone placed around the flower. The workshops of the flower mages are built from this stone.", "", "&8Candle path"]
+	quest.4C3977A2CDFBA923.quest_subtitle: "Mana delivery service"
+	quest.4C3977A2CDFBA923.quest_desc: ["Flowers produce mana, and the mana spreader carries it to where you need it. Point the spreader at a pool and keep the path between them clear.", "", "&8Candle path"]
+	quest.64E53C2E3845EBEC.title: "&d&lA Pool of Mana"
+	quest.64E53C2E3845EBEC.quest_subtitle: "Things dropped in change"
+	quest.64E53C2E3845EBEC.quest_desc: ["Mana collects in the pool, and items dropped into a full pool are changed by the mana.", "&7Quartz is a good place to start.", "", "&8Candle path"]
+	quest.3C24CF6DC477B169.quest_subtitle: "Steeped to perfection"
+	quest.3C24CF6DC477B169.quest_desc: ["Quartz and redstone come out of a full mana pool as rose quartz. The electronics of the engineers start with this quartz.", "", "&8Hammer path"]
+	quest.714A0E4B7DCB149E.title: "&6Electron Tubes"
+	quest.714A0E4B7DCB149E.quest_subtitle: "The nerves of a smarter machine"
+	quest.714A0E4B7DCB149E.quest_desc: ["Electron tubes are needed for the more precise machines of the engineers. Polished rose quartz is turned into the tube by the crucible.", "", "&8Hammer path"]
+	quest.4D62634E3163C88D.title: "&dWitch's Oven"
+	quest.4D62634E3163C88D.quest_subtitle: "Smoke and fumes"
+	quest.4D62634E3163C88D.quest_desc: ["Witchcraft starts with the witch's oven. With jars attached to the oven, the fumes given off by its cooking are kept, and the brews of the witches need these fumes.", "", "&8Candle path"]
+	quest.4C30FA3C0DDC0BEF.title: "&bThe Witches' Well"
+	quest.4C30FA3C0DDC0BEF.quest_subtitle: "Do not look down"
+	quest.4C30FA3C0DDC0BEF.quest_desc: ["Some of the old wells of the world lead to other places, and some of them are already occupied.", "", "&8Compass path"]
+	quest.2D77D90149B8A5B1.title: "&cA Saw at the Gate"
+	quest.2D77D90149B8A5B1.quest_subtitle: "Employee of the month"
+	quest.2D77D90149B8A5B1.quest_desc: ["Deployers swing swords without ever getting tired, and saws take care of the rest. The killing floor by the front door is the engineer's answer to the hordes.", "", "&8Shield path"]
+	quest.6988E0E9CBA54D46.title: "&cMurder Holes"
+	quest.6988E0E9CBA54D46.quest_subtitle: "Defend from above"
+	quest.6988E0E9CBA54D46.quest_desc: ["Iron bars give you something to look through, and slabs give you something to shoot over. A second wall behind the first is also worth building.", "", "&8Shield path"]
+	quest.215212A1E599AE7C.title: "&cRot and Bone"
+	quest.215212A1E599AE7C.quest_subtitle: "Rot and bone"
+	quest.215212A1E599AE7C.quest_desc: ["The nights are getting longer, and some of the dead are bigger than the rest of the horde.", "", "&8Shield path"]
+	quest.503A71163D7B23D3.title: "&e&lThe Arcane Cog"
+	quest.503A71163D7B23D3.quest_subtitle: "Opens Chapter II"
+	quest.503A71163D7B23D3.quest_desc: ["Arcane cogs are made by joining the two crafts, and the machines of the world ask for them again and again.", "{image:kubejs:textures/item/arcane_cog.png width:40 height:40 align:center}", "The arcane cog is a cogwheel woken with salis mundus. They can be made by hand, or four at a time in a &lheated mixer&r.", "", "&lChapter II opens.&r", "", "&8Braid path"]
+	chapter.4852E0662ED79999.title: "&aII&r - Brass and Runes"
+	chapter.4852E0662ED79999.chapter_subtitle: ["Precision, runes, artillery, and a door into the sky."]
+	image.284A3CC8355BA765.title: "&aII&r - Brass and Runes"
+	image.4E8FC4794A261006.title: "&7&oPrecision, runes, artillery, and a door into the sky."
+	quest.360A6624E4B83A5E.quest_subtitle: "Not for baking"
+	quest.360A6624E4B83A5E.quest_desc: ["Gunpowder, sugar, or redstone soaked in a full pool comes out as mana powder. The flower mages dust half of their recipes with it.", "", "&8Candle path"]
+	quest.07490469786C0BBF.quest_subtitle: "Iron, but enlightened"
+	quest.07490469786C0BBF.quest_desc: ["Manasteel is iron that has spent time in a full mana pool. The tools of the flower mages are made of it.", "", "&8Candle path"]
+	quest.6E965047E59FF2D7.quest_subtitle: "Iron with a degree in magic"
+	quest.6E965047E59FF2D7.quest_desc: ["Thaumium is iron taught magic in the crucible. The thaumaturge uses it for plates, tools, and the frames of their devices.", "", "&8Candle path"]
+	quest.745F13139AA6D1C8.title: "&d&lRunes of the Crucible"
+	quest.745F13139AA6D1C8.quest_subtitle: "Elements, bottled"
+	quest.745F13139AA6D1C8.quest_desc: ["The four elemental runes are brewed in the crucible. Each of them, water, fire, earth, and air, comes from the crucible with the right essence.", "", "&8Candle path"]
+	quest.4418C86616BF1FA6.title: "&e&lGlyphed Plate"
+	quest.4418C86616BF1FA6.quest_subtitle: "Made by the dozen"
+	quest.4418C86616BF1FA6.quest_desc: ["The glyphed plate is brass dusted with salis, ordered, and then pressed. These plates are built on a belt in batches, which is the only sane way to make them.", "", "&8Braid path"]
+	quest.2D7FAD2A0993E1E8.quest_subtitle: "Braced in glyphs"
+	quest.2D7FAD2A0993E1E8.quest_desc: ["The higher runes are made on the runic altar, and the altar needs a little engineering of its own. A glyphed plate braces it.", "", "&8Candle path"]
+	quest.590BFAB9F5F6ED8C.title: "&e&lPrecision Mechanism"
+	quest.590BFAB9F5F6ED8C.quest_subtitle: "Part cog, part circle"
+	quest.590BFAB9F5F6ED8C.quest_desc: ["The precision mechanism is assembled on a belt, with one extra step to dust it with mana powder. The finer machines of the engineers all need it.", "", "&8Braid path"]
+	quest.52BF09D7F88224C3.title: "&6Mechanical Crafters"
+	quest.52BF09D7F88224C3.quest_subtitle: "Big recipes, big tables"
+	quest.52BF09D7F88224C3.quest_desc: ["Mechanical crafters are placed in a grid and work together on the recipes that are too large for a crafting table. Build plenty of them.", "", "&8Hammer path"]
+	quest.7D4F314D9ADF9FF3.title: "&6A Helping Arm"
+	quest.7D4F314D9ADF9FF3.quest_subtitle: "Never complains"
+	quest.7D4F314D9ADF9FF3.quest_desc: ["The mechanical arm picks up and puts down items for you. Brass casing is rolled down a belt, given an arcane cog, a precision mechanism, andesite alloy, and a brass plate, and then pressed.", "", "&8Hammer path"]
+	quest.604EF1C2E6DB34DC.title: "&e&lMana-Tempered Gear"
+	quest.604EF1C2E6DB34DC.quest_subtitle: "Soaked, not stirred"
+	quest.604EF1C2E6DB34DC.quest_desc: ["The mana gear is an arcane cog that has been left in a full mana pool for a moment. The machines that touch mana are built around it.", "", "&8Braid path"]
+	quest.16DF154B9DF274AF.quest_subtitle: "Lightning in a cog"
+	quest.16DF154B9DF274AF.quest_desc: ["The generator coil is copper wound around manasteel. It turns the rotation of your machines into electricity.", "", "&8Hammer path"]
+	quest.74F91B92A085641B.quest_subtitle: "And back again"
+	quest.74F91B92A085641B.quest_desc: ["The basic motor turns electricity back into rotation, so a cable can do the job of a shaft.", "", "&8Hammer path"]
+	quest.720159E29C019824.title: "&e&lHexwrought Plate"
+	quest.720159E29C019824.quest_subtitle: "Warded iron"
+	quest.720159E29C019824.quest_desc: ["The hex plate is iron worked with the fumes of a witch's oven and ash in a hot basin. This is useful for traps, cannons, and witchcraft alike.", "", "&8Braid path"]
+	quest.242910BEF760AB52.quest_subtitle: "A stone that listens"
+	quest.242910BEF760AB52.quest_desc: ["The attuned stone is the focus of witchcraft. The witches learned to make it on the altar of the flower mages.", "", "&8Candle path"]
+	quest.66F9F0A2F95D5645.quest_subtitle: "Plumbed in"
+	quest.66F9F0A2F95D5645.quest_desc: ["The witches distill their own brews, and they borrowed some plumbing from the engineers to do it.", "", "&8Candle path"]
+	quest.757F4BB805F363AA.title: "&cManasteel Arms"
+	quest.757F4BB805F363AA.quest_subtitle: "Self repairing, mostly"
+	quest.757F4BB805F363AA.quest_desc: ["Manasteel tools and armour mend themselves with the mana carried in your inventory.", "", "&8Shield path"]
+	quest.03323B06AA6DCD01.title: "&c&lBig Guns"
+	quest.03323B06AA6DCD01.quest_subtitle: "For the nights"
+	quest.03323B06AA6DCD01.quest_desc: ["When walls stop being enough, bring artillery. A cannon is built from a mount, a breech, and a barrel, and the hex plate holds it all together.", "", "&8Shield path"]
+	quest.21FA380EAC531200.title: "&cAmmunition"
+	quest.21FA380EAC531200.quest_subtitle: "Keep them dry"
+	quest.21FA380EAC531200.quest_desc: ["Shells, cartridges, and powder charges are the food of your cannons. Fill them, stack them, and keep plenty of them by the guns.", "", "&8Shield path"]
+	quest.23C977A29A603478.title: "&c&lThe Sentry"
+	quest.23C977A29A603478.quest_subtitle: "Aims so you do not have to"
+	quest.23C977A29A603478.quest_desc: ["The sentry of the thaumaturge is a crossbow that aims itself, built on a grid of mechanical crafters. Feed it arrows and point it at the gate.", "", "&8Shield path"]
+	quest.5B919A98A63BB0B1.title: "&cWhispers of the Mind"
+	quest.5B919A98A63BB0B1.quest_subtitle: "Some of them are thinking now"
+	quest.5B919A98A63BB0B1.quest_desc: ["Some of the dead in the horde are thinking now, which is worse than all of the rest of them put together.", "", "&8Shield path"]
+	quest.38E32B505B0163BC.quest_subtitle: "Freedom, until the air runs out"
+	quest.38E32B505B0163BC.quest_desc: ["The jetpack is a brass backtank that pushes you upward. It flies for as long as the air in the tank lasts.", "", "&8Compass path"]
+	quest.4A3C7587028B9DEF.title: "&bOvergrown Ruins"
+	quest.4A3C7587028B9DEF.quest_subtitle: "Someone else grew flowers here once"
+	quest.4A3C7587028B9DEF.quest_desc: ["The old ruins of the flower mages are scattered across the world. Their gardens are still growing.", "", "&8Compass path"]
+	quest.16C21FAD171ABEB1.title: "&e&lThe Sky Door"
+	quest.16C21FAD171ABEB1.quest_subtitle: "Opens Chapter III"
+	quest.16C21FAD171ABEB1.quest_desc: ["&7&oWater remembers falling. Teach it to remember the sky instead.", "On the runic altar, a bucket of water is woken with a rune of air, an air crystal, glowstone, and a glyphed plate. It comes out as &bSkyborn Water&r.", "Pour it into a frame of glowstone and the sky realm opens. &lChapter III opens.&r", "", "&8Braid path"]
+	chapter.28ADAC296A80D5B9.title: "&bIII&r - Steel, Sky and Infusion"
+	chapter.28ADAC296A80D5B9.chapter_subtitle: ["Through the glowstone for real steel, stone that floats, and the first infusion."]
+	image.57AFE38C3228E66C.title: "&bIII&r - Steel, Sky and Infusion"
+	image.5A7F75E7DFA37DC3.title: "&7&oThrough the glowstone for real steel, stone that floats, and the first infusion."
+	quest.206F2C5330252AD8.title: "&bThrough the Glow"
+	quest.206F2C5330252AD8.quest_subtitle: "Mind the edge"
+	quest.206F2C5330252AD8.quest_desc: ["The way to the Aether is a frame of glowstone, four by five, with Skyborn Water poured inside.", "&7&oThe islands up there have gems in their stone, and things that do not like visitors.", "", "&8Compass path"]
+	quest.1D9750AB54501F9F.title: "&bSky Gems"
+	quest.1D9750AB54501F9F.quest_subtitle: "Gems in the clouds"
+	quest.1D9750AB54501F9F.quest_desc: ["Up in the clouds, the stone of the islands has zanite gems in it. They are the first tools and armour of the sky.", "", "&8Compass path"]
+	quest.04FA22A363AA0558.title: "&bAmbrosium"
+	quest.04FA22A363AA0558.quest_subtitle: "Glows like sunrise"
+	quest.04FA22A363AA0558.quest_desc: ["Ambrosium shards glow like sunrise and fuel the altars and furnaces of the Aether. Eat one in a pinch.", "", "&8Compass path"]
+	quest.0A55CBDD0CB7FF23.title: "&cZanite Arms"
+	quest.0A55CBDD0CB7FF23.quest_subtitle: "Sharper as they wear"
+	quest.0A55CBDD0CB7FF23.quest_desc: ["Zanite tools grow stronger the more worn they are, which is strange but useful.", "", "&8Shield path"]
+	quest.2F2D5B0D88A817F6.title: "&c&lThe Slider"
+	quest.2F2D5B0D88A817F6.quest_subtitle: "Do not blink"
+	quest.2F2D5B0D88A817F6.quest_desc: ["Deep in the bronze dungeon, a stone block hunts anyone who wanders in. It only moves when you are not looking at it, so bring a pickaxe and a friend.", "", "&8Shield path"]
+	quest.229D76CB6C13C8DD.title: "&dArcane Stone"
+	quest.229D76CB6C13C8DD.quest_subtitle: "Stone with a crystal heart"
+	quest.229D76CB6C13C8DD.quest_desc: ["Arcane stone is the building block of the infusion altar. The stone has a crystal at its heart.", "", "&8Candle path"]
+	quest.06A8D09FEA2014E6.title: "&dPedestals"
+	quest.06A8D09FEA2014E6.quest_subtitle: "Arranged, not piled"
+	quest.06A8D09FEA2014E6.quest_desc: ["The offerings of an infusion are set out on pedestals around the altar. The arrangement matters as much as the offerings.", "", "&8Candle path"]
+	quest.43744B404A45436A.title: "&dNitor"
+	quest.43744B404A45436A.quest_subtitle: "A little sun in a jar"
+	quest.43744B404A45436A.quest_desc: ["Nitor is a captive flame, bound on the runic altar around a rune of fire. It lights a room and powers the brighter recipes of the thaumaturge.", "", "&8Candle path"]
+	quest.6EA312692806736D.title: "&e&lThe Infusion Matrix"
+	quest.6EA312692806736D.quest_subtitle: "A mechanism at its crown"
+	quest.6EA312692806736D.quest_desc: ["Infusion pulls its ingredients into one centre, and the infusion matrix is that centre. The matrix needs a precision mechanism as its heart.", "", "&8Braid path"]
+	quest.2AE4DD73F284E625.title: "&6Thaumium Plates"
+	quest.2AE4DD73F284E625.quest_subtitle: "Flat magic"
+	quest.2AE4DD73F284E625.quest_desc: ["The press flattens thaumium as easily as any other metal. These plates are used by both crafts from here on.", "", "&8Hammer path"]
+	quest.3518E245AB79ED04.title: "&6&lThe Blast Furnace"
+	quest.3518E245AB79ED04.quest_subtitle: "Warded heat"
+	quest.3518E245AB79ED04.quest_desc: ["Steel needs a real furnace, and the output port of the blast furnace needs to be warded with a thaumium plate.", "", "&8Hammer path"]
+	quest.6BF850A721AEF147.quest_subtitle: "Iron, purified"
+	quest.6BF850A721AEF147.quest_desc: ["Steel is iron purified by fire and air. The heavier machines of the world are built from it.", "", "&8Hammer path"]
+	quest.515A6C1FB7E5E7CC.quest_subtitle: "Charge in a bottle"
+	quest.515A6C1FB7E5E7CC.quest_desc: ["The vis capacitor is assembled in sequence from overcharged iron, crystals, and wire. The bigger engines of the world want these.", "", "&8Hammer path"]
+	quest.14CCCF5E1EDF13C7.title: "&6Easier Roads I"
+	quest.14CCCF5E1EDF13C7.quest_subtitle: "Looking back"
+	quest.14CCCF5E1EDF13C7.quest_desc: ["With real heat, the old shortcuts are no longer needed. A &osuperheated&r basin mixes brass from copper and zinc alone.", "Mana powder also bulks out livingrock and livingwood in a basin.", "", "&8Hammer path"]
+	quest.439406969B70A07A.title: "&e&lLevitite"
+	quest.439406969B70A07A.quest_subtitle: "Stone that forgets to fall"
+	quest.439406969B70A07A.quest_desc: ["Levitite is cast from a blend that needs sky things in it, ambrosium and air. Ships are lifted on this stone.", "", "&8Braid path"]
+	quest.4188CD486284FF6F.quest_subtitle: "Blessed by the sky"
+	quest.4188CD486284FF6F.quest_desc: ["Set a pair of engineer's goggles on the altar of the Aether and let the ambrosium burn.", "The goggles that come out see the wind the way the old pair saw stress.", "", "&8Compass path"]
+	quest.7417CEB036EF6476.quest_subtitle: "Inscribed, not bolted"
+	quest.7417CEB036EF6476.quest_desc: ["Airships turn on propeller bearings, which are drawn up at the arcane workbench.", "", "&8Compass path"]
+	quest.5B16A0DC4327EC99.title: "&b&lMaiden Voyage"
+	quest.5B16A0DC4327EC99.quest_subtitle: "Leave the ground"
+	quest.5B16A0DC4327EC99.quest_desc: ["Levitite, propellers, and something to steer with are all you need. Fly anything you like, as long as it flies.", "{\"text\": \"\\u00bb Rails, Sails, and Skies has the rest of the fleet.\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4307526328C14F7F\"}}", "", "&8Compass path"]
+	quest.0D5C673247AC09D0.title: "&d&lThe Blood Altar"
+	quest.0D5C673247AC09D0.quest_subtitle: "Two roads lead here"
+	quest.0D5C673247AC09D0.quest_desc: ["The blood altar needs a sturdy base, either the alchemist's metal or the engineer's steel, whichever you reached first.", "", "&8Candle path"]
+	quest.476670CECBF672F2.title: "&dA Weak Blood Orb"
+	quest.476670CECBF672F2.quest_subtitle: "Your blood, saved for later"
+	quest.476670CECBF672F2.quest_desc: ["The weak blood orb stores your life essence for the rituals and crafts of blood magic.", "", "&8Candle path"]
+	quest.5ED77BFA84336E7A.quest_subtitle: "Blood magic, but make it metal"
+	quest.5ED77BFA84336E7A.quest_desc: ["The sanguine ingot is steel quenched on a blood altar. This is the working metal of the blood mages.", "", "&8Braid path"]
+	quest.19D40E27EB440236.title: "&bThe Dream World"
+	quest.19D40E27EB440236.quest_subtitle: "Sleep it off"
+	quest.19D40E27EB440236.quest_desc: ["Sleep with the right charms and you wake up somewhere else. Bring something back with you.", "", "&8Compass path"]
+	quest.380C4E16FD8FE46C.title: "&cThaumium Arms"
+	quest.380C4E16FD8FE46C.quest_subtitle: "Warded steel"
+	quest.380C4E16FD8FE46C.quest_desc: ["Thaumium tools and armour hold an edge, along with a little magic.", "", "&8Shield path"]
+	quest.05B2FF3400F2833D.title: "&c&lAutocannon"
+	quest.05B2FF3400F2833D.quest_subtitle: "Rapid fire"
+	quest.05B2FF3400F2833D.quest_desc: ["A steel breech feeds shells to the autocannon as fast as its mount can turn. The horde will not like this.", "", "&8Shield path"]
+	quest.3B7814AEAABA13A5.quest_subtitle: "Choose wisely"
+	quest.3B7814AEAABA13A5.quest_desc: ["The chemical turret sprays whatever you pipe into it, so choose the fluid carefully.", "", "&8Shield path"]
+	quest.4B0A9DF1BD9DC007.title: "&cAdvanced Sentry"
+	quest.4B0A9DF1BD9DC007.quest_subtitle: "Sees further"
+	quest.4B0A9DF1BD9DC007.quest_desc: ["The advanced sentry is the old sentry improved, with a brass heart and better eyes.", "", "&8Shield path"]
+	quest.7E79C6E2FE4D9548.title: "&cThe Procession"
+	quest.7E79C6E2FE4D9548.quest_subtitle: "They are organised now"
+	quest.7E79C6E2FE4D9548.quest_desc: ["Robed figures walk among the dead now, and the horde is organised around them.", "", "&8Shield path"]
+	quest.5771878C469DC9A3.title: "&e&lSkyforged Frame"
+	quest.5771878C469DC9A3.quest_subtitle: "Opens Chapter IV"
+	quest.5771878C469DC9A3.quest_desc: ["The skyforged frame is assembled from sky gems, levitite, and a gyroscope by mechanical crafters. The frame is the bones of flight, and of bigger things.", "&lChapter IV opens.&r", "", "&8Braid path"]
+	chapter.2A093B2E3585597D.title: "&dIV&r - Bark, Blood and Alfheim"
+	chapter.2A093B2E3585597D.chapter_subtitle: ["Terrasteel, the elves, the End, and a guardian worth fearing."]
+	image.7CA191FB230EFAC4.title: "&dIV&r - Bark, Blood and Alfheim"
+	image.0E5EDFAEF605280C.title: "&7&oTerrasteel, the elves, the End, and a guardian worth fearing."
+	quest.31D0DA3E9EE51093.title: "&d&lTerrestrial Plate"
+	quest.31D0DA3E9EE51093.quest_subtitle: "Set on thaumium"
+	quest.31D0DA3E9EE51093.quest_desc: ["The terrestrial plate makes terrasteel, and it rests on plates of thaumium of its own.", "", "&8Candle path"]
+	quest.4DEBF64E5AD0140C.title: "&e&lTerrasteel"
+	quest.4DEBF64E5AD0140C.quest_subtitle: "Patience sold separately"
+	quest.4DEBF64E5AD0140C.quest_desc: ["Terrasteel is made from three metals and one beam of mana, along with a lot of patience.", "", "&8Braid path"]
+	quest.50916CFC859EB5C1.title: "&6Easier Roads II"
+	quest.50916CFC859EB5C1.quest_subtitle: "Thaumium by the bucket"
+	quest.50916CFC859EB5C1.quest_desc: ["A superheated basin with iron, earth and order crystals, and a drop of quicksilver makes thaumium four at a time.", "", "&8Hammer path"]
+	quest.7E9C41A8AB144B36.quest_subtitle: "Falls upward"
+	quest.7E9C41A8AB144B36.quest_desc: ["Gravitite is a sky ore that falls upward. It is enchanted at the altar of the Aether, or in a hot basin with ambrosium.", "", "&8Compass path"]
+	quest.5A6F17B83024FDC0.title: "&c&lThe Valkyrie Queen"
+	quest.5A6F17B83024FDC0.quest_subtitle: "She is fast. Be faster."
+	quest.5A6F17B83024FDC0.quest_desc: ["The silver halls in the high clouds are guarded by valkyries and ruled by their queen. She is quick, so stay quicker.", "", "&8Shield path"]
+	quest.63DF4F5873C565C6.title: "&cGravitite Arms"
+	quest.63DF4F5873C565C6.quest_subtitle: "Lift your foes"
+	quest.63DF4F5873C565C6.quest_desc: ["Gravitite tools fling whatever they strike upward, and gravitite armour lets you jump very high.", "", "&8Shield path"]
+	quest.1B61AD02932585F6.title: "&e&lThe Portal to Alfheim"
+	quest.1B61AD02932585F6.quest_subtitle: "Weighted with gravitite"
+	quest.1B61AD02932585F6.quest_desc: ["The elves are willing to trade, but the frame of their portal needs weight. Enchanted gravitite gives it that weight.", "", "&8Braid path"]
+	quest.0DFC7B4780C56E19.title: "&bAlfheim"
+	quest.0DFC7B4780C56E19.quest_subtitle: "The elves were not expecting guests"
+	quest.0DFC7B4780C56E19.quest_desc: ["The portal can be walked through as well as traded through. The elves of Alfheim were not expecting guests.", "", "&8Compass path"]
+	quest.7F7CE2176DD5D712.quest_subtitle: "Imported goods"
+	quest.7F7CE2176DD5D712.quest_desc: ["Elementium is the metal of the elves, traded for iron through the portal.", "", "&8Candle path"]
+	quest.0CD9D2C0F23F6A58.title: "&cTerrasteel Armour"
+	quest.0CD9D2C0F23F6A58.quest_subtitle: "Mana hungry"
+	quest.0CD9D2C0F23F6A58.quest_desc: ["Terrasteel armour is the best a flower mage can wear, until you meet the elves' finest.", "The terra blade that goes with it is infused from two terrasteel ingots and a livingwood twig.", "", "&8Shield path"]
+	quest.2A4B38A66B654454.title: "&c&lThe Guardian of Gaia"
+	quest.2A4B38A66B654454.quest_subtitle: "Bring your spouse"
+	quest.2A4B38A66B654454.quest_desc: ["The pylon ritual summons something that does not want you to have its essence.", "Gaia pylons are infused one by one in the mana infuser, each from a natura pylon the elves traded you. Bring friends to the fight.", "", "&8Shield path"]
+	quest.6FCE239442871446.title: "&dApprentice Orb"
+	quest.6FCE239442871446.quest_subtitle: "A bigger vessel"
+	quest.6FCE239442871446.quest_desc: ["The apprentice orb holds more of your life essence, for a bigger altar and bigger rituals.", "", "&8Candle path"]
+	quest.3ED1C2F8409311D0.title: "&e&lVital Gel"
+	quest.3ED1C2F8409311D0.quest_subtitle: "It is warm"
+	quest.3ED1C2F8409311D0.quest_desc: ["Vital gel is stirred together in a basin from flesh, bile, mana powder, and a little vitae.", "", "&8Braid path"]
+	quest.542C4AE22F8153F4.title: "&d&lA Heart That Beats Alone"
+	quest.542C4AE22F8153F4.quest_subtitle: "Never quite alive"
+	quest.542C4AE22F8153F4.quest_desc: ["Chalk out an alchemy array with arcane ashes. Lay living flesh at its heart, then offer a weak blood shard.", "&7&oThe array draws something out of the flesh that was never quite alive.", "", "&8Candle path"]
+	quest.18B98B854154EBD1.quest_subtitle: "Flesh remembers"
+	quest.18B98B854154EBD1.quest_desc: ["The biomancers grow their tools rather than build them, and the primordial cradle is where that growing starts. Feed the cradle.", "", "&8Candle path"]
+	quest.5FE115926EB53A16.title: "&bThe Blood Dungeon"
+	quest.5FE115926EB53A16.quest_subtitle: "Ritual entry only"
+	quest.5FE115926EB53A16.quest_desc: ["The blood mages keep a dungeon in its own pocket of the world. The way in is a ritual.", "", "&8Compass path"]
+	quest.04CB3FEF409783FB.title: "&c&lPoppets"
+	quest.04CB3FEF409783FB.quest_subtitle: "Little stand-ins"
+	quest.04CB3FEF409783FB.quest_desc: ["A poppet takes the blow meant for you, and the death protection poppet takes the &llast&r blow.", "The second kind is grown rather than sewn. A bio-forge folds a totem and vital gel into an ordinary poppet.", "", "&8Shield path"]
+	quest.03FBCAB0BF339EF2.title: "&bBroomstick"
+	quest.03FBCAB0BF339EF2.quest_subtitle: "Steers like a cat"
+	quest.03FBCAB0BF339EF2.quest_desc: ["The witch's broom is bound on an infusion altar. It flies wherever you point it, most of the time.", "", "&8Compass path"]
+	quest.29E1854DCD2F67C7.title: "&bThe Nightmare"
+	quest.29E1854DCD2F67C7.quest_subtitle: "Sweet dreams"
+	quest.29E1854DCD2F67C7.quest_desc: ["Dream badly enough and you end up somewhere that dreams back.", "", "&8Compass path"]
+	quest.464E69D570FFC763.title: "&bThe End"
+	quest.464E69D570FFC763.quest_subtitle: "Twelve eyes"
+	quest.464E69D570FFC763.quest_desc: ["Ender eyes lead you to a stronghold, and to a frame waiting for twelve of them.", "", "&8Compass path"]
+	quest.297A31F65F7B151C.title: "&c&lThe Ender Dragon"
+	quest.297A31F65F7B151C.quest_subtitle: "An old fight"
+	quest.297A31F65F7B151C.quest_desc: ["The End has towers, crystals, and a dragon that has waited a long time for someone to try.", "", "&8Shield path"]
+	quest.50B2A878B55F98DA.title: "&b&lWings"
+	quest.50B2A878B55F98DA.quest_subtitle: "Beyond the islands"
+	quest.50B2A878B55F98DA.quest_desc: ["Ships hang at the edge of the End, and one of them carries wings.", "", "&8Compass path"]
+	quest.2F4B72E5EC56DE4B.title: "&bWhere the Warden Sleeps"
+	quest.2F4B72E5EC56DE4B.quest_subtitle: "Shh"
+	quest.2F4B72E5EC56DE4B.quest_desc: ["Far below, sculk spreads and something listens for footsteps. Go quietly, because something down there leads further down.", "", "&8Compass path"]
+	quest.0B827F641871525B.title: "&cEchoes from Below"
+	quest.0B827F641871525B.quest_subtitle: "Echoes from below"
+	quest.0B827F641871525B.quest_desc: ["Things from under the deep dark have started walking with the dead.", "", "&8Shield path"]
+	quest.5A440961B9CBA561.title: "&e&lElven Circuitry"
+	quest.5A440961B9CBA561.quest_subtitle: "Opens Chapter V"
+	quest.5A440961B9CBA561.quest_desc: ["Send an engineer's circuit board through the portal with a mana pearl, and the elves send back something better.", "&lChapter V opens.&r", "", "&8Braid path"]
+	chapter.40F6DBF6DD00581D.title: "&5V&r - Void and Atom"
+	chapter.40F6DBF6DD00581D.chapter_subtitle: ["Nothing held still, the atom split, and the deepest places opened."]
+	image.5D3303633D2DADE1.title: "&5V&r - Void and Atom"
+	image.7507C7834D8261FC.title: "&7&oNothing held still, the atom split, and the deepest places opened."
+	quest.4054BBA3585DA356.title: "&d&lVoid Metal"
+	quest.4054BBA3585DA356.quest_subtitle: "From beyond the edge"
+	quest.4054BBA3585DA356.quest_desc: ["Void metal comes from eldritch research, a strange seed, and the crucible.", "", "&8Candle path"]
+	quest.3FA1171C3B3A6FA1.title: "&6Void Plates"
+	quest.3FA1171C3B3A6FA1.quest_subtitle: "Even nothing can be pressed flat"
+	quest.3FA1171C3B3A6FA1.quest_desc: ["The press flattens void metal into plates, the same as any other metal.", "", "&8Hammer path"]
+	quest.30682D54A7E79714.title: "&bEldritch Obelisk"
+	quest.30682D54A7E79714.quest_subtitle: "Something is carved here"
+	quest.30682D54A7E79714.quest_desc: ["Black stone pillars stand where the world is thin. Read them, carefully.", "", "&8Compass path"]
+	quest.375547BF5858C6A7.title: "&bThe Outer Lands"
+	quest.375547BF5858C6A7.quest_subtitle: "Bring a way home"
+	quest.375547BF5858C6A7.quest_desc: ["The Outer Lands lie beyond the edge of research. Bring light, and a way home.", "", "&8Compass path"]
+	quest.2B99C0213B072934.title: "&c&lThe Eldritch Warden"
+	quest.2B99C0213B072934.quest_subtitle: "Does not want you to leave"
+	quest.2B99C0213B072934.quest_desc: ["The keeper of the Outer Lands guards the way out, and it does not want you to leave.", "", "&8Shield path"]
+	quest.0930DFEDFDD34DB6.title: "&cVoid Arms"
+	quest.0930DFEDFDD34DB6.quest_subtitle: "Hungry metal"
+	quest.0930DFEDFDD34DB6.quest_desc: ["Void tools and armour mend themselves, and take a little from whatever they strike.", "", "&8Shield path"]
+	quest.57536D23208D1CE3.quest_subtitle: "Sealed and sturdy"
+	quest.57536D23208D1CE3.quest_desc: ["Reactor casing is assembled in sequence and sealed. This is the wall between the reactor and everything you care about.", "", "&8Hammer path"]
+	quest.29EDD8BC4B44005A.title: "&6&lReactor Rods"
+	quest.29EDD8BC4B44005A.quest_subtitle: "Clad in void"
+	quest.29EDD8BC4B44005A.quest_desc: ["A reactor rod contains something it shouldn't, and void metal helps it stay contained.", "", "&8Hammer path"]
+	quest.6591171B2957A6D8.quest_subtitle: "Handle with care. More care than that."
+	quest.6591171B2957A6D8.quest_desc: ["Nuclear fuel is the most powerful fuel in the world, and also the most dangerous. Handle it with care.", "", "&8Hammer path"]
+	quest.1C0DFB09516BC3EC.title: "&bThe Otherside"
+	quest.1C0DFB09516BC3EC.quest_subtitle: "Beneath the deep dark"
+	quest.1C0DFB09516BC3EC.quest_desc: ["An ancient city hides a frame of reinforced sculk. Light it and step through into the Otherside.", "", "&8Compass path"]
+	quest.34F59A432C693D84.title: "&bThe Ancient Temple"
+	quest.34F59A432C693D84.quest_subtitle: "Something old was worshipped here"
+	quest.34F59A432C693D84.quest_desc: ["The temples of the Otherside were built for something very old, and it may still be listening.", "", "&8Compass path"]
+	quest.649B464FF0B8D6D8.title: "&c&lThe Warden"
+	quest.649B464FF0B8D6D8.quest_subtitle: "Do not wake it"
+	quest.649B464FF0B8D6D8.quest_desc: ["You will wake it anyway, and then you will need to win.", "", "&8Shield path"]
+	quest.1A72EE2615E2EA45.title: "&dReinforced Echo"
+	quest.1A72EE2615E2EA45.quest_subtitle: "Stronger beyond"
+	quest.1A72EE2615E2EA45.quest_desc: ["Echo shards are infused stronger beyond the warden's home, in the Otherside.", "", "&8Candle path"]
+	quest.3467CEA7C9F08180.title: "&cWarden Armour"
+	quest.3467CEA7C9F08180.quest_subtitle: "Its own shell"
+	quest.3467CEA7C9F08180.quest_desc: ["Carapace from the deep is worked onto netherite for this armour. The armour is silent, and very hard to kill.", "", "&8Shield path"]
+	quest.6F70A5AF428ED07E.title: "&bThe Deep Void"
+	quest.6F70A5AF428ED07E.quest_subtitle: "Under everything"
+	quest.6F70A5AF428ED07E.quest_desc: ["Under everything, there is somewhere else. The Deep Void has its own stars, its own rot, and its own gods.", "", "&8Compass path"]
+	quest.41225EF523B56E98.quest_subtitle: "Souls, but make them metal"
+	quest.41225EF523B56E98.quest_desc: ["The soul forge of the Deep Void fuses soul shards into netherite to make soul fused ingots.", "", "&8Hammer path"]
+	quest.547D07E58709D6B4.title: "&bThe Pit"
+	quest.547D07E58709D6B4.quest_subtitle: "The bottom has a bottom"
+	quest.547D07E58709D6B4.quest_desc: ["The bottom of the Deep Void has a bottom of its own.", "", "&8Compass path"]
+	quest.5221BDE2732FD4AB.title: "&c&lThe Pit Opens"
+	quest.5221BDE2732FD4AB.quest_subtitle: "The last nights"
+	quest.5221BDE2732FD4AB.quest_desc: ["The last nights bring things that were never human, and something with a blade leads them.", "", "&8Shield path"]
+	quest.0F36675F05375DBD.title: "&c&lThe Apostle"
+	quest.0F36675F05375DBD.quest_subtitle: "End the sermon"
+	quest.0F36675F05375DBD.quest_desc: ["The apostle speaks for whatever lives at the bottom of the Void. End the sermon.", "", "&8Shield path"]
+	quest.2D7EC575F99C692E.title: "&dHellforged Ingot"
+	quest.2D7EC575F99C692E.quest_subtitle: "Demon touched"
+	quest.2D7EC575F99C692E.quest_desc: ["Hellforged metal is the demon touched metal of the blood mages.", "", "&8Candle path"]
+	quest.1B8A813D7387F1B8.title: "&dA Demon's Heart"
+	quest.1B8A813D7387F1B8.quest_subtitle: "Taking it is your problem"
+	quest.1B8A813D7387F1B8.quest_desc: ["The witches know how to call demons. Taking their hearts is your problem.", "", "&8Candle path"]
+	quest.779D389B4E450494.quest_subtitle: "An ocean of mana"
+	quest.779D389B4E450494.quest_desc: ["Alfsteel is the finest metal of the elves, infused with an ocean of mana.", "", "&8Candle path"]
+	quest.44760377CF1C9112.title: "&c&lThe Wither"
+	quest.44760377CF1C9112.quest_subtitle: "Somewhere you do not mind exploding"
+	quest.44760377CF1C9112.quest_desc: ["The wither is built from soul sand and three skulls, somewhere you do not mind exploding. The star in its heart becomes the heart of the stone.", "", "&8Shield path"]
+	quest.0D2972B3A19827A8.title: "&cNethersteel Guns"
+	quest.0D2972B3A19827A8.quest_subtitle: "The last word"
+	quest.0D2972B3A19827A8.quest_desc: ["Built up nethersteel barrels throw shells further and harder than anything else.", "The soul forge of the Deep Void fuses a soul shard into steel to make nethersteel.", "", "&8Shield path"]
+	quest.2B979F2C1FDBF24C.title: "&e&lVoid-Laced Core"
+	quest.2B979F2C1FDBF24C.quest_subtitle: "Opens the Capstone"
+	quest.2B979F2C1FDBF24C.quest_desc: ["The void laced core is infused around elven circuitry, void plates, and shards of soul. An infusion trigger can run the infusion for you.", "&lThe Capstone opens.&r", "", "&8Braid path"]
+	quest.4E988BBE678C8F74.title: "&bDoors Without End"
+	quest.4E988BBE678C8F74.quest_subtitle: "Void touched altar"
+	quest.4E988BBE678C8F74.quest_desc: ["The transfinite altar writes new worlds, and it needs a little void to begin.", "", "&8Compass path"]
+	chapter.1D63EBE826E1973E.title: "&6&lCapstone&r - The Philosopher's Stone"
+	chapter.1D63EBE826E1973E.chapter_subtitle: ["Every road you walked, in one stone."]
+	image.7C0971EA1ED9FA17.title: "&6&lCapstone&r - The Philosopher's Stone"
+	image.433E647C4702EA3F.title: "&7&oEvery road you walked, in one stone."
+	quest.60FE03ACB91A6C8D.title: "&e&lEvery Road Walked"
+	quest.60FE03ACB91A6C8D.quest_subtitle: "Bring it all together"
+	quest.60FE03ACB91A6C8D.quest_desc: ["A nether star sits at the heart of the stone, surrounded by a piece of every craft you learned.", "The recipe needs a five by five grid of mechanical crafters.", "", "&8Braid path"]
+	quest.090E1A110B1C5AD5.title: "&e&lThe Philosopher's Stone"
+	quest.090E1A110B1C5AD5.quest_subtitle: "Circles and Cogs"
+	quest.090E1A110B1C5AD5.quest_desc: ["&7&oEquivalent exchange. Everything you have made can now be made from everything else.", "Open the Thaumonomicon, because a new branch of research has appeared.", "", "&8Braid path"]
+	quest.6FEEFEB566DDCCE2.quest_subtitle: "Learn an item, make an item"
+	quest.6FEEFEB566DDCCE2.quest_desc: ["The transmutation table learns the value of everything you feed it, and gives back whatever you have learned. This is drawn up at the arcane workbench.", "", "&8Candle path"]
+	quest.439575448CF8A4DD.title: "&6Collecting Light"
+	quest.439575448CF8A4DD.quest_subtitle: "Bottled sunlight"
+	quest.439575448CF8A4DD.quest_desc: ["The collector turns sunlight into EMC, with a void laced core at its heart.", "", "&8Hammer path"]
+	quest.52DB42D49DA29CB2.title: "&6The Condenser"
+	quest.52DB42D49DA29CB2.quest_subtitle: "Anything out"
+	quest.52DB42D49DA29CB2.quest_desc: ["The condenser takes EMC in and gives anything out, held together by another void laced core. The better condensers are infused.", "", "&8Hammer path"]
+	quest.6BFA4706BFD67EED.title: "&d&lDark Matter"
+	quest.6BFA4706BFD67EED.quest_subtitle: "Heavier than it should be"
+	quest.6BFA4706BFD67EED.quest_desc: ["Dark matter is diamond drowned in the brightest fuel and infused into something heavier than it should be.", "", "&8Candle path"]
+	quest.63F482883F37BF0B.title: "&cDark Matter Arms"
+	quest.63F482883F37BF0B.quest_subtitle: "Cuts through anything"
+	quest.63F482883F37BF0B.quest_desc: ["The dark matter blade cuts through anything, forged from something that should not exist.", "The tools and armour of dark and red matter are built on mechanical crafters.", "", "&8Shield path"]
+	quest.3E4F53AFDB809C7D.title: "&bSwiftwolf's Rending Gale"
+	quest.3E4F53AFDB809C7D.quest_subtitle: "Walk on air"
+	quest.3E4F53AFDB809C7D.quest_desc: ["Swiftwolf's rending gale is a ring of wind. Wear it and walk on air.", "", "&8Compass path"]
+	quest.13361D41DB117732.quest_subtitle: "On the terrestrial plate"
+	quest.13361D41DB117732.quest_desc: ["Red matter is dark matter and fuel, pressed into red by a million mana.", "", "&8Candle path"]
+	quest.45BF0A4FB413BDEE.title: "&dCovalence Dust"
+	quest.45BF0A4FB413BDEE.quest_subtitle: "Glittering dust"
+	quest.45BF0A4FB413BDEE.quest_desc: ["Covalence dust is brewed in the crucible, in low, medium, and high grades. Alchemical coal, mobius fuel, and aeternalis fuel come out of the crucible too.", "The compactor packs nine of any fuel into a block.", "", "&8Candle path"]
+	quest.6A115926E1CE4630.quest_subtitle: "A chest, but alchemical"
+	quest.6A115926E1CE4630.quest_desc: ["The alchemical chest is drawn up at the arcane workbench, along with the transmutation tablet and the alchemical barrel.", "", "&8Hammer path"]
+	quest.301D0C93179005FD.title: "&aAlchemical Bag"
+	quest.301D0C93179005FD.quest_subtitle: "Same bag, everywhere"
+	quest.301D0C93179005FD.quest_desc: ["The alchemical bag is spun on a witch's spinning wheel. Every bag of one colour opens onto the same inventory.", "", "&8Hearth path"]
+	quest.0C72A11D4B9B6AE1.title: "&dKlein Star"
+	quest.0C72A11D4B9B6AE1.quest_subtitle: "Batteries for EMC"
+	quest.0C72A11D4B9B6AE1.quest_desc: ["The first Klein star is infused around mobius fuel and a diamond. Every bigger star is bound on the runic altar.", "", "&8Candle path"]
+	quest.2A7EF10F2D2F9424.title: "&6Anti-Matter Relay"
+	quest.2A7EF10F2D2F9424.quest_subtitle: "Pass it on"
+	quest.2A7EF10F2D2F9424.quest_desc: ["The relays and the better collectors are bound on the runic altar.", "", "&8Hammer path"]
+	quest.27DB6B091DEC5D8C.quest_subtitle: "Water forever"
+	quest.27DB6B091DEC5D8C.quest_desc: ["The amulets are bound on the runic altar, one for water forever and one for lava forever.", "", "&8Compass path"]
+	quest.75A6F7663FDA7510.quest_subtitle: "Pull"
+	quest.75A6F7663FDA7510.quest_desc: ["The rings, stones, and lenses of equivalent exchange are infused. Start with the black hole band, which pulls the world's loose items to you.", "", "&8Compass path"]
+	quest.0EAFBF2E9AFFF4C7.title: "&6Dark Matter Furnace"
+	quest.0EAFBF2E9AFFF4C7.quest_subtitle: "Smelts first, asks later"
+	quest.0EAFBF2E9AFFF4C7.quest_desc: ["The dark matter furnace is built on mechanical crafters, like the dark matter tools.", "", "&8Hammer path"]
+	quest.00306201CE05BA3A.title: "&e&lGem Armour"
+	quest.00306201CE05BA3A.quest_subtitle: "The last thing you will make"
+	quest.00306201CE05BA3A.quest_desc: ["Gem armour is red matter armour crowned with artifacts. Everything you have learned, in one suit.", "", "&8Braid path"]
+	quest.51DC9AFBD82ADB5D.quest_subtitle: "Block anything"
+	quest.51DC9AFBD82ADB5D.quest_desc: ["The shields and tridents of dark and red matter are built on mechanical crafters, like the rest of the arsenal.", "", "&8Shield path"]
+	chapter.3D33F28E1C86DBC3.title: "&2Hearth and Harvest"
+	chapter.3D33F28E1C86DBC3.chapter_subtitle: ["Farming, cooking, cheese, wine, and beer."]
+	image.12A68F30BBD89D4C.title: "&2Hearth and Harvest"
+	image.67840DFD28F6808E.title: "&7&oFarming, cooking, cheese, wine, and beer."
+	quest.4051C52AACABC56F.title: "&a&lHearth and Harvest"
+	quest.4051C52AACABC56F.quest_subtitle: "Eat well, live long"
+	quest.4051C52AACABC56F.quest_desc: ["&7&oA fed engineer is a happy engineer.", "None of this is required, and all of it makes life nicer.", "", "&8Hearth path"]
+	quest.20F63CFA12C2BEC6.title: "&aBarley and Oats"
+	quest.20F63CFA12C2BEC6.quest_subtitle: "Grain expectations"
+	quest.20F63CFA12C2BEC6.quest_desc: ["Barley and oats are new grains for bread, beer, and animal feed.", "", "&8Hearth path"]
+	quest.1B7B25B96D345C91.title: "&aCorn Rows"
+	quest.1B7B25B96D345C91.quest_subtitle: "Corny"
+	quest.1B7B25B96D345C91.quest_desc: ["Corn is grown for grits, kernels, and chicken feed.", "", "&8Hearth path"]
+	quest.59CD88142C95255C.title: "&aFertilised Soil"
+	quest.59CD88142C95255C.quest_subtitle: "Better dirt"
+	quest.59CD88142C95255C.quest_desc: ["Compost and fertiliser turn tired ground into something greedy.", "", "&8Hearth path"]
+	quest.785082BFE4A96280.title: "&a&lHarvest by Machine"
+	quest.785082BFE4A96280.quest_subtitle: "Reaps what you sow"
+	quest.785082BFE4A96280.quest_desc: ["The mechanical harvester reaps whole fields when it is carried along on a moving contraption.", "", "&8Hearth path"]
+	quest.0A25BAFFA3418193.title: "&aRain on Demand"
+	quest.0A25BAFFA3418193.quest_subtitle: "Rain on demand"
+	quest.0A25BAFFA3418193.quest_desc: ["Sprinklers water the crops around them, and they can spread liquid fertiliser as well.", "", "&8Hearth path"]
+	quest.330AC8FA681831E6.quest_subtitle: "Stew on it"
+	quest.330AC8FA681831E6.quest_desc: ["The cooking pot makes stews, soups, and meals that keep you full for far longer than raw food.", "", "&8Hearth path"]
+	quest.3037043E5454DEE5.quest_subtitle: "Knife work"
+	quest.3037043E5454DEE5.quest_desc: ["The cutting board is used for cuts, slices, and herbs.", "", "&8Hearth path"]
+	quest.547300898BDD4572.title: "&a&lThe Slicer"
+	quest.547300898BDD4572.quest_subtitle: "Knives on a shaft"
+	quest.547300898BDD4572.quest_desc: ["The slicer puts a knife on the end of a shaft, which turns the cutting board into a production line.", "", "&8Hearth path"]
+	quest.0792D34BBF8FDDB3.title: "&a&lA Proper Feast"
+	quest.0792D34BBF8FDDB3.quest_subtitle: "Set the table"
+	quest.0792D34BBF8FDDB3.quest_desc: ["Make a feast and invite someone over. A feast block feeds everyone at the table.", "", "&8Hearth path"]
+	quest.7A89A19F6685DC67.quest_subtitle: "Most important meal"
+	quest.7A89A19F6685DC67.quest_desc: ["The farmer's breakfast is bacon, eggs, bread, and butter on one plate.", "", "&8Hearth path"]
+	quest.2BD8FA3497D37B84.title: "&aVineyard"
+	quest.2BD8FA3497D37B84.quest_subtitle: "Juice first, wine later"
+	quest.2BD8FA3497D37B84.quest_desc: ["Grapes from the vineyard are pressed for juice, and the juice becomes wine.", "", "&8Hearth path"]
+	quest.75FF65EC846664AB.quest_subtitle: "Squeeze"
+	quest.75FF65EC846664AB.quest_desc: ["The apple press turns grapes and apples into juice.", "", "&8Hearth path"]
+	quest.7F5D5CD7405D4F91.title: "&a&lFirst Vintage"
+	quest.7F5D5CD7405D4F91.quest_subtitle: "Patience in a barrel"
+	quest.7F5D5CD7405D4F91.quest_desc: ["The fermentation barrel turns juice into wine, given enough time.", "", "&8Hearth path"]
+	quest.47D83CD789E58E91.title: "&aThe Brewing Station"
+	quest.47D83CD789E58E91.quest_subtitle: "Beer is a process"
+	quest.47D83CD789E58E91.quest_desc: ["A brewing station, a kettle, and an oven are all part of the process of making beer.", "", "&8Hearth path"]
+	quest.66BCDE729764FD17.title: "&aA Cold One"
+	quest.66BCDE729764FD17.quest_subtitle: "A cold one"
+	quest.66BCDE729764FD17.quest_desc: ["Brew any beer you like. You have earned it.", "", "&8Hearth path"]
+	quest.628A650648F20C35.title: "&aTea Time"
+	quest.628A650648F20C35.quest_subtitle: "Tea time"
+	quest.628A650648F20C35.quest_desc: ["A kettle, a stove, and leaves are all you need. Teas give small comforts that last for a while.", "", "&8Hearth path"]
+	quest.0A2517694E37072A.title: "&aMoonshine"
+	quest.0A2517694E37072A.quest_subtitle: "Strictly for medicinal purposes"
+	quest.0A2517694E37072A.quest_desc: ["The copper still distills mash into something strong.", "", "&8Hearth path"]
+	quest.4753E253AF4CF95F.title: "&aMountain Herds"
+	quest.4753E253AF4CF95F.quest_subtitle: "Mountain herds"
+	quest.4753E253AF4CF95F.quest_desc: ["Water buffalo and woolly cows live high in the alpine meadows.", "", "&8Hearth path"]
+	quest.37DA799F56CC1FAA.title: "&a&lCheese, Properly"
+	quest.37DA799F56CC1FAA.quest_subtitle: "Cheese, properly"
+	quest.37DA799F56CC1FAA.quest_desc: ["A cheese form, milk, and time are the whole recipe.", "", "&8Hearth path"]
+	quest.75131DB2C9EFC417.quest_subtitle: "Egg retrieval"
+	quest.75131DB2C9EFC417.quest_desc: ["The chicken coop keeps your chickens laying where you can actually find the eggs.", "", "&8Hearth path"]
+	quest.6B4C6D11CF42E220.title: "&aThe Pottery Kiln"
+	quest.6B4C6D11CF42E220.quest_subtitle: "Fired up"
+	quest.6B4C6D11CF42E220.quest_desc: ["The pottery kiln fires clay into vases, urns, and planters.", "", "&8Hearth path"]
+	quest.657192AFFDE2D1F2.title: "&aSomething Pretty"
+	quest.657192AFFDE2D1F2.quest_subtitle: "Your base deserves it"
+	quest.657192AFFDE2D1F2.quest_desc: ["Make any vase you like and give it a place on a shelf.", "", "&8Hearth path"]
+	quest.272F4B4846588CEE.title: "&a&lMaster of the Hearth"
+	quest.272F4B4846588CEE.quest_subtitle: "Everything you could want"
+	quest.272F4B4846588CEE.quest_desc: ["A feast, a vintage, a cold beer, and a wheel of cheese. The hearth is complete.", "", "&8Hearth path"]
+	quest.00B4FE1B29399061.title: "&a&lThe Village Economy"
+	quest.00B4FE1B29399061.quest_subtitle: "Villagers, simplified"
+	quest.00B4FE1B29399061.quest_desc: ["A villager fits in your pocket, and a depot will trade for you. Life gets easier from here.", "", "&8Hearth path"]
+	quest.3E98B8CE7379A15E.title: "&6Villager in a Pocket"
+	quest.3E98B8CE7379A15E.quest_subtitle: "Pocket sized"
+	quest.3E98B8CE7379A15E.quest_desc: ["Sneak and right click a villager to pick it up, then set it down wherever it is needed.", "", "&8Hammer path"]
+	quest.49B90B688FE847F5.quest_subtitle: "Shop in a box"
+	quest.49B90B688FE847F5.quest_desc: ["The trader is a villager in a box with its workstation. You can trade with it in a single block.", "", "&8Hammer path"]
+	quest.3418A32E7D330F91.quest_subtitle: "Trades while you sleep"
+	quest.3418A32E7D330F91.quest_desc: ["The auto trader is the trader, but it trades on its own with whatever you feed it.", "", "&8Hammer path"]
+	quest.46A63734265B4964.quest_subtitle: "Quietly"
+	quest.46A63734265B4964.quest_desc: ["Two villagers and some food make more villagers in the breeder.", "", "&8Hammer path"]
+	quest.296C67B96634CE67.quest_subtitle: "Compact and a little sad"
+	quest.296C67B96634CE67.quest_desc: ["The iron farm is a villager in a box that grows golems and drops their iron.", "", "&8Hammer path"]
+	quest.3F3E762E56EB450C.quest_subtitle: "Self checkout"
+	quest.3F3E762E56EB450C.quest_desc: ["Attach the trading depot to a villager's workstation, and the villager will trade with the depot whenever it works. Two depots handle the trades that need two items.", "", "&8Hammer path"]
+	quest.74C20EF638A90865.title: "&6Drop-Shipping"
+	quest.74C20EF638A90865.quest_subtitle: "Logistics"
+	quest.74C20EF638A90865.quest_desc: ["Make sixty four emeralds from a single trading depot.", "", "&8Hammer path"]
+	quest.246F79125586F201.quest_subtitle: "Hydration station"
+	quest.246F79125586F201.quest_desc: ["The watering can waters crops so they grow a little faster. Refill it at any water.", "", "&8Hammer path"]
+	quest.70DE76D0D7152AD2.quest_subtitle: "One swing"
+	quest.70DE76D0D7152AD2.quest_desc: ["The sickle harvests a whole sweep of crops in one swing.", "", "&8Hammer path"]
+	quest.1C7C33A164B3180B.title: "&bLivestock Transport Crate"
+	quest.1C7C33A164B3180B.quest_subtitle: "No more river crossings"
+	quest.1C7C33A164B3180B.quest_desc: ["Box an animal up and carry it home in the transport crate. No more leading cows across rivers.", "", "&8Compass path"]
+	quest.36FC18C2F07F9467.title: "&6Fish and Rabbit Traps"
+	quest.36FC18C2F07F9467.quest_subtitle: "Dinner catches itself"
+	quest.36FC18C2F07F9467.quest_desc: ["Set the fish and rabbit traps, and come back later for what they caught.", "", "&8Hammer path"]
+	quest.3D0B6CAB13C8BC5E.quest_subtitle: "Not a splinter wasted"
+	quest.3D0B6CAB13C8BC5E.quest_desc: ["The sawmill cuts any log into planks, stairs, slabs, and the rest without wasting any wood. A carpenter will move in to work it.", "", "&8Hammer path"]
+	quest.6EE400AF09BE8E1B.title: "&6Farmer's O' Plenty"
+	quest.6EE400AF09BE8E1B.quest_subtitle: "Fusion cuisine"
+	quest.6EE400AF09BE8E1B.quest_desc: ["The crops of the wider world meet the cooking pot in cattail rice soup, berry oat bakewells, and lavender honey ice cream.", "", "&8Hammer path"]
+	quest.52A941ED5991603B.title: "&6Espresso Yourself"
+	quest.52A941ED5991603B.quest_subtitle: "Espresso yourself"
+	quest.52A941ED5991603B.quest_desc: ["Coffee grows wild in the world. Brew yourself a cup.", "", "&8Hammer path"]
+	quest.7434F4623E5D00F1.title: "&dPotion Perfected"
+	quest.7434F4623E5D00F1.quest_subtitle: "Stronger than tea"
+	quest.7434F4623E5D00F1.quest_desc: ["The brewing cauldron steeps herbs into flasks of something stronger than tea.", "", "&8Candle path"]
+	quest.7FD8FEC401688775.title: "&6A Black Tea Affair"
+	quest.7FD8FEC401688775.quest_subtitle: "Sun dried"
+	quest.7FD8FEC401688775.quest_desc: ["Green tea leaves are dried in the sun, and drying them again makes black tea.", "", "&8Hammer path"]
+	quest.20BBF631AF139E16.quest_subtitle: "Hands on"
+	quest.20BBF631AF139E16.quest_desc: ["The pottery table shapes clay into vases, urns, planters, and bricks. Coloured clay is found deep underground.", "", "&8Hammer path"]
+	quest.4E242F75242A24A9.title: "&6Wax On, Wow On"
+	quest.4E242F75242A24A9.quest_subtitle: "Wax on, wow on"
+	quest.4E242F75242A24A9.quest_desc: ["Glaze painted pottery with honeycomb so the colour stays.", "", "&8Hammer path"]
+	quest.511E89C620E4E548.title: "&b&lNether Orchard"
+	quest.511E89C620E4E548.quest_subtitle: "If you can call them trees"
+	quest.511E89C620E4E548.quest_desc: ["Some fruit trees grow in the Nether, if you can call them trees.", "", "&8Compass path"]
+	quest.2D93A07659FA14A7.quest_subtitle: "A horned melon"
+	quest.2D93A07659FA14A7.quest_desc: ["The kiwano is a horned melon, and its peel makes surprisingly sturdy tools.", "", "&8Hammer path"]
+	quest.2D9AED806D74FCBB.quest_subtitle: "Better than it sounds"
+	quest.2D9AED806D74FCBB.quest_desc: ["Pitaya is the dragon fruit of the Nether, and it tastes better than it sounds.", "", "&8Hammer path"]
+	quest.447B77A5F8DC64BF.title: "&6Time to Jam"
+	quest.447B77A5F8DC64BF.quest_subtitle: "Time to jam"
+	quest.447B77A5F8DC64BF.quest_desc: ["Jabuticaba is brewed into jam. Some flavours resist fire, and some let you see in the dark.", "", "&8Hammer path"]
+	quest.58CADF225CA65D76.title: "&cBe Hedgy"
+	quest.58CADF225CA65D76.quest_subtitle: "Be hedgy"
+	quest.58CADF225CA65D76.quest_desc: ["Wear a rambutan helmet and anything that hits you gets thorns back.", "", "&8Shield path"]
+	chapter.420AC8F92D30857A.title: "&2Far Horizons"
+	chapter.420AC8F92D30857A.chapter_subtitle: ["Biomes, ruins, and the places in between."]
+	image.5DAEA4AFF2FEC16C.title: "&2Far Horizons"
+	image.3673019DA13D8CAC.title: "&7&oBiomes, ruins, and the places in between."
+	quest.737A8B8E04B8B806.title: "&b&lFar Horizons"
+	quest.737A8B8E04B8B806.quest_subtitle: "The world is large"
+	quest.737A8B8E04B8B806.quest_desc: ["&7&oThe world is very large, and full of things built by other people.", "Take a compass that knows the names of flowers.", "", "&8Compass path"]
+	quest.753CDE9701E36AA3.title: "&b&lFlowered Country"
+	quest.753CDE9701E36AA3.quest_subtitle: "Five gentle lands"
+	quest.753CDE9701E36AA3.quest_desc: ["These fields and groves come in colours the old world never had. Your compass knows their names.", "", "&8Compass path"]
+	quest.13346830E4B4D165.title: "&b&lWild Country"
+	quest.13346830E4B4D165.quest_subtitle: "Four hard lands"
+	quest.13346830E4B4D165.quest_desc: ["Swamps, giant trees, and cliffs. Bring rope.", "", "&8Compass path"]
+	quest.68B3EB68258A09F6.title: "&b&lFire and Deep"
+	quest.68B3EB68258A09F6.quest_subtitle: "Four warm lands"
+	quest.68B3EB68258A09F6.quest_desc: ["Hot water, hot rock, and caves that glow.", "", "&8Compass path"]
+	quest.30023CB8D3C5C9AC.title: "&bLavender Fields"
+	quest.30023CB8D3C5C9AC.quest_subtitle: "Purple to the horizon"
+	quest.30023CB8D3C5C9AC.quest_desc: ["The lavender fields run purple all the way to the horizon.", "", "&8Compass path"]
+	quest.24A772EB5A57F62F.title: "&bJacaranda Glade"
+	quest.24A772EB5A57F62F.quest_subtitle: "More purple"
+	quest.24A772EB5A57F62F.quest_desc: ["The jacaranda glade is a forest under purple canopies.", "", "&8Compass path"]
+	quest.25C6566705A4CA75.title: "&bWisteria Grove"
+	quest.25C6566705A4CA75.quest_subtitle: "Still more purple"
+	quest.25C6566705A4CA75.quest_desc: ["Hanging purple blossoms cover every tree of the wisteria grove.", "", "&8Compass path"]
+	quest.39B5273B1A2C04C7.title: "&bMystic Grove"
+	quest.39B5273B1A2C04C7.quest_subtitle: "Watched, kindly"
+	quest.39B5273B1A2C04C7.quest_desc: ["The mystic grove has blue grass, glowing flowers, and the feeling of being watched, kindly.", "", "&8Compass path"]
+	quest.005A22FFEA25A73A.title: "&bAuroral Garden"
+	quest.005A22FFEA25A73A.quest_subtitle: "Lights in the sky"
+	quest.005A22FFEA25A73A.quest_desc: ["The lights of the aurora hang in the sky over a frozen garden.", "", "&8Compass path"]
+	quest.57E22148CD3F3DC6.title: "&bRedwood Giants"
+	quest.57E22148CD3F3DC6.quest_subtitle: "Older than castles"
+	quest.57E22148CD3F3DC6.quest_desc: ["The redwood giants are older than any castle in the world.", "", "&8Compass path"]
+	quest.7CA530F7511E6107.title: "&bThe Bayou"
+	quest.7CA530F7511E6107.quest_subtitle: "Things that splash"
+	quest.7CA530F7511E6107.quest_desc: ["The bayou is all cypress knees and still water, with things in it that splash.", "", "&8Compass path"]
+	quest.0FE83DD8B42CFA0A.title: "&bThe Spires"
+	quest.0FE83DD8B42CFA0A.quest_subtitle: "Taller than a beanstalk"
+	quest.0FE83DD8B42CFA0A.quest_desc: ["The spires are needles of stone taller than any beanstalk.", "", "&8Compass path"]
+	quest.13270D15C4B12DD9.title: "&bTowering Cliffs"
+	quest.13270D15C4B12DD9.quest_subtitle: "Bring a parachute"
+	quest.13270D15C4B12DD9.quest_desc: ["The towering cliffs are a long way down. Bring a jetpack, or at least a plan.", "", "&8Compass path"]
+	quest.175C3B6A1C9E854B.title: "&bHot Springs"
+	quest.175C3B6A1C9E854B.quest_subtitle: "Take a bath"
+	quest.175C3B6A1C9E854B.quest_desc: ["Steam rises from the warm pools of the hot springs. Take a bath while you are there.", "", "&8Compass path"]
+	quest.6B829752BC2F077D.title: "&bVolcano"
+	quest.6B829752BC2F077D.quest_subtitle: "Very much awake"
+	quest.6B829752BC2F077D.quest_desc: ["The volcano is a mountain that is very much awake.", "", "&8Compass path"]
+	quest.5F0CBCF12274ED9E.title: "&bPrismachasm"
+	quest.5F0CBCF12274ED9E.quest_subtitle: "Underground"
+	quest.5F0CBCF12274ED9E.quest_desc: ["The prismachasm is a cave lit in every colour at once.", "", "&8Compass path"]
+	quest.7FF6914BB1D96C8F.title: "&bRedstone Abyss"
+	quest.7FF6914BB1D96C8F.quest_subtitle: "Engineers, take note"
+	quest.7FF6914BB1D96C8F.quest_desc: ["The redstone abyss is a cavern veined with redstone.", "", "&8Compass path"]
+	quest.0FA3CAF148BB9568.title: "&b&lWanderer"
+	quest.0FA3CAF148BB9568.quest_subtitle: "Any six lands"
+	quest.0FA3CAF148BB9568.quest_desc: ["See six of the lands on this page.", "", "&8Compass path"]
+	quest.32911D3E9C343D87.title: "&c&lOld Stones"
+	quest.32911D3E9C343D87.quest_subtitle: "Ruins and wrecks"
+	quest.32911D3E9C343D87.quest_desc: ["Other people built things here first, and some of them left their loot behind.", "", "&8Shield path"]
+	quest.085AD73EB14A0FCA.title: "&cThe Castle"
+	quest.085AD73EB14A0FCA.quest_subtitle: "Older loot"
+	quest.085AD73EB14A0FCA.quest_desc: ["The castle has old stone walls and even older loot.", "", "&8Shield path"]
+	quest.48BCA74A66B3F28A.title: "&cThe Ruined Tower"
+	quest.48BCA74A66B3F28A.quest_subtitle: "Watching for what?"
+	quest.48BCA74A66B3F28A.quest_desc: ["Someone in the ruined tower was watching for something.", "", "&8Shield path"]
+	quest.6E5963F5FCB27FF6.title: "&cThe Citadel"
+	quest.6E5963F5FCB27FF6.quest_subtitle: "Distant relatives"
+	quest.6E5963F5FCB27FF6.quest_desc: ["The citadel is a fortress of the illagers' cousins.", "", "&8Shield path"]
+	quest.399B9E950626FD93.title: "&cThe Galleon"
+	quest.399B9E950626FD93.quest_subtitle: "Cannons included"
+	quest.399B9E950626FD93.quest_desc: ["The galleon is a wrecked ship with its cannons still aboard.", "", "&8Shield path"]
+	quest.204280F24FF58284.title: "&cPillager Airship"
+	quest.204280F24FF58284.quest_subtitle: "Look up"
+	quest.204280F24FF58284.quest_desc: ["The pillagers have learned engineering, which is bad news for everyone.", "", "&8Shield path"]
+	quest.1F75FE57672860ED.title: "&6The Windmill"
+	quest.1F75FE57672860ED.quest_subtitle: "Still turning"
+	quest.1F75FE57672860ED.quest_desc: ["The old windmill is still turning, and nobody knows who keeps it oiled.", "", "&8Hammer path"]
+	quest.427CCCBD25BEE5D6.title: "&6The Lost Station"
+	quest.427CCCBD25BEE5D6.quest_subtitle: "Next train: never"
+	quest.427CCCBD25BEE5D6.quest_desc: ["The lost station is a train station with no trains.", "", "&8Hammer path"]
+	quest.7E45E26BCE7B0A89.title: "&aAlpine Chalet"
+	quest.7E45E26BCE7B0A89.quest_subtitle: "Cosy"
+	quest.7E45E26BCE7B0A89.quest_desc: ["The alpine chalet is a warm house high up in the meadows.", "", "&8Hearth path"]
+	quest.6235B627F6FB42E0.title: "&aBrewfest"
+	quest.6235B627F6FB42E0.quest_subtitle: "Brewfest"
+	quest.6235B627F6FB42E0.quest_desc: ["Someone is throwing a party in the tent, and you are invited.", "", "&8Hearth path"]
+	quest.23DF3F5DA9DB0BCE.title: "&c&lRuin Hunter"
+	quest.23DF3F5DA9DB0BCE.quest_subtitle: "Any five"
+	quest.23DF3F5DA9DB0BCE.quest_desc: ["Visit any five of the ruins on this page.", "", "&8Shield path"]
+	quest.04AF9DB7C9FB270B.title: "&d&lStrange Places"
+	quest.04AF9DB7C9FB270B.quest_subtitle: "Where the crafts left marks"
+	quest.04AF9DB7C9FB270B.quest_desc: ["Mounds that hum, workshops that never closed, and laboratories that are best left shut.", "", "&8Candle path"]
+	quest.7A4CE507897E3042.title: "&dThe Mound"
+	quest.7A4CE507897E3042.quest_subtitle: "Still occupied"
+	quest.7A4CE507897E3042.quest_desc: ["The mound is an old barrow with something still inside of it.", "", "&8Candle path"]
+	quest.08991053EDD45C1F.title: "&6An Engineer's Workshop"
+	quest.08991053EDD45C1F.quest_subtitle: "You were not first"
+	quest.08991053EDD45C1F.quest_desc: ["Someone else tried to braid the two crafts together before you did.", "", "&8Hammer path"]
+	quest.1F425B7A6FAE13C8.title: "&6The Colossus Foundry"
+	quest.1F425B7A6FAE13C8.quest_subtitle: "Giant sized"
+	quest.1F425B7A6FAE13C8.quest_desc: ["The colossus foundry is big enough to build giants.", "", "&8Hammer path"]
+	quest.42A658A94ED582AE.title: "&6The Silent Engine"
+	quest.42A658A94ED582AE.quest_subtitle: "It is not running. Is it?"
+	quest.42A658A94ED582AE.quest_desc: ["The silent engine has not turned in a long time, as far as anyone knows.", "", "&8Hammer path"]
+	quest.36035E5832DDA7C6.title: "&dThe Abandoned Lab"
+	quest.36035E5832DDA7C6.quest_subtitle: "Something was growing"
+	quest.36035E5832DDA7C6.quest_desc: ["Someone was growing something in the abandoned lab.", "", "&8Candle path"]
+	quest.7889215F56205398.title: "&a&oIs That...?"
+	quest.7889215F56205398.quest_subtitle: "It is. It really is."
+	quest.7889215F56205398.quest_desc: ["Yes, that is exactly what it looks like.", "", "&8Hearth path"]
+	quest.7D98D86B3617029E.title: "&b&lFurther Afield"
+	quest.7D98D86B3617029E.quest_subtitle: "A hundred lands, give or take"
+	quest.7D98D86B3617029E.quest_desc: ["The world goes on further than the lands above. These are the ones worth the walk.", "", "&8Compass path"]
+	quest.3E890B1CD23D0D4E.title: "&bMagnolia Woodland"
+	quest.3E890B1CD23D0D4E.quest_subtitle: "Blossom season"
+	quest.3E890B1CD23D0D4E.quest_desc: ["Pink and white blossom covers everything in the magnolia woodland.", "", "&8Compass path"]
+	quest.587FE871379909E0.title: "&bAutumnal Maple Forest"
+	quest.587FE871379909E0.quest_subtitle: "Always October"
+	quest.587FE871379909E0.quest_desc: ["This is always October in the autumnal maple forest.", "", "&8Compass path"]
+	quest.6BCB714486FDDBE0.title: "&bBaobab Savanna"
+	quest.6BCB714486FDDBE0.quest_subtitle: "Upside down trees"
+	quest.6BCB714486FDDBE0.quest_desc: ["The baobabs look like upturned roots, and there are lions under them.", "", "&8Compass path"]
+	quest.4F74CF8BEABCC87B.title: "&bJoshua Desert"
+	quest.4F74CF8BEABCC87B.quest_subtitle: "Strange trees"
+	quest.4F74CF8BEABCC87B.quest_desc: ["Strange trees grow in the dry land of the Joshua desert.", "", "&8Compass path"]
+	quest.42E9A48E58AF68B6.title: "&bChalk Cliffs"
+	quest.42E9A48E58AF68B6.quest_subtitle: "White cliffs"
+	quest.42E9A48E58AF68B6.quest_desc: ["The chalk cliffs stand white above a grey sea.", "", "&8Compass path"]
+	quest.4BFA60749074CDA5.title: "&bGlistering Meadow"
+	quest.4BFA60749074CDA5.quest_subtitle: "Glows after dark"
+	quest.4BFA60749074CDA5.quest_desc: ["The glistering meadow glows faintly after dark.", "", "&8Compass path"]
+	quest.25D7191EC703DA18.title: "&bBioshroom Caves"
+	quest.25D7191EC703DA18.quest_subtitle: "Fungal light"
+	quest.25D7191EC703DA18.quest_desc: ["Giant glowing mushrooms grow underground in the bioshroom caves. Collect every kind for the mycologist.", "", "&8Compass path"]
+	quest.66136842A5935A9F.title: "&bAncient Delta"
+	quest.66136842A5935A9F.quest_subtitle: "Slow and wide"
+	quest.66136842A5935A9F.quest_desc: ["The water of the ancient delta is old, slow, and wide.", "", "&8Compass path"]
+	quest.3E5B2F5319274D51.title: "&bCrystalline Chasm"
+	quest.3E5B2F5319274D51.quest_subtitle: "Rose tinted"
+	quest.3E5B2F5319274D51.quest_desc: ["The crystalline chasm is a Nether canyon full of rose quartz.", "", "&8Compass path"]
+	quest.2AB8244D286B653B.title: "&bGlowing Grotto"
+	quest.2AB8244D286B653B.quest_subtitle: "Self lit"
+	quest.2AB8244D286B653B.quest_desc: ["The glowing grotto is a cave lit by its own plants.", "", "&8Compass path"]
+	quest.1BB50FF62D688E3D.title: "&bOrigin Valley"
+	quest.1BB50FF62D688E3D.quest_subtitle: "Retro"
+	quest.1BB50FF62D688E3D.quest_desc: ["Origin valley shows the world the way it looked a long time ago.", "", "&8Compass path"]
+	quest.546FEE044173EECC.title: "&bSnowblossom Grove"
+	quest.546FEE044173EECC.quest_subtitle: "Cherry blossom in the snow"
+	quest.546FEE044173EECC.quest_desc: ["Cherry blossom grows in the snow of the snowblossom grove.", "", "&8Compass path"]
+	quest.0FE071596DB032B7.title: "&bJade Cliffs"
+	quest.0FE071596DB032B7.quest_subtitle: "Mist and stone"
+	quest.0FE071596DB032B7.quest_desc: ["The jade cliffs are green stone and high mist.", "", "&8Compass path"]
+	quest.7366996C2ACCB717.title: "&bWithered Abyss"
+	quest.7366996C2ACCB717.quest_subtitle: "Wants you dead"
+	quest.7366996C2ACCB717.quest_desc: ["The withered abyss is a Nether wasteland that wants you dead.", "", "&8Compass path"]
+	quest.56BE8F1285563B59.title: "&bA Stream"
+	quest.56BE8F1285563B59.quest_subtitle: "Downhill, like rivers should"
+	quest.56BE8F1285563B59.quest_desc: ["The rivers of this world start small and run downhill, the way rivers should.", "", "&8Compass path"]
+	quest.4C48A09F12474DB1.title: "&e&lPioneer"
+	quest.4C48A09F12474DB1.quest_subtitle: "Every surface biome"
+	quest.4C48A09F12474DB1.quest_desc: ["Explore every surface biome of the wider world.", "", "&8Braid path"]
+	quest.7C3C008CF7E95E50.title: "&dMycologist"
+	quest.7C3C008CF7E95E50.quest_subtitle: "Fun guy"
+	quest.7C3C008CF7E95E50.quest_desc: ["Collect every kind of bioshroom.", "", "&8Candle path"]
+	quest.695472CD2B85ED6D.title: "&e&lWanderer of Plenty"
+	quest.695472CD2B85ED6D.quest_subtitle: "Every last one"
+	quest.695472CD2B85ED6D.quest_desc: ["Discover every biome of the plentiful lands.", "", "&8Braid path"]
+	chapter.75D822067D19302B.title: "&bAtlas of Worlds"
+	chapter.75D822067D19302B.chapter_subtitle: ["Every dimension, and what waits inside."]
+	image.5FDEB4EC34634FC9.title: "&bAtlas of Worlds"
+	image.0CA402258D5E7531.title: "&7&oEvery dimension, and what waits inside."
+	quest.6B2C6FF649C70D95.title: "&b&lOther Worlds"
+	quest.6B2C6FF649C70D95.quest_subtitle: "Portals everywhere"
+	quest.6B2C6FF649C70D95.quest_desc: ["&7&oThis world is the smallest one you will visit.", "Each of the realms on this page hides materials that the main road needs.", "", "&8Compass path"]
+	quest.62F1F0EC10399787.title: "&cA Bastion"
+	quest.62F1F0EC10399787.quest_subtitle: "Piglin gold, piglin anger"
+	quest.62F1F0EC10399787.quest_desc: ["The bastions of the piglins are full of gold, and the piglins are full of anger about it.", "", "&8Shield path"]
+	quest.1F8BF05475242468.title: "&bVisceral Heap"
+	quest.1F8BF05475242468.quest_subtitle: "The Nether, but meat"
+	quest.1F8BF05475242468.quest_desc: ["The visceral heap is the part of the Nether that is made of meat.", "", "&8Compass path"]
+	quest.678C2EE14A417D11.title: "&bInfernal Holt"
+	quest.678C2EE14A417D11.quest_subtitle: "Toasty"
+	quest.678C2EE14A417D11.quest_desc: ["The infernal holt is a forest that is always on fire.", "", "&8Compass path"]
+	quest.384C55962242E794.title: "&bA Ship in the Void"
+	quest.384C55962242E794.quest_subtitle: "Drifting"
+	quest.384C55962242E794.quest_desc: ["Great ships drift through the outer islands of the End.", "", "&8Compass path"]
+	quest.3FE53DDD3079E1E5.title: "&cPhantom Citadel"
+	quest.3FE53DDD3079E1E5.quest_subtitle: "Bed not included"
+	quest.3FE53DDD3079E1E5.quest_desc: ["The phantoms built themselves a home out in the End.", "", "&8Shield path"]
+	quest.70E295B68D3266EC.title: "&bA Dragon's Bones"
+	quest.70E295B68D3266EC.quest_subtitle: "Very big, very dead"
+	quest.70E295B68D3266EC.quest_desc: ["Something enormous died here, a long time ago.", "", "&8Compass path"]
+	quest.1ECF98FAB0C29C06.title: "&bEnd Reef"
+	quest.1ECF98FAB0C29C06.quest_subtitle: "Coral, in the void"
+	quest.1ECF98FAB0C29C06.quest_desc: ["The End reef grows coral out in the void, where no water has ever been.", "", "&8Compass path"]
+	quest.2906FDFE11A99A35.title: "&dBehind the Mirror"
+	quest.2906FDFE11A99A35.quest_subtitle: "Witches keep mirrors for a reason"
+	quest.2906FDFE11A99A35.quest_desc: ["The mirrors of the witches lead to a world behind the glass.", "", "&8Candle path"]
+	quest.31ED238994A4E57E.title: "&6Mirror Depth"
+	quest.31ED238994A4E57E.quest_subtitle: "An engineered reflection"
+	quest.31ED238994A4E57E.quest_desc: ["The mirror depth is a reflection of the world that the engineers built for themselves.", "", "&8Hammer path"]
+	quest.58FA37453ABE2DCC.title: "&b&lCartographer of Worlds"
+	quest.58FA37453ABE2DCC.quest_subtitle: "Any eight"
+	quest.58FA37453ABE2DCC.quest_desc: ["Set foot in eight different worlds.", "", "&8Compass path"]
+	quest.3F6BD2C2E13FF051.title: "&b&lUnder Everything"
+	quest.3F6BD2C2E13FF051.quest_subtitle: "Bring each other"
+	quest.3F6BD2C2E13FF051.quest_desc: ["Fall off the End and you land somewhere worse. The Deep Void has its own biomes, metals, monsters, and gods.", "Bring light, bring food, and bring each other.", "", "&8Compass path"]
+	quest.30C0A89773AF56B9.title: "&6At Least I'm Not Dead"
+	quest.30C0A89773AF56B9.quest_subtitle: "Technically a win"
+	quest.30C0A89773AF56B9.quest_desc: ["Fall into the void from the End, and you will wake up below.", "", "&8Hammer path"]
+	quest.56453AF83ECCC975.quest_subtitle: "A way home"
+	quest.56453AF83ECCC975.quest_desc: ["Wear the void pendant to return home from the Deep Void. Make one before you need one.", "", "&8Shield path"]
+	quest.4474BBEC96B70742.title: "&aFerryman's Lantern"
+	quest.4474BBEC96B70742.quest_subtitle: "A little comfort"
+	quest.4474BBEC96B70742.quest_desc: ["The ferryman's lantern is a comforting light in a place that has very little of either.", "", "&8Hearth path"]
+	quest.50827D37914AA147.quest_subtitle: "Pray for safe travels"
+	quest.50827D37914AA147.quest_desc: ["The lurker shrine sets your spawn point in the Deep Void.", "", "&8Shield path"]
+	quest.2EE6596B96B8F959.title: "&6Drifting Monoliths"
+	quest.2EE6596B96B8F959.quest_subtitle: "Was that there before?"
+	quest.2EE6596B96B8F959.quest_desc: ["The drifting monoliths are stone that was not there a moment ago.", "", "&8Hammer path"]
+	quest.71C05F03A676971B.title: "&6Misted Remnants"
+	quest.71C05F03A676971B.quest_subtitle: "Something is in the fog"
+	quest.71C05F03A676971B.quest_desc: ["The fog of the misted remnants hides whatever is watching you.", "", "&8Hammer path"]
+	quest.6E40B0A506E114B8.title: "&6Crawler Nest"
+	quest.6E40B0A506E114B8.quest_subtitle: "Bones that walk"
+	quest.6E40B0A506E114B8.quest_desc: ["The crawler nest is full of bones that walk, and bones that are about to.", "", "&8Hammer path"]
+	quest.77EE7CE8F680FD6E.title: "&6Windswept Hollow"
+	quest.77EE7CE8F680FD6E.quest_subtitle: "Look down"
+	quest.77EE7CE8F680FD6E.quest_desc: ["Look for the desolate cave beneath the windswept hollow.", "", "&8Hammer path"]
+	quest.5144DB3335699FE3.title: "&6The Gaol"
+	quest.5144DB3335699FE3.quest_subtitle: "Still guarded"
+	quest.5144DB3335699FE3.quest_desc: ["The gaol was a prison for heretics, and it is still guarded.", "", "&8Hammer path"]
+	quest.5472C8544EFE97F0.title: "&6Somber Cathedral"
+	quest.5472C8544EFE97F0.quest_subtitle: "Someone still sings here"
+	quest.5472C8544EFE97F0.quest_desc: ["The somber cathedral has not been empty for as long as it looks.", "", "&8Hammer path"]
+	quest.7B114A3875632B0F.title: "&6Lavendite"
+	quest.7B114A3875632B0F.quest_subtitle: "It is not amethyst"
+	quest.7B114A3875632B0F.quest_desc: ["Lavendite looks like amethyst, but it is not.", "", "&8Hammer path"]
+	quest.6447E9EC312CFD92.quest_subtitle: "Crystallised darkness"
+	quest.6447E9EC312CFD92.quest_desc: ["Onyx is darkness crystallised, and it makes the first real armour of the Deep Void.", "", "&8Hammer path"]
+	quest.14AF99C20468C269.title: "&6Dark Steel"
+	quest.14AF99C20468C269.quest_subtitle: "Steel, but dark"
+	quest.14AF99C20468C269.quest_desc: ["The chainmail, saws, and flails of the Deep Void are made of dark steel.", "", "&8Hammer path"]
+	quest.1329BF9B1BB06EB4.quest_subtitle: "Souls go in"
+	quest.1329BF9B1BB06EB4.quest_desc: ["The soul forge fuses soul shards into netherite for soul fused ingots, and into steel for nethersteel.", "", "&8Hammer path"]
+	quest.13E050B41E3CC804.title: "&6Voidrium"
+	quest.13E050B41E3CC804.quest_subtitle: "If you can stand it"
+	quest.13E050B41E3CC804.quest_desc: ["Voidrium is the finest metal of the Void, if you can stand where it grows.", "", "&8Hammer path"]
+	quest.5E4F8DDF4AB6AFD7.title: "&c&lI Am Become Death"
+	quest.5E4F8DDF4AB6AFD7.quest_subtitle: "Destroyer of worlds"
+	quest.5E4F8DDF4AB6AFD7.quest_desc: ["Wear a full set of soul fused voidrium armour.", "", "&8Shield path"]
+	quest.5A6E537C23D56F58.quest_subtitle: "It looks back"
+	quest.5A6E537C23D56F58.quest_desc: ["The eyefish looks back at you from the pan. Cooked, it is surprisingly good.", "", "&8Hearth path"]
+	quest.2E2EE391511BFE69.quest_subtitle: "Some of them fly"
+	quest.2E2EE391511BFE69.quest_desc: ["Some of the creatures of the Deep Void can be ridden, and some of those fly.", "", "&8Hammer path"]
+	quest.6F9301A88A2F1C28.title: "&c&lThe False Hydra"
+	quest.6F9301A88A2F1C28.quest_subtitle: "Boss"
+	quest.6F9301A88A2F1C28.quest_desc: ["The false hydra sings, and you forget. Defeat it before you forget why you came.", "", "&8Shield path"]
+	quest.102EC2E86B902D77.title: "&c&lThe Misanthropic Hivemind"
+	quest.102EC2E86B902D77.quest_subtitle: "Many bodies, one grudge"
+	quest.102EC2E86B902D77.quest_desc: ["The misanthropic hivemind is many bodies with one hatred between them.", "", "&8Shield path"]
+	quest.541FA0E9FF156A75.title: "&c&lThe Primordial Bone Crawler"
+	quest.541FA0E9FF156A75.quest_subtitle: "Mother of all crawlers"
+	quest.541FA0E9FF156A75.quest_desc: ["The primordial bone crawler is the mother of every crawler in the nest.", "", "&8Shield path"]
+	quest.04E5A5DF0B13F811.title: "&c&lThe Hive's Watcher"
+	quest.04E5A5DF0B13F811.quest_subtitle: "Does not blink"
+	quest.04E5A5DF0B13F811.quest_desc: ["The hive's watcher is an eye that does not blink.", "", "&8Shield path"]
+	quest.5A1BA5162D022D2A.title: "&e&lThe Weaver of Souls"
+	quest.5A1BA5162D022D2A.quest_subtitle: "Final boss energy"
+	quest.5A1BA5162D022D2A.quest_desc: ["The weaver of souls is an abomination of a forgotten time, and the last thing the Deep Void has to throw at you.", "", "&8Braid path"]
+	quest.3D3C01250FB80443.title: "&c&lWarden of the Pit"
+	quest.3D3C01250FB80443.quest_subtitle: "Keeps the Pit shut. Or open."
+	quest.3D3C01250FB80443.quest_desc: ["The warden of the pit is the thing that keeps the Pit shut.", "", "&8Shield path"]
+	quest.62E29AEC2023EA99.title: "&b&lThe Outer End"
+	quest.62E29AEC2023EA99.quest_subtitle: "Bigger than it was"
+	quest.62E29AEC2023EA99.quest_desc: ["The End is bigger than it was, with shadowlands, crystal peaks, wrecked ships, and a citadel of phantoms.", "", "&8Compass path"]
+	quest.13998483E7C8AA31.title: "&6Crystal Peaks"
+	quest.13998483E7C8AA31.quest_subtitle: "Pointy"
+	quest.13998483E7C8AA31.quest_desc: ["Spires of crystal rise over the void in the crystal peaks.", "", "&8Hammer path"]
+	quest.5382A7679D6428E1.title: "&6Shadowlands"
+	quest.5382A7679D6428E1.quest_subtitle: "Bring torches"
+	quest.5382A7679D6428E1.quest_desc: ["The shadowlands are dark ground with very little light.", "", "&8Hammer path"]
+	quest.611F3D5D4C452FE1.title: "&6Void Barrens"
+	quest.611F3D5D4C452FE1.quest_subtitle: "Some assembly required"
+	quest.611F3D5D4C452FE1.quest_desc: ["The void barrens are islands that were torn apart and left to float.", "", "&8Hammer path"]
+	quest.14E2C4E021BBBD5F.title: "&6Enderskog"
+	quest.14E2C4E021BBBD5F.quest_subtitle: "The rarest grove"
+	quest.14E2C4E021BBBD5F.quest_desc: ["Enderskog is the rarest grove in the End.", "", "&8Hammer path"]
+	quest.712D2C656CEAF928.title: "&6Crash Course"
+	quest.712D2C656CEAF928.quest_subtitle: "Crash course"
+	quest.712D2C656CEAF928.quest_desc: ["Find a mega ship that came down hard.", "", "&8Hammer path"]
+	quest.5FEC4C28D9C794E0.title: "&cLoot and Behold"
+	quest.5FEC4C28D9C794E0.quest_subtitle: "One each"
+	quest.5FEC4C28D9C794E0.quest_desc: ["Loot the treasure chest of a mega ship. Each of you gets your own copy of what is inside.", "", "&8Shield path"]
+	quest.3471632700279535.title: "&6&lEnd to End"
+	quest.3471632700279535.quest_subtitle: "Every landmark"
+	quest.3471632700279535.quest_desc: ["Find the Enderkeep Courtyard, the Phantom Citadel, the Mystical Archway, a mega ship, Enderskog, and the rest of the landmarks of the End.", "", "&8Hammer path"]
+	quest.7E65B699F17D86A2.title: "&b&lThe Multiverse"
+	quest.7E65B699F17D86A2.quest_subtitle: "Write your own world"
+	quest.7E65B699F17D86A2.quest_desc: ["Throw a written book into a nether portal and the portal leads somewhere that never existed before. Every book makes a different world.", "", "&8Compass path"]
+	quest.64076A0635B732C7.title: "&6Welcome to the Multiverse"
+	quest.64076A0635B732C7.quest_subtitle: "Mind your spelling"
+	quest.64076A0635B732C7.quest_desc: ["Throw a written book into a nether portal. Whatever you wrote decides where it goes.", "", "&8Hammer path"]
+	quest.45DBB2DB2086EE3B.title: "&6Transfinite Key"
+	quest.45DBB2DB2086EE3B.quest_subtitle: "Opens everything, eventually"
+	quest.45DBB2DB2086EE3B.quest_desc: ["The transfinite key opens a door that keeps leading somewhere new.", "", "&8Hammer path"]
+	quest.03F59104E8E3A12F.quest_subtitle: "Biome to go"
+	quest.03F59104E8E3A12F.quest_desc: ["Bottle a biome and pour it out somewhere else, through the altar.", "", "&8Candle path"]
+	quest.7B1846C87ED139F0.title: "&c&lPlayer Takes Bishop"
+	quest.7B1846C87ED139F0.quest_subtitle: "Check"
+	quest.7B1846C87ED139F0.quest_desc: ["Place an ant block on your altar to summon the ant bishop, then take it.", "", "&8Shield path"]
+	quest.22EC31C6C6CC2FA0.title: "&6Tomes on Tomes"
+	quest.22EC31C6C6CC2FA0.quest_subtitle: "Overdue"
+	quest.22EC31C6C6CC2FA0.quest_desc: ["Visit the Library of Babel. Every book that could be written is in there somewhere.", "", "&8Hammer path"]
+	chapter.39AC6775D78E3C63.title: "&cBestiary"
+	chapter.39AC6775D78E3C63.chapter_subtitle: ["Friends, foes, and legends."]
+	image.0503C1E0F123386F.title: "&cBestiary"
+	image.5602BDEE9F55E2F4.title: "&7&oFriends, foes, and legends."
+	quest.2023459C2DC10294.title: "&c&lBestiary"
+	quest.2023459C2DC10294.quest_subtitle: "Look closely"
+	quest.2023459C2DC10294.quest_desc: ["&7&oKnow a creature before you meet it in the dark.", "Friends only need to be &llooked at&r. Keep one in your crosshair for a moment.", "", "&8Shield path"]
+	quest.29EFA2DA0C095A18.title: "&b&lThrough the Glass"
+	quest.29EFA2DA0C095A18.quest_subtitle: "Through the glass"
+	quest.29EFA2DA0C095A18.quest_desc: ["Look at a creature through a spyglass to record it. Some of them are only found far away.", "", "&8Compass path"]
+	quest.348A3BC962D2CF25.title: "&bMoobloom"
+	quest.348A3BC962D2CF25.quest_subtitle: "It means well"
+	quest.348A3BC962D2CF25.quest_desc: ["The moobloom is a cow covered in flowers, and it means well.", "", "&8Compass path"]
+	quest.0189A715BF14E88A.title: "&bCopper Golem"
+	quest.0189A715BF14E88A.quest_subtitle: "Nobody knows why"
+	quest.0189A715BF14E88A.quest_desc: ["The copper golem presses buttons, and nobody knows why.", "", "&8Compass path"]
+	quest.029B8E896B7D94DE.title: "&bGlare"
+	quest.029B8E896B7D94DE.quest_subtitle: "Afraid of the dark"
+	quest.029B8E896B7D94DE.quest_desc: ["The glare hates the dark even more than you do.", "", "&8Compass path"]
+	quest.0C611F1407AE1C81.title: "&bPenguin"
+	quest.0C611F1407AE1C81.quest_subtitle: "Formal attire"
+	quest.0C611F1407AE1C81.quest_desc: ["The penguin is formal, cold, and excellent.", "", "&8Compass path"]
+	quest.438398365FA1DFC0.title: "&bMoa"
+	quest.438398365FA1DFC0.quest_subtitle: "Ride the sky bird"
+	quest.438398365FA1DFC0.quest_desc: ["The moa is a giant sky bird that can be ridden, once you have hatched one.", "", "&8Compass path"]
+	quest.4AD8ADE305DDEE87.title: "&bAerwhale"
+	quest.4AD8ADE305DDEE87.quest_subtitle: "A whale. In the sky."
+	quest.4AD8ADE305DDEE87.quest_desc: ["The aerwhale swims through the clouds of the Aether.", "", "&8Compass path"]
+	quest.3EA7486F321AF26E.title: "&bPech"
+	quest.3EA7486F321AF26E.quest_subtitle: "Be nice"
+	quest.3EA7486F321AF26E.quest_desc: ["The pech is small, greedy, and willing to trade if you are nice to it.", "", "&8Compass path"]
+	quest.3393F2D87F4498DC.title: "&bOwl"
+	quest.3393F2D87F4498DC.quest_subtitle: "A familiar face"
+	quest.3393F2D87F4498DC.quest_desc: ["The owl can become a witch's familiar, if you earn its trust.", "", "&8Compass path"]
+	quest.4C06C656AD68D826.title: "&b&lNaturalist"
+	quest.4C06C656AD68D826.quest_subtitle: "Any six"
+	quest.4C06C656AD68D826.quest_desc: ["Look closely at six friendly creatures.", "", "&8Compass path"]
+	quest.468F5A73F7409DD9.title: "&c&lKnow Your Enemy"
+	quest.468F5A73F7409DD9.quest_subtitle: "Not all of them are dead"
+	quest.468F5A73F7409DD9.quest_desc: ["Not everything that wants you dead is undead.", "", "&8Shield path"]
+	quest.7F41A41FC18EBD74.title: "&cIceologer"
+	quest.7F41A41FC18EBD74.quest_subtitle: "Chilly reception"
+	quest.7F41A41FC18EBD74.quest_desc: ["The iceologer is an illager who throws ice, up in the cold peaks.", "", "&8Shield path"]
+	quest.0A2A8509D1EF0E62.title: "&cIllusioner"
+	quest.0A2A8509D1EF0E62.quest_subtitle: "Which one is real?"
+	quest.0A2A8509D1EF0E62.quest_desc: ["The illusioner hides among copies of itself, so hit all of them.", "", "&8Shield path"]
+	quest.2A8849DA24760B9B.title: "&cWildfire"
+	quest.2A8849DA24760B9B.quest_subtitle: "Shields of fire"
+	quest.2A8849DA24760B9B.quest_desc: ["The wildfire is a blaze queen, guarded by shields of fire.", "", "&8Shield path"]
+	quest.09E6B62B0AB54B6F.title: "&cCockatrice"
+	quest.09E6B62B0AB54B6F.quest_subtitle: "Do not pet"
+	quest.09E6B62B0AB54B6F.quest_desc: ["The cockatrice is a poisonous moa that hunts at night.", "", "&8Shield path"]
+	quest.015E65746703B0F9.title: "&cBanshee"
+	quest.015E65746703B0F9.quest_subtitle: "Do not listen to her"
+	quest.015E65746703B0F9.quest_desc: ["The banshee screams, and listening to her is a mistake.", "", "&8Shield path"]
+	quest.37D709311EFDC82F.title: "&cSculk Snapper"
+	quest.37D709311EFDC82F.quest_subtitle: "All mouth"
+	quest.37D709311EFDC82F.quest_desc: ["The jaws of the sculk snapper are bigger than the rest of it.", "", "&8Shield path"]
+	quest.3CF66540A3590A72.title: "&c&lMoloch"
+	quest.3CF66540A3590A72.quest_subtitle: "An old god"
+	quest.3CF66540A3590A72.quest_desc: ["The moloch is an old god of the Nether.", "", "&8Shield path"]
+	quest.36275F5F2EAE6929.title: "&cKnow Your Dead"
+	quest.36275F5F2EAE6929.quest_subtitle: "Horde roster"
+	quest.36275F5F2EAE6929.quest_desc: ["Each new horde brings a new kind of dead with it. Learn them all.", "", "&8Shield path"]
+	quest.0D3B7D7106F65D81.title: "&c&oThat Chest Has Teeth"
+	quest.0D3B7D7106F65D81.quest_subtitle: "That chest has teeth"
+	quest.0D3B7D7106F65D81.quest_desc: ["Not every chest in the sky is really a chest.", "", "&8Shield path"]
+	quest.06E8B898B82FAD55.title: "&c&lThe Sun Spirit"
+	quest.06E8B898B82FAD55.quest_subtitle: "Tyrant of the sky"
+	quest.06E8B898B82FAD55.quest_desc: ["The sun spirit rules the sky from the top of its temple.", "", "&8Shield path"]
+	quest.6ABB467DED6BDB43.title: "&c&lLegend"
+	quest.6ABB467DED6BDB43.quest_subtitle: "Any six"
+	quest.6ABB467DED6BDB43.quest_desc: ["Defeat six of the great foes of this world.", "", "&8Shield path"]
+	quest.69B127EB39EE0ABB.title: "&cYou Will Be Back"
+	quest.69B127EB39EE0ABB.quest_subtitle: "Respawn pending"
+	quest.69B127EB39EE0ABB.quest_desc: ["When you die, your things go into a gravestone where you fell, instead of scattering across the floor. Go back and break it to get everything back. Tick this off once you have.", "&7&oYour partner can fetch it for you, if you ask nicely.", "", "&8Shield path"]
+	chapter.11329505A1464FEB.title: "&6Rails, Sails, and Skies"
+	chapter.11329505A1464FEB.chapter_subtitle: ["Trains, airships, jetpacks, and radar."]
+	image.107831FF21172B33.title: "&6Rails, Sails, and Skies"
+	image.6C1DD82BCE939FEA.title: "&7&oTrains, airships, jetpacks, and radar."
+	quest.4307526328C14F7F.title: "&b&lRails, Sails and Skies"
+	quest.4307526328C14F7F.quest_subtitle: "Getting around"
+	quest.4307526328C14F7F.quest_desc: ["&7&oA base is only as good as the roads between bases.", "", "&8Compass path"]
+	quest.6D533BA721B72BD6.title: "&6Train Track"
+	quest.6D533BA721B72BD6.quest_subtitle: "Choo choo"
+	quest.6D533BA721B72BD6.quest_desc: ["Trains run on train track, laid by hand or by schematic.", "", "&8Hammer path"]
+	quest.70B8DCB441D566CF.title: "&6Train Station"
+	quest.70B8DCB441D566CF.quest_subtitle: "Please mind the gap"
+	quest.70B8DCB441D566CF.quest_desc: ["Stations tell trains where to stop.", "", "&8Hammer path"]
+	quest.76C0C2C895F5ECCE.title: "&6Train Controls"
+	quest.76C0C2C895F5ECCE.quest_subtitle: "Driver wanted"
+	quest.76C0C2C895F5ECCE.quest_desc: ["Train controls are made by deploying an arcane cog onto railway casing. The driver's seat sits behind the panel.", "", "&8Hammer path"]
+	quest.1206645E4096647B.title: "&6&lTimetables"
+	quest.1206645E4096647B.quest_subtitle: "Running on time"
+	quest.1206645E4096647B.quest_desc: ["A schedule lets a train run its route by itself.", "", "&8Hammer path"]
+	quest.20EC30A095260FD0.title: "&6Steam and Rails"
+	quest.20EC30A095260FD0.quest_subtitle: "Steam and rails"
+	quest.20EC30A095260FD0.quest_desc: ["The conductor whistle is the start of better locomotives, couplers, and whistles of every kind.", "", "&8Hammer path"]
+	quest.680A07CEC70DCC7A.quest_subtitle: "Change at the next stop"
+	quest.680A07CEC70DCC7A.quest_desc: ["The navigator plans journeys across your network and tells you when to change trains.", "", "&8Compass path"]
+	quest.1FB666F9023A49B9.title: "&bStation Clock"
+	quest.1FB666F9023A49B9.quest_subtitle: "Every station needs one"
+	quest.1FB666F9023A49B9.quest_desc: ["The station clock keeps the time at every platform of your network.", "", "&8Compass path"]
+	quest.420BC2E5EBF3D11C.title: "&6&lPhysics Assembler"
+	quest.420BC2E5EBF3D11C.quest_subtitle: "It moves now"
+	quest.420BC2E5EBF3D11C.quest_desc: ["The physics assembler turns a build into a physical, moving thing.", "", "&8Hammer path"]
+	quest.7874DA99B4434B3D.quest_subtitle: "Smarter than it looks"
+	quest.7874DA99B4434B3D.quest_desc: ["The smart propeller is built on a skyforged frame.", "", "&8Compass path"]
+	quest.29DF63518D7A5BFA.title: "&6Thrusters"
+	quest.29DF63518D7A5BFA.quest_subtitle: "Push with fire"
+	quest.29DF63518D7A5BFA.quest_desc: ["Thrusters push with fire instead of air.", "", "&8Hammer path"]
+	quest.50CBCFCFB28DB011.title: "&bWings"
+	quest.50CBCFCFB28DB011.quest_subtitle: "Lift without spinning"
+	quest.50CBCFCFB28DB011.quest_desc: ["Wings give a ship lift without anything spinning.", "", "&8Compass path"]
+	quest.5064117E06870020.quest_subtitle: "Fireproof"
+	quest.5064117E06870020.quest_desc: ["The netherite jetpack is fireproof and flies for longer.", "", "&8Compass path"]
+	quest.58B613E44950E278.quest_subtitle: "See further than you walk"
+	quest.58B613E44950E278.quest_desc: ["Binoculars let you see much further than you can walk.", "", "&8Shield path"]
+	quest.492A72E273A365BC.quest_subtitle: "Going up"
+	quest.492A72E273A365BC.quest_desc: ["Deploy an arcane cog onto a rope pulley and it learns to stop at floors.", "", "&8Hammer path"]
+	quest.363862FC875BE2EA.quest_subtitle: "Blessed by the sky"
+	quest.363862FC875BE2EA.quest_desc: ["Lay a skyforged frame on the altar of the Aether and let the ambrosium burn.", "The bearing that comes out keeps your ship level.", "", "&8Compass path"]
+	quest.029224BB0DBDAF29.quest_subtitle: "Knows that way is down"
+	quest.029224BB0DBDAF29.quest_desc: ["The gimbal sensor is also blessed from a skyforged frame on the altar of the Aether. It always knows that way is down.", "", "&8Hammer path"]
+	quest.1F37511461CBE0B8.quest_subtitle: "How high is too high?"
+	quest.1F37511461CBE0B8.quest_desc: ["The altitude sensor is drawn up at the arcane workbench from andesite casing, paper, and an iron plate.", "", "&8Hammer path"]
+	quest.7B20F42179EC24BE.title: "&c&lRadar"
+	quest.7B20F42179EC24BE.quest_subtitle: "Ping"
+	quest.7B20F42179EC24BE.quest_desc: ["A turntable left spinning in an energiser comes out listening. The radar bearing is built on top of it, with a monitor to see what it hears.", "", "&8Shield path"]
+	quest.4924FA2681CD01A0.quest_subtitle: "Arm day"
+	quest.4924FA2681CD01A0.quest_desc: ["The handcar is a train for one, pumped by hand. Pick it back up with a wrench.", "", "&8Compass path"]
+	quest.54A0A3E976BCA79D.title: "&6Conductor"
+	quest.54A0A3E976BCA79D.quest_subtitle: "All aboard"
+	quest.54A0A3E976BCA79D.quest_desc: ["A conductor is built on andesite casing and given a cap. It drives trains, and presses buttons and flips levers when you look at it.", "It carries a toolbox just like you do, and the colour of its cap has to match yours for it to listen.", "", "&8Hammer path"]
+	quest.244EEED8A96EDA39.quest_subtitle: "Through their eyes"
+	quest.244EEED8A96EDA39.quest_desc: ["Bind the remote lens to a conductor wearing goggles, and you can look through the conductor's eyes from anywhere.", "", "&8Compass path"]
+	quest.448F6468221E7D36.title: "&6Train Coupler"
+	quest.448F6468221E7D36.quest_subtitle: "Some assembly required"
+	quest.448F6468221E7D36.quest_desc: ["The train coupler couples and decouples trains without taking them apart. A wrench changes its mode, and redstone triggers it.", "", "&8Hammer path"]
+	quest.26A52550EAA73E64.title: "&6Track Switch"
+	quest.26A52550EAA73E64.quest_subtitle: "Left or right"
+	quest.26A52550EAA73E64.quest_desc: ["The track switch directs the trains passing over its marker. Use it to turn right, or sneak to turn left, or set it by redstone. Even arrows flip it.", "", "&8Hammer path"]
+	quest.2F137D0A0AE33DEB.quest_subtitle: "Signals, but fancy"
+	quest.2F137D0A0AE33DEB.quest_desc: ["A semaphore on a pole above a train signal shows the state of the signal. Two stacked over a brass signal read every path.", "", "&8Hammer path"]
+	quest.34AF78C37959D73A.title: "&bMonorail"
+	quest.34AF78C37959D73A.quest_subtitle: "One rail is enough"
+	quest.34AF78C37959D73A.quest_desc: ["The monorail is one rail and one bogey, with a skyline worth looking at. Narrow and wide gauge tracks come in every wood as well.", "", "&8Compass path"]
+	quest.644CA5E624BD6308.title: "&bPhantom Track"
+	quest.644CA5E624BD6308.quest_subtitle: "Now you see it"
+	quest.644CA5E624BD6308.quest_desc: ["Phantom track can only be seen while you are holding it, so the trains on it seem to float.", "", "&8Compass path"]
+	quest.7ADAA5A8E3F432FD.title: "&6Locometal"
+	quest.7ADAA5A8E3F432FD.quest_subtitle: "Build a steam engine"
+	quest.7ADAA5A8E3F432FD.quest_desc: ["Locometal boilers, smokeboxes, and riveted plates make up the body of a steam engine. Wrench the face of a boiler for a smokebox door.", "", "&8Hammer path"]
+	quest.69172EA86EB99759.title: "&6Smokestack"
+	quest.69172EA86EB99759.quest_subtitle: "Every engine needs one"
+	quest.69172EA86EB99759.quest_desc: ["Dye the smokestack to colour the smoke, or feed it soul sand for soul smoke.", "", "&8Hammer path"]
+	quest.2774C4655989B12B.quest_subtitle: "Top up"
+	quest.2774C4655989B12B.quest_desc: ["Trains can run on liquid fuel, and the portable fuel interface tops them up at the station.", "", "&8Hammer path"]
+	quest.63D29307D3E1C34B.title: "&6Track Buffer"
+	quest.63D29307D3E1C34B.quest_subtitle: "End of the line"
+	quest.63D29307D3E1C34B.quest_desc: ["The track buffer stops a train at the end of the line. Wrench its face to change the style.", "", "&8Hammer path"]
+	quest.1956B520FA7B3062.title: "&aJukebox Minecart"
+	quest.1956B520FA7B3062.quest_subtitle: "Music on the move"
+	quest.1956B520FA7B3062.quest_desc: ["The jukebox minecart plays music on the move. There is a workbench cart too, for crafting along the way.", "", "&8Hearth path"]
+	quest.413D438F1AAFCB26.quest_subtitle: "High beams"
+	quest.413D438F1AAFCB26.quest_desc: ["Headlights go on the front of your train, with pilots, steps, and grab bars for the rest of it.", "", "&8Hammer path"]
+	quest.6E48B8945743A048.quest_subtitle: "A proper station, at last"
+	quest.6E48B8945743A048.quest_desc: ["Platforms, metro panels, and grab rails turn a stop into a station.", "", "&8Hearth path"]
+	quest.5A7383E6094E5F6F.title: "&bAdvanced Display Board"
+	quest.5A7383E6094E5F6F.quest_subtitle: "Live departures"
+	quest.5A7383E6094E5F6F.quest_desc: ["The advanced display board shows destinations, stopovers, and live times on the platform or in the carriage.", "", "&8Compass path"]
+	quest.4F0A0D0B872F7B83.quest_subtitle: "Quiet thrust"
+	quest.4F0A0D0B872F7B83.quest_desc: ["The ion thruster gets its thrust from electricity rather than fuel, so there is no tank to refill.", "", "&8Hammer path"]
+	quest.6DC368221226B799.quest_subtitle: "Liquid heat"
+	quest.6DC368221226B799.quest_desc: ["The liquid burner burns liquid fuel for heat, and both stirling engines and boilers want it.", "", "&8Hammer path"]
+	quest.576D4B61B04B7C1C.quest_subtitle: "Seen anything?"
+	quest.576D4B61B04B7C1C.quest_desc: ["The lidar detects what is around a moving ship and passes it on to redstone.", "", "&8Shield path"]
+	quest.0F924CED7E63D6B9.title: "&6I'm Vectoring It"
+	quest.0F924CED7E63D6B9.quest_subtitle: "I'm vectoring it"
+	quest.0F924CED7E63D6B9.quest_desc: ["Craft a vector thruster, which gives thrust you can aim.", "", "&8Hammer path"]
+	chapter.6889B09A2AEB65F7.title: "&eThe Workshop"
+	chapter.6889B09A2AEB65F7.chapter_subtitle: ["Oil, power, enchanting, and deep mining."]
+	image.3158F78FE4EC8B93.title: "&eThe Workshop"
+	image.38C0B7D65A17EDEF.title: "&7&oOil, power, enchanting, and deep mining."
+	quest.71469D4D83C8818E.title: "&6&lThe Workshop"
+	quest.71469D4D83C8818E.quest_subtitle: "Engineering, but more"
+	quest.71469D4D83C8818E.quest_desc: ["&7&oThe engineers have friends, and each of them does one thing very well.", "", "&8Hammer path"]
+	quest.4DBAB35ED0D8FC25.quest_subtitle: "Oil be there"
+	quest.4DBAB35ED0D8FC25.quest_desc: ["Oil lies under certain biomes, and the oil scanner finds it.", "", "&8Hammer path"]
+	quest.17BC78827EC6FA35.title: "&6Pumpjack"
+	quest.17BC78827EC6FA35.quest_subtitle: "Nodding along"
+	quest.17BC78827EC6FA35.quest_desc: ["The pumpjack is a head, a crank, a bearing, and a hole in the ground.", "", "&8Hammer path"]
+	quest.0C14688A4BF7FA05.title: "&6&lDistillation"
+	quest.0C14688A4BF7FA05.quest_subtitle: "Tall tower"
+	quest.0C14688A4BF7FA05.quest_desc: ["Crude oil is split into fuels in a tall distillation tower.", "", "&8Hammer path"]
+	quest.767FFFD53B407692.quest_subtitle: "Burn fuel, make rotation"
+	quest.767FFFD53B407692.quest_desc: ["The diesel engine burns fuel and turns it into rotation.", "", "&8Hammer path"]
+	quest.25B32FC5CD4BCB0E.title: "&6TFMG Engines"
+	quest.25B32FC5CD4BCB0E.quest_subtitle: "Bigger is better"
+	quest.25B32FC5CD4BCB0E.quest_desc: ["The heavier engines are built for the bigger factories.", "", "&8Hammer path"]
+	quest.7E5E78E3F07AAAC7.title: "&6Solar Heating"
+	quest.7E5E78E3F07AAAC7.quest_subtitle: "Sunbathing"
+	quest.7E5E78E3F07AAAC7.quest_desc: ["The solar heating plate warms in the sun, and it is made on the runic altar.", "The advanced plate is infused from overcharged iron, glass, and heat pipes.", "", "&8Hammer path"]
+	quest.363A82DD3DEEC77F.title: "&6Energiser"
+	quest.363A82DD3DEEC77F.quest_subtitle: "Charge it up"
+	quest.363A82DD3DEEC77F.quest_desc: ["The energiser charges items with electricity into stronger versions of themselves.", "", "&8Hammer path"]
+	quest.09345EDE06D519FF.quest_subtitle: "Vis inside"
+	quest.09345EDE06D519FF.quest_desc: ["The advanced motor has a vis capacitor at its heart.", "", "&8Hammer path"]
+	quest.5181AADA44B54CC1.title: "&c&lCannon Builder"
+	quest.5181AADA44B54CC1.quest_subtitle: "Real artillery"
+	quest.5181AADA44B54CC1.quest_desc: ["The cannon builder casts, bores, and assembles real artillery.", "", "&8Shield path"]
+	quest.36A5F16FA778B202.quest_subtitle: "Grind it off"
+	quest.36A5F16FA778B202.quest_desc: ["The mechanical grindstone grinds enchantments off gear and into liquid experience.", "An arcane cog, four andesite alloy, a shaft, and a grindstone are compacted together to make it.", "", "&8Candle path"]
+	quest.71AA5C85C05DF2B1.quest_subtitle: "Copy that"
+	quest.71AA5C85C05DF2B1.quest_desc: ["The printer copies books, names, and enchantments.", "It is brewed on a blood alchemy table from a mana gear, a spout, a block of iron, a brass plate, and a book.", "", "&8Candle path"]
+	quest.7A7F144D088DD0B7.quest_subtitle: "Brewed in a cauldron"
+	quest.7A7F144D088DD0B7.quest_desc: ["The experience lantern is brewed in a witch's cauldron.", "", "&8Candle path"]
+	quest.4FC66E81079035B7.title: "&d&lBlaze Enchanter"
+	quest.4FC66E81079035B7.quest_subtitle: "Forged, not built"
+	quest.4FC66E81079035B7.quest_desc: ["A caged blaze, an enchanting table, a glyphed plate, and brass casing go into a hellfire forge stoked with demonic will.", "&7&oThe blaze inside never quite forgives you.", "", "&8Candle path"]
+	quest.18A1FC93F53F8E68.quest_subtitle: "A whisk in a hot box"
+	quest.18A1FC93F53F8E68.quest_desc: ["Right click blaze casing with a whisk and the blaze mixer is done. It mixes hotter than a basin over any burner.", "", "&8Hammer path"]
+	quest.46823DCCD2E41B90.quest_subtitle: "Yeet"
+	quest.46823DCCD2E41B90.quest_desc: ["Deploy an arcane cog onto a depot to make the weighted ejector. It throws things exactly where you tell it.", "", "&8Hammer path"]
+	quest.2955CBA77F17AE27.quest_subtitle: "Tells the time by turning"
+	quest.2955CBA77F17AE27.quest_desc: ["The clockwork bearing is mixed in a heated basin from an arcane cog, brass casing, an electron tube, and a wooden slab.", "", "&8Hammer path"]
+	quest.64D71FFD172E0A0B.quest_subtitle: "One turn at a time"
+	quest.64D71FFD172E0A0B.quest_desc: ["Press an arcane cog into brass casing for the sequenced gearshift. It follows its instructions, one turn at a time.", "", "&8Hammer path"]
+	quest.3E4EF5B7DE035539.quest_subtitle: "Signals without wires"
+	quest.3E4EF5B7DE035539.quest_desc: ["The logistics of the engineers are drawn up at the arcane workbench. This includes redstone links, display links, content observers, stockpile switches, stock tickers, and redstone requesters.", "Start with a pair of links.", "", "&8Hammer path"]
+	quest.1126577B882964D4.quest_subtitle: "Print a building"
+	quest.1126577B882964D4.quest_desc: ["The schematic table and the schematicannon are drawn up at the arcane workbench as well.", "Draw a building once, then let the cannon build it again.", "", "&8Hammer path"]
+	quest.63A18D7953C59D93.quest_subtitle: "Steeped"
+	quest.63A18D7953C59D93.quest_desc: ["Leave copper casing in a mana pool and it comes out as a spout.", "", "&8Hammer path"]
+	quest.27431C051006D131.quest_subtitle: "Drinks a lake dry"
+	quest.27431C051006D131.quest_desc: ["The hose pulley is bound on the runic altar from copper casing, dried kelp, copper plates, and a rune of water. It can drain a lake or fill one.", "", "&8Hammer path"]
+	quest.402A66B145F9FF47.quest_subtitle: "Heat into motion"
+	quest.402A66B145F9FF47.quest_desc: ["The stirling engine is mixed in a heated basin from a mana gear, a block of copper, two heat pipes, and a shaft.", "", "&8Hammer path"]
+	quest.2159BF43C4FF9FE6.quest_subtitle: "Superheated"
+	quest.2159BF43C4FF9FE6.quest_desc: ["The heater comes out of superheated mixing, from a vis capacitor, an empty blaze burner, overcharged iron, and two heat pipes.", "", "&8Hammer path"]
+	quest.6C489DF87F8AAA13.quest_subtitle: "Attractive"
+	quest.6C489DF87F8AAA13.quest_desc: ["Layered magnets of overcharged gold and iron are drawn up at the arcane workbench. Redstone magnets are made there too.", "", "&8Hammer path"]
+	quest.6ECC4EC0540C106B.quest_subtitle: "Eighty thousand mana"
+	quest.6ECC4EC0540C106B.quest_desc: ["The reinforced energiser is infused in the mana infuser from an elven circuit, an advanced energiser, two overcharged diamonds, and a block of copper.", "It drinks eighty thousand mana in the process.", "", "&8Hammer path"]
+	quest.57D789DC3AFBD441.quest_subtitle: "Hot work"
+	quest.57D789DC3AFBD441.quest_desc: ["The cannon welder is forged in a hellfire forge from a hex plate, an empty blaze burner, a brass plate, and a valve handle.", "", "&8Shield path"]
+	quest.4ACA1D431A96DC3C.quest_subtitle: "Faster, faster"
+	quest.4ACA1D431A96DC3C.quest_desc: ["The quickfiring mechanism is forged in a hellfire forge from an arcane cog, a large cogwheel, a lever, and cast iron.", "", "&8Shield path"]
+	quest.3EC41131121DEFB1.quest_subtitle: "Deep pockets"
+	quest.3EC41131121DEFB1.quest_desc: ["Deep veins of ore lie under every chunk of the world. Find one.", "", "&8Compass path"]
+	quest.58D2B8A079E2E1A3.title: "&6&lThe Drilling Machine"
+	quest.58D2B8A079E2E1A3.quest_subtitle: "Mine forever"
+	quest.58D2B8A079E2E1A3.quest_desc: ["The drilling machine mines a vein forever.", "", "&8Hammer path"]
+	quest.1F331BF34480BD8C.title: "&e&lMaster Engineer"
+	quest.1F331BF34480BD8C.quest_subtitle: "Every bench used"
+	quest.1F331BF34480BD8C.quest_desc: ["A distillery, a motor, a cannon, an enchanter, and a drill. The workshop is complete.", "", "&8Braid path"]
+	chapter.3F6B6DF2E3384B02.title: "&dArcana Obscura"
+	chapter.3F6B6DF2E3384B02.chapter_subtitle: ["The deeper corners of every magic."]
+	image.1532004C8F9DC4B9.title: "&dArcana Obscura"
+	image.271437B89DA42554.title: "&7&oThe deeper corners of every magic."
+	quest.34DD74EC40B5838C.title: "&d&lArcana Obscura"
+	quest.34DD74EC40B5838C.quest_subtitle: "Further in"
+	quest.34DD74EC40B5838C.quest_desc: ["&7&oThe main road only needed some of each magic. There is so much more.", "", "&8Candle path"]
+	quest.352140CD2DB55AA7.quest_subtitle: "Clay and clockwork"
+	quest.352140CD2DB55AA7.quest_desc: ["The golem workbench builds helpers out of clay and clockwork.", "", "&8Hammer path"]
+	quest.08D9461E6C52543A.title: "&dA Crystal Mind"
+	quest.08D9461E6C52543A.quest_subtitle: "Something to think with"
+	quest.08D9461E6C52543A.quest_desc: ["Golems need something to think with, and the crystal brain is that something.", "", "&8Candle path"]
+	quest.4C20AB750E8FA3B5.title: "&6&lGolem Taskmaster"
+	quest.4C20AB750E8FA3B5.quest_subtitle: "Delegate"
+	quest.4C20AB750E8FA3B5.quest_desc: ["The golem taskmaster gives your golems their orders.", "", "&8Hammer path"]
+	quest.33F588A34A6E97F7.title: "&d&lThaumic Curios"
+	quest.33F588A34A6E97F7.quest_subtitle: "Odd and wonderful"
+	quest.33F588A34A6E97F7.quest_desc: ["The thaumaturge has friends, and they make odd and wonderful things.", "", "&8Candle path"]
+	quest.41F790B65CCA323B.quest_subtitle: "Six shots of arcana"
+	quest.41F790B65CCA323B.quest_desc: ["The arcane revolver takes interchangeable frames.", "", "&8Shield path"]
+	quest.22D3595D8FB52B27.quest_subtitle: "Run fast, jump far"
+	quest.22D3595D8FB52B27.quest_desc: ["The boots of the comet let you run fast and jump far.", "", "&8Compass path"]
+	quest.45556F6CC3FF3FDA.quest_subtitle: "Spring, summer, autumn, winter"
+	quest.45556F6CC3FF3FDA.quest_desc: ["Set a clock at the centre and the four season runes at its corners, with runes of mana between them, then offer thaumium, a mana pearl, and a precision mechanism.", "&7&oSpring, summer, autumn, winter, and the gears that count them.", "", "&8Candle path"]
+	quest.072883DE508E5D28.quest_subtitle: "A pump with a secret"
+	quest.072883DE508E5D28.quest_desc: ["Press a mechanical pump into arcane casing. Essentia flows through it like any other fluid, if you ask nicely.", "", "&8Hammer path"]
+	quest.0C63D184A4708442.quest_subtitle: "Raw power"
+	quest.0C63D184A4708442.quest_desc: ["The primewell is a well of raw power for the tools crafted from sin.", "", "&8Candle path"]
+	quest.78BDD5F028F89F95.quest_subtitle: "Smells nice, does more"
+	quest.78BDD5F028F89F95.quest_desc: ["The arcane brazier spreads scents that do more than smell nice.", "", "&8Candle path"]
+	quest.3A4B841346D3DAC7.quest_subtitle: "Eats fuel"
+	quest.3A4B841346D3DAC7.quest_desc: ["The endoflame is a flower that eats fuel and makes mana.", "", "&8Candle path"]
+	quest.17F061AD1AA616F2.quest_subtitle: "Slowly"
+	quest.17F061AD1AA616F2.quest_desc: ["The hydroangeas drink water and make mana, slowly.", "", "&8Candle path"]
+	quest.1B85E42A67432506.quest_subtitle: "Eats leaves"
+	quest.1B85E42A67432506.quest_desc: ["The munchdew eats leaves and makes mana out of them.", "", "&8Candle path"]
+	quest.120541D1E8215EB0.title: "&6&lMana Infuser"
+	quest.120541D1E8215EB0.quest_subtitle: "Oceans of mana"
+	quest.120541D1E8215EB0.quest_desc: ["The mana infuser makes alfsteel and more, infused with oceans of mana.", "", "&8Hammer path"]
+	quest.216C42E97FB27C70.quest_subtitle: "Long live the king"
+	quest.216C42E97FB27C70.quest_desc: ["The elven king is one of the late relics of the flower mages.", "", "&8Candle path"]
+	quest.5473A082CD473CB5.title: "&dMaster Ritual Stone"
+	quest.5473A082CD473CB5.quest_subtitle: "A stone at the centre"
+	quest.5473A082CD473CB5.quest_desc: ["Blood rituals need a master ritual stone at their centre.", "", "&8Candle path"]
+	quest.126C9E453D01C6F7.title: "&dThe Universal Solvent"
+	quest.126C9E453D01C6F7.quest_subtitle: "The universal solvent"
+	quest.126C9E453D01C6F7.quest_desc: ["Most things thrown into alkahest simply stop existing, and leave a puff of vis behind.", "A few of them come out as something else, like rotten flesh or bones. Biomancers pay well for what floats back up.", "", "&8Candle path"]
+	quest.6C2A94965854737D.quest_subtitle: "It is warm, and it is hungry"
+	quest.6C2A94965854737D.quest_desc: ["The bio-forge is brewed at a blood alchemy table from sanguine metal, living flesh, bone, and a furnace for it to grow around.", "", "&8Hammer path"]
+	quest.0FBAFF7D56463803.title: "&bA Living Nest"
+	quest.0FBAFF7D56463803.quest_subtitle: "A living nest"
+	quest.0FBAFF7D56463803.quest_desc: ["An incubator can be grown in the bio-forge from flesh, a little living flesh, holystone, and ambrosium. It stays warm on its own.", "Moa eggs hatch happily inside it.", "", "&8Compass path"]
+	quest.28838B0686778233.quest_subtitle: "Built on crafters"
+	quest.28838B0686778233.quest_desc: ["The gadgets of the thaumaturge come off mechanical crafters. This includes grapple guns, levitators, bellows, and centrifuges.", "", "&8Hammer path"]
+	quest.3CD84213BE19180A.title: "&6Simple Arcane Mechanism"
+	quest.3CD84213BE19180A.quest_subtitle: "Rolled on a belt"
+	quest.3CD84213BE19180A.quest_desc: ["The simple arcane mechanism is rolled down a belt like any other mechanism. An iron plate is deployed with brass, a wooden rod, and more brass, and then pressed.", "", "&8Hammer path"]
+	quest.71333B1EBF9742A0.quest_subtitle: "Round and round"
+	quest.71333B1EBF9742A0.quest_desc: ["The spinning wheel is built on mechanical crafters around an attuned stone.", "It spins wool and string into thaumaturgic fabric, and string and mana powder into mana string.", "", "&8Candle path"]
+	quest.5E223DE97C3CD8C5.quest_subtitle: "Compacted"
+	quest.5E223DE97C3CD8C5.quest_desc: ["The censer is compacted from a hex plate, a brazier, two gold ingots, and an eternal catalyst.", "", "&8Candle path"]
+	quest.53422EFD322ABED0.quest_subtitle: "Snap"
+	quest.53422EFD322ABED0.quest_desc: ["Lay a hex plate on a nature pedestal and strike it six times with a hammer.", "The bear trap snaps shut on the dead as happily as on bears.", "", "&8Shield path"]
+	quest.4D2F6582F87F958B.quest_subtitle: "Blood tempered"
+	quest.4D2F6582F87F958B.quest_desc: ["Rest a sanguine ingot on a blood altar until it has drunk four thousand units, and it comes out as a ritual knife.", "", "&8Candle path"]
+	quest.5B1E0F9D0BDE4C93.quest_subtitle: "Cheers"
+	quest.5B1E0F9D0BDE4C93.quest_desc: ["A hex plate on a blood altar, at two thousand units, becomes a chalice. The witches drink from it, and the blood mages make it.", "", "&8Candle path"]
+	quest.38C8F098B5C0E7C8.quest_subtitle: "Ritual reader"
+	quest.38C8F098B5C0E7C8.quest_desc: ["Lay a sanguine ingot in an alchemy array and add a tabula spiritus.", "", "&8Candle path"]
+	quest.537DD604DD9C5305.quest_subtitle: "Bottled vitae"
+	quest.537DD604DD9C5305.quest_desc: ["The alchemy flask is brewed in a witch's cauldron from a glass bottle, sands of vitae, and a hint of rebirth.", "A spout fills a tabula rasa from a vitae stone and half a bucket of essentia vitae.", "", "&8Candle path"]
+	quest.008E622B5E0656F2.quest_subtitle: "Swap places"
+	quest.008E622B5E0656F2.quest_desc: ["The teleposer is grown in a bio-forge from two sanguine ingots, two blood pearls, a teleposer focus, and four gold.", "", "&8Compass path"]
+	quest.09DA89C209C3C84D.quest_subtitle: "Infused, not grown"
+	quest.09DA89C209C3C84D.quest_desc: ["The decomposer is infused with living flesh at the centre, and fangs, raw meat, and a mob gland around it.", "", "&8Hammer path"]
+	quest.4562AE9775520EAD.quest_subtitle: "Draw a circle"
+	quest.4562AE9775520EAD.quest_desc: ["Circles of chalk are drawn for rituals, and the chalk is pressed by a compactor.", "", "&8Candle path"]
+	quest.0F5736A896CEF1D4.title: "&cVoodoo"
+	quest.0F5736A896CEF1D4.quest_subtitle: "Wrong in a useful way"
+	quest.0F5736A896CEF1D4.quest_desc: ["A poppet carried through soul fire on a fan comes out wrong, in a useful way.", "&7&oWhat it feels, its taglock feels.", "", "&8Shield path"]
+	quest.4FD94A5CA4576807.quest_subtitle: "Woven in chalk"
+	quest.4FD94A5CA4576807.quest_desc: ["Draw a chalk circle around golden chalk. Lay down a stick, string, a feather, a mandrake root, and a pinch of salis mundus, then begin the rite.", "&7&oIt catches more than dreams.", "", "&8Candle path"]
+	quest.6F3CE689F018B0AD.quest_subtitle: "Full of nothing"
+	quest.6F3CE689F018B0AD.quest_desc: ["Feed a void laced core to a catalyzation chamber with an alienist stone set inside it.", "", "&8Hammer path"]
+	quest.2D67E7050AC4919A.title: "&e&lPolymath"
+	quest.2D67E7050AC4919A.quest_subtitle: "A little of everything"
+	quest.2D67E7050AC4919A.quest_desc: ["A golem, a flower, a broom, and a forge of flesh. The deeper magics have opened to you.", "", "&8Braid path"]
+	chapter.549C8632E51FED68.title: "&aThe Living Garden"
+	chapter.549C8632E51FED68.chapter_subtitle: ["Mana machines, the corporea, and what the elves trade."]
+	image.0EEA635ED28BA844.title: "&aThe Living Garden"
+	image.070AC085E7D82C3B.title: "&7&oMana machines, the corporea, and what the elves trade."
+	quest.6D365C8FD5AA4B33.title: "&d&lThe Living Garden"
+	quest.6D365C8FD5AA4B33.quest_subtitle: "Flower power, continued"
+	quest.6D365C8FD5AA4B33.quest_desc: ["The flower mages built more than spreaders and pools, and most of it borrows from the other crafts.", "", "&8Candle path"]
+	quest.5EE2ECB9C9F783E5.quest_subtitle: "Sparkling"
+	quest.5EE2ECB9C9F783E5.quest_desc: ["Sparks are pressed out on mechanical crafters from blaze powder, gold, and petals.", "", "&8Hammer path"]
+	quest.4885F08543088E3B.title: "&dRod of the Lands"
+	quest.4885F08543088E3B.quest_subtitle: "Wands, really"
+	quest.4885F08543088E3B.quest_desc: ["The rods of the flower mages are drawn up at the arcane workbench. This includes the rods of the lands, the depths, the highlands, the shifting crust, and the rest.", "", "&8Candle path"]
+	quest.335FD3973183388B.quest_subtitle: "Tick tock"
+	quest.335FD3973183388B.quest_desc: ["The redstone gadgets of the flower mages come off mechanical crafters, including the hourglass, the eye of the ancients, and the prism.", "", "&8Hammer path"]
+	quest.44B52234D9E71896.title: "&6Mana Pump"
+	quest.44B52234D9E71896.quest_subtitle: "Pump it"
+	quest.44B52234D9E71896.quest_desc: ["The mana pump is bound on the runic altar from a mana gear, a bucket, a rune of water, and livingrock.", "", "&8Hammer path"]
+	quest.30EF317CC778F457.quest_subtitle: "Distilled, oddly"
+	quest.30EF317CC778F457.quest_desc: ["A mana gear, livingrock, and a brewing stand go into a witch's distillery, and a brewery comes out.", "", "&8Candle path"]
+	quest.1DE119CF1B6F7E68.quest_subtitle: "Catalysed"
+	quest.1DE119CF1B6F7E68.quest_desc: ["The alchemy catalyst is brewed in a witch's cauldron from a mana gear, a brewing stand, a mana pearl, gold, and livingrock.", "", "&8Candle path"]
+	quest.1C6DAA374DF18A62.quest_subtitle: "Mana to power"
+	quest.1C6DAA374DF18A62.quest_desc: ["The mana fluxfield is infused in the mana infuser from a mana gear, two redstone blocks, livingrock, and manasteel.", "It turns mana into power for your machines.", "", "&8Hammer path"]
+	quest.2F8FF517DE71DC8B.quest_subtitle: "From the elves"
+	quest.2F8FF517DE71DC8B.quest_desc: ["The elves trade a natura pylon for an elven circuit, a mana pylon, and an eye of ender.", "", "&8Compass path"]
+	quest.19D01EA0A33BFF70.quest_subtitle: "Ask nicely"
+	quest.19D01EA0A33BFF70.quest_desc: ["The elves trade the corporea index for an elven circuit, an eye of ender, and a corporea spark.", "Stand near it and say what you want.", "", "&8Compass path"]
+	quest.5FD78D19B7A2BE72.quest_subtitle: "The rest of the network"
+	quest.5FD78D19B7A2BE72.quest_desc: ["The rest of the corporea is built on mechanical crafters, including the funnels, retainers, and crystal cubes.", "", "&8Hammer path"]
+	quest.496417DAC32CD4BD.title: "&d&lExtra Botany"
+	quest.496417DAC32CD4BD.quest_subtitle: "More flowers, worse bosses"
+	quest.496417DAC32CD4BD.quest_desc: ["A whole second garden of the flower mages waits here, with new flowers, hammers, relics, and two fights you will remember.", "", "&8Candle path"]
+	quest.5FA0AE38613B5E57.title: "&6Nature Pedestal"
+	quest.5FA0AE38613B5E57.quest_subtitle: "Smash"
+	quest.5FA0AE38613B5E57.quest_desc: ["Lay an item on a nature pedestal and smash it with a hammer to turn it into something else. Bear traps start this way.", "", "&8Hammer path"]
+	quest.3A39F4AA73CBBE24.quest_subtitle: "Dance like nobody is watching"
+	quest.3A39F4AA73CBBE24.quest_desc: ["The tinkle is a flower that makes mana when you dance around it. Two dancers make twice as much.", "", "&8Hearth path"]
+	quest.76B66C5F8512F779.quest_subtitle: "Drinks the wind"
+	quest.76B66C5F8512F779.quest_desc: ["The bellflower drinks the wind, high up in the world.", "", "&8Hammer path"]
+	quest.1506958C40219A8D.quest_subtitle: "Sky metal"
+	quest.1506958C40219A8D.quest_desc: ["Aerialite is a sky metal for the hammers and armour of the next tier.", "", "&8Hammer path"]
+	quest.4C19B1C7B272064D.title: "&6&lOrichalcos"
+	quest.4C19B1C7B272064D.quest_subtitle: "Earned the hard way"
+	quest.4C19B1C7B272064D.quest_desc: ["Orichalcos is the last metal, earned from the hardest fights.", "", "&8Hammer path"]
+	quest.6D60CCB98DD39E50.title: "&6Master Band of Mana"
+	quest.6D60CCB98DD39E50.quest_subtitle: "An absurd amount"
+	quest.6D60CCB98DD39E50.quest_desc: ["The master band of mana holds an absurd amount of mana. Fill it.", "", "&8Hammer path"]
+	quest.223707742B9A38D1.title: "&c&lThe Ego"
+	quest.223707742B9A38D1.quest_subtitle: "Looks familiar"
+	quest.223707742B9A38D1.quest_desc: ["Something out there wears your face. Defeat it.", "", "&8Shield path"]
+	quest.4F8E4E093A0CF39D.title: "&c&lGuardian of Gaia III"
+	quest.4F8E4E093A0CF39D.quest_subtitle: "Third time is not the charm"
+	quest.4F8E4E093A0CF39D.quest_desc: ["The third guardian of Gaia is the worst one yet. Bring each other.", "", "&8Shield path"]
+	quest.48F7B2EA237F8274.title: "&bManasteel Airship"
+	quest.48F7B2EA237F8274.quest_subtitle: "Boat, but up"
+	quest.48F7B2EA237F8274.quest_desc: ["The manasteel airship is a boat that flies on mana. The elementium and terrasteel ships go further.", "", "&8Compass path"]
+	chapter.419C893B918C371C.title: "&2The Field Journal"
+	chapter.419C893B918C371C.chapter_subtitle: ["Every creature worth a sketch."]
+	image.51C412B07246968C.title: "&2The Field Journal"
+	image.5BF77624FA155C88.title: "&7&oEvery creature worth a sketch."
+	quest.681764CAD407E911.title: "&b&lThe Field Journal"
+	quest.681764CAD407E911.quest_subtitle: "Go and look"
+	quest.681764CAD407E911.quest_desc: ["Forty or so creatures share these lands with the dead, and most of them want nothing from you.", "Find them, watch them for a moment, and write them down. Each habitat below tells you where to start looking.", "&7&oA naturalist is just a traveller who stops to look.", "", "&8Compass path"]
+	quest.0A979EAC4D9A4364.quest_subtitle: "Say cheese"
+	quest.0A979EAC4D9A4364.quest_desc: ["Take photographs of what you find. The pictures go in frames on your walls, or in an album to carry around.", "", "&8Hearth path"]
+	quest.6EA653A769ECA6CE.quest_subtitle: "Illustrated edition"
+	quest.6EA653A769ECA6CE.quest_desc: ["Keep the best shots together in an album. A field journal deserves illustrations.", "", "&8Hearth path"]
+	quest.729074CF7E3A6DB0.title: "&b&lThe Savanna"
+	quest.729074CF7E3A6DB0.quest_subtitle: "Lions and stranger things"
+	quest.729074CF7E3A6DB0.quest_desc: ["Grass, heat, and the biggest animals in the world. Most of them come in herds.", "", "&8Compass path"]
+	quest.3F6583C4129DC8E8.title: "&bLion"
+	quest.3F6583C4129DC8E8.quest_subtitle: "Do not wake them"
+	quest.3F6583C4129DC8E8.quest_desc: ["Lions rest through the heat of the day in the savanna. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.7A8BFCF9C3BF8DB1.title: "&bHippopotamus"
+	quest.7A8BFCF9C3BF8DB1.quest_subtitle: "Heavier than it looks"
+	quest.7A8BFCF9C3BF8DB1.quest_desc: ["Hippopotamuses wallow in the rivers and pools of the savanna. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.22429608EA97B398.title: "&bWhite Rhinoceros"
+	quest.22429608EA97B398.quest_subtitle: "Give it room"
+	quest.22429608EA97B398.quest_desc: ["The white rhinoceros grazes across the savanna. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.2291D82176D84A39.title: "&bSpotted Hyena"
+	quest.2291D82176D84A39.quest_subtitle: "That laugh is not a good sign"
+	quest.2291D82176D84A39.quest_desc: ["Spotted hyenas roam the savanna and the desert. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.57950480333B5D4A.title: "&bOlive Baboon"
+	quest.57950480333B5D4A.quest_subtitle: "Watching your lunch"
+	quest.57950480333B5D4A.quest_desc: ["Olive baboons travel the savanna in troops. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.46C4C0FBD271F60D.title: "&bSpringhare"
+	quest.46C4C0FBD271F60D.quest_subtitle: "Wanted to be a kangaroo"
+	quest.46C4C0FBD271F60D.quest_desc: ["Springhares hop through the grass of the savanna. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.1DBA495D7329E897.title: "&bRed River Hog"
+	quest.1DBA495D7329E897.quest_subtitle: "Tufted ears, matching temper"
+	quest.1DBA495D7329E897.quest_desc: ["Red river hogs root around the savanna. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.56CA01285BD4929D.title: "&bYellow Mongoose"
+	quest.56CA01285BD4929D.quest_subtitle: "Gone before you can point"
+	quest.56CA01285BD4929D.quest_desc: ["Yellow mongooses dart across the savanna. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.2E49C989269FFCBE.title: "&bMeerkat"
+	quest.2E49C989269FFCBE.quest_subtitle: "It has seen you"
+	quest.2E49C989269FFCBE.quest_desc: ["Meerkats keep watch over the savanna and the desert. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.7253D60456D71142.title: "&b&lThe Woods"
+	quest.7253D60456D71142.quest_subtitle: "Small and watchful"
+	quest.7253D60456D71142.quest_desc: ["The forests hide more than mushrooms. Go quietly, and look up.", "", "&8Compass path"]
+	quest.6BD0379D76572773.title: "&bOwl"
+	quest.6BD0379D76572773.quest_subtitle: "Easier to hear than to see"
+	quest.6BD0379D76572773.quest_desc: ["Owls live in the forests and the snowy taiga. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.0E3F657A170BD715.title: "&bCommon Raven"
+	quest.0E3F657A170BD715.quest_subtitle: "Remembers your face"
+	quest.0E3F657A170BD715.quest_desc: ["Common ravens live in the forests of the world. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.59D4F3D25309A309.title: "&bNorthern Cardinal"
+	quest.59D4F3D25309A309.quest_subtitle: "A splash of red"
+	quest.59D4F3D25309A309.quest_desc: ["Northern cardinals flit through the birches and forests. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.38B05233DBA302A1.title: "&bCommon Raccoon"
+	quest.38B05233DBA302A1.quest_subtitle: "It may already be in your chests"
+	quest.38B05233DBA302A1.quest_desc: ["Common raccoons live in the forests, taiga, and swamps. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.3207C393B116C444.title: "&bPorcupine"
+	quest.3207C393B116C444.quest_subtitle: "Look, do not pet"
+	quest.3207C393B116C444.quest_desc: ["Porcupines live in the forests of the world. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.2E81FC5CA8297192.title: "&bSugar Glider"
+	quest.2E81FC5CA8297192.quest_subtitle: "Falls with style"
+	quest.2E81FC5CA8297192.quest_desc: ["Sugar gliders live in the forests and sparse jungle. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.2E2160FF022B9241.title: "&bMouse"
+	quest.2E2160FF022B9241.quest_subtitle: "The easiest entry to miss"
+	quest.2E2160FF022B9241.quest_desc: ["Mice live almost anywhere that is green. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.49F83444FFAA8C68.title: "&b&lRivers and Swamps"
+	quest.49F83444FFAA8C68.quest_subtitle: "Wet feet"
+	quest.49F83444FFAA8C68.quest_desc: ["Slow water is busy water, and some of it bites.", "", "&8Compass path"]
+	quest.2C0FBD6601AA13D8.title: "&bBull Shark"
+	quest.2C0FBD6601AA13D8.quest_subtitle: "Swim carefully"
+	quest.2C0FBD6601AA13D8.quest_desc: ["Bull sharks swim up rivers and through warm seas. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.777E47FF813B613F.title: "&bManatee"
+	quest.777E47FF813B613F.quest_subtitle: "The gentlest thing in the water"
+	quest.777E47FF813B613F.quest_desc: ["Manatees drift along rivers and beaches. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.41F43A59D239B85F.title: "&bPlatypus"
+	quest.41F43A59D239B85F.quest_subtitle: "Nobody agrees on what it is"
+	quest.41F43A59D239B85F.quest_desc: ["Platypuses live in the rivers and swamps. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.61673A5511E81EB4.title: "&bCrocodile"
+	quest.61673A5511E81EB4.quest_subtitle: "It is not a log"
+	quest.61673A5511E81EB4.quest_desc: ["Crocodiles lie still in the swamps. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.3072EA35D42ECE37.title: "&bCapybara"
+	quest.3072EA35D42ECE37.quest_subtitle: "Everybody likes a capybara"
+	quest.3072EA35D42ECE37.quest_desc: ["Capybaras live in the swamps, jungle, and savanna. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.4AB328C55DCB81D9.title: "&b&lIce and Heights"
+	quest.4AB328C55DCB81D9.quest_subtitle: "Bring a coat"
+	quest.4AB328C55DCB81D9.quest_desc: ["Peaks, windswept hills, and frozen oceans are the homes of the animals on this branch.", "", "&8Compass path"]
+	quest.6C419131542A9CDD.title: "&bSnow Leopard"
+	quest.6C419131542A9CDD.quest_subtitle: "A grey ghost"
+	quest.6C419131542A9CDD.quest_desc: ["Snow leopards hunt on the snowy peaks and slopes. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.1EC22A8EA2203608.title: "&bHarp Seal"
+	quest.1EC22A8EA2203608.quest_subtitle: "White on white. Squint."
+	quest.1EC22A8EA2203608.quest_desc: ["Harp seals rest on the ice of the frozen ocean. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.17B07EFE2C496E84.title: "&bSea Otter"
+	quest.17B07EFE2C496E84.quest_subtitle: "Floats on its back"
+	quest.17B07EFE2C496E84.quest_desc: ["Sea otters float in the cold oceans and crack shellfish on their chests. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.2EFD76F95B2AC1D1.title: "&bVicuna"
+	quest.2EFD76F95B2AC1D1.quest_subtitle: "Fine wool, no patience"
+	quest.2EFD76F95B2AC1D1.quest_desc: ["Vicunas live on the windswept hills. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.7E3250C7FFA599EB.title: "&bCulpeo Fox"
+	quest.7E3250C7FFA599EB.quest_subtitle: "A fox of the high pastures"
+	quest.7E3250C7FFA599EB.quest_desc: ["Culpeo foxes roam the windswept hills and meadows. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.007EC081611DFD88.title: "&bBongo"
+	quest.007EC081611DFD88.quest_subtitle: "Striped like it is in disguise"
+	quest.007EC081611DFD88.quest_desc: ["Bongos live on the windswept hills and in the sparse jungle. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.50DD8A93134B3C34.title: "&bSpectacled Bear"
+	quest.50DD8A93134B3C34.quest_subtitle: "Wears its glasses on its fur"
+	quest.50DD8A93134B3C34.quest_desc: ["Spectacled bears live in the mountains and the sparse jungle. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.1FAB0C0098A537DF.title: "&b&lGrass and Sand"
+	quest.1FAB0C0098A537DF.quest_subtitle: "Room to run"
+	quest.1FAB0C0098A537DF.quest_desc: ["The deserts, badlands, plains, and meadows of the world all have room to run.", "", "&8Compass path"]
+	quest.1653D9143F0E58DC.title: "&bFennec Fox"
+	quest.1653D9143F0E58DC.quest_subtitle: "Mostly ears"
+	quest.1653D9143F0E58DC.quest_desc: ["Fennec foxes live in the desert. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.6230016C0EBC7513.title: "&bPink Fairy Armadillo"
+	quest.6230016C0EBC7513.quest_subtitle: "Pink, tiny, and real"
+	quest.6230016C0EBC7513.quest_desc: ["Pink fairy armadillos live in the badlands, desert, and savanna. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.331DA4351D927C5F.title: "&bBison"
+	quest.331DA4351D927C5F.quest_subtitle: "Distant thunder"
+	quest.331DA4351D927C5F.quest_desc: ["Bison herds move through the meadows. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.7E06D49483945C73.title: "&bPrairie Dog"
+	quest.7E06D49483945C73.quest_subtitle: "A lookout on every mound"
+	quest.7E06D49483945C73.quest_desc: ["Prairie dogs build their towns under the plains and meadows. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.33324F8A08B9923D.title: "&b&lThe Jungle"
+	quest.33324F8A08B9923D.quest_subtitle: "Under the canopy"
+	quest.33324F8A08B9923D.quest_desc: ["Green on green, and something in it is always looking at you.", "", "&8Compass path"]
+	quest.6C3B8EEA1906E931.title: "&bWestern Gorilla"
+	quest.6C3B8EEA1906E931.quest_subtitle: "Much stronger than you"
+	quest.6C3B8EEA1906E931.quest_desc: ["Western gorillas live in the jungle. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.2FF250E0CB4CF064.title: "&bRed Panda"
+	quest.2FF250E0CB4CF064.quest_subtitle: "Tail over its nose"
+	quest.2FF250E0CB4CF064.quest_desc: ["Red pandas sleep in the trees of the bamboo jungle. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.6C65E985E93B1B06.title: "&bHimalayan Red Panda"
+	quest.6C65E985E93B1B06.quest_subtitle: "A shade darker"
+	quest.6C65E985E93B1B06.quest_desc: ["Himalayan red pandas live in the bamboo jungle beside their cousins. Look at one for a couple of seconds to write it into your journal.", "", "&8Compass path"]
+	quest.01E4E8C137D1CFC7.title: "&6Butterfly"
+	quest.01E4E8C137D1CFC7.quest_subtitle: "Flutter"
+	quest.01E4E8C137D1CFC7.quest_desc: ["Butterflies drift over flowers wherever there are flowers. Their cast wings make fine decoration.", "", "&8Hammer path"]
+	quest.363E8984BB9D4894.title: "&6Alligator Gar"
+	quest.363E8984BB9D4894.quest_subtitle: "Armoured fish"
+	quest.363E8984BB9D4894.quest_desc: ["The alligator gar is an armoured fish older than most rivers, found in rivers and along beaches. Its scales are as tough as plate.", "", "&8Hammer path"]
+	quest.374B1916FBB1125C.title: "&6Narwhal"
+	quest.374B1916FBB1125C.quest_subtitle: "Unicorn of the sea"
+	quest.374B1916FBB1125C.quest_desc: ["Narwhals swim in the frozen and deep frozen oceans, and their tusks turn up now and then.", "", "&8Hammer path"]
+	quest.21FC35CFEB514131.title: "&b&lThe Big Five"
+	quest.21FC35CFEB514131.quest_subtitle: "Savanna keystone"
+	quest.21FC35CFEB514131.quest_desc: ["See the lion, the rhino, the hippo, the hyena, and the baboon, and the savanna has no more secrets.", "", "&8Compass path"]
+	quest.7ECC04AC3C2F8C8C.title: "&e&lNaturalist"
+	quest.7ECC04AC3C2F8C8C.quest_subtitle: "Thirty entries"
+	quest.7ECC04AC3C2F8C8C.quest_desc: ["Thirty creatures are written into the journal. You have earned a proper trophy, and a long sit down.", "", "&8Braid path"]
+	chapter.17BEFA6F756187CD.title: "&6The Stable"
+	chapter.17BEFA6F756187CD.chapter_subtitle: ["Fifteen breeds, one saddle each."]
+	image.18561208B9B73E6F.title: "&6The Stable"
+	image.09BD076B8E1A4FFC.title: "&7&oFifteen breeds, one saddle each."
+	quest.1E699F82593F3B46.title: "&a&lThe Stable"
+	quest.1E699F82593F3B46.quest_subtitle: "Horses with names"
+	quest.1E699F82593F3B46.quest_desc: ["Fifteen breeds roam the world, each in its own country.", "Tame one, bond with it, and it will carry you further than any train. Some breeds will even take a killing blow for their rider.", "", "&8Hearth path"]
+	quest.00E9E39D7575BB2B.title: "&aHorse First Aid"
+	quest.00E9E39D7575BB2B.quest_subtitle: "Homework, but for horses"
+	quest.00E9E39D7575BB2B.quest_desc: ["A horse that carries you through a horde night will need patching up. The medkit gear keeps a bonded horse on its feet, and a healthy horse breeds better foals.", "", "&8Hearth path"]
+	quest.59E14F8DAAE8AFB8.title: "&aHold Your Horses"
+	quest.59E14F8DAAE8AFB8.quest_subtitle: "Hold your horses"
+	quest.59E14F8DAAE8AFB8.quest_desc: ["Keep at it until a horse lets you stay in the saddle. Then it is yours.", "", "&8Hearth path"]
+	quest.73C8B52C39DD0D65.quest_subtitle: "Very distinguished"
+	quest.73C8B52C39DD0D65.quest_desc: ["Look at any horse through the monocle to read its speed, jump, and health before you commit to it.", "", "&8Hearth path"]
+	quest.39C28ECF0CBEF360.quest_subtitle: "All tacked up"
+	quest.39C28ECF0CBEF360.quest_desc: ["The upgraded saddle opens the gear slots of your horse, and shows its stats while you hold it.", "", "&8Hammer path"]
+	quest.19CAC6E88ED6AEAB.title: "&cHorseshoes and a Medkit"
+	quest.19CAC6E88ED6AEAB.quest_subtitle: "Hoof care"
+	quest.19CAC6E88ED6AEAB.quest_desc: ["Horseshoes carry a horse over powder snow and soften its falls. The medkit heals it when it drops below half health.", "", "&8Shield path"]
+	quest.59DAA8385110944D.title: "&bGlidewing Harness"
+	quest.59DAA8385110944D.quest_subtitle: "Pegasus, sort of"
+	quest.59DAA8385110944D.quest_desc: ["The glidewing harness slows a long fall and can cancel the damage outright. A canister refuels a spent harness on an anvil.", "", "&8Compass path"]
+	quest.5C49C911CF42FA16.title: "&6Horse Cart"
+	quest.5C49C911CF42FA16.quest_subtitle: "Horsepower"
+	quest.5C49C911CF42FA16.quest_desc: ["The horse cart is two wheels and a frame. Your horse pulls riders, a chest, or a plough behind it.", "", "&8Hammer path"]
+	quest.0026D9C610477C85.title: "&aHome Is Where the Hay Is"
+	quest.0026D9C610477C85.quest_subtitle: "Home is where the hay is"
+	quest.0026D9C610477C85.quest_desc: ["Give your horse a home, so it knows where to wait for you.", "", "&8Hearth path"]
+	quest.52CE3FF2F5B694A4.quest_subtitle: "Self service"
+	quest.52CE3FF2F5B694A4.quest_desc: ["Fill the feeding trough and the animals nearby help themselves. Your pens stop needing you every morning.", "", "&8Hearth path"]
+	quest.342FA59B413B53A9.title: "&6Draft Breeds"
+	quest.342FA59B413B53A9.quest_subtitle: "Heavy horses"
+	quest.342FA59B413B53A9.quest_desc: ["The draft breeds are built for carts and ploughs. They are the Belgian, Clydesdale, Percheron, Shire, and Haflinger.", "", "&8Hammer path"]
+	quest.0B91AF2E08C60E25.title: "&6Light Breeds"
+	quest.0B91AF2E08C60E25.quest_subtitle: "Fast horses"
+	quest.0B91AF2E08C60E25.quest_desc: ["The light breeds are built to run. They are the Arabian, Thoroughbred, Quarter Horse, Morgan, and Mustang.", "", "&8Hammer path"]
+	quest.73E4439ADB3794EE.title: "&6Show Breeds"
+	quest.73E4439ADB3794EE.quest_subtitle: "Handsome horses"
+	quest.73E4439ADB3794EE.quest_desc: ["The Andalusian, Friesian, Icelandic, Appaloosa, and American Paint each prefer their own part of the world.", "", "&8Hammer path"]
+	quest.2307F7548082E6D9.title: "&aFoal Play"
+	quest.2307F7548082E6D9.quest_subtitle: "Congratulations. It's a horse."
+	quest.2307F7548082E6D9.quest_desc: ["Breed two horses together. Cross two breeds and the foal can carry a little of each of them.", "", "&8Hearth path"]
+	quest.6F0D377610D7DB51.title: "&e&lStable Master"
+	quest.6F0D377610D7DB51.quest_subtitle: "All fifteen"
+	quest.6F0D377610D7DB51.quest_desc: ["Own one horse of every breed at the same time.", "", "&8Braid path"]
+	chapter.2C487A7A9CB70338.title: "&6The Builder's Yard"
+	chapter.2C487A7A9CB70338.chapter_subtitle: ["Everything that makes a base a home, and a factory a landmark."]
+	image.614406C61C1E8188.title: "&6The Builder's Yard"
+	image.4A060DB2E779AB63.title: "&7&oEverything that makes a base a home, and a factory a landmark."
+	quest.677385470CBB05B5.title: "&a&lThe Builder's Yard"
+	quest.677385470CBB05B5.quest_subtitle: "Nothing here is needed"
+	quest.677385470CBB05B5.quest_desc: ["None of this is required, and all of it is wanted.", "Two people live in your base. Make it a place you both like coming back to.", "", "&8Hearth path"]
+	quest.33D00A46F48D607D.title: "&6&lThe Factory Look"
+	quest.33D00A46F48D607D.quest_subtitle: "Brass and rivets"
+	quest.33D00A46F48D607D.quest_desc: ["Machines deserve buildings that look like they belong to them.", "", "&8Hammer path"]
+	quest.441DFD4EB1270C5F.title: "&6Copycats"
+	quest.441DFD4EB1270C5F.quest_subtitle: "Monkey see, block do"
+	quest.441DFD4EB1270C5F.quest_desc: ["A copycat takes on the look of whatever block you click into it, from slopes and slices to beams, ladders, and even cogwheels.", "Corner slopes and slope layers for the walls come in their own shapes.", "", "&8Hammer path"]
+	quest.52460CFF8393416B.title: "&6Create Deco"
+	quest.52460CFF8393416B.quest_subtitle: "Industrial chic"
+	quest.52460CFF8393416B.quest_desc: ["Catwalks, cage lamps, decals, placards, and shipping containers. A factory should look like a factory.", "", "&8Hammer path"]
+	quest.038F19A4100CDC68.title: "&6Design n' Decor"
+	quest.038F19A4100CDC68.quest_subtitle: "Every shade of cog"
+	quest.038F19A4100CDC68.quest_desc: ["Boilers, dark metal plating, display boards, and dyed cogwheels come in every shade.", "", "&8Hammer path"]
+	quest.4F225F68662D28EC.title: "&6Framed Glass"
+	quest.4F225F68662D28EC.quest_subtitle: "Framed"
+	quest.4F225F68662D28EC.quest_desc: ["Framed and tiled glass come in every colour, along with cardboard you can actually build with.", "", "&8Hammer path"]
+	quest.31431010B12F5984.title: "&6Configurable Gearbox"
+	quest.31431010B12F5984.quest_subtitle: "Encase everything"
+	quest.31431010B12F5984.quest_desc: ["Shafts and cogs come in every wood and inside every casing. The configurable gearbox and the automatic clutch come with them.", "", "&8Hammer path"]
+	quest.6E114A768C2DFD18.quest_subtitle: "Bridging the gap"
+	quest.6E114A768C2DFD18.quest_desc: ["Struts span the gap between two blocks at any angle you like. Chains link cogwheels too, and keep the gear ratio.", "", "&8Hammer path"]
+	quest.741D76B65A4429E2.quest_subtitle: "Glowing signs"
+	quest.741D76B65A4429E2.quest_desc: ["Nixie boards show text, and they grow when placed side by side. The large tubes combine into signs.", "", "&8Hammer path"]
+	quest.14734F8CDCE8D242.title: "&6Did You Dye?"
+	quest.14734F8CDCE8D242.quest_subtitle: "Did you dye?"
+	quest.14734F8CDCE8D242.quest_desc: ["Dye a pipe or a fluid tank. Dyed pipes only join pipes of the same colour, which tidies up a crowded engine room.", "", "&8Hammer path"]
+	quest.66200D6B9F54A4D0.quest_subtitle: "Chip off the old block"
+	quest.66200D6B9F54A4D0.quest_desc: ["The chisel turns stone, wood, and metal into dozens of patterns, including windows and the engineers' own stones.", "", "&8Hammer path"]
+	quest.1012EFC48E8E8025.title: "&6Chipped Workbenches"
+	quest.1012EFC48E8E8025.quest_subtitle: "Every trade its bench"
+	quest.1012EFC48E8E8025.quest_desc: ["Each workbench cuts the blocks of its own trade, whether masonry, carpentry, glass, cloth, botany, or alchemy.", "", "&8Hammer path"]
+	quest.44CFFCB89B8E0547.title: "&a&lA Room of Your Own"
+	quest.44CFFCB89B8E0547.quest_subtitle: "Make it cosy"
+	quest.44CFFCB89B8E0547.quest_desc: ["Chairs to sit on, clocks to ignore, and plants to forget to water.", "", "&8Hearth path"]
+	quest.304800AFDFD0EE2B.title: "&aFinally, Some Rest"
+	quest.304800AFDFD0EE2B.quest_subtitle: "Finally, some rest"
+	quest.304800AFDFD0EE2B.quest_desc: ["Sit down for the first time, on a sofa, a bench, a desk chair, or anything else.", "", "&8Hearth path"]
+	quest.282001A4C670F812.title: "&aGrandfather Clock"
+	quest.282001A4C670F812.quest_subtitle: "Tick tock"
+	quest.282001A4C670F812.quest_desc: ["A home is not a home until something ticks in the hallway.", "", "&8Hearth path"]
+	quest.2FA8D33C80D9A792.quest_subtitle: "Make a wish"
+	quest.2FA8D33C80D9A792.quest_desc: ["Look through the telescope at night. If you are patient, a shooting star crosses the lens.", "", "&8Compass path"]
+	quest.7A8E0F225511A474.title: "&aFish Tank"
+	quest.7A8E0F225511A474.quest_subtitle: "Finding Nemo"
+	quest.7A8E0F225511A474.quest_desc: ["Put a fish in a fish tank. It looks happier than the ones in the river.", "", "&8Hearth path"]
+	quest.1331655F95B221D5.title: "&aGramophone"
+	quest.1331655F95B221D5.quest_subtitle: "One more song"
+	quest.1331655F95B221D5.quest_desc: ["Play a record on the gramophone. The dead can wait for one more song.", "", "&8Hearth path"]
+	quest.111D940E63A96794.title: "&aValhelsia Furniture"
+	quest.111D940E63A96794.quest_subtitle: "Table for two"
+	quest.111D940E63A96794.quest_desc: ["Tables, chairs, stools, desks with drawers, and fabric desk lamps.", "", "&8Hearth path"]
+	quest.6485868EFA3794EA.title: "&6Create Interiors"
+	quest.6485868EFA3794EA.quest_subtitle: "Seats for the train"
+	quest.6485868EFA3794EA.quest_desc: ["These chairs and seats work on contraptions and trains too, and the tables hang on a wall.", "", "&8Hammer path"]
+	quest.2914639242E17681.title: "&aBeautify"
+	quest.2914639242E17681.quest_subtitle: "Small things, big difference"
+	quest.2914639242E17681.quest_desc: ["Hanging pots, trellises, blinds, and candelabras.", "", "&8Hearth path"]
+	quest.77645E84D6BCA382.title: "&aTiny Flowers"
+	quest.77645E84D6BCA382.quest_subtitle: "Tiny but mighty"
+	quest.77645E84D6BCA382.quest_desc: ["Florists' shears cut tiny versions of every flower. Bonemeal a flower and it grows into a bunch.", "", "&8Hearth path"]
+	quest.4FD3D389B8F0D0B5.title: "&6&lA Place for Everything"
+	quest.4FD3D389B8F0D0B5.quest_subtitle: "A place for everything"
+	quest.4FD3D389B8F0D0B5.quest_desc: ["Two people produce twice the clutter. Put it somewhere.", "", "&8Hammer path"]
+	quest.353699C351D17125.title: "&6Sophisticated Chest"
+	quest.353699C351D17125.quest_subtitle: "A chest with ambition"
+	quest.353699C351D17125.quest_desc: ["These chests and barrels take upgrades like compacting, smelting, feeding, and a magnet. Tier them up from wood to netherite.", "Each tier asks for pressed plates of its metal and a part from the matching chapter: arcane cogs for copper, casings for iron, mana gears for gold, vis capacitors for diamond, and elven circuitry for netherite. The larger upgrades are built on mechanical crafters or infused.", "", "&8Hammer path"]
+	quest.12535285317052DA.quest_subtitle: "Nuggets in, ingots out"
+	quest.12535285317052DA.quest_desc: ["The compacting upgrade turns nine nuggets into one ingot without you lifting a finger.", "", "&8Hammer path"]
+	quest.02723CC1DCD14BAD.title: "&6Storage Controller"
+	quest.02723CC1DCD14BAD.quest_subtitle: "Your hoppers will thank you"
+	quest.02723CC1DCD14BAD.quest_desc: ["The storage controller is one block that reaches every connected chest and barrel.", "", "&8Hammer path"]
+	quest.080E8FD2AA35B2FF.quest_subtitle: "More pockets"
+	quest.080E8FD2AA35B2FF.quest_desc: ["The diamond backpack is a bigger pack with more room for upgrades. The other tiers go copper, iron, and gold on the way.", "", "&8Compass path"]
+	quest.16F544B83D7832EA.title: "&aDrawers and Cabinets"
+	quest.16F544B83D7832EA.quest_subtitle: "Look nice, hold things"
+	quest.16F544B83D7832EA.quest_desc: ["Drawers, pantries, and glass fronted cabinets hold your things and look nice doing it.", "", "&8Hearth path"]
+	quest.4746758821D0C381.title: "&aCrates and Bags"
+	quest.4746758821D0C381.quest_subtitle: "Tidy cellar"
+	quest.4746758821D0C381.quest_desc: ["Crates and bags pack nine of a crop into one block. The cellar shelves will never look tidier.", "", "&8Hearth path"]
+	quest.6890C2BBBF1221E9.title: "&a&lSupplementaries"
+	quest.6890C2BBBF1221E9.quest_subtitle: "Odds and ends"
+	quest.6890C2BBBF1221E9.quest_desc: ["Jars, sacks, signs, and slingshots. A collection of small, clever things.", "", "&8Hearth path"]
+	quest.2673460E0D708802.quest_subtitle: "See what happens"
+	quest.2673460E0D708802.quest_desc: ["Jars hold liquids, cookies, fireflies, and fish. Put a potion in one and see what happens.", "", "&8Hammer path"]
+	quest.534121A5B1811745.quest_subtitle: "Soft storage"
+	quest.534121A5B1811745.quest_desc: ["The sack is a soft bag you can carry or place. It fits in places a chest will not.", "", "&8Hammer path"]
+	quest.24364595999CBE58.quest_subtitle: "Stop borrowing my stuff"
+	quest.24364595999CBE58.quest_desc: ["The safe is a box only its owner can open, for when the other half of the household keeps borrowing things.", "", "&8Hammer path"]
+	quest.6DB3272A4DD092C5.quest_subtitle: "More or less accurate"
+	quest.6DB3272A4DD092C5.quest_desc: ["Spin the globe. It shows the world, more or less.", "", "&8Compass path"]
+	quest.54AE39207BCD01FB.title: "&bWay Sign"
+	quest.54AE39207BCD01FB.quest_subtitle: "This way home"
+	quest.54AE39207BCD01FB.quest_desc: ["Way signs point the way home, or to a village.", "", "&8Compass path"]
+	quest.0FD1B545B1F4CA57.quest_subtitle: "Return to sender"
+	quest.0FD1B545B1F4CA57.quest_desc: ["The slingshot throws blocks a long way, including the ones you would rather not carry back.", "", "&8Shield path"]
+	quest.46502B5A351DE2EF.quest_subtitle: "Pick your arrow"
+	quest.46502B5A351DE2EF.quest_desc: ["The quiver keeps several kinds of arrow at hand, and lets you pick that one to loose.", "", "&8Shield path"]
+	quest.4D193B958B5FF853.quest_subtitle: "Know the ropes"
+	quest.4D193B958B5FF853.quest_desc: ["Rope climbs, hangs, and pulls. Rope arrows put it where you cannot reach.", "", "&8Compass path"]
+	quest.2423F6494CE40AC1.title: "&cUp, Up and Away"
+	quest.2423F6494CE40AC1.quest_subtitle: "Not recommended. Very recommended."
+	quest.2423F6494CE40AC1.quest_desc: ["Build a cannon, then fire yourself out of it.", "", "&8Shield path"]
+	quest.4C5A78CD73B26A20.quest_subtitle: "Drip"
+	quest.4C5A78CD73B26A20.quest_desc: ["The faucet taps fluids out of barrels, jars, and cauldrons, one bottle or one bucket at a time.", "", "&8Hammer path"]
+	quest.23B2E3F1A7BCD9F2.quest_subtitle: "Leave a note"
+	quest.23B2E3F1A7BCD9F2.quest_desc: ["Pin a book or a map to the notice board so whoever walks past can read it. This is good for leaving your partner notes.", "", "&8Hammer path"]
+	quest.58B509A23C5028DF.title: "&6Rechiseled: Create"
+	quest.58B509A23C5028DF.quest_subtitle: "Window shopping"
+	quest.58B509A23C5028DF.quest_desc: ["Large windows, panes, and polished cut stone all come through the chisel.", "", "&8Hammer path"]
+	chapter.6401AD74AA1A279B.title: "&8The Factory Must Grow"
+	chapter.6401AD74AA1A279B.chapter_subtitle: ["Coke and steel, oil and power, and the industrial age in cogs."]
+	image.7CA24512843C6DB1.title: "&8The Factory Must Grow"
+	image.69343D54854734D0.title: "&7&oCoke and steel, oil and power, and the industrial age in cogs."
+	quest.269CCC43B1B1DB73.title: "&6&lThe Factory Must Grow"
+	quest.269CCC43B1B1DB73.quest_subtitle: "Steel, oil, and electricity"
+	quest.269CCC43B1B1DB73.quest_desc: ["The engineers built the machine, and the factory is the industry around it.", "Hold &eW&r while looking at any of these blocks, and the factory explains itself better than any book.", "", "&8Hammer path"]
+	quest.297FA3483122A08B.quest_subtitle: "Slow cooker"
+	quest.297FA3483122A08B.quest_desc: ["The coke oven is slow, so build them in long rows. Coal goes in from anywhere, and coal coke falls out after a while.", "Carbon dioxide comes off the top, and creosote can be drained from anywhere else.", "", "&8Hammer path"]
+	quest.0F940A412EF8650E.quest_subtitle: "Hotter than coal"
+	quest.0F940A412EF8650E.quest_desc: ["Coal coke burns cleaner and hotter than coal, and half of the furnaces of the factory want it.", "", "&8Hammer path"]
+	quest.267DF39BC67E8B9A.title: "&6Fireproof Bricks"
+	quest.267DF39BC67E8B9A.quest_subtitle: "Fireproof"
+	quest.267DF39BC67E8B9A.quest_desc: ["The blast furnace is a cylinder of fireproof bricks around its output block, with one hatch in the wall.", "", "&8Hammer path"]
+	quest.57C8E69E9A40E3F3.quest_subtitle: "Hot air"
+	quest.57C8E69E9A40E3F3.quest_desc: ["Fuel goes into the bottom of the blast stove, air goes in from the side, and hot air comes out of the top.", "Build a smokestack or an exhaust nearby, or the carbon dioxide it makes will stall it.", "", "&8Hammer path"]
+	quest.61BC003F71B2FF10.quest_subtitle: "Pour it out"
+	quest.61BC003F71B2FF10.quest_desc: ["Fed with molten steel, the casting basin sets steel ingots. It holds very little, so keep its output moving.", "", "&8Hammer path"]
+	quest.5AF81394572E8ACD.quest_subtitle: "Precise and heavy"
+	quest.5AF81394572E8ACD.quest_desc: ["The steel mechanism is the precision mechanism of the steel age, and most heavy machines ask for one.", "", "&8Hammer path"]
+	quest.78DAA795F24260B4.quest_subtitle: "Heavy duty"
+	quest.78DAA795F24260B4.quest_desc: ["Heavy machinery casing houses the big machines, from engines to generators.", "", "&8Hammer path"]
+	quest.402A0CE62A82AF62.title: "&6&lDistillation Tower"
+	quest.402A0CE62A82AF62.quest_subtitle: "The factory has its own"
+	quest.402A0CE62A82AF62.quest_desc: ["Steel tanks make the base of the distillation tower, with the controller beside them and up to six outputs stacked above, joined by industrial pipes.", "Heat goes under the tanks and crude oil goes into the controller. The dial shows how hard the tower is working.", "", "&8Hammer path"]
+	quest.1156EABBAE136408.quest_subtitle: "Nobody wants this"
+	quest.1156EABBAE136408.quest_desc: ["The flarestack burns off whatever you pump into it. Every refinery makes something nobody wants.", "", "&8Hammer path"]
+	quest.5FAF5E7A9EE92227.quest_subtitle: "Vroom"
+	quest.5FAF5E7A9EE92227.quest_desc: ["The regular engine is assembled from engine cylinders, and clicking it with a shaft adds the output. Feed it the fuels your tower makes.", "", "&8Hammer path"]
+	quest.399C3140AAEE2387.quest_subtitle: "More cylinders, more power"
+	quest.399C3140AAEE2387.quest_desc: ["The radial engine is a ring of matching cylinders around one crank.", "", "&8Hammer path"]
+	quest.41901F6C442C8B15.quest_subtitle: "Fast and hungry"
+	quest.41901F6C442C8B15.quest_desc: ["The turbine engine is the fastest of the engines, and also the hungriest.", "", "&8Hammer path"]
+	quest.080491AFA643294A.quest_subtitle: "Rotation in, electricity out"
+	quest.080491AFA643294A.quest_desc: ["The generator turns rotation into electricity. It sets the voltage, and every device connected to it shares that voltage.", "", "&8Hammer path"]
+	quest.05F4FBDBC8FA95BF.title: "&6Cables"
+	quest.05F4FBDBC8FA95BF.quest_subtitle: "String it up"
+	quest.05F4FBDBC8FA95BF.quest_desc: ["Right click two cable insulators with a spool to string a line between them.", "", "&8Hammer path"]
+	quest.0442BE2B94FB9F8B.quest_subtitle: "No more shafts through the bedroom"
+	quest.0442BE2B94FB9F8B.quest_desc: ["The electric motor turns electricity back into rotation, anywhere a cable reaches.", "", "&8Hammer path"]
+	quest.53395AC8B80DACA6.quest_subtitle: "Wound up"
+	quest.53395AC8B80DACA6.quest_desc: ["The winding machine winds a spool of wire around a part. Coils, motors, and generators all pass through it, and funnels can feed it.", "", "&8Hammer path"]
+	quest.46628AB12F2D91D8.title: "&6&lLarge Transformer"
+	quest.46628AB12F2D91D8.quest_subtitle: "More than meets the eye"
+	quest.46628AB12F2D91D8.quest_desc: ["The large transformer is built from two large coils side by side, a laminated magnetic alloy block, and a steel block to cover the insides. Lubrication oil finishes it.", "", "&8Hammer path"]
+	quest.38AA1C3750311113.quest_subtitle: "Populated"
+	quest.38AA1C3750311113.quest_desc: ["The circuit board is etched, coated, and populated with resistors, capacitors, and transistors.", "", "&8Hammer path"]
+	quest.61A88C81D01F5722.title: "&6Chemical Vat"
+	quest.61A88C81D01F5722.quest_subtitle: "Mix, split, or melt"
+	quest.61A88C81D01F5722.quest_desc: ["The chemical vat takes attachments. A mixer blade makes it an industrial mixer, two copper electrodes make an electrolyser, and three graphite electrodes make a furnace of its own.", "", "&8Hammer path"]
+	quest.6C9DE47BC7D549AA.quest_subtitle: "Light metal"
+	quest.6C9DE47BC7D549AA.quest_desc: ["Aluminum is the light metal of pipes, frames, tanks, and cable hubs. It starts as bauxite.", "", "&8Hammer path"]
+	quest.464E6CE2A5AC9D83.quest_subtitle: "Set in stone"
+	quest.464E6CE2A5AC9D83.quest_desc: ["The concrete hose pumps concrete into rebar like a hose pulley. It dries into rebar concrete, the toughest wall of the factory.", "", "&8Shield path"]
+	quest.1B73B270A9A97164.quest_subtitle: "For the long nights"
+	quest.1B73B270A9A97164.quest_desc: ["The flamethrower takes fuel in and puts fire out. The horde will not enjoy this as much as you do.", "", "&8Shield path"]
+	quest.164EEECA9A7609E0.title: "&cThermite Grenades"
+	quest.164EEECA9A7609E0.quest_subtitle: "Throw, duck, admire"
+	quest.164EEECA9A7609E0.quest_desc: ["Thermite grenades burn through whatever they land on.", "", "&8Shield path"]
+	quest.0A64F1751CB2B6B1.title: "&6&lBlazing Hot"
+	quest.0A64F1751CB2B6B1.quest_subtitle: "Molten metal"
+	quest.0A64F1751CB2B6B1.quest_desc: ["Melt metal in a mixer, pour it on a mold, and cast whatever you need.", "", "&8Hammer path"]
+	quest.46FA0368D4989D7A.quest_subtitle: "Casting call"
+	quest.46FA0368D4989D7A.quest_desc: ["A spout pours molten metal onto a mold on the depot below. Water carried in an air current speeds up the cooling.", "Porcelain molds are used up on each cast, but sturdy molds are not.", "", "&8Hammer path"]
+	quest.2667ED4E38A6A9D1.title: "&6Sturdy Mold"
+	quest.2667ED4E38A6A9D1.quest_subtitle: "Built to last"
+	quest.2667ED4E38A6A9D1.quest_desc: ["A sturdy mold survives every cast. Sturdy alloy makes it, and sturdy casing as well.", "", "&8Hammer path"]
+	quest.166F00331FF6A12B.quest_subtitle: "Hot treasure"
+	quest.166F00331FF6A12B.quest_desc: ["Molten gold is mixed with nether essence, and the result is compacted in a basin to make blaze gold.", "", "&8Hammer path"]
+	quest.59A3C80F85CA3771.quest_subtitle: "The blaze age"
+	quest.59A3C80F85CA3771.quest_desc: ["Blaze gold sheets turn copper casing into blaze casing, and the blaze mixer is built on it.", "", "&8Hammer path"]
+	quest.2C892E8FD5CA6DE9.title: "&aBudget Snacks"
+	quest.2C892E8FD5CA6DE9.quest_subtitle: "Bad for your teeth"
+	quest.2C892E8FD5CA6DE9.quest_desc: ["Run an apple under a spout of molten metal. Every metal does something different.", "", "&8Hearth path"]
+	quest.2EB7F12EA82485EE.quest_subtitle: "Hot shots"
+	quest.2EB7F12EA82485EE.quest_desc: ["Blaze arrows burn whatever they hit, and they are better still in the Nether.", "", "&8Shield path"]
+	quest.51603CA167F9CB8E.title: "&e&lThe Factory Grew"
+	quest.51603CA167F9CB8E.quest_subtitle: "The factory grew"
+	quest.51603CA167F9CB8E.quest_desc: ["Steel, oil, power, and molten metal. The factory runs itself now.", "", "&8Braid path"]
+	chapter.500B0F8B45C1A27D.title: "&eThe Addon Bench"
+	chapter.500B0F8B45C1A27D.chapter_subtitle: ["The engineers have friends, and each of them brings a machine."]
+	image.4BE7A1D9C5CE428D.title: "&eThe Addon Bench"
+	image.2AFD7435E1006E2F.title: "&7&oThe engineers have friends, and each of them brings a machine."
+	quest.477651F3D09463DF.title: "&6&lThe Addon Bench"
+	quest.477651F3D09463DF.quest_subtitle: "More cogs"
+	quest.477651F3D09463DF.quest_desc: ["The engineers have friends, and each of them brings a handful of machines you will wonder how you lived without.", "", "&8Hammer path"]
+	quest.5EB8807F3D8F630C.quest_subtitle: "Fully charged"
+	quest.5EB8807F3D8F630C.quest_desc: ["The kinetic battery stores stress. It charges while unpowered and gives the stress back while powered, and it keeps its charge as an item.", "", "&8Hammer path"]
+	quest.0F7970FA6040FC70.quest_subtitle: "Arm day, again"
+	quest.0F7970FA6040FC70.quest_desc: ["Turn the crank wheel by hand for rotation. Hold right click for one way, and sneak for the other.", "", "&8Hammer path"]
+	quest.519ED87A0C982D5D.quest_subtitle: "Computational supremacy"
+	quest.519ED87A0C982D5D.quest_desc: ["The control chip is the brain of the sequenced pulse generator.", "", "&8Hammer path"]
+	quest.08DE1A17E8979A8A.quest_subtitle: "Two at once"
+	quest.08DE1A17E8979A8A.quest_desc: ["The inventory bridge reaches two inventories at once through one face, with a filter for each side.", "", "&8Hammer path"]
+	quest.09454325F3FBC45C.quest_subtitle: "Four lines"
+	quest.09454325F3FBC45C.quest_desc: ["The dashboard is a mini display with four lines. Written clipboards give it static text.", "", "&8Hammer path"]
+	quest.2F0307A59BE331E8.quest_subtitle: "Under hydraulic pressure"
+	quest.2F0307A59BE331E8.quest_desc: ["The hydraulic press works by fluid, and it handles the heavy jobs.", "", "&8Hammer path"]
+	quest.21CA15401D213C3B.quest_subtitle: "Big fan"
+	quest.21CA15401D213C3B.quest_desc: ["The industrial fan is a bigger fan for bigger processing lines. Catalyst sails change what its wind does.", "", "&8Hammer path"]
+	quest.29FC785396BEE4FC.quest_subtitle: "Very, very quickly"
+	quest.29FC785396BEE4FC.quest_desc: ["The gatling breaker breaks blocks very quickly.", "", "&8Hammer path"]
+	quest.556CECF6E71BAD2D.quest_subtitle: "Pocket drill"
+	quest.556CECF6E71BAD2D.quest_desc: ["The handheld drill is a drill you carry around, and there is a handheld saw as well.", "", "&8Compass path"]
+	quest.410F12C0E9565DAA.quest_subtitle: "All of the sides"
+	quest.410F12C0E9565DAA.quest_desc: ["The omni gearbox takes rotation in on one face and sends it out of all of the others.", "", "&8Hammer path"]
+	quest.6691D046736F7A2A.title: "&bBrass Drone"
+	quest.6691D046736F7A2A.quest_subtitle: "Little helper"
+	quest.6691D046736F7A2A.quest_desc: ["The brass drone is a little flying helper with a controller. Modules let it carry, drill, or pull.", "", "&8Compass path"]
+	quest.5501C277C2DB8E2F.quest_subtitle: "Get over here"
+	quest.5501C277C2DB8E2F.quest_desc: ["The grapplin whisk hooks onto walls and hauls you up to them.", "", "&8Compass path"]
+	quest.3C470D0EAD325161.title: "&bAndesite Jetpack"
+	quest.3C470D0EAD325161.quest_subtitle: "Training wheels"
+	quest.3C470D0EAD325161.quest_desc: ["The andesite jetpack is a simple jetpack before the real ones. There are exoskeletons and brass armour too.", "", "&8Compass path"]
+	quest.601F66B3BB1E9C2A.quest_subtitle: "Members only"
+	quest.601F66B3BB1E9C2A.quest_desc: ["Cards are pressed in the card inscriber, and readers will only open for the right card.", "", "&8Shield path"]
+	quest.25AE5F5C9A73F2D8.quest_subtitle: "Turn it up"
+	quest.25AE5F5C9A73F2D8.quest_desc: ["The brass speaker gives your contraptions a voice.", "", "&8Hammer path"]
+	quest.5FC854DA36FB7FC0.title: "&bBlaze Balloon"
+	quest.5FC854DA36FB7FC0.quest_subtitle: "Exactly as sensible as it sounds"
+	quest.5FC854DA36FB7FC0.quest_desc: ["The blaze balloon is a blaze in a balloon.", "", "&8Compass path"]
+	quest.33C089C363845351.title: "&6&lOdds and Ends"
+	quest.33C089C363845351.quest_subtitle: "Little helpers"
+	quest.33C089C363845351.quest_desc: ["These small machines each do one thing well.", "", "&8Hammer path"]
+	quest.321C9867B4C5024B.title: "&6Chunk Loader"
+	quest.321C9867B4C5024B.quest_subtitle: "Keeps the world awake"
+	quest.321C9867B4C5024B.quest_desc: ["The chunk loader keeps the land around it awake while it turns fast enough. The brass loader covers three by three, rides on contraptions, and sits beside train stations.", "An empty loader is charged by catching a ghast in it.", "", "&8Hammer path"]
+	quest.5B7CA5FF713ADE19.title: "&6Pattern Schematic"
+	quest.5B7CA5FF713ADE19.quest_subtitle: "Ctrl C, Ctrl V"
+	quest.5B7CA5FF713ADE19.quest_desc: ["Save a schematic and copy it onto an empty pattern schematic, and your deployers will print it again and again.", "", "&8Hammer path"]
+	quest.030FB5A21A06A1FD.quest_subtitle: "Handle with care"
+	quest.030FB5A21A06A1FD.quest_desc: ["The fragile fluid tank is a light tank for moving fluids around. Dye buckets are made here too.", "", "&8Hammer path"]
+	quest.4302A641BFA0FB1F.quest_subtitle: "Stronger than netherite?"
+	quest.4302A641BFA0FB1F.quest_desc: ["Sculk is crushed to flour and worked with echo shards into an ingot that might be stronger than netherite.", "", "&8Shield path"]
+	quest.15CE08CB8F75DDAA.title: "&cEcho Armour"
+	quest.15CE08CB8F75DDAA.quest_subtitle: "From the warden's country"
+	quest.15CE08CB8F75DDAA.quest_desc: ["A full suit of echo armour comes from the warden's country, and the smithing template comes from the deep dark as well.", "", "&8Shield path"]
+	quest.5105132BE695DD88.title: "&aCopper Distillery"
+	quest.5105132BE695DD88.quest_subtitle: "Do not let it burst"
+	quest.5105132BE695DD88.quest_desc: ["A distillation head sits on a tank over a blaze burner. Pump the mash in, add a steam whistle so the tank does not burst, and cool the vapour in a condenser.", "", "&8Hearth path"]
+	quest.70AFDE2487B22BE6.quest_subtitle: "Soft and fuzzy"
+	quest.70AFDE2487B22BE6.quest_desc: ["Moths drift about at night and leave their fuzz behind, and the fuzz spins into soft wool.", "", "&8Hearth path"]
+	quest.0AE26EFE87C20E86.quest_subtitle: "Spin cycle"
+	quest.0AE26EFE87C20E86.quest_desc: ["The centrifuge separates fluids, and it has a few recipes of its own.", "", "&8Hammer path"]
+	quest.07706EB06008AF94.quest_subtitle: "Flush mounted"
+	quest.07706EB06008AF94.quest_desc: ["The floor sprinkler sits flush in the floor and waters everything around it.", "", "&8Hearth path"]
+	quest.0A5F67FBF3D26ADB.quest_subtitle: "Sandy"
+	quest.0A5F67FBF3D26ADB.quest_desc: ["The coloured sands of the wider world make sandpaper too.", "", "&8Hammer path"]
+	chapter.267A6D8CA1713CBC.title: "&5The Thaumic Annex"
+	chapter.267A6D8CA1713CBC.chapter_subtitle: ["Old books and new tricks, from the lesser schools of the thaumaturge."]
+	image.348ED880E43221E0.title: "&5The Thaumic Annex"
+	image.3EC684F56B004AC3.title: "&7&oOld books and new tricks, from the lesser schools of the thaumaturge."
+	quest.243FD37535012A77.title: "&d&lThe Thaumic Annex"
+	quest.243FD37535012A77.quest_subtitle: "Six more books"
+	quest.243FD37535012A77.quest_desc: ["The thaumaturge does not work alone. Forbidden magic, a tinkerer's bench, a cult, a perfumery, and two expeditions all grew up around the craft.", "Each of them adds its own research to the Thaumonomicon, so read before you build.", "", "&8Candle path"]
+	quest.17C292BFDE0D7732.title: "&d&lForsaken Magic"
+	quest.17C292BFDE0D7732.quest_subtitle: "The seven vices"
+	quest.17C292BFDE0D7732.quest_desc: ["The forbidden school puts seven sins on the aspect wheel, along with dark enchantments and the djinn of the wrath cage.", "", "&8Candle path"]
+	quest.1108F2237291E2D2.title: "&6Shard of Wrath"
+	quest.1108F2237291E2D2.quest_subtitle: "Wrath, mostly"
+	quest.1108F2237291E2D2.quest_desc: ["Each sin has its own shard. Collect them, and the rings, seals, and foci that need them open up.", "", "&8Hammer path"]
+	quest.05EA0504427E2B30.title: "&cRing of Wrath"
+	quest.05EA0504427E2B30.quest_subtitle: "Put a ring on it"
+	quest.05EA0504427E2B30.quest_desc: ["There is a ring for every sin, and each of them changes the way you fight.", "", "&8Shield path"]
+	quest.08C33EB887203F76.title: "&6Focus of Envy"
+	quest.08C33EB887203F76.quest_subtitle: "Envy is green"
+	quest.08C33EB887203F76.quest_desc: ["There are seven sin foci, one for each sin.", "", "&8Hammer path"]
+	quest.3F660809374DD7C0.title: "&6Morphic Pickaxe"
+	quest.3F660809374DD7C0.quest_subtitle: "Shape shifting"
+	quest.3F660809374DD7C0.quest_desc: ["The morphic pickaxe is more than one tool, depending on what it touches.", "", "&8Hammer path"]
+	quest.7563E73409C25A63.quest_subtitle: "Wishes not included"
+	quest.7563E73409C25A63.quest_desc: ["Use the bound djinni on a wrath cage. The djinni gathers the drops of everything the cage spawns into a container beside it.", "", "&8Hammer path"]
+	quest.613E9B331F05F922.title: "&cRapier of the Strix"
+	quest.613E9B331F05F922.quest_subtitle: "A blade that drinks"
+	quest.613E9B331F05F922.quest_desc: ["The rapier of the strix is where the forbidden armoury starts.", "", "&8Shield path"]
+	quest.0142B1ADC82870E0.title: "&a&lThaumic Bases"
+	quest.0142B1ADC82870E0.quest_subtitle: "Crops and comforts"
+	quest.0142B1ADC82870E0.quest_desc: ["The thaumaturge also keeps a home, with thauminite, magical crops, campfires, braziers, and a very good ukulele.", "", "&8Hearth path"]
+	quest.1104A6F4A1AEB950.quest_subtitle: "Between thaumium and void"
+	quest.1104A6F4A1AEB950.quest_desc: ["Thauminite is a metal between thaumium and void metal, made into tools, armour, and plates.", "", "&8Hammer path"]
+	quest.2F65687700EE60E8.title: "&aMagical Seeds"
+	quest.2F65687700EE60E8.quest_subtitle: "More than wheat"
+	quest.2F65687700EE60E8.quest_desc: ["These seeds grow far more than wheat, and each of them has its own taste in soil and light.", "", "&8Hearth path"]
+	quest.27C48FC1AFF8945A.title: "&aMage's Campfire"
+	quest.27C48FC1AFF8945A.quest_subtitle: "Somewhere warm"
+	quest.27C48FC1AFF8945A.quest_desc: ["The mage's campfire is somewhere warm to sit after a long night.", "", "&8Hearth path"]
+	quest.1EA0D45619FF52BA.title: "&6Thaumium Alchemical Furnace"
+	quest.1EA0D45619FF52BA.quest_subtitle: "Boiled down"
+	quest.1EA0D45619FF52BA.quest_desc: ["The thaumium alchemical furnace is a better furnace for boiling things down to essentia.", "", "&8Hammer path"]
+	quest.4951D6EE90D74A87.quest_subtitle: "Wrist work"
+	quest.4951D6EE90D74A87.quest_desc: ["Cast foci from your wrist with a casting bracelet. Every material makes a different bracelet.", "", "&8Hammer path"]
+	quest.6BBBA453BAB38EF0.title: "&cBrazier of Warding"
+	quest.6BBBA453BAB38EF0.quest_subtitle: "Keep out"
+	quest.6BBBA453BAB38EF0.quest_desc: ["The brazier of warding is a warding fire for the edge of your land.", "", "&8Shield path"]
+	quest.676EA7919B9AA4AF.title: "&aUkulele of Buffing"
+	quest.676EA7919B9AA4AF.quest_subtitle: "Play together"
+	quest.676EA7919B9AA4AF.quest_desc: ["The ukulele of buffing gives speed, strength, and jump boost to you and the people around you. Other ukuleles heal, call lightning, or calm monsters.", "", "&8Hearth path"]
+	quest.68DAAA5E37256AC9.title: "&c&lThe Crimson Cult"
+	quest.68DAAA5E37256AC9.quest_subtitle: "They will not leave you alone"
+	quest.68DAAA5E37256AC9.quest_desc: ["Thirteen new spell effects, destabilised crystals, and a cult in red robes that will not leave you alone.", "", "&8Shield path"]
+	quest.5E6931E4DBBA8FF6.title: "&cCrimson Paladin"
+	quest.5E6931E4DBBA8FF6.quest_subtitle: "The ones in plate"
+	quest.5E6931E4DBBA8FF6.quest_desc: ["The cult has archers, hexers, priests, and duelists. The paladins are the ones in plate.", "", "&8Shield path"]
+	quest.115A46D2FBCF67AF.quest_subtitle: "Read what they read"
+	quest.115A46D2FBCF67AF.quest_desc: ["The crimson annales are the book of the cult.", "", "&8Candle path"]
+	quest.72DA3AE7E4717060.quest_subtitle: "Do not call him"
+	quest.72DA3AE7E4717060.quest_desc: ["Used at a cult ritual site, the crimson offering calls the Crimson King.", "", "&8Candle path"]
+	quest.70FB88239EDF6944.title: "&c&lThe Crimson King"
+	quest.70FB88239EDF6944.quest_subtitle: "You called"
+	quest.70FB88239EDF6944.quest_desc: ["He came because you called. Finish it.", "", "&8Shield path"]
+	quest.78CA92BCFFE60A05.title: "&6&lThaumic Tinkerer"
+	quest.78CA92BCFFE60A05.quest_subtitle: "Gadgets and ichor"
+	quest.78CA92BCFFE60A05.quest_desc: ["The tinkerer works with transvectors, the osmotic enchanter, and the long road to ichor.", "", "&8Hammer path"]
+	quest.40895ADBC4CF38D7.title: "&6&lOsmotic Enchanter"
+	quest.40895ADBC4CF38D7.quest_subtitle: "Enchants with vis"
+	quest.40895ADBC4CF38D7.quest_desc: ["The osmotic enchanter knows enchantments that no table does, such as vampirism, valiance, tunnel, and shockwave.", "", "&8Hammer path"]
+	quest.6A0875A2BEB81622.title: "&6Transvector Connector"
+	quest.6A0875A2BEB81622.quest_subtitle: "Spooky action at a distance"
+	quest.6A0875A2BEB81622.quest_desc: ["The transvector connector links transvectors, so a block can act on another block far away.", "", "&8Hammer path"]
+	quest.41130A86C555BC25.quest_subtitle: "Not easy"
+	quest.41130A86C555BC25.quest_desc: ["Ichor is the first step on the road to the finest gear of the tinkerer, and it does not come easily.", "", "&8Candle path"]
+	quest.1536A37132596883.quest_subtitle: "Ichor, but metal"
+	quest.1536A37132596883.quest_desc: ["Ichorium is ichor bound into metal.", "", "&8Candle path"]
+	quest.6403265514A0610C.title: "&e&lAwakened Ichorcloth"
+	quest.6403265514A0610C.quest_subtitle: "The last robe"
+	quest.6403265514A0610C.quest_desc: ["Awakened ichorcloth is the finest thing a thaumaturge can wear.", "", "&8Braid path"]
+	quest.569D560DAD2922A8.title: "&b&lExpeditions"
+	quest.569D560DAD2922A8.quest_subtitle: "Pack light"
+	quest.569D560DAD2922A8.quest_desc: ["The travelling thaumaturge carries seals and candles, carpets and diviners, and something lives in the corruption waiting for them.", "", "&8Compass path"]
+	quest.3A95155F462D285F.title: "&aFloating Candle"
+	quest.3A95155F462D285F.quest_subtitle: "Floaty"
+	quest.3A95155F462D285F.quest_desc: ["Floating candles hover wherever you leave them.", "", "&8Hearth path"]
+	quest.3D79480B1C34B178.title: "&6Chest Binding Seal"
+	quest.3D79480B1C34B178.quest_subtitle: "Share and share alike"
+	quest.3D79480B1C34B178.quest_desc: ["Seal two chests with the same colours and they share their contents. Jar seals do the same for essentia.", "", "&8Hammer path"]
+	quest.65BD315BD27036D6.quest_subtitle: "Never needs feeding"
+	quest.65BD315BD27036D6.quest_desc: ["The everburn urn holds a fire that never needs to be fed.", "", "&8Hearth path"]
+	quest.12C433A666C2DD8E.quest_subtitle: "A whole new world"
+	quest.12C433A666C2DD8E.quest_desc: ["The flying carpet is a rug that flies. Pick a colour.", "", "&8Hammer path"]
+	quest.3DA6B2AB959710C1.quest_subtitle: "Ore over there"
+	quest.3DA6B2AB959710C1.quest_desc: ["The ore diviner points you at the ore you are after.", "", "&8Hammer path"]
+	quest.00207AD4A4CCBD9D.quest_subtitle: "Cures what ails you"
+	quest.00207AD4A4CCBD9D.quest_desc: ["The panacea cures what ails you, and the enchanted panacea cures worse.", "", "&8Hearth path"]
+	quest.6FF00E1F28E3E831.title: "&c&lAvatar of Corruption"
+	quest.6FF00E1F28E3E831.quest_subtitle: "It resents this"
+	quest.6FF00E1F28E3E831.quest_desc: ["The avatar of corruption is taint forced into a body by ritual, and it does not appreciate it.", "", "&8Shield path"]
+	quest.500FBA9D25FEF9D2.quest_subtitle: "Hungry"
+	quest.500FBA9D25FEF9D2.quest_desc: ["The hungry maw swallows items dropped near it into the inventory behind it.", "", "&8Hammer path"]
+	quest.4582DB5E93C983C9.quest_subtitle: "The heart of the store"
+	quest.4582DB5E93C983C9.quest_desc: ["The inventarium core is the heart of a networked store of chests.", "", "&8Hammer path"]
+	quest.3AF0E76B239CB25F.title: "&dScent Phial"
+	quest.3AF0E76B239CB25F.quest_subtitle: "Smells like magic"
+	quest.3AF0E76B239CB25F.quest_desc: ["Thaumic perfume starts with dried redolent bundles, pressed on a pressing stone, with the scent bottled in a phial.", "", "&8Candle path"]
+	quest.2D9A7E53A5E1309A.title: "&e&lThe Annex"
+	quest.2D9A7E53A5E1309A.quest_subtitle: "The annex is open"
+	quest.2D9A7E53A5E1309A.quest_desc: ["Every annex of the Thaumonomicon is opened, and every one of its monsters is put down.", "", "&8Braid path"]
+	quest.00AF190A1B1C3A37.quest_subtitle: "Solid essentia"
+	quest.00AF190A1B1C3A37.quest_desc: ["The infusion core and sigil come with blocks of solid essentia to build the altar room from.", "", "&8Candle path"]
+	quest.2650F1B4F05CAAB9.quest_subtitle: "A trophy for the shelf"
+	quest.2650F1B4F05CAAB9.quest_desc: ["The bosses of the old books leave a relic behind, a trophy whose likeness floats over its base and slowly turns. A redstone signal stops it turning.", "", "&8Hearth path"]
+	chapter.0422B4144D421307.title: "&6Ruins and Relics"
+	chapter.0422B4144D421307.chapter_subtitle: ["Other people built here first, and some of them left the loot."]
+	image.3E170F398A6C1DE3.title: "&6Ruins and Relics"
+	image.3123A590B181AE83.title: "&7&oOther people built here first, and some of them left the loot."
+	quest.323B6AA534521235.title: "&b&lRuins and Relics"
+	quest.323B6AA534521235.quest_subtitle: "Shared loot, separate chests"
+	quest.323B6AA534521235.quest_desc: ["Every loot chest in this world gives each of you your own copy, so neither of you robs the other.", "Go and find what the old builders left behind.", "", "&8Compass path"]
+	quest.37A9E30B24F92A64.title: "&c'X' Marks the Spot"
+	quest.37A9E30B24F92A64.quest_subtitle: "X marks the spot"
+	quest.37A9E30B24F92A64.quest_desc: ["Open your first loot chest. Your partner's copy is still full.", "", "&8Shield path"]
+	quest.19C13C415C03A72B.title: "&cClose Quarters"
+	quest.19C13C415C03A72B.quest_subtitle: "Close quarters"
+	quest.19C13C415C03A72B.quest_desc: ["Open twenty five loot containers.", "", "&8Shield path"]
+	quest.028D6B10728FFD34.title: "&e&lCentennial"
+	quest.028D6B10728FFD34.quest_subtitle: "Centennial"
+	quest.028D6B10728FFD34.quest_desc: ["One hundred containers are opened, and there is a trophy for that.", "", "&8Braid path"]
+	quest.13302FB2FB1A3F4E.title: "&cWoe to the Pot"
+	quest.13302FB2FB1A3F4E.quest_subtitle: "Woe to the pot"
+	quest.13302FB2FB1A3F4E.quest_desc: ["Loot your first decorated pot, and brush the suspicious sand and gravel as well.", "", "&8Shield path"]
+	quest.79097B5C87CF3FCE.title: "&b&lRepurposed"
+	quest.79097B5C87CF3FCE.quest_subtitle: "Familiar shapes, strange places"
+	quest.79097B5C87CF3FCE.quest_desc: ["Villages, temples, and mansions were rebuilt for every biome, and some of them stand in worlds that never had them before.", "", "&8Compass path"]
+	quest.42D768B266F51576.title: "&cDesert Mansion"
+	quest.42D768B266F51576.quest_subtitle: "Illagers, but with a tan"
+	quest.42D768B266F51576.quest_desc: ["The desert mansion is a woodland mansion that moved somewhere warmer.", "", "&8Shield path"]
+	quest.54518E645346B0E6.title: "&cNether City"
+	quest.54518E645346B0E6.quest_subtitle: "Blazing streets"
+	quest.54518E645346B0E6.quest_desc: ["The Nether city has blazing streets and a lot of pigmen.", "", "&8Shield path"]
+	quest.1357E41CE7CD265A.title: "&cJungle Fortress"
+	quest.1357E41CE7CD265A.quest_subtitle: "Decaying glory"
+	quest.1357E41CE7CD265A.quest_desc: ["The jungle fortress is decaying glory under the vines.", "", "&8Shield path"]
+	quest.6C4D575CF2EECC80.title: "&cUnderground Bastion"
+	quest.6C4D575CF2EECC80.quest_subtitle: "Buried"
+	quest.6C4D575CF2EECC80.quest_desc: ["The underground bastion is full of bastions, evil, and bones.", "", "&8Shield path"]
+	quest.4613E1C24B183D8A.title: "&bEnd Stronghold"
+	quest.4613E1C24B183D8A.quest_subtitle: "The eyes lead here too"
+	quest.4613E1C24B183D8A.quest_desc: ["The End stronghold is where the eyes lead when there is nowhere else to go.", "", "&8Compass path"]
+	quest.65E0CC1D0D07477E.title: "&cDrowned Ancient City"
+	quest.65E0CC1D0D07477E.quest_subtitle: "Under the sea"
+	quest.65E0CC1D0D07477E.quest_desc: ["Something sleeps under the sea as well, in the drowned ancient city.", "", "&8Shield path"]
+	quest.65503362203C8C70.title: "&bIcy Pyramid"
+	quest.65503362203C8C70.quest_subtitle: "Kept cold"
+	quest.65503362203C8C70.quest_desc: ["The icy pyramid is a tomb kept cold.", "", "&8Compass path"]
+	quest.53C4761A63358C42.title: "&aMushroom Village"
+	quest.53C4761A63358C42.quest_subtitle: "They seem fine with it"
+	quest.53C4761A63358C42.quest_desc: ["Villagers live on the mushroom isles, and they seem fine with it.", "", "&8Hearth path"]
+	quest.0685309CBD531447.title: "&dDark Forest Witch Hut"
+	quest.0685309CBD531447.quest_subtitle: "Nobody visits"
+	quest.0685309CBD531447.quest_desc: ["The dark forest witch hut belongs to a witch nobody visits.", "", "&8Candle path"]
+	quest.651C823919642BB7.title: "&bOverworld City"
+	quest.651C823919642BB7.quest_subtitle: "Skyscrapers"
+	quest.651C823919642BB7.quest_desc: ["Skyward towers stand in the middle of nowhere.", "", "&8Compass path"]
+	quest.7F8760D41AD1700B.title: "&a&lSprawling Civilizations"
+	quest.7F8760D41AD1700B.quest_subtitle: "Sprawling"
+	quest.7F8760D41AD1700B.quest_desc: ["Find every new kind of village.", "", "&8Hearth path"]
+	quest.4DCEFE2901154055.title: "&d&lUnanswered Prayers"
+	quest.4DCEFE2901154055.quest_subtitle: "Unanswered prayers"
+	quest.4DCEFE2901154055.quest_desc: ["Find every new temple.", "", "&8Candle path"]
+	quest.6B99281048B455C1.title: "&6&lBrass Ruins"
+	quest.6B99281048B455C1.quest_subtitle: "You were not first"
+	quest.6B99281048B455C1.quest_desc: ["Somebody had engineering before you did. Windmills, cranes, wrecked trains, and the odd chocolate pit are all that is left of them.", "", "&8Hammer path"]
+	quest.6DDBDC37434FC3C7.title: "&6Crusher Crane"
+	quest.6DDBDC37434FC3C7.quest_subtitle: "Still wants to crush"
+	quest.6DDBDC37434FC3C7.quest_desc: ["The crusher crane still wants to crush something.", "", "&8Hammer path"]
+	quest.25BF20B96B255B3F.title: "&6Mine Train"
+	quest.25BF20B96B255B3F.quest_subtitle: "Never made it out"
+	quest.25BF20B96B255B3F.quest_desc: ["The mine train never made it out of the mine.", "", "&8Hammer path"]
+	quest.350DA227534F01B6.title: "&cDark Castle"
+	quest.350DA227534F01B6.quest_subtitle: "They may still be home"
+	quest.350DA227534F01B6.quest_desc: ["Someone dark lived in the dark castle, and they may still.", "", "&8Shield path"]
+	quest.620ECE5520F4A201.title: "&6Tower of Ochrum"
+	quest.620ECE5520F4A201.quest_subtitle: "Yellow stone"
+	quest.620ECE5520F4A201.quest_desc: ["The tower of ochrum is a tower of yellow stone.", "", "&8Hammer path"]
+	quest.1FDB8AB65332DD04.title: "&bMini Sky Village"
+	quest.1FDB8AB65332DD04.quest_subtitle: "Up in the air"
+	quest.1FDB8AB65332DD04.quest_desc: ["The mini sky village is a village held up in the air by machines.", "", "&8Compass path"]
+	quest.77115B38E7D27AFC.title: "&6Airdrop"
+	quest.77115B38E7D27AFC.quest_subtitle: "Special delivery"
+	quest.77115B38E7D27AFC.quest_desc: ["The airdrop is a crate that fell out of the sky.", "", "&8Hammer path"]
+	quest.2E022A8DDE275BFF.title: "&c&lMechanised Raiders"
+	quest.2E022A8DDE275BFF.quest_subtitle: "They learned engineering"
+	quest.2E022A8DDE275BFF.quest_desc: ["These illagers learned engineering. Blimps, towers, and a cathedral with machinery in the walls are the result.", "", "&8Shield path"]
+	quest.4F30CF605F7698CE.title: "&cPillager Blimp"
+	quest.4F30CF605F7698CE.quest_subtitle: "Raiders who fly"
+	quest.4F30CF605F7698CE.quest_desc: ["The pillager blimp carries raiders through the air.", "", "&8Shield path"]
+	quest.271DED264CE2FC09.title: "&cBrass Cathedral"
+	quest.271DED264CE2FC09.quest_subtitle: "Bells, cogs, and crossbows"
+	quest.271DED264CE2FC09.quest_desc: ["The brass cathedral is all bells, cogs, and crossbows.", "", "&8Shield path"]
+	quest.21356772002B3860.title: "&cFort Gate"
+	quest.21356772002B3860.quest_subtitle: "Good walls"
+	quest.21356772002B3860.quest_desc: ["The illagers built walls at the fort gate, and they are good walls.", "", "&8Shield path"]
+	quest.001A47A7EC5DD970.title: "&cPillager Village"
+	quest.001A47A7EC5DD970.quest_subtitle: "At home"
+	quest.001A47A7EC5DD970.quest_desc: ["The pillager village is a whole village of them, at home.", "", "&8Shield path"]
+	quest.3A4EBB43A3A796CC.title: "&b&lValhelsia Ruins"
+	quest.3A4EBB43A3A796CC.quest_subtitle: "Old stones"
+	quest.3A4EBB43A3A796CC.quest_desc: ["Forges, spawner rooms, and houses that someone walked away from.", "", "&8Compass path"]
+	quest.054FBF7BD67338BF.title: "&6The Forge"
+	quest.054FBF7BD67338BF.quest_subtitle: "Still warm"
+	quest.054FBF7BD67338BF.quest_desc: ["The old forge is still warm.", "", "&8Hammer path"]
+	quest.6BB6348241F8241F.title: "&cSpawner Dungeon"
+	quest.6BB6348241F8241F.quest_subtitle: "Bring torches"
+	quest.6BB6348241F8241F.quest_desc: ["Bring a torch for every spawner in the spawner dungeon.", "", "&8Shield path"]
+	quest.3E089BE7FF3E48F9.title: "&bDesert House"
+	quest.3E089BE7FF3E48F9.quest_subtitle: "Nobody home"
+	quest.3E089BE7FF3E48F9.quest_desc: ["Nobody has been home in the desert house for a long time.", "", "&8Compass path"]
+	quest.7FC8B744E7FB2F74.title: "&aThe Big Tree"
+	quest.7FC8B744E7FB2F74.quest_subtitle: "Room for two"
+	quest.7FC8B744E7FB2F74.quest_desc: ["The big tree is big enough to live in.", "", "&8Hearth path"]
+	quest.65BF62A8D5D8F849.quest_subtitle: "Camping trip"
+	quest.65BF62A8D5D8F849.quest_desc: ["The explorer's tent can be pitched anywhere. This is found in ruins and used everywhere.", "", "&8Hearth path"]
+	quest.2C2E35400A8C1CCD.title: "&e&lRelic Hunter"
+	quest.2C2E35400A8C1CCD.quest_subtitle: "No more secrets"
+	quest.2C2E35400A8C1CCD.quest_desc: ["A hundred chests and a dozen kinds of ruin. The old builders have no more secrets.", "", "&8Braid path"]
+	quest.0F622C58F6C10BEF.title: "&aBeekeeper Hut"
+	quest.0F622C58F6C10BEF.quest_subtitle: "Bzz"
+	quest.0F622C58F6C10BEF.quest_desc: ["A beekeeper villager keeps hives at the beekeeper hut, and has honey to trade.", "", "&8Hearth path"]
+	reward_table.27A8013091FB4804.title: "Tinker's Satchel"
+	reward_table.4F124B179C45C330.title: "Alchemist's Pouch"
+	reward_table.554A57C28B11681F.title: "Explorer's Cache"
+	reward_table.1E2565AF26F1E4D6.title: "Horde Spoils"
+	reward_table.7F59C3D9DEBCDCB0.title: "Relic Coffer"
+	reward_table.18885C0B27458C76.title: "Backpack Upgrades (pick one)"
+	reward_table.5EB483B696C458D7.title: "Hearthside Comforts (pick one)"
+	reward_table.28F78F05C4BD9C55.title: "Travel Aids (pick one)"
+	reward_table.7C1624C34E8A9069.title: "Engineer's Kit (pick one)"
+	reward_table.4620912EF7B76DF5.title: "Warden's Cache"
+}

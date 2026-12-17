@@ -1,0 +1,13 @@
+name = "Animal Garden - Bison"
+filename = "animalgarden-bison-1.0.0-neoforge-1.21.1.248.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6bfba9133fb491ff4700fd458901c8946848c8fa"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8617789
+project-id = 1647217

@@ -1,0 +1,68 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.ov_sky.title",
+  "parents": [
+    "circles_cogs:skyward"
+  ],
+  "column": 5,
+  "row": 1,
+  "icons": [
+    "aether:iron_ring"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.ov_sky.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "aether:zanite_gemstone"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.ov_sky.stage_1",
+      "recipes": [
+        "circles_cogs:ov/magic/sky/aether_iron_ring",
+        "circles_cogs:ov/magic/sky/aether_iron_pendant",
+        "circles_cogs:ov/magic/sky/aether_golden_ring",
+        "circles_cogs:ov/magic/sky/aether_golden_pendant",
+        "circles_cogs:ov/magic/sky/aether_leather_gloves",
+        "circles_cogs:ov/magic/sky/aether_iron_gloves",
+        "circles_cogs:ov/magic/sky/aether_golden_gloves",
+        "circles_cogs:ov/magic/sky/aether_cold_parachute",
+        "circles_cogs:ov/magic/sky/aether_golden_parachute",
+        "circles_cogs:ov/magic/sky/aether_golden_dart_shooter",
+        "circles_cogs:ov/magic/sky/aether_zanite_ring",
+        "circles_cogs:ov/magic/sky/aether_zanite_pendant",
+        "circles_cogs:ov/magic/sky/aether_zanite_gloves",
+        "circles_cogs:ov/magic/sky/aether_diamond_gloves",
+        "circles_cogs:ov/magic/sky/aether_nature_staff",
+        "circles_cogs:ov/magic/sky/aether_poison_dart_shooter"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:volatus",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

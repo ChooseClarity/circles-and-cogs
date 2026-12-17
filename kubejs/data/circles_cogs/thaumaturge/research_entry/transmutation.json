@@ -1,0 +1,59 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.transmutation.title",
+  "parents": [
+    "circles_cogs:equivalence"
+  ],
+  "column": 8,
+  "row": 5,
+  "icons": [
+    "projecte:transmutation_table"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.transmutation.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:alchemy",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "projecte:medium_covalence_dust"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.transmutation.stage_1",
+      "recipes": [
+        "circles_cogs:projecte/transmutation_table",
+        "circles_cogs:projecte/transmutation_tablet",
+        "circles_cogs:projecte/alchemical_chest",
+        "circles_cogs:projecte/alchemical_barrel",
+        "circles_cogs:projecte/divining_rod_1",
+        "circles_cogs:projecte/divining_rod_2",
+        "circles_cogs:projecte/divining_rod_3"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:cognitio",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

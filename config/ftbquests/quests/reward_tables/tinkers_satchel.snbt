@@ -1,0 +1,140 @@
+{
+	id: "27A8013091FB4804"
+	empty_weight: 0.0f
+	loot_size: 1
+	hide_tooltip: false
+	use_title: true
+	rewards: [
+		{
+			id: "76692ADBDA60B3ED"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			count: 16
+			weight: 10.0f
+		}
+		{
+			id: "4481D1187590EBCE"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+			count: 8
+			weight: 8.0f
+		}
+		{
+			id: "32D9176CCF620412"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+			count: 16
+			weight: 8.0f
+		}
+		{
+			id: "3E6581558DB0A5EE"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:belt_connector"
+			}
+			count: 4
+			weight: 6.0f
+		}
+		{
+			id: "39236894F529FEB3"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+			count: 8
+			weight: 4.0f
+		}
+		{
+			id: "6FD9A70D95AFF6F5"
+			type: "item"
+			item: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			count: 4
+			weight: 4.0f
+		}
+		{
+			id: "627E274B6285F05F"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:torch"
+			}
+			count: 32
+			weight: 6.0f
+		}
+		{
+			id: "3F28D60C9105E265"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+			count: 12
+			weight: 6.0f
+		}
+		{
+			id: "7AFE0637DD7E4135"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:iron_ingot"
+			}
+			count: 8
+			weight: 6.0f
+		}
+		{
+			id: "3E1D63E1076FEFEE"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:copper_ingot"
+			}
+			count: 16
+			weight: 6.0f
+		}
+		{
+			id: "22CFCAE6CA8FED2B"
+			type: "item"
+			item: {
+				count: 1
+				id: "create:zinc_ingot"
+			}
+			count: 8
+			weight: 5.0f
+		}
+		{
+			id: "4679804F1B403559"
+			type: "item"
+			item: {
+				count: 1
+				id: "kubejs:arcane_cog"
+			}
+			count: 4
+			weight: 3.0f
+		}
+	]
+	loot_crate: {
+		string_id: "tinkers_satchel"
+		item_name: "Tinker's Satchel"
+		color: 9607578
+		glow: false
+		drops: {
+			passive: 0
+			monster: 0
+			boss: 0
+		}
+	}
+}

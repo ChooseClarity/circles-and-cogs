@@ -1,0 +1,2348 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "s5_rails"
+	group: "33DD2706D9DC058E"
+	icon: {
+		count: 1
+		id: "create:track"
+	}
+	id: "11329505A1464FEB"
+	images: [
+		{
+			id: "1CAAD0081160D3B0"
+			x: 0.0d
+			y: -8.0295d
+			width: 12.24d
+			height: 1.6150000000000002d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/banner_s5_rails.png"
+			color: 16777215
+			alpha: 255
+			order: -30
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "107831FF21172B33"
+			x: 0.0d
+			y: -8.0295d
+			width: 8.84d
+			height: 0.765d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/blank.png"
+			color: 16777215
+			alpha: 255
+			order: -29
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "6C1DD82BCE939FEA"
+			x: 0.0d
+			y: -6.772d
+			width: 9.4d
+			height: 0.45d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/blank.png"
+			color: 16777215
+			alpha: 255
+			order: -29
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "0FB0A3C4D581DB71"
+			x: 0.12424999999999997d
+			y: -4.098d
+			width: 2.698d
+			height: 2.698d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "76C005716E1CD854"
+			x: 0.12424999999999997d
+			y: -4.098d
+			width: 3.9899999999999998d
+			height: 3.9899999999999998d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/glow.png"
+			color: 5294320
+			alpha: 200
+			order: -15
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+			dependency: "4307526328C14F7F"
+		}
+		{
+			id: "5F9473A10915795A"
+			x: -11.148150157019248d
+			y: 0.0d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "1C0F84AE929D36E8"
+			x: -12.073373157616299d
+			y: 2.92d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "60D4E021E74D90F4"
+			x: -15.178063687277856d
+			y: 2.92d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "18C463E86F5E98AA"
+			x: -12.134621275949337d
+			y: 6.0885d
+			width: 1.917d
+			height: 1.917d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "2081CD3E4EFD33A4"
+			x: -13.090028927676098d
+			y: 9.257d
+			width: 1.278d
+			height: 1.278d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "3A7DA364A242C3FE"
+			x: -10.337699739073395d
+			y: 9.257d
+			width: 1.278d
+			height: 1.278d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "5490CD2B83FD022A"
+			x: -10.525926218088935d
+			y: 12.177d
+			width: 1.278d
+			height: 1.278d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "7A9DE761A4F7124C"
+			x: 8.313951243309905d
+			y: 0.0d
+			width: 1.917d
+			height: 1.917d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 15913834
+			alpha: 90
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "2503CADC02295139"
+			x: 15.653451417029583d
+			y: 0.0d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 90
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "428FC7B52B7768B1"
+			x: 7.294109325914025d
+			y: 3.8075d
+			width: 1.917d
+			height: 1.917d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 90
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "46322F6E40266DDF"
+			x: 12.298262192338651d
+			y: 0.0d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 90
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "689CB041ECD8DCF5"
+			x: 20.231109325914023d
+			y: 3.8075d
+			width: 1.917d
+			height: 1.917d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 90
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "204BAEF847C54926"
+			x: 0.09539795973856968d
+			y: 0.0d
+			width: 1.917d
+			height: 1.917d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "6F64D3B957C18D1F"
+			x: 14.941105484160207d
+			y: 3.8075d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "748EFD8469A67B16"
+			x: -0.3765377332622464d
+			y: 3.1685d
+			width: 1.278d
+			height: 1.278d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "3D02E28FF3E5B85B"
+			x: -1.9450406841414392d
+			y: 6.0885d
+			width: 1.278d
+			height: 1.278d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "016B965F8FFFBA04"
+			x: 12.29762707722163d
+			y: 6.976d
+			width: 1.278d
+			height: 1.278d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "504E016334456E95"
+			x: 4.377109325914027d
+			y: 0.0d
+			width: 1.278d
+			height: 1.278d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14700624
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "31615E9C4184B053"
+			x: -20.231109325914023d
+			y: 0.0d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "6CDC09586A079EB7"
+			x: 18.132699007054118d
+			y: 0.0d
+			width: 2.698d
+			height: 2.698d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 15913834
+			alpha: 90
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "0E284DFB28304681"
+			x: 18.162151543113d
+			y: 3.8075d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "3D622FB9528CFC80"
+			x: 15.98719540619425d
+			y: 6.976d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "56E55B4AC7752540"
+			x: 1.416358304850018d
+			y: 3.1685d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "01451D8D27B0AE7A"
+			x: 4.377109325914027d
+			y: 3.0975d
+			width: 1.917d
+			height: 1.917d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14700624
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "587A2DE90791862F"
+			x: -16.454330098330143d
+			y: 6.0885d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "5174F64DB63AFF26"
+			x: -14.1509099502415d
+			y: 12.177d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "0E351E77A5206C62"
+			x: -14.060282941048285d
+			y: 15.097d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "0C4B68D31173D2C4"
+			x: -17.811109325914025d
+			y: 9.257d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "44741874FB9BB277"
+			x: -4.294040684141439d
+			y: 2.92d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "6BA44ACD4002697F"
+			x: -8.574399325007796d
+			y: 15.097d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "64382AA77A5FD132"
+			x: -6.1601222222052385d
+			y: 2.92d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "320DE8010BA2037F"
+			x: -6.718919751698426d
+			y: 15.097d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "50805DF8EF753268"
+			x: -12.305202276732205d
+			y: 12.177d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "4F98FDE769875A23"
+			x: -10.441633831061356d
+			y: 15.097d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "36D69F6ED3BA8A98"
+			x: -12.79254183616677d
+			y: 18.017d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "3D523592D41CF2DA"
+			x: -10.042345820581975d
+			y: 6.0885d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "0723520E59CE295F"
+			x: -7.4301506717633625d
+			y: 6.0885d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 8109882
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "0A38A86DEE854350"
+			x: -10.923509899089897d
+			y: 18.017d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "78138A3C4CADFAC6"
+			x: -15.94275245282224d
+			y: 9.257d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 8109882
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "19D6FB1F75FA0BB6"
+			x: -5.4575287755115625d
+			y: 12.177d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "060A5ED31F0EB498"
+			x: -0.15867235285813663d
+			y: 6.0885d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "3D79BAE0D2DEDC6D"
+			x: 1.7086093259140256d
+			y: 6.0885d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "7EE81C319F68E9BA"
+			x: -0.44366787161879273d
+			y: 9.0085d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14700624
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "431C16564F954699"
+			x: 1.4070809854424446d
+			y: 9.0085d
+			width: 1.42d
+			height: 1.42d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+	]
+	order_index: 12
+	quest_links: [
+		{
+			id: "02164D973E8BA9BD"
+			linked_quest: "439406969B70A07A"
+			x: 8.313951243309905d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+		}
+		{
+			id: "755BA1EB7DACBDD1"
+			linked_quest: "7417CEB036EF6476"
+			x: 15.653451417029583d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "13EBA3F4D74694B7"
+			linked_quest: "5B16A0DC4327EC99"
+			x: 7.294109325914025d
+			y: 3.8075d
+			shape: "hexagon"
+			size: 1.35d
+		}
+		{
+			id: "063E98A0AF5260DD"
+			linked_quest: "38E32B505B0163BC"
+			x: 12.298262192338651d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+		}
+		{
+			id: "339A1AFCF8EE59CF"
+			linked_quest: "50B2A878B55F98DA"
+			x: 20.231109325914023d
+			y: 3.8075d
+			shape: "hexagon"
+			size: 1.35d
+		}
+		{
+			id: "056ED818D10C669D"
+			linked_quest: "5771878C469DC9A3"
+			x: 18.132699007054118d
+			y: 0.0d
+			shape: "gear"
+			size: 1.9d
+		}
+	]
+	quests: [
+		{
+			id: "4307526328C14F7F"
+			x: 0.12424999999999997d
+			y: -4.098d
+			shape: "gear"
+			size: 1.9d
+			min_width: 300
+			tasks: [
+				{
+					type: "checkmark"
+					id: "193900F953F12996"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					count: 32
+					id: "39E21ACEE0DE3394"
+				}
+			]
+		}
+		{
+			id: "6D533BA721B72BD6"
+			x: -11.148150157019248d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["4307526328C14F7F"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					count: 64L
+					id: "1EDCEFA1733327F1"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "0097F5D59FE91E33"
+				}
+			]
+		}
+		{
+			id: "70B8DCB441D566CF"
+			x: -12.073373157616299d
+			y: 2.92d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["6D533BA721B72BD6"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "create:track_station"
+					}
+					count: 1L
+					id: "099F8EF3AD6D37BE"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "77DF0A2B299485AF"
+				}
+			]
+		}
+		{
+			id: "76C0C2C895F5ECCE"
+			x: -15.178063687277856d
+			y: 2.92d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["6D533BA721B72BD6"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "create:controls"
+					}
+					count: 1L
+					id: "16B03C511AE93B77"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "59E9D569D8285858"
+				}
+			]
+		}
+		{
+			id: "1206645E4096647B"
+			x: -12.134621275949337d
+			y: 6.0885d
+			shape: "hexagon"
+			size: 1.35d
+			dependencies: ["70B8DCB441D566CF", "76C0C2C895F5ECCE"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "create:schedule"
+					}
+					count: 1L
+					id: "08E8A0BFDB1E30B7"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbquests:lootcrate"
+						components: {
+							"ftbquests:loot_crate": "tinkers_satchel"
+						}
+					}
+					count: 1
+					id: "1DFB82B02925ECAF"
+				}
+			]
+		}
+		{
+			id: "20EC30A095260FD0"
+			x: -13.090028927676098d
+			y: 9.257d
+			shape: "rsquare"
+			size: 0.9d
+			dependencies: ["1206645E4096647B"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:conductor_whistle"
+					}
+					count: 1L
+					id: "1A775370E745D505"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "533A5C9648310407"
+				}
+			]
+		}
+		{
+			id: "680A07CEC70DCC7A"
+			x: -10.337699739073395d
+			y: 9.257d
+			shape: "rsquare"
+			size: 0.9d
+			dependencies: ["1206645E4096647B"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "createrailwaysnavigator:navigator"
+					}
+					count: 1L
+					id: "47EC5FB4B36FF2CC"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "119D3CDCDC11CB5C"
+				}
+			]
+		}
+		{
+			id: "1FB666F9023A49B9"
+			x: -10.525926218088935d
+			y: 12.177d
+			shape: "rsquare"
+			size: 0.9d
+			dependencies: ["680A07CEC70DCC7A"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "createrailwaysnavigator:train_station_clock"
+					}
+					count: 1L
+					id: "71F8CDD6ED54247F"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "086300D501EC44CE"
+				}
+			]
+		}
+		{
+			id: "420BC2E5EBF3D11C"
+			x: 0.09539795973856968d
+			y: 0.0d
+			shape: "hexagon"
+			size: 1.35d
+			dependencies: ["4307526328C14F7F"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:physics_assembler"
+					}
+					count: 1L
+					id: "0FC9818EDDC204B8"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "0BCD739FBAC0BFF1"
+				}
+			]
+		}
+		{
+			id: "7874DA99B4434B3D"
+			x: 14.941105484160207d
+			y: 3.8075d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["7417CEB036EF6476"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:smart_propeller"
+					}
+					count: 1L
+					id: "01C6B74F47275045"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "1ABC42E49F9D669E"
+				}
+			]
+		}
+		{
+			id: "29DF63518D7A5BFA"
+			x: -0.3765377332622464d
+			y: 3.1685d
+			shape: "rsquare"
+			size: 0.9d
+			dependencies: ["420BC2E5EBF3D11C"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:thruster"
+					}
+					count: 1L
+					id: "78D5EDE4F1FDE1AF"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "08BD4FF4CD15C2DD"
+				}
+			]
+		}
+		{
+			id: "50CBCFCFB28DB011"
+			x: -1.9450406841414392d
+			y: 6.0885d
+			shape: "rsquare"
+			size: 0.9d
+			dependencies: ["29DF63518D7A5BFA"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:wing"
+					}
+					count: 4L
+					id: "5C01D7862611E2DC"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "063F038DA1755316"
+				}
+			]
+		}
+		{
+			id: "5064117E06870020"
+			x: 12.29762707722163d
+			y: 6.976d
+			shape: "rsquare"
+			size: 0.9d
+			dependencies: ["38E32B505B0163BC"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "create_jetpack:netherite_jetpack"
+					}
+					count: 1L
+					id: "1924528EEA942C4A"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "18182C47097ED184"
+				}
+			]
+		}
+		{
+			id: "58B613E44950E278"
+			x: 4.377109325914027d
+			y: 0.0d
+			shape: "rsquare"
+			size: 0.9d
+			dependencies: ["4307526328C14F7F"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:binoculars"
+					}
+					count: 1L
+					id: "4356928387B8FC1F"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "6B373B09464344C9"
+				}
+			]
+		}
+		{
+			id: "492A72E273A365BC"
+			x: -20.231109325914023d
+			y: 0.0d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["4307526328C14F7F"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "create:elevator_pulley"
+					}
+					count: 1L
+					id: "6A9D1FCE2F5CC960"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "12708EE0ABD13C4A"
+				}
+			]
+		}
+		{
+			id: "363862FC875BE2EA"
+			x: 18.162151543113d
+			y: 3.8075d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["5771878C469DC9A3", "7417CEB036EF6476"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "aeronautics:gyroscopic_propeller_bearing"
+					}
+					count: 1L
+					id: "7AD304CE6C7EA46F"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "016F5FCF92A4AA60"
+				}
+			]
+		}
+		{
+			id: "029224BB0DBDAF29"
+			x: 15.98719540619425d
+			y: 6.976d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["5771878C469DC9A3"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:gimbal_sensor"
+					}
+					count: 1L
+					id: "69102D928637E4BA"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "023345DE9D7C549D"
+				}
+			]
+		}
+		{
+			id: "1F37511461CBE0B8"
+			x: 1.416358304850018d
+			y: 3.1685d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["420BC2E5EBF3D11C"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "simulated:altitude_sensor"
+					}
+					count: 1L
+					id: "20E2F232E1968A78"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "778C0E36818FE033"
+				}
+			]
+		}
+		{
+			id: "7B20F42179EC24BE"
+			x: 4.377109325914027d
+			y: 3.0975d
+			shape: "hexagon"
+			size: 1.35d
+			dependencies: ["58B613E44950E278"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:radar_bearing"
+					}
+					count: 1L
+					id: "2E44428F748F64F5"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "create_radar:monitor"
+					}
+					count: 1L
+					id: "4A1EDE1529B2CF01"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "3B6CC1E6656B96B8"
+				}
+			]
+		}
+		{
+			id: "4924FA2681CD01A0"
+			x: -16.454330098330143d
+			y: 6.0885d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["6D533BA721B72BD6"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:handcar"
+					}
+					count: 1L
+					id: "00CEF63D3A57B671"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 2
+					id: "764CD83D23524401"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "06DEC889CB507766"
+				}
+			]
+		}
+		{
+			id: "54A0A3E976BCA79D"
+			x: -14.1509099502415d
+			y: 12.177d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["20EC30A095260FD0"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:white_conductor_cap"
+					}
+					count: 1L
+					id: "5F097954B76CF753"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 2
+					id: "36B51CB4C7A61FF7"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "3BA5C8160ADC7942"
+				}
+			]
+		}
+		{
+			id: "244EEED8A96EDA39"
+			x: -14.060282941048285d
+			y: 15.097d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["54A0A3E976BCA79D"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:remote_lens"
+					}
+					count: 1L
+					id: "0194C0EF24711334"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 2
+					id: "6191388C0680FA93"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "11CA13CBE65F61E7"
+				}
+			]
+		}
+		{
+			id: "448F6468221E7D36"
+			x: -17.811109325914025d
+			y: 9.257d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["70B8DCB441D566CF"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:track_coupler"
+					}
+					count: 1L
+					id: "4E89269A124A47B9"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 2
+					id: "35A808EAF6FEF89F"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "701FC64C0C06E5B4"
+				}
+			]
+		}
+		{
+			id: "26A52550EAA73E64"
+			x: -4.294040684141439d
+			y: 2.92d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["6D533BA721B72BD6"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:track_switch_andesite"
+					}
+					count: 1L
+					id: "17DE083D8D1169E7"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 2
+					id: "74A6E5EC7C979492"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "05A36DFF5677263C"
+				}
+			]
+		}
+		{
+			id: "2F137D0A0AE33DEB"
+			x: -8.574399325007796d
+			y: 15.097d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["26A52550EAA73E64"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:semaphore"
+					}
+					count: 2L
+					id: "52C971941C7C5CE9"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 1
+					id: "6F7B4F9C99077E4F"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "54C41A3B6419CCED"
+				}
+			]
+		}
+		{
+			id: "34AF78C37959D73A"
+			x: -6.1601222222052385d
+			y: 2.92d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["6D533BA721B72BD6"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:track_monorail"
+					}
+					count: 16L
+					id: "474B40CF986C5ABD"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 2
+					id: "34FBC3D3F63BF498"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "5488CF8CB55BC635"
+				}
+			]
+		}
+		{
+			id: "644CA5E624BD6308"
+			x: -6.718919751698426d
+			y: 15.097d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["34AF78C37959D73A"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:track_phantom"
+					}
+					count: 16L
+					id: "07852B0E29F3EA94"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 1
+					id: "07DC835B59CC4A87"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "2BE907455EFE8A7E"
+				}
+			]
+		}
+		{
+			id: "7ADAA5A8E3F432FD"
+			x: -12.305202276732205d
+			y: 12.177d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["20EC30A095260FD0"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:locometal_boiler"
+					}
+					count: 4L
+					id: "558074E361F0F0BD"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:riveted_locometal"
+					}
+					count: 8L
+					id: "6301C492FB7A4E5D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 2
+					id: "0BAFA6AA2203A54E"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "71C639FFD48872C3"
+				}
+			]
+		}
+		{
+			id: "69172EA86EB99759"
+			x: -10.441633831061356d
+			y: 15.097d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["7ADAA5A8E3F432FD"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:smokestack_coalburner"
+					}
+					count: 1L
+					id: "3907B6FC7049AF82"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 1
+					id: "07FF4A51B255DAC7"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "7435663856BC5CAD"
+				}
+			]
+		}
+		{
+			id: "2774C4655989B12B"
+			x: -12.79254183616677d
+			y: 18.017d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["7ADAA5A8E3F432FD"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:fuel_tank"
+					}
+					count: 1L
+					id: "1C6B598BB3276807"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:portable_fuel_interface"
+					}
+					count: 1L
+					id: "5F1932E82E5E206D"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 2
+					id: "57052E326C223A81"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "48A1E4C240041892"
+				}
+			]
+		}
+		{
+			id: "63D29307D3E1C34B"
+			x: -10.042345820581975d
+			y: 6.0885d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["6D533BA721B72BD6"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:buffer"
+					}
+					count: 1L
+					id: "488BA4DA53E069AE"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 1
+					id: "2248ADC53C09A3F5"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "5D41CDC34BD1B332"
+				}
+			]
+		}
+		{
+			id: "1956B520FA7B3062"
+			x: -7.4301506717633625d
+			y: 6.0885d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["6D533BA721B72BD6"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "railways:jukeboxcart"
+					}
+					count: 1L
+					id: "1A617669CBD7FB3B"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 1
+					id: "3FC59B8C8BA93111"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "0AA8100167F0AD69"
+				}
+			]
+		}
+		{
+			id: "413D438F1AAFCB26"
+			x: -10.923509899089897d
+			y: 18.017d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["7ADAA5A8E3F432FD"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "bellsandwhistles:headlight"
+					}
+					count: 2L
+					id: "61E47A255A897598"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 1
+					id: "369ADB1943DE1930"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "240C1D0B2D20D8D1"
+				}
+			]
+		}
+		{
+			id: "6E48B8945743A048"
+			x: -15.94275245282224d
+			y: 9.257d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["70B8DCB441D566CF"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "bellsandwhistles:station_platform"
+					}
+					count: 8L
+					id: "72763FB2C6E224C4"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "bellsandwhistles:metro_panel"
+					}
+					count: 4L
+					id: "13C51C40B687EBC2"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 1
+					id: "0A8D7DB1EEBDC642"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "0D1A06B826410D61"
+				}
+			]
+		}
+		{
+			id: "5A7383E6094E5F6F"
+			x: -5.4575287755115625d
+			y: 12.177d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["680A07CEC70DCC7A"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "createrailwaysnavigator:advanced_display"
+					}
+					count: 1L
+					id: "49F02E2374B20908"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 2
+					id: "1B4BB357783906CC"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "2F1798A920759C02"
+				}
+			]
+		}
+		{
+			id: "4F0A0D0B872F7B83"
+			x: -0.15867235285813663d
+			y: 6.0885d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["29DF63518D7A5BFA"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:ion_thruster"
+					}
+					count: 1L
+					id: "6B84F49B3CBBF045"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 3
+					id: "6F05955B3A4D8D99"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "4A7C0F974BC5116F"
+				}
+			]
+		}
+		{
+			id: "6DC368221226B799"
+			x: 1.7086093259140256d
+			y: 6.0885d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["29DF63518D7A5BFA"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:liquid_burner"
+					}
+					count: 1L
+					id: "74F82ADBF38B2D60"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 2
+					id: "32CFEDC3C6C937BC"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "44A7250E464F9890"
+				}
+			]
+		}
+		{
+			id: "576D4B61B04B7C1C"
+			x: -0.44366787161879273d
+			y: 9.0085d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["4F0A0D0B872F7B83"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "createpropulsion:lidar"
+					}
+					count: 1L
+					id: "44DC03A404C2F29A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 2
+					id: "2BFB85F6CC7697B5"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "1DEFE2E229322E07"
+				}
+			]
+		}
+		{
+			id: "0F924CED7E63D6B9"
+			x: 1.4070809854424446d
+			y: 9.0085d
+			shape: "circle"
+			size: 1.0d
+			dependencies: ["4F0A0D0B872F7B83"]
+			tasks: [
+				{
+					type: "advancement"
+					advancement: "createpropulsion:im_vectoring_it"
+					criterion: ""
+					id: "0F1DC100DEA4BF32"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 3
+					id: "5D994D5222AB4816"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "supplementaries:confetti_popper"
+					}
+					count: 1
+					id: "21794AE09BD0B863"
+				}
+			]
+		}
+	]
+}

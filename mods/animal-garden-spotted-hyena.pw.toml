@@ -1,0 +1,13 @@
+name = "Animal Garden - Spotted Hyena"
+filename = "animalgarden-spottedhyena-1.0.0-neoforge-1.21.1-21.1.211.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "362ac1a62bd285ad55994520191c7c4fd3b7e81b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7121618
+project-id = 1367094

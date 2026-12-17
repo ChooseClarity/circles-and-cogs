@@ -1,0 +1,13 @@
+name = "Animal Garden - Yellow Mongoose"
+filename = "animalgarden-yellowmongoose-1.0.0-neoforge-1.21.1.235.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d43f602c676c453792ab203b79f9126d0ecfd965"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8368448
+project-id = 1596714

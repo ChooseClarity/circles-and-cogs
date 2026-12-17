@@ -1,0 +1,13 @@
+name = "Animal Garden - Owl"
+filename = "animalgarden-owl-1.2.2-neoforge-1.21.1-21.1.206.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a8970a0272cba8f71e82dc540c52d3f43dd93f65"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6946454
+project-id = 1153275

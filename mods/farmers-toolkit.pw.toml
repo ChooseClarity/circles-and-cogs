@@ -1,0 +1,13 @@
+name = "Farmer's Toolkit - Farming Tools for Survival"
+filename = "farmerstoolkit-1.0.0-for-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d563b1fa9fada912b937fb7cf7b1f9343120f11f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9983651
+project-id = 1848336

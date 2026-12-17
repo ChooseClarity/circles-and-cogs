@@ -1,0 +1,13 @@
+name = "Aquarius Libs"
+filename = "aquariuslibs-1.2.0-neoforge-1.21.1-21.1.217.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "300b579495e253a48a1ce38a606b4a73386ad296"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8368415
+project-id = 1412710

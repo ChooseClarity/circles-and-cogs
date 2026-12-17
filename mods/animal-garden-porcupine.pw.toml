@@ -1,0 +1,13 @@
+name = "Animal Garden - Porcupine"
+filename = "animalgarden_porcupine-1.0.2-neoforge-1.21.1-21.1.213.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "98f1785c4ac5b14a1cc69acfb0be1542d15c5444"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7141765
+project-id = 1171145

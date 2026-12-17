@@ -1,0 +1,13 @@
+name = "Custom Machinery"
+filename = "CustomMachinery-neoforge-1.21.1-0.10.80.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ff6341504d1ff6c5b2ab11969ee80e53e41e46de"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10192953
+project-id = 457017

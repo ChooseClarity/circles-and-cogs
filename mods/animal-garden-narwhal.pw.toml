@@ -1,0 +1,13 @@
+name = "Animal Garden - Narwhal"
+filename = "animalgarden-narwhal-1.0.0-neoforge-1.21.1-21.1.219.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "167a676681d8f0aec22adf7e4a877fa678137bf3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7758093
+project-id = 1486301

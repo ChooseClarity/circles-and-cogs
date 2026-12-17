@@ -1,0 +1,13 @@
+name = "Animal Garden - Common Raccoon"
+filename = "animalgarden-commonraccoon-1.0.0-neoforge-1.21.1.250.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4920619242d50dff9ccd1e3d17a3b1164fac4cc2"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8842809
+project-id = 1688245

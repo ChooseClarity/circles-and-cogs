@@ -1,0 +1,13 @@
+name = "Farmer's Cutting: Nether's Exoticism"
+filename = "farmers-cutting-nethers-exoticism-1.21.1-1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d269628d5d675c3d7fa5ca65df51c554088ee7d1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5853233
+project-id = 1129797

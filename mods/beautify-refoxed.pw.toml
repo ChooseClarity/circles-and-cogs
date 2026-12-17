@@ -1,0 +1,13 @@
+name = "Beautify: ReFoxed"
+filename = "beautify-3.7.5-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b5def9cedd88a46ef5bc6bc35238ffa93e1cf7d4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10110855
+project-id = 1446138

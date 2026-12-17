@@ -1,0 +1,58 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.covalence.title",
+  "parents": [
+    "circles_cogs:equivalence"
+  ],
+  "column": 8,
+  "row": 3,
+  "icons": [
+    "projecte:medium_covalence_dust"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.covalence.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:alchemy",
+          "amount": 2
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "minecraft:coal"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.covalence.stage_1",
+      "recipes": [
+        "circles_cogs:projecte/low_covalence_dust",
+        "circles_cogs:projecte/medium_covalence_dust",
+        "circles_cogs:projecte/high_covalence_dust",
+        "circles_cogs:projecte/alchemical_coal",
+        "circles_cogs:projecte/mobius_fuel",
+        "circles_cogs:projecte/aeternalis_fuel"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

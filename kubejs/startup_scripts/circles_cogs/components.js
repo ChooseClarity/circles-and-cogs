@@ -1,0 +1,17 @@
+// Circles & Cogs - custom components (startup: changes need a full game restart)
+
+StartupEvents.registry('item', event => {
+  event.create('arcane_cog').displayName("Arcane Cog").rarity('common')
+  event.create('mana_gear').displayName("Mana-Tempered Gear").rarity('common')
+  event.create('glyphed_plate').displayName("Glyphed Plate").rarity('common')
+  event.create('hex_plate').displayName("Hexwrought Plate").rarity('common')
+  event.create('vis_capacitor').displayName("Vis Capacitor").rarity('uncommon')
+  event.create('sanguine_ingot').displayName("Sanguine Ingot").rarity('uncommon')
+  event.create('skyforged_frame').displayName("Skyforged Frame").rarity('uncommon')
+  event.create('vital_gel').displayName("Vital Gel").rarity('uncommon')
+  event.create('elven_circuit').displayName("Elven Circuitry").rarity('rare')
+  event.create('void_core').displayName("Void-Laced Core").rarity('epic')
+  event.create('incomplete_glyphed_plate', 'create:sequenced_assembly').displayName("Incomplete Glyphed Plate")
+  event.create('incomplete_vis_capacitor', 'create:sequenced_assembly').displayName("Incomplete Vis Capacitor")
+  event.create('incomplete_arcane_mechanism', 'create:sequenced_assembly').displayName("Incomplete Simple Mechanism")
+})

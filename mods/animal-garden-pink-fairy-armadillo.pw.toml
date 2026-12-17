@@ -1,0 +1,13 @@
+name = "Animal Garden - Pink Fairy Armadillo"
+filename = "animalgarden-pinkfairyarmadillo-1.0.0-neoforge-1.21.1.255.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f03db42a96eddb0cf2c737e5411354397047dc44"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9073540
+project-id = 1729082

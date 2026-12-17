@@ -1,0 +1,13 @@
+name = "Animal Garden - Mouse"
+filename = "animalgarden-mouse-1.0.3-neoforge-1.21.1-21.1.213.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bf015e9593c471f5dea0467b7ebdb7a85fa6dd1b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7142004
+project-id = 1198304

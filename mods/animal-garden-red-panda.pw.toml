@@ -1,0 +1,13 @@
+name = "Animal Garden - Red Panda"
+filename = "animalgarden-redpanda-1.1.1-neoforge-1.21.1-21.1.213.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e67b41265666d51000e377bc349ada40008a0f50"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7141912
+project-id = 1353070

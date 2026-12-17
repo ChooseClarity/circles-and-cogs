@@ -1,0 +1,140 @@
+{
+	id: "554A57C28B11681F"
+	empty_weight: 0.0f
+	loot_size: 1
+	hide_tooltip: false
+	use_title: true
+	rewards: [
+		{
+			id: "647A52728DE241D3"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 4
+			weight: 6.0f
+		}
+		{
+			id: "67D689CAACBED3C8"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			count: 16
+			weight: 8.0f
+		}
+		{
+			id: "4393DABA43829C6E"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:map"
+			}
+			count: 4
+			weight: 5.0f
+		}
+		{
+			id: "225BE6677734B6EC"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:saddle"
+			}
+			count: 1
+			weight: 3.0f
+		}
+		{
+			id: "352103DC5C5C8ED3"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:name_tag"
+			}
+			count: 1
+			weight: 3.0f
+		}
+		{
+			id: "0BC08ACE06E38673"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:emerald"
+			}
+			count: 8
+			weight: 6.0f
+		}
+		{
+			id: "566AC9592D44312B"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:experience_bottle"
+			}
+			count: 8
+			weight: 5.0f
+		}
+		{
+			id: "5C64EA8F870F8968"
+			type: "item"
+			item: {
+				count: 1
+				id: "supplementaries:rope"
+			}
+			count: 32
+			weight: 6.0f
+		}
+		{
+			id: "3B5F8B7E304C35CB"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:cooked_beef"
+			}
+			count: 16
+			weight: 6.0f
+		}
+		{
+			id: "79910B76337D1BF2"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:lead"
+			}
+			count: 2
+			weight: 4.0f
+		}
+		{
+			id: "3233D70C9D509B3D"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:spyglass"
+			}
+			count: 1
+			weight: 2.0f
+		}
+		{
+			id: "657657A9DF4A0D5B"
+			type: "item"
+			item: {
+				count: 1
+				id: "naturescompass:naturescompass"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+	loot_crate: {
+		string_id: "explorers_cache"
+		item_name: "Explorer's Cache"
+		color: 38143
+		glow: false
+		drops: {
+			passive: 0
+			monster: 0
+			boss: 0
+		}
+	}
+}

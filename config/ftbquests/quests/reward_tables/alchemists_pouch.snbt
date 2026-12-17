@@ -1,0 +1,150 @@
+{
+	id: "4F124B179C45C330"
+	empty_weight: 0.0f
+	loot_size: 1
+	hide_tooltip: false
+	use_title: true
+	rewards: [
+		{
+			id: "0A1D8A719C054A0D"
+			type: "item"
+			item: {
+				count: 1
+				id: "thaumaturge:salis_mundus"
+			}
+			count: 8
+			weight: 8.0f
+		}
+		{
+			id: "469EC2E2DB027B50"
+			type: "item"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_aer"
+			}
+			count: 4
+			weight: 5.0f
+		}
+		{
+			id: "2962D56A13D0AF2D"
+			type: "item"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_ignis"
+			}
+			count: 4
+			weight: 5.0f
+		}
+		{
+			id: "5DCF43074FF6C169"
+			type: "item"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_terra"
+			}
+			count: 4
+			weight: 5.0f
+		}
+		{
+			id: "6AA26B6D1360B40B"
+			type: "item"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_aqua"
+			}
+			count: 4
+			weight: 5.0f
+		}
+		{
+			id: "3133E41F51B00501"
+			type: "item"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_ordo"
+			}
+			count: 4
+			weight: 5.0f
+		}
+		{
+			id: "1E5A9CA88C55880C"
+			type: "item"
+			item: {
+				count: 1
+				id: "thaumaturge:crystal_perditio"
+			}
+			count: 4
+			weight: 5.0f
+		}
+		{
+			id: "0E09731E8C4F9C78"
+			type: "item"
+			item: {
+				count: 1
+				id: "thaumaturge:quicksilver"
+			}
+			count: 2
+			weight: 4.0f
+		}
+		{
+			id: "0D72480E3AF49063"
+			type: "item"
+			item: {
+				count: 1
+				id: "botania:mana_powder"
+			}
+			count: 8
+			weight: 6.0f
+		}
+		{
+			id: "2EFDF81BD71FA747"
+			type: "item"
+			item: {
+				count: 1
+				id: "botania:livingrock"
+			}
+			count: 32
+			weight: 5.0f
+		}
+		{
+			id: "5B60E9722028283C"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:glowstone_dust"
+			}
+			count: 16
+			weight: 5.0f
+		}
+		{
+			id: "5592CB6397BE4DBF"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:blaze_powder"
+			}
+			count: 4
+			weight: 4.0f
+		}
+		{
+			id: "0336A26586EDD1A9"
+			type: "item"
+			item: {
+				count: 1
+				id: "botania:mana_pearl"
+			}
+			count: 1
+			weight: 2.0f
+		}
+	]
+	loot_crate: {
+		string_id: "alchemists_pouch"
+		item_name: "Alchemist's Pouch"
+		color: 10178531
+		glow: false
+		drops: {
+			passive: 0
+			monster: 0
+			boss: 0
+		}
+	}
+}

@@ -1,0 +1,13 @@
+name = "Thaumaturgic Exploration"
+filename = "thaumaturgicexploration-1.21.1-0.9.9.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a47b47a13f933085a229d35914a62f9f6b764473"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10062920
+project-id = 1806406

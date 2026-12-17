@@ -1,0 +1,57 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.ov_botany.title",
+  "parents": [
+    "circles_cogs:flower_wands"
+  ],
+  "column": 3,
+  "row": 8,
+  "icons": [
+    "botania:mana_detector"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.ov_botany.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "botania:livingwood_twig"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.ov_botany.stage_1",
+      "recipes": [
+        "circles_cogs:ov/magic/botany/botania_mana_detector",
+        "circles_cogs:ov/magic/botany/botania_drum_wild",
+        "circles_cogs:ov/magic/botany/botania_drum_gathering",
+        "circles_cogs:ov/magic/botany/botania_drum_canopy",
+        "circles_cogs:ov/magic/botany/botania_conjuration_catalyst"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:victus",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    }
+  ],
+  "complexity": 1
+}

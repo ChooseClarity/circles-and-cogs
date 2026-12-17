@@ -1,0 +1,13 @@
+name = "Animal Garden - White Rhinoceros"
+filename = "animalgarden-whiterhinoceros-1.0.0-neoforge-1.21.1-21.1.213.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3f1115b230841545bc6e6207d6b8e37146ce688f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7156208
+project-id = 1373457

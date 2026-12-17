@@ -1,0 +1,13 @@
+name = "Animal Garden - Manatee"
+filename = "animalgarden-manatee-1.0.0-neoforge-1.21.1-21.1.209.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8eb67da5f2912b38ba67496e06e403e0f219b787"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7073623
+project-id = 1354749

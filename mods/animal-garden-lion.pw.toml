@@ -1,0 +1,13 @@
+name = "Animal Garden - Lion"
+filename = "animalgarden-lion-1.0.0-neoforge-1.21.1-21.1.218.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3b8429f85dd380155e0d216048cf1806be1195e0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7525034
+project-id = 1443995

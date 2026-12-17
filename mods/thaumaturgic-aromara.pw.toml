@@ -1,0 +1,13 @@
+name = "Thaumaturgic Aromara"
+filename = "aromara-1.21.1-0.7.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "07c10012bddd24dec649a04ce4d10d1dfd8dd1f9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9965308
+project-id = 1822847

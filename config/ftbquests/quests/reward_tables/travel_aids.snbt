@@ -1,0 +1,79 @@
+{
+	id: "28F78F05C4BD9C55"
+	empty_weight: 0.0f
+	loot_size: 1
+	hide_tooltip: false
+	use_title: true
+	rewards: [
+		{
+			id: "1C8D60F2769DC4E3"
+			type: "item"
+			item: {
+				count: 1
+				id: "naturescompass:naturescompass"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "35F2E7E5976B2BF1"
+			type: "item"
+			item: {
+				count: 1
+				id: "supplementaries:rope"
+			}
+			count: 64
+			weight: 1.0f
+		}
+		{
+			id: "1BD6208909D9C156"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:saddle"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "5C9E46348E4D2BD9"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:spyglass"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "0BDF3DB9E103D959"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 8
+			weight: 1.0f
+		}
+		{
+			id: "6EEE3ACC1C95C74C"
+			type: "item"
+			item: {
+				count: 1
+				id: "supplementaries:altimeter"
+			}
+			count: 1
+			weight: 1.0f
+		}
+		{
+			id: "48DC28679E1CBA03"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:recovery_compass"
+			}
+			count: 1
+			weight: 1.0f
+		}
+	]
+}

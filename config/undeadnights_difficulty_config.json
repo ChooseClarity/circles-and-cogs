@@ -1,0 +1,293 @@
+{
+ "dynamicScaling": {
+  "dynamicScalingEnabled": false,
+  "healthScalePerPlayer": 0.05,
+  "damageScalePerPlayer": 0.05,
+  "speedScalePerPlayer": 0.0,
+  "armorScalePerPlayer": 0.0,
+  "hordeScalePerPlayer": 0.0,
+  "daysBetweenScaleIncreases": 10.0,
+  "daysHealthScaleIncrease": 0.05,
+  "daysDamageScaleIncrease": 0.05,
+  "daysSpeedScaleIncrease": 0.0,
+  "daysArmorScaleIncrease": 0.0,
+  "daysHordeScaleIncrease": 0.0,
+  "maxHealthScale": 2.0,
+  "maxDamageScale": 2.0,
+  "maxSpeedScale": 2.0,
+  "maxArmorScale": 2.0,
+  "maxHordeScale": 2.0
+ },
+ "difficultyLevels": [
+  {
+   "difficultyName": "I - Restless",
+   "minStartDay": 0,
+   "maxStartDay": 0,
+   "chanceForDifficultyLevelSwitch": 100,
+   "difficultySettingsHordeNights": {
+    "daysBetweenHordeNights": 10,
+    "chanceForHordeNight": 0,
+    "spawnAdditionalWaves": true,
+    "requirePreviousWaveClear": false,
+    "cooldownBetweenWaves": 45,
+    "chanceForAdditionalWave": 5,
+    "allDayLongHordeNights": false,
+    "maxHordesPerHordeNight": 0,
+    "numberOfPlayersToGetHordePerHordeEvent": 5
+   },
+   "difficultySettingsHordeMobs": {
+    "updateHordeMobAttributes": false,
+    "updateAttributesOfThirdPartyMobs": false,
+    "healthAttributeScaleFactor": 1.0,
+    "damageAttributeScaleFactor": 1.0,
+    "speedAttributeScaleFactor": 1.0,
+    "armorAttributeScaleFactor": 1.0,
+    "hordeMobsTrackingRange": 128.0,
+    "hordeZombiesBurnInTheSun": false,
+    "vanillaZombiesBurnInTheSun": true,
+    "hordeZombiesAreFasterOnWater": false,
+    "hordeMobsCanClimbEachOther": true,
+    "blockBreaking": false,
+    "blockBreakingTier": 1
+   },
+   "difficultySettingsHordes": {
+    "hordeSizeScaleFactor": 0.6,
+    "enableRandomHordes": false,
+    "chanceForRandomHorde": 15,
+    "hordeSelectionMode": "sequential",
+    "listOfPossibleHordes": [
+     1
+    ],
+    "bossHordeEnabled": false,
+    "bossHordeId": 1
+   },
+   "difficultySettingsLureEffect": {
+    "enableLureHordeEffect": true,
+    "nonHordeZombiesCanCauseLureHordeEffect": true,
+    "chanceForLureHordeEffect": 0.07,
+    "durationForLureHordeEffect": 60,
+    "lureHordeEffectSpawnsHorde": false,
+    "chanceForLureEffectToSpawnHorde": 0.2,
+    "strongLureHordeEffectSpawnsHorde": false
+   }
+  },
+  {
+   "difficultyName": "II - Rot & Bone",
+   "minStartDay": 60,
+   "maxStartDay": 60,
+   "chanceForDifficultyLevelSwitch": 100,
+   "difficultySettingsHordeNights": {
+    "daysBetweenHordeNights": 8,
+    "chanceForHordeNight": 0,
+    "spawnAdditionalWaves": true,
+    "requirePreviousWaveClear": false,
+    "cooldownBetweenWaves": 45,
+    "chanceForAdditionalWave": 8,
+    "allDayLongHordeNights": false,
+    "maxHordesPerHordeNight": 0,
+    "numberOfPlayersToGetHordePerHordeEvent": 5
+   },
+   "difficultySettingsHordeMobs": {
+    "updateHordeMobAttributes": true,
+    "updateAttributesOfThirdPartyMobs": false,
+    "healthAttributeScaleFactor": 1.1,
+    "damageAttributeScaleFactor": 1.06,
+    "speedAttributeScaleFactor": 1.0,
+    "armorAttributeScaleFactor": 1.1,
+    "hordeMobsTrackingRange": 128.0,
+    "hordeZombiesBurnInTheSun": false,
+    "vanillaZombiesBurnInTheSun": true,
+    "hordeZombiesAreFasterOnWater": false,
+    "hordeMobsCanClimbEachOther": true,
+    "blockBreaking": true,
+    "blockBreakingTier": 1
+   },
+   "difficultySettingsHordes": {
+    "hordeSizeScaleFactor": 0.85,
+    "enableRandomHordes": false,
+    "chanceForRandomHorde": 15,
+    "hordeSelectionMode": "random",
+    "listOfPossibleHordes": [
+     1,
+     2
+    ],
+    "bossHordeEnabled": false,
+    "bossHordeId": 1
+   },
+   "difficultySettingsLureEffect": {
+    "enableLureHordeEffect": true,
+    "nonHordeZombiesCanCauseLureHordeEffect": true,
+    "chanceForLureHordeEffect": 0.07,
+    "durationForLureHordeEffect": 60,
+    "lureHordeEffectSpawnsHorde": false,
+    "chanceForLureEffectToSpawnHorde": 0.2,
+    "strongLureHordeEffectSpawnsHorde": false
+   }
+  },
+  {
+   "difficultyName": "III - Whispers of the Mind",
+   "minStartDay": 150,
+   "maxStartDay": 150,
+   "chanceForDifficultyLevelSwitch": 100,
+   "difficultySettingsHordeNights": {
+    "daysBetweenHordeNights": 7,
+    "chanceForHordeNight": 0,
+    "spawnAdditionalWaves": true,
+    "requirePreviousWaveClear": false,
+    "cooldownBetweenWaves": 45,
+    "chanceForAdditionalWave": 10,
+    "allDayLongHordeNights": false,
+    "maxHordesPerHordeNight": 0,
+    "numberOfPlayersToGetHordePerHordeEvent": 5
+   },
+   "difficultySettingsHordeMobs": {
+    "updateHordeMobAttributes": true,
+    "updateAttributesOfThirdPartyMobs": true,
+    "healthAttributeScaleFactor": 1.25,
+    "damageAttributeScaleFactor": 1.15,
+    "speedAttributeScaleFactor": 1.0,
+    "armorAttributeScaleFactor": 1.25,
+    "hordeMobsTrackingRange": 128.0,
+    "hordeZombiesBurnInTheSun": false,
+    "vanillaZombiesBurnInTheSun": true,
+    "hordeZombiesAreFasterOnWater": false,
+    "hordeMobsCanClimbEachOther": true,
+    "blockBreaking": true,
+    "blockBreakingTier": 2
+   },
+   "difficultySettingsHordes": {
+    "hordeSizeScaleFactor": 1.05,
+    "enableRandomHordes": false,
+    "chanceForRandomHorde": 15,
+    "hordeSelectionMode": "random",
+    "listOfPossibleHordes": [
+     2,
+     3,
+     4
+    ],
+    "bossHordeEnabled": false,
+    "bossHordeId": 1
+   },
+   "difficultySettingsLureEffect": {
+    "enableLureHordeEffect": true,
+    "nonHordeZombiesCanCauseLureHordeEffect": true,
+    "chanceForLureHordeEffect": 0.07,
+    "durationForLureHordeEffect": 60,
+    "lureHordeEffectSpawnsHorde": false,
+    "chanceForLureEffectToSpawnHorde": 0.2,
+    "strongLureHordeEffectSpawnsHorde": false
+   }
+  },
+  {
+   "difficultyName": "IV - The Procession",
+   "minStartDay": 270,
+   "maxStartDay": 270,
+   "chanceForDifficultyLevelSwitch": 100,
+   "difficultySettingsHordeNights": {
+    "daysBetweenHordeNights": 6,
+    "chanceForHordeNight": 0,
+    "spawnAdditionalWaves": true,
+    "requirePreviousWaveClear": false,
+    "cooldownBetweenWaves": 45,
+    "chanceForAdditionalWave": 12,
+    "allDayLongHordeNights": false,
+    "maxHordesPerHordeNight": 0,
+    "numberOfPlayersToGetHordePerHordeEvent": 5
+   },
+   "difficultySettingsHordeMobs": {
+    "updateHordeMobAttributes": true,
+    "updateAttributesOfThirdPartyMobs": true,
+    "healthAttributeScaleFactor": 1.5,
+    "damageAttributeScaleFactor": 1.3,
+    "speedAttributeScaleFactor": 1.0,
+    "armorAttributeScaleFactor": 1.5,
+    "hordeMobsTrackingRange": 128.0,
+    "hordeZombiesBurnInTheSun": false,
+    "vanillaZombiesBurnInTheSun": true,
+    "hordeZombiesAreFasterOnWater": false,
+    "hordeMobsCanClimbEachOther": true,
+    "blockBreaking": true,
+    "blockBreakingTier": 2
+   },
+   "difficultySettingsHordes": {
+    "hordeSizeScaleFactor": 1.25,
+    "enableRandomHordes": false,
+    "chanceForRandomHorde": 15,
+    "hordeSelectionMode": "random",
+    "listOfPossibleHordes": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "bossHordeEnabled": true,
+    "bossHordeId": 7
+   },
+   "difficultySettingsLureEffect": {
+    "enableLureHordeEffect": true,
+    "nonHordeZombiesCanCauseLureHordeEffect": true,
+    "chanceForLureHordeEffect": 0.07,
+    "durationForLureHordeEffect": 60,
+    "lureHordeEffectSpawnsHorde": false,
+    "chanceForLureEffectToSpawnHorde": 0.2,
+    "strongLureHordeEffectSpawnsHorde": false
+   }
+  },
+  {
+   "difficultyName": "V - The Pit Opens",
+   "minStartDay": 420,
+   "maxStartDay": 420,
+   "chanceForDifficultyLevelSwitch": 100,
+   "difficultySettingsHordeNights": {
+    "daysBetweenHordeNights": 5,
+    "chanceForHordeNight": 0,
+    "spawnAdditionalWaves": true,
+    "requirePreviousWaveClear": false,
+    "cooldownBetweenWaves": 45,
+    "chanceForAdditionalWave": 15,
+    "allDayLongHordeNights": false,
+    "maxHordesPerHordeNight": 0,
+    "numberOfPlayersToGetHordePerHordeEvent": 5
+   },
+   "difficultySettingsHordeMobs": {
+    "updateHordeMobAttributes": true,
+    "updateAttributesOfThirdPartyMobs": true,
+    "healthAttributeScaleFactor": 1.75,
+    "damageAttributeScaleFactor": 1.45,
+    "speedAttributeScaleFactor": 1.0,
+    "armorAttributeScaleFactor": 1.75,
+    "hordeMobsTrackingRange": 128.0,
+    "hordeZombiesBurnInTheSun": false,
+    "vanillaZombiesBurnInTheSun": true,
+    "hordeZombiesAreFasterOnWater": false,
+    "hordeMobsCanClimbEachOther": true,
+    "blockBreaking": true,
+    "blockBreakingTier": 3
+   },
+   "difficultySettingsHordes": {
+    "hordeSizeScaleFactor": 1.45,
+    "enableRandomHordes": false,
+    "chanceForRandomHorde": 15,
+    "hordeSelectionMode": "random",
+    "listOfPossibleHordes": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "bossHordeEnabled": true,
+    "bossHordeId": 9
+   },
+   "difficultySettingsLureEffect": {
+    "enableLureHordeEffect": true,
+    "nonHordeZombiesCanCauseLureHordeEffect": true,
+    "chanceForLureHordeEffect": 0.07,
+    "durationForLureHordeEffect": 60,
+    "lureHordeEffectSpawnsHorde": false,
+    "chanceForLureEffectToSpawnHorde": 0.2,
+    "strongLureHordeEffectSpawnsHorde": false
+   }
+  }
+ ],
+ "difficultyConfigVersion": 2
+}

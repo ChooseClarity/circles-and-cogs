@@ -1,0 +1,13 @@
+name = "The Deep Void (Unofficial Port)"
+filename = "the-deep-void-neoforge-1.99.3.1.10-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9b22a58109bcf08b23978d763e6e387fb79dcc42"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9932160
+project-id = 1775380

@@ -1,0 +1,69 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.ov_arcana_inf.title",
+  "parents": [
+    "circles_cogs:ov_arcana",
+    "circles_cogs:borrowed_infusions"
+  ],
+  "column": 6,
+  "row": 6,
+  "icons": [
+    "minecraft:beacon"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.ov_arcana_inf.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "minecraft:nether_star"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.ov_arcana_inf.stage_1",
+      "recipes": [
+        "circles_cogs:ov/magic/arcana/thaumaturge_ring_fancy",
+        "circles_cogs:ov/magic/arcana/thaumaturge_amulet_fancy",
+        "circles_cogs:ov/magic/arcana/thaumaturge_girdle_fancy",
+        "circles_cogs:ov/magic/arcana/thaumaturge_verdant_charm",
+        "circles_cogs:ov/magic/arcana/thaumaturgicconcilium_verdant_band",
+        "circles_cogs:ov/magic/arcana/automagia_hourglass",
+        "circles_cogs:ov/magic/arcana/aromara_brazier_cart",
+        "circles_cogs:ov/magic/arcana/thaumaturgicbases_void_flint_and_steel",
+        "circles_cogs:ov/magic/arcana/thaumaturgicbases_void_shears",
+        "circles_cogs:ov/magic/arcana/thaumaturgicbases_eldritch_ark",
+        "circles_cogs:ov/magic/arcana/thaumaturgictinkerer_infused_inkwell",
+        "circles_cogs:ov/magic/arcana/thaumaturgictinkerer_dark_quartz",
+        "circles_cogs:ov/vanilla/arcana/minecraft_beacon",
+        "circles_cogs:ov/vanilla/arcana/minecraft_conduit",
+        "circles_cogs:ov/vanilla/arcana/minecraft_end_crystal",
+        "circles_cogs:ov/vanilla/arcana/minecraft_respawn_anchor"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:lux",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}

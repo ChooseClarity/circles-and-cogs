@@ -1,0 +1,13 @@
+name = "Animal Garden - Bull Shark"
+filename = "animalgarden-bullshark-1.1.0-neoforge-1.21.1-21.1.210.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "29128d349b52de19f43249265a84f53a2c397864"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7230622
+project-id = 1363244

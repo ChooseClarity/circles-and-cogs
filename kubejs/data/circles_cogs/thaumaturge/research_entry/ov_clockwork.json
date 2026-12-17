@@ -1,0 +1,106 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.ov_clockwork.title",
+  "parents": [
+    "circles_cogs:clockwork_sight"
+  ],
+  "column": 4,
+  "row": 4,
+  "icons": [
+    "create:brass_tunnel"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.ov_clockwork.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 2
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "create:brass_casing"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.ov_clockwork.stage_1",
+      "recipes": [
+        "circles_cogs:ov/create/clockwork/create_brass_funnel",
+        "circles_cogs:ov/create/clockwork/create_portable_storage_interface",
+        "circles_cogs:ov/create/clockwork/create_portable_fluid_interface",
+        "circles_cogs:ov/create/clockwork/create_repackager",
+        "circles_cogs:ov/create/clockwork/create_windmill_bearing",
+        "circles_cogs:ov/create/clockwork/create_peculiar_bell",
+        "circles_cogs:ov/create/clockwork/create_integrated_farming_roost",
+        "circles_cogs:ov/create/clockwork/create_connected_vertical_brass_gearbox",
+        "circles_cogs:ov/create/clockwork/create_connected_inventory_bridge",
+        "circles_cogs:ov/create/clockwork/create_connected_sequenced_pulse_generator",
+        "circles_cogs:ov/create/clockwork/create_connected_dashboard",
+        "circles_cogs:ov/create/clockwork/dndesires_gold_mixer",
+        "circles_cogs:ov/create/clockwork/dndesires_smart_hopper",
+        "circles_cogs:ov/create/clockwork/createdieselgenerators_bulk_fermenter",
+        "circles_cogs:ov/create/clockwork/createdieselgenerators_distillation_controller",
+        "circles_cogs:ov/create/clockwork/createbigcannons_cannon_carriage",
+        "circles_cogs:ov/create/clockwork/createbigcannons_worm_head",
+        "circles_cogs:ov/create/clockwork/createbigcannons_ram_rod",
+        "circles_cogs:ov/create/clockwork/createbigcannons_autocannon_ammo_container",
+        "circles_cogs:ov/create/clockwork/createbigcannons_proximity_fuze",
+        "circles_cogs:ov/create/clockwork/createbigcannons_wired_fuze",
+        "circles_cogs:ov/create/clockwork/createbigcannons_delayed_inertia_fuze",
+        "circles_cogs:ov/create/clockwork/createbigcannons_big_cartridge_sheet",
+        "circles_cogs:ov/create/clockwork/createbigcannons_flak_autocannon_round",
+        "circles_cogs:ov/create/clockwork/simulated_torsion_spring",
+        "circles_cogs:ov/create/clockwork/simulated_analog_transmission",
+        "circles_cogs:ov/create/clockwork/simulated_optical_sensor",
+        "circles_cogs:ov/create/clockwork/simulated_laser_sensor",
+        "circles_cogs:ov/create/clockwork/simulated_auger_shaft",
+        "circles_cogs:ov/create/clockwork/simulated_red_portable_engine",
+        "circles_cogs:ov/create/clockwork/createpropulsion_liquid_burner",
+        "circles_cogs:ov/create/clockwork/createpropulsion_stirling_engine",
+        "circles_cogs:ov/create/clockwork/createpropulsion_cable_relay",
+        "circles_cogs:ov/create/clockwork/createpropulsion_redstone_transmission",
+        "circles_cogs:ov/create/clockwork/create_radar_monitor",
+        "circles_cogs:ov/create/clockwork/create_radar_data_link",
+        "circles_cogs:ov/create/clockwork/create_radar_ident_filter_item",
+        "circles_cogs:ov/create/clockwork/create_things_and_misc_blaze_ballon",
+        "circles_cogs:ov/create/clockwork/create_sa_copper_magnet",
+        "circles_cogs:ov/create/clockwork/create_sa_fan_component",
+        "circles_cogs:ov/create/clockwork/createestrogen_centrifuge",
+        "circles_cogs:ov/create/clockwork/tfmg_blast_furnace_reinforcement",
+        "circles_cogs:ov/create/clockwork/tfmg_blast_furnace_hatch",
+        "circles_cogs:ov/create/clockwork/tfmg_fireclay",
+        "circles_cogs:ov/create/clockwork/tfmg_cast_iron_chemical_vat",
+        "circles_cogs:ov/create/clockwork/tfmg_cast_iron_flywheel",
+        "circles_cogs:ov/create/clockwork/tfmg_copper_truss",
+        "circles_cogs:ov/create/clockwork/tfmg_cooling_fluid_bottle",
+        "circles_cogs:ov/create/clockwork/tfmg_multimeter",
+        "circles_cogs:ov/create/clockwork/tfmg_fire_extinguisher",
+        "circles_cogs:ov/create/clockwork/tfmg_rebar_pile",
+        "circles_cogs:ov/create/clockwork/tfmg_rebar_floor",
+        "circles_cogs:ov/create/clockwork/create_new_age_electrical_connector",
+        "circles_cogs:ov/create/clockwork/create_new_age_overcharged_iron_wire"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:fabrico",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

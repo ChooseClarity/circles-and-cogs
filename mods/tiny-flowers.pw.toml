@@ -1,0 +1,13 @@
+name = "Tiny Flowers"
+filename = "tiny_flowers-neoforge-1.21.1-2.1.1-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "62c98e8306573d51645f256be902730cb32257e7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9859179
+project-id = 1183435

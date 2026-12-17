@@ -1,0 +1,21 @@
+// Circles & Cogs - Tier 3 - Steel, Sky & Infusion
+// SPOILERS: recipe changes for this tier. Generated from the pack's own recipe files.
+
+ServerEvents.recipes(event => {
+  // Infusion Matrix needs a precision mechanism at its crown
+  event.remove({ id: 'thaumaturge:arcane_workbench/infusion_matrix' })
+  event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:aer"}, {"aspect": "thaumaturge:ignis"}, {"aspect": "thaumaturge:terra"}, {"aspect": "thaumaturge:aqua"}, {"aspect": "thaumaturge:ordo"}, {"aspect": "thaumaturge:perditio"}], "key": {"N": {"tag": "thaumaturge:nitors"}, "S": {"item": "thaumaturge:stone_arcane_brick"}, "M": {"item": "create:precision_mechanism"}}, "pattern": ["SMS", " N ", "S S"], "research": {"entry": "thaumaturge:infusion", "stage": 1}, "result": {"count": 1, "id": "thaumaturge:infusion_matrix"}, "vis": 150}).id("thaumaturge:arcane_workbench/infusion_matrix")
+
+  // Blast furnace output is warded with a thaumium plate
+  event.remove({ id: 'tfmg:crafting/materials/blast_furnace_output' })
+  event.custom({"type": "minecraft:crafting_shaped", "category": "misc", "key": {"B": {"item": "tfmg:fireproof_bricks"}, "C": {"item": "tfmg:cast_iron_pipe"}, "Q": {"tag": "c:storage_blocks/cast_iron"}, "X": {"item": "thaumaturge:plate_thaumium"}}, "pattern": ["BCB", "CQC", "BXB"], "result": {"count": 1, "id": "tfmg:blast_furnace_output"}}).id("tfmg:crafting/materials/blast_furnace_output")
+
+  // Levitite blend needs sky-stuff: an ambrosium shard and an Aer crystal
+  event.remove({ id: 'aeronautics:mixing/levitite_blend' })
+  event.custom({"type": "create:mixing", "heat_requirement": "heated", "ingredients": [{"item": "aeronautics:end_stone_powder"}, {"item": "aeronautics:end_stone_powder"}, {"item": "aeronautics:end_stone_powder"}, {"item": "aeronautics:end_stone_powder"}, {"item": "create:zinc_nugget"}, {"item": "create:zinc_nugget"}, {"item": "aether:ambrosium_shard"}, {"item": "thaumaturge:crystal_aer"}, {"type": "neoforge:tag", "amount": 500, "tag": "c:water"}], "results": [{"amount": 500, "id": "aeronautics:levitite_blend"}]}).id("aeronautics:mixing/levitite_blend")
+
+  // Blood altar base needs thaumium OR steel (two roads)
+  event.remove({ id: 'neovitae:ara_vitae' })
+  event.custom({"type": "minecraft:crafting_shaped", "category": "misc", "key": {"f": {"item": "minecraft:furnace"}, "g": {"tag": "c:ingots/gold"}, "s": {"tag": "neovitae:vitae_stone"}, "T": [{"item": "thaumaturge:ingot_thaumium"}, {"item": "tfmg:steel_ingot"}]}, "pattern": ["s s", "sfs", "gTg"], "result": {"count": 1, "id": "neovitae:ara_vitae"}}).id("neovitae:ara_vitae")
+
+})

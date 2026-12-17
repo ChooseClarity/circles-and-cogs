@@ -1,0 +1,53 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.the_braid.title",
+  "parents": [
+    "thaumaturge:first_steps"
+  ],
+  "column": 0,
+  "row": 4,
+  "icons": [
+    "kubejs:arcane_cog"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.the_braid.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:basics",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "create:cogwheel"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.the_braid.stage_1"
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 3
+    }
+  ],
+  "complexity": 1,
+  "meta": [
+    "round"
+  ]
+}

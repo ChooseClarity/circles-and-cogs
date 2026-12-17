@@ -1,0 +1,13 @@
+name = "Animal Garden - Snow Leopard"
+filename = "animalgarden-snowleopard-1.0.0-neoforge-1.21.1-21.1.219.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c25231b32fbe747158881a8b25f9221921f0daaf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7709629
+project-id = 1477415

@@ -1,0 +1,13 @@
+name = "Gravestone x Curios API Compat"
+filename = "gravestonecurioscompat-1.21.1-NeoForge-4.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "51c52fa60bb9cdcd5af05a501d3edceec5168b0a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9541637
+project-id = 1139062

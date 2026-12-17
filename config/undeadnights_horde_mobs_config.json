@@ -1,0 +1,597 @@
+{
+  "configVariant": 2,
+  "maxWaveSize": 25,
+  "dimension": "minecraft:overworld",
+  "defaultMobId": "undeadnights:horde_zombie",
+  "defaultMobTrackingRange": 128.0,
+  "extraSpawnInfo": "none",
+  "nbtTags": "",
+  "targetEntities": [],
+  "defaultHordeId": 1,
+  "hordes": [
+    {
+      "hordeId": 1,
+      "hordeName": "The Restless Dead",
+      "dimension": "minecraft:overworld",
+      "horde1": [
+        {
+          "mobId": "undeadnights:horde_zombie",
+          "spawnChance": 100,
+          "countMin": 6,
+          "countMax": 10,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "minecraft:zombie",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 4,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "minecraft:skeleton",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        }
+      ]
+    },
+    {
+      "hordeId": 2,
+      "hordeName": "Rot and Bone",
+      "dimension": "minecraft:overworld",
+      "horde2": [
+        {
+          "mobId": "undeadnights:horde_zombie",
+          "spawnChance": 100,
+          "countMin": 6,
+          "countMax": 10,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "minecraft:husk",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 4,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "minecraft:stray",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "undeadnights:elite_zombie",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "undeadnights:demolition_zombie",
+          "spawnChance": 60,
+          "countMin": 1,
+          "countMax": 1,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "tnt:5",
+          "nbtTags": ""
+        }
+      ]
+    },
+    {
+      "hordeId": 3,
+      "hordeName": "The Brainy Shamble",
+      "dimension": "minecraft:overworld",
+      "horde3": [
+        {
+          "mobId": "undeadnights:horde_zombie",
+          "spawnChance": 100,
+          "countMin": 5,
+          "countMax": 8,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturge:brainy_zombie",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 4,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturge:brainy_husk",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturge:inhabited_zombie",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "undeadnights:elite_zombie",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturgicconcilium:mad_thaumaturge",
+          "spawnChance": 70,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturgicconcilium:dissolved",
+          "spawnChance": 70,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        }
+      ]
+    },
+    {
+      "hordeId": 4,
+      "hordeName": "The Crimson Procession",
+      "dimension": "minecraft:overworld",
+      "horde4": [
+        {
+          "mobId": "undeadnights:horde_zombie",
+          "spawnChance": 100,
+          "countMin": 4,
+          "countMax": 6,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturge:cultist_knight",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 4,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturge:cultist_cleric",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturge:cultist_ranger",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturgicconcilium:thaumaturge",
+          "spawnChance": 80,
+          "countMin": 1,
+          "countMax": 1,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturgicconcilium:paranoid_warrior",
+          "spawnChance": 60,
+          "countMin": 2,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        }
+      ]
+    },
+    {
+      "hordeId": 5,
+      "hordeName": "Echoes from Below",
+      "dimension": "minecraft:overworld",
+      "horde5": [
+        {
+          "mobId": "undeadnights:horde_zombie",
+          "spawnChance": 100,
+          "countMin": 5,
+          "countMax": 8,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "deeperdarker:shattered",
+          "spawnChance": 100,
+          "countMin": 3,
+          "countMax": 5,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "minecraft:wither_skeleton",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "undeadnights:elite_zombie",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "undeadnights:demolition_zombie",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "tnt:5",
+          "nbtTags": ""
+        }
+      ]
+    },
+    {
+      "hordeId": 6,
+      "hordeName": "The Hollow Congregation",
+      "dimension": "minecraft:overworld",
+      "horde6": [
+        {
+          "mobId": "undeadnights:horde_zombie",
+          "spawnChance": 100,
+          "countMin": 4,
+          "countMax": 6,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "the_deep_void:rotten_corpse",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 4,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "the_deep_void:hollowed",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "the_deep_void:rotten_cult_member",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "the_deep_void:damned",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturgicconcilium:burned_witch",
+          "spawnChance": 60,
+          "countMin": 1,
+          "countMax": 1,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturgicconcilium:sloppy_alchemist",
+          "spawnChance": 60,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        }
+      ]
+    },
+    {
+      "hordeId": 7,
+      "hordeName": "BOSS - Night of the Crimson Leader",
+      "dimension": "minecraft:overworld",
+      "horde7": [
+        {
+          "mobId": "thaumaturge:cultist_leader",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 1,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturge:cultist_knight",
+          "spawnChance": 100,
+          "countMin": 4,
+          "countMax": 6,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturge:cultist_cleric",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturge:giant_brainy_zombie",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 1,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "undeadnights:elite_zombie",
+          "spawnChance": 100,
+          "countMin": 3,
+          "countMax": 5,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "undeadnights:demolition_zombie",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "tnt:5",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturgicconcilium:paranoid_warrior",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturgicconcilium:mad_thaumaturge",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        }
+      ]
+    },
+    {
+      "hordeId": 8,
+      "hordeName": "The Taint Tide",
+      "dimension": "minecraft:overworld",
+      "horde8": [
+        {
+          "mobId": "undeadnights:horde_zombie",
+          "spawnChance": 100,
+          "countMin": 5,
+          "countMax": 8,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturge:taint_crawler",
+          "spawnChance": 100,
+          "countMin": 4,
+          "countMax": 6,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturge:eldritch_crab",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 4,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturge:mind_spider",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "witchery:spectre",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturgicconcilium:overanimated",
+          "spawnChance": 80,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturgicconcilium:quicksilver_elemental",
+          "spawnChance": 80,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        }
+      ]
+    },
+    {
+      "hordeId": 9,
+      "hordeName": "BOSS - The Pit Opens",
+      "dimension": "minecraft:overworld",
+      "horde9": [
+        {
+          "mobId": "the_deep_void:executioner",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 1,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "the_deep_void:gravekeeper",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 2,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "deeperdarker:stalker",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 1,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "the_deep_void:penitent",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "undeadnights:horde_zombie",
+          "spawnChance": 100,
+          "countMin": 8,
+          "countMax": 12,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "undeadnights:elite_zombie",
+          "spawnChance": 100,
+          "countMin": 3,
+          "countMax": 5,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "undeadnights:demolition_zombie",
+          "spawnChance": 100,
+          "countMin": 2,
+          "countMax": 3,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "tnt:5",
+          "nbtTags": ""
+        },
+        {
+          "mobId": "thaumaturgicconcilium:vengeful_golem",
+          "spawnChance": 100,
+          "countMin": 1,
+          "countMax": 1,
+          "mobTrackingRange": 128.0,
+          "extraSpawnInfo": "none",
+          "nbtTags": ""
+        }
+      ]
+    }
+  ],
+  "hordeMobs": [
+    {
+      "mobId": "undeadnights:elite_zombie",
+      "spawnChance": 3,
+      "mobTrackingRange": 128.0,
+      "extraSpawnInfo": "none",
+      "nbtTags": ""
+    },
+    {
+      "mobId": "undeadnights:demolition_zombie",
+      "spawnChance": 6,
+      "mobTrackingRange": 128.0,
+      "extraSpawnInfo": "tnt:5",
+      "nbtTags": ""
+    }
+  ],
+  "internalConfigVersion": 1
+}

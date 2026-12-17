@@ -1,0 +1,13 @@
+name = "Animal Garden - Hippopotamus"
+filename = "animalgarden-hippopotamus-1.0.0-neoforge-1.21.1-21.1.219.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ae5fbaaae6374f0868e331859d67f32a2bfba860"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7572866
+project-id = 1453322

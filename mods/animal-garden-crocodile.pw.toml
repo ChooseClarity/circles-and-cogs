@@ -1,0 +1,13 @@
+name = "Animal Garden - Crocodile"
+filename = "animalgarden-crocodile-1.0.0-neoforge-1.21.1-21.1.219.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6ed6f1efad2a0bebaacd3f3b797815d4e11c7918"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7616390
+project-id = 1460775

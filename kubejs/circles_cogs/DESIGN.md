@@ -1,0 +1,421 @@
+# Circles & Cogs - Design notes
+
+> **SPOILERS.** This file lists every recipe change in the pack. Players who want surprises should not read past this line.
+
+## Shape of the pack
+
+Two braided strands, cogs (Create and addons) and circles (Thaumaturge, Botania, NeoVitae, Witchery), climb five tiers to a capstone. Each tier's key machines borrow one ingredient from another strand, so progress means a little of several mods at a time. Side dimensions (Aether, Otherside, Deep Void, Alfheim, Infinite Dimensions) supply materials at fixed points.
+
+Design rules:
+- Gates add one cross-mod ingredient to an existing recipe. They never invent new grind.
+- Where it makes sense there are two roads (brass: mixing or crucible; blood altar: thaumium or steel).
+- Later tiers unlock cheaper versions of earlier bottlenecks (see Easing).
+- ProjectE is the reward at the end, not a shortcut at the start.
+
+## Recipe gates
+
+Gates that replace a recipe keep its original ID, so mod guidebooks show the new version.
+
+### Tier 1 - The Spark
+
+- Crucible: dust a Create Basin instead of a cauldron - `thaumaturge:dust_trigger/cauldron_to_crucible`
+- Brass: mixing needs a pinch of Salis Mundus (batched so salis is not a bottleneck) - `create:mixing/brass_ingot`
+- Blazing Hot molten brass also needs salis (batched: 8 ingots worth) - `blazinghot:mixing/molten_brass`
+
+### Tier 2 - Brass & Runes
+
+- Runic Altar is braced with a glyphed plate - `botania:runic_altar`
+- Runic Altar is braced with a glyphed plate - `botania:runic_altar_alt`
+- Precision Mechanism: one deploy step dusts it with mana powder - `create:sequenced_assembly/precision_mechanism`
+- Distillery is plumbed with a Create fluid pipe - `witchery:distillery`
+- Generator coils are wound around manasteel - `create_new_age:shaped/generator_coil`
+
+### Tier 3 - Steel, Sky & Infusion
+
+- Infusion Matrix needs a precision mechanism at its crown - `thaumaturge:arcane_workbench/infusion_matrix`
+- Blast furnace output is warded with a thaumium plate - `tfmg:crafting/materials/blast_furnace_output`
+- Levitite blend needs sky-stuff: an ambrosium shard and an Aer crystal - `aeronautics:mixing/levitite_blend`
+- Blood altar base needs thaumium OR steel (two roads) - `neovitae:ara_vitae`
+
+### Tier 4 - Bark, Blood & Alfheim
+
+- Terrestrial plate is set on thaumium - `botania:terra_plate`
+- Alfheim portal frame is weighted with enchanted gravitite - `botania:alfheim_portal`
+
+### Tier 5 - Void & Atom
+
+- Reactor rods are clad in void metal - `create_new_age:mechanical_crafting/reactor_rod`
+- The infinite altar needs a void-laced core (portal-collision shortcut removed) - `infinity:altar`
+
+### Capstone - The Philosopher's Stone
+
+- Philosopher's Stone: a 5x5 mechanical crafting of every road walked - `projecte:philosophers_stone`
+
+### Easing recipes
+
+- T3+: superheated mixing makes brass without salis - `circles_cogs:easing/brass_superheated`
+- T3+: superheated molten brass without salis - `circles_cogs:easing/molten_brass_superheated`
+- T3+: bulk livingrock in a basin - `circles_cogs:easing/livingrock_bulk`
+- T3+: bulk livingwood in a basin - `circles_cogs:easing/livingwood_bulk`
+- T4+: bulk thaumium from crystals and quicksilver - `circles_cogs:easing/thaumium_bulk`
+## Custom components
+
+Ten pack-only parts (`kubejs:*`), each made by joining two strands and each with a fully automatable recipe. Textures are in `kubejs/assets/kubejs/textures/item/` and can be replaced freely.
+
+| Component | Tier | Automatable recipe | Used in |
+|---|---|---|---|
+| arcane_cog | T1 | Heated mixer: 4 cogwheels + salis -> 4 (or 2 by hand at the arcane workbench) | 16 recipes: automagia, create, create_enchantment_industry, create_thaumaturgy, createbigcannons, createdieselgenerators, simulated |
+| mana_gear | T2 | Mana pool: arcane cog, 1500 mana | 15 recipes: aeronautics, botania, create_enchantment_industry, create_new_age, createdieselgenerators |
+| glyphed_plate | T2 | Sequenced assembly: brass sheet, deploy mana powder, deploy ordo crystal, press -> 2 | 16 recipes: automagia, create_thaumaturgy, simulated |
+| hex_plate | T2 | Heated mixer: 2 iron sheets + foul fume + 2 wood ash -> 2 | 12 recipes: createbigcannons, createdieselgenerators, witchery |
+| vis_capacitor | T3 | Sequenced assembly: overcharged iron sheet, aer + ignis crystals, copper wire, press | 9 recipes: create_new_age, create_thaumaturgy, createdieselgenerators, tfmg |
+| sanguine_ingot | T3 | Blood altar: steel ingot, 2000 LP | 9 recipes: biomancy, neovitae, witchery |
+| skyforged_frame | T3 | Mechanical crafting: 2 zanite, 2 levitite, gyroscopic mechanism -> 2 | 5 recipes: aeronautics, create_thaumaturgy, simulated |
+| vital_gel | T4 | Mixer: 2 flesh bits, bile, mana powder, 250 mB essentia vitae -> 2 | 12 recipes: biomancy, neovitae, witchery |
+| elven_circuit | T4 | Elven trade: TFMG circuit board + mana pearl | 9 recipes: botania, create_new_age, create_thaumaturgy, tfmg |
+| void_core | T5 | Infusion (Infusion Trigger automates it): elven circuit catalyst, void plates, soul shards, salis | 5 recipes: create_new_age, create_thaumaturgy, projecte |
+
+Extra automation route: enchanted gravitite in a heated mixer (gravitite ore + 2 ambrosium).
+
+Economy notes: early components come in batches (4 cogs per salis, 2 plates per assembly) because many machines use them; late components come singly and only a few recipes use them.
+
+## Cross-mod machines
+
+Important items whose only recipe now runs on another mod's crafter (new recipe IDs, originals removed). JEI notes on each item say where it is made.
+
+- `create:electron_tube` - `circles_cogs:crossmod/electron_tube_crucible`
+- `create:rose_quartz` - `circles_cogs:crossmod/rose_quartz_mana`
+- `thaumaturge:mechanism_simple` - `circles_cogs:crossmod/mechanism_simple_assembly`
+- `thaumaturge:fabric` - `circles_cogs:crossmod/fabric_spinning`
+- `thaumaturge:nitor_yellow` - `circles_cogs:crossmod/nitor_runic`
+- `botania:rune_water` - `circles_cogs:crossmod/rune_water_crucible`
+- `botania:rune_fire` - `circles_cogs:crossmod/rune_fire_crucible`
+- `botania:rune_earth` - `circles_cogs:crossmod/rune_earth_crucible`
+- `botania:rune_air` - `circles_cogs:crossmod/rune_air_crucible`
+- `botania:mana_string` - `circles_cogs:crossmod/mana_string_spinning`
+- `witchery:attuned_stone` - `circles_cogs:crossmod/attuned_stone_runic`
+- `witchery:ritual_chalk` - `circles_cogs:crossmod/ritual_chalk_compacting`
+- `neovitae:tabula_rasa` - `circles_cogs:crossmod/tabula_rasa_filling`
+- `neovitae:alchemy_flask` - `circles_cogs:crossmod/alchemy_flask_cauldron`
+- `biomancy:primordial_core` - `circles_cogs:crossmod/primordial_core_cauldron`
+- `deeperdarker:reinforced_echo_shard` - `circles_cogs:crossmod/reinforced_echo_infusion`
+
+### Round 2: finished machines, tools and products
+
+- `create:redstone_link` - `circles_cogs:crossmod/redstone_link_arcane`
+- `create:display_link` - `circles_cogs:crossmod/display_link_arcane`
+- `create:content_observer` - `circles_cogs:crossmod/content_observer_arcane`
+- `create:stockpile_switch` - `circles_cogs:crossmod/stockpile_switch_arcane`
+- `create:stock_ticker` - `circles_cogs:crossmod/stock_ticker_arcane`
+- `create:redstone_requester` - `circles_cogs:crossmod/redstone_requester_arcane`
+- `create:goggles` - `circles_cogs:crossmod/goggles_arcane`
+- `create:schematic_table` - `circles_cogs:crossmod/schematic_table_arcane`
+- `create:schematicannon` - `circles_cogs:crossmod/schematicannon_arcane`
+- `create:spout` - `circles_cogs:crossmod/spout_mana`
+- `create:hose_pulley` - `circles_cogs:crossmod/hose_pulley_runic`
+- `botania:hourglass` - `circles_cogs:crossmod/hourglass_mech`
+- `botania:forest_eye` - `circles_cogs:crossmod/forest_eye_mech`
+- `botania:prism` - `circles_cogs:crossmod/prism_mech`
+- `botania:corporea_crystal_cube` - `circles_cogs:crossmod/corporea_crystal_cube_mech`
+- `botania:spark` - `circles_cogs:crossmod/spark_mech`
+- `botania:corporea_funnel` - `circles_cogs:crossmod/corporea_funnel_mech`
+- `botania:corporea_retainer` - `circles_cogs:crossmod/corporea_retainer_mech`
+- `botania:cobble_rod` - `circles_cogs:crossmod/cobble_rod_arcane`
+- `botania:dirt_rod` - `circles_cogs:crossmod/dirt_rod_arcane`
+- `botania:fire_rod` - `circles_cogs:crossmod/fire_rod_arcane`
+- `botania:smelt_rod` - `circles_cogs:crossmod/smelt_rod_arcane`
+- `botania:divining_rod` - `circles_cogs:crossmod/divining_rod_arcane`
+- `botania:gravity_rod` - `circles_cogs:crossmod/gravity_rod_arcane`
+- `botania:rainbow_rod` - `circles_cogs:crossmod/rainbow_rod_arcane`
+- `botania:terraform_rod` - `circles_cogs:crossmod/terraform_rod_arcane`
+- `botania:missile_rod` - `circles_cogs:crossmod/missile_rod_arcane`
+- `botania:terra_sword` - `circles_cogs:crossmod/terra_sword_infusion`
+- `witchery:spinning_wheel` - `circles_cogs:crossmod/spinning_wheel_mech`
+- `witchery:cauldron` - `circles_cogs:crossmod/witch_cauldron_mech`
+- `witchery:brazier` - `circles_cogs:crossmod/brazier_runic`
+- `witchery:poppet` - `circles_cogs:crossmod/poppet_runic`
+- `witchery:broom` - `circles_cogs:crossmod/broom_infusion`
+- `thaumaturge:bellows` - `circles_cogs:crossmod/bellows_mech`
+- `thaumaturge:turret_basic` - `circles_cogs:crossmod/turret_basic_mech`
+- `thaumaturge:turret_advanced` - `circles_cogs:crossmod/turret_advanced_mech`
+- `thaumaturge:levitator` - `circles_cogs:crossmod/levitator_mech`
+- `thaumaturge:grapple_gun` - `circles_cogs:crossmod/grapple_gun_mech`
+- `thaumaturge:centrifuge` - `circles_cogs:crossmod/centrifuge_mech`
+- `create_new_age:basic_solar_heating_plate` - `circles_cogs:crossmod/solar_plate_runic`
+- `create_new_age:advanced_solar_heating_plate` - `circles_cogs:crossmod/adv_solar_plate_infusion`
+- `create_new_age:layered_magnet` - `circles_cogs:crossmod/layered_magnet_arcane`
+- `create_new_age:redstone_magnet` - `circles_cogs:crossmod/redstone_magnet_arcane`
+- `aeronautics:propeller_bearing` - `circles_cogs:crossmod/propeller_bearing_arcane`
+- `simulated:altitude_sensor` - `circles_cogs:crossmod/altitude_sensor_arcane`
+- `biomancy:decomposer` - `circles_cogs:crossmod/decomposer_infusion`
+- `create_enchantment_industry:experience_lantern` - `circles_cogs:crossmod/experience_lantern_cauldron`
+
+## ProjectE
+
+Every ProjectE and ProjectExtended item has a pack recipe on another mod's machine (only the config-disabled Tome is untouched). Storage-block unpacking, bag dyeing and fuel down-conversions are unchanged. Philosopher's-stone and bucket ingredients are replaced, since machines would consume them.
+
+| Machine | Recipes |
+|---|---|
+| create:mechanical_crafting | 32 |
+| thaumaturge:infusion | 27 |
+| witchery:spinning_wheel | 16 |
+| botania:runic_altar | 13 |
+| thaumaturge:arcane_workbench_shaped | 7 |
+| thaumaturge:crucible | 6 |
+| create:compacting | 5 |
+| create:mixing | 2 |
+| botania:terra_plate | 1 |
+
+Highlights: fuels and covalence dusts in the crucible; dark matter by infusion; red matter on the terrestrial plate; tools, armour and furnaces by mechanical crafters; rings and stones by infusion; collectors, relays and Klein-star merging on the runic altar; alchemical bags on the spinning wheel.
+
+## Research (Thaumonomicon)
+
+A "Circles & Cogs" category (unlocked after First Steps) holds 20 entries. Every new arcane-workbench, crucible and infusion recipe in the pack (74) requires one of them. Each entry needs a related item in hand plus observation or theory knowledge from the research table. Data lives in `kubejs/data/circles_cogs/thaumaturge/`, text in `kubejs/assets/circles_cogs/lang/en_us.json`.
+
+Entries: The Braid > Arcane Cog, Brewed Circuits > Runes of the Crucible > Flower-Mage Wands; Clockwork Sight > Sympathetic Links, Arcane Blueprints > Lodestone Lore, Skyward Engineering; Borrowed Infusions > Nothing, Held Still > Equivalent Exchange > Covalence and Fuel, Tables of Exchange, Dark Matter > Artifacts, Klein Stars > Condensation, Gem Armour.
+
+## Horde escalation (Undead Nights)
+
+Hordes come when you finish a chapter, not on a timer (server_scripts/circles_cogs/hordes_by_chapter.js, hand-written). Undead Nights' own horde nights are off: chanceForHordeNight 0 on every level, automatic progression off, lure effects no longer spawn hordes.
+
+Finishing a chapter's closing Braid quest queues a horde for the next sundown (overworld time 12000-22500, after a 20 s warning). Beds refuse to work while one is queued. Each step fires once per world (server persistentData cc_horde_step), so two FTB teams cannot double it. The script sets the Undead Nights level, picks the horde, spawns it on every overworld player, then sends a second wave 90 s later.
+
+| Closing quest | Level | Wave 1 | Wave 2 |
+|---|---|---|---|
+| Prologue: The Road Ahead | I | 1 Restless Dead | 1 |
+| I: The Arcane Cog | II | 2 Rot and Bone | 1 |
+| II: The Sky Door | III | 3 Brainy Shamble | 2 |
+| III: Skyforged Frame | IV | 4 Crimson Procession | 3 |
+| IV: Elven Circuitry | V | 5 Echoes from Below | 8 Taint Tide |
+| V: Void-Laced Core | V | 9 BOSS The Pit Opens | 6 Hollow Congregation |
+| Capstone: the Philosopher's Stone | V | 7 BOSS Crimson Leader | 8 |
+
+Thaumaturgic Concilium mobs no longer spawn naturally (its nine biome modifiers are overridden with neoforge:none in kubejs/data; the tainted-lands spawns stay). They join the hordes instead: mad thaumaturges and the dissolved in 3, a thaumaturge and paranoid warriors in 4 and 7, burned witches and sloppy alchemists in 6, overanimated and quicksilver elementals in 8, a vengeful golem in 9.
+
+Loot crates: FTB Quests' own mob drops count every dying mob as a boss (its check is whether the entity can use a portal, which a corpse cannot), so all crate drop weights are 0. server_scripts/circles_cogs/mob_crates.js drops them instead: Horde Spoils 5% from Undead Nights mobs and 1.5% from other monsters killed by a player, a Relic Coffer from bosses (a named list, or 250+ max health), nothing from passive mobs.
+
+## Essentia (kubejs/data/thaumaturge/data_maps/item/base_aspects.json)
+
+Generated, do not hand-edit. Thaumaturge works out most items' aspects itself from recipes; this file fills in every item it could not reach (14,723 entries) and merges with the mods' own aspect maps. `kubejs/circles_cogs/aspect_values.csv` lists each item, its aspects and what set them. Result on the test server: 28,228 of 28,231 items have aspects. The three left without are air, Thaumaturge's essentia crystal (its aspect lives on the stack) and Thaumaturge's quartz nugget (the mod cuts it to a ninth of quartz's 5 vitreus).
+
+- Recipes first, using Thaumaturge's own rule: the ingredients' aspects added up, times 0.75, split across the output count. This also covers every recipe type the mod does not read itself: chisel tables (a chiseled variant copies its block), Botania, Blood Magic, Biomancy, Lili's Pottery, the foundry and so on. Mana, life points, vis and heat add praecantatio, victus, auram and ignis. Molten metal counts as its ingot per 90 mB.
+- Names next, for pieces of a known block: a slab is half its block, stairs three quarters, a pane three eighths. Connected or rearranged variants copy their block, and an encased shaft is the shaft plus half its casing material. A bucket is the bucket plus its fluid. A spawn egg is the mob's own aspects from Thaumaturge's mob table, plus 3 praecantatio.
+- Judged by hand for what no recipe makes: modded ores at the vanilla scale (iron ore is terra 5 + metallum 15), the TFMG, Big Cannons, Blazing Hot, Propulsion and Deep Dark ingots, Forsaken sin crystals, and wand rods and caps. Everything else goes by keyword (flesh, bone, gear, rune, fruit and so on, about 1,150 items), with a mod's own theme as the last resort.
+- Fixed: around 75 metals and sheets that Thaumaturge had read as clay (they are cast in clay molds, and fluids carry no aspects). Steel had come out as aqua 1 + terra 1. Deep Void dark steel is now metal, not stone.
+- No essentia from nothing: none of these items can be crafted from ingredients worth less than itself. Thaumaturge settles block/nugget pairs itself. A block worth too little to split (slabs, crates, wire spools) is raised just enough that its pieces keep at least 1.
+- Rebuild: dump the test server, run asp/fill.py and asp/export.py, start the test server and read config/thaumaturge/aspect_index.json, then run asp/raise_step.py and asp/export.py again until asp/verify.py shows only those three items empty.
+
+## Rebuilding
+
+All scripts are generated by the build pipeline (recipes, components, cross-mod, ProjectE, quests, audit, research - research last). Edit the generators, not the output.
+
+## Files
+
+- `kubejs/server_scripts/circles_cogs/tierN_gates.js`, `capstone_gates.js`, `easing.js`: recipe changes
+- `kubejs/server_scripts/circles_cogs/zz_audit.js`: logs `[C&C audit]` lines to `logs/kubejs/server.log` on world load and flags any bypass recipe
+- `kubejs/startup_scripts/circles_cogs/components.js`, `kubejs/assets/kubejs/`: component items, names, textures
+- `kubejs/server_scripts/circles_cogs/crossmod.js`, `crossmod_products.js` (+ matching `client_scripts/*_info.js`): cross-mod machine moves
+- `kubejs/server_scripts/circles_cogs/components.js`, `consumers_t1..t5.js`: component recipes and the recipes that use them
+- `kubejs/client_scripts/circles_cogs/tier1_info.js`, `components_info.js`: JEI notes where guidebooks are now wrong
+- `kubejs/server_scripts/circles_cogs/projecte.js` (+ `client_scripts/.../projecte_info.js`): ProjectE recipes
+- `kubejs/data/circles_cogs/thaumaturge/`: research category and entries
+- `config/ftbquests/quests/`: quest book (text in `lang/en_us.snbt`)
+- `config/undeadnights_*.json`, `undeadnights-server.toml`: hordes
+
+## Known risks to watch
+
+- Modded mobs in hordes are spawned outside their home biome or dimension. If one behaves badly (stands still, despawns, crashes), remove it from `undeadnights_horde_mobs_config.json`.
+- The capstone needs a nether star, so the Wither is mandatory.
+- The Deep Void executioner may be very strong for a horde boss. Swap it for `the_deep_void:penitent` if level V feels unfair.
+
+## Quest book v3 (top-down, paths)
+Generator: `gen/quests_v3.py` (15 chapters, ~300 quests). Main chapters read top to bottom; every quest walks a path, shown as a tinted ring and name colour:
+Hammer (making), Candle (magic), Shield (defence, hordes, bosses), Compass (dimensions, biomes, travel), Braid (gates and pack components).
+Each main chapter opens with quest links to the earlier-chapter quests it builds on, and ends at a Braid gear that opens the next chapter.
+Gates ask for one Shield build per chapter (iron kit, saw gate, sentry, autocannon, poppets, void arms), never for a horde kill.
+Folded into the main road: Nether + fortress + blaze (Prologue), magic biomes + witches' well (I), jetpack + artillery + sentry (II),
+Aether + Slider + airship maiden voyage + Dream World (III), Alfheim, End + dragon + elytra, Valkyrie Queen, Gaia, blood dungeon,
+Nightmare, deep dark (IV), Outer Lands, Otherside, Deep Void, Pit, Warden, Wither, Eldritch Warden, Apostle (V).
+Side chapters are compendiums laid out as branch blocks; they link to main-road quests, and "collect any N" quests sit in a finale row with lines hidden.
+
+## Aether gate
+The Aether opens at the end of Chapter II. Water no longer lights a glowstone frame; Skyborn Water (runic altar: water bucket, rune of air,
+air crystal, glyphed plate, 2 glowstone dust, 10k mana) does, via the tag `aether:aether_portal_activation_items`.
+Configs: `aether-server.toml` "Disables Aether Portal creation" = true; `aether-common.toml` "Enables Immersive Portals compatibility" = false
+(Immersive Aeronautics bundles Immersive Portals; the Aether's IP compat pack would otherwise light portals with a water bucket and skip the gate).
+Aether portals are therefore ordinary portals, not seamless Immersive Portals ones.
+
+## Cross-mod round 3: rituals and machines (gen/crossmod3_gen.py -> crossmod_rituals.js)
+One mod's thing made with another mod's own mechanic; each mechanic used once (item application twice):
+- Biomancy primordial core <- NeoVitae alchemy array (living flesh + weak blood shard)
+- Thaumaturgic Exploration dreamcatcher <- Witchery chalk-circle rite
+- CEI blaze enchanter <- NeoVitae hellfire forge
+- Aether incubator <- Biomancy bio-forge
+- Aeronautics aviator's goggles <- Aether altar (enchanting Create goggles)
+- Thaumaturgic Wonders timewinder <- Masterful Botany rune ritual (season runes around a clock)
+- Create Thaumaturgy essentia pump <- item application (arcane casing + mechanical pump)
+- Blazing Hot blaze mixer <- item application (blaze casing + whisk)
+- Witchery voodoo poppet <- Create haunting
+- Create Radar radar bearing <- New Age energising (turntable)
+Each has a quest that describes the in-world method (Arcana, Workshop, Rails, Chapters III and IV).
+
+### Unused data-driven mechanics (candidates for the next round)
+Botania pure daisy / petal apothecary, ExtraBotany pedestal smash, Aether freezer, Biomancy digesting/decomposing,
+TFMG vat/winding/coking, Diesel Generators hammering/bulk fermenting, CEI grinding, NeoVitae alchemy table/athanor,
+Infinity collision portals, Witchery cauldron infusion/brewing, Farmer's Delight cutting.
+
+### Exposure patches to write later (mechanic exists but is not data-driven here)
+- NeoVitae Master Ritual Stone rituals (code-defined; only alchemy arrays are recipes) - expose a "ritual crafting" hook
+- Thaumaturge dust-trigger multiblocks - data-driven but need structure blueprints authored for each
+- Aromara arcane brazier, Forsaken Magic primewell, Thaumaturgic Wonders machines (alkahest vat, catalyzation chamber,
+  coalescence matrix), The Deep Void soul forge - no recipe types exposed
+- Vinery / Brewery / Meadow processing (fermentation barrel, brewing station, cheese form) - check for their own types,
+  otherwise patch
+
+## Wrapped consumers (components_gen.py `wrap()`)
+Ten component recipes moved off the crafting grid into another mod's mechanic, component kept as an ingredient
+(new ids `circles_cogs:wrapped/*`, original recipe removed; not marker-checked by the audit because custom
+recipe types may not report ingredients):
+- weighted ejector: Create deploying (arcane cog onto a depot)
+- Botania brewery: Witchery distillery (mana gear)
+- Witchery bear trap: ExtraBotany pedestal smash (hex plate)
+- Witchery arthana: NeoVitae blood altar (sanguine ingot)
+- Biomancy bio-forge: NeoVitae alchemy table (sanguine ingot)
+- Aeronautics gyroscopic propeller bearing: Aether altar (skyforged frame)
+- Witchery death-protection poppet: Biomancy bio-forge (vital gel)
+- Botania gaia pylon: Masterful Botany mana infuser (elven circuit via natura pylon + another)
+- Botania corporea index: Botania elven trade (elven circuit)
+- Create Thaumaturgy void metal gearbox: Thaumaturgic Wonders catalyzation chamber (void core, alienist stone)
+
+## Exposure patch survey (Dec 2026)
+Already data-driven, no patch needed: Thaumaturgic Wonders catalyzation chamber.
+Existing KubeJS addons checked: KubeJS NeoVitae (forge, tabula, athanor, array, altar; no rituals), KubeThaum (research),
+KubeJS Blood Magic (Blood Magic, not NeoVitae). Nothing for The Deep Void or Thaumaturgic Wonders on 1.21.1.
+Needs a small companion mod ("circles_cogs_compat", NeoForge + mixins), each adding a data recipe type:
+- The Deep Void soul forge: MCreator procedure SoulForgeOnTickUpdateProcedure hard-codes soul shard + netherite.
+- Thaumaturgic Wonders alkahest vat, coalescence matrix, flux distiller: logic in block entities, no recipes.
+- NeoVitae Master Ritual Stone rituals: code-defined.
+
+### Wrap batch 2 (21 more; 31 of 106 component consumers now use another mod's mechanic)
+Create sequenced assembly: mechanical arm. Create mixing: clockwork bearing, stirling engine, New Age heater (superheated).
+Create deploying: elevator pulley, train controls. Create item application: sequenced gearshift.
+Create compacting: mechanical grindstone, Witchery censer. NeoVitae hellfire forge: quickfiring mechanism, cannon welder.
+Botania runic altar: mana pump. Masterful Botany infuser: mana fluxfield, reinforced energiser. Witchery cauldron: alchemy catalyst.
+NeoVitae alchemy table: CEI printer. NeoVitae blood altar: chalice. Biomancy bio-forge: teleposer. NeoVitae alchemy array: ritual reader.
+Aether altar: gimbal sensor. Botania elven trade: natura pylon.
+Plan: keep converting in batches, spreading across mechanics; avoid gate items whose quest text names a crafting route.
+
+## Recipe audit v2 (gen/audit_gen.py writes the whole zz_audit.js)
+Four checks on world load, ending with "[C&C audit] done: N warning(s)":
+gates (including every wrapped and crossmod3 output, so any leftover recipe for them shows as UNEXPECTED),
+markers, wraps (exists, original removed, contains its component and output) and exists.
+Custom types that hide ingredients/results are read through the recipe codec (Recipe.CODEC to JSON) instead of being skipped.
+
+## Circles & Cogs Compat mod (compat/ project, mods/circles_cogs_compat-0.1.0.jar)
+Small NeoForge mod (ModDevGradle 2.0.150, NeoForge 21.1.268) built in the workspace; patches apply only when their target mod is installed.
+- The Deep Void soul forge: mixin on SoulForgeGUIWhileThisGUIIsOpenTickProcedure; crafting now reads the mod's own
+  the_deep_void:soul_forge_jei_type recipes (slot 0 + slot 1 -> slot 2, whole stacks at once, like the original), so new
+  recipes work and show in JEI. Pack recipe: soul shard + steel -> nethersteel.
+- Thaumaturgic Wonders alkahest vat: new type circles_cogs_compat:alkahest_dissolving {ingredient, result}; matching items
+  transmute instead of dissolving for vis and float in the vat. Pack recipes: rotten flesh -> 2 flesh bits, bone -> 3 bone fragments.
+  No JEI page; listed on the vat's JEI info tab.
+Verified on a headless test server with the real Deep Void / Thaumaturgic Wonders / Thaumaturge jars: recipes parse, and a
+self-test (-Dcircles_cogs_compat.selftest=true) force-loads both patched classes.
+Next: Thaumaturgic Wonders coalescence matrix and flux distiller, NeoVitae master ritual stone rituals.
+Note: Parchment mappings are skipped (its maven redirects to ldtteam.jfrog.io), and the IntelliJ idea-ext plugin is excluded
+(plugins-artifacts.gradle.org); neither is needed to build.
+
+## Quest book: coverage pass (gen/quests_cov.py, cov/)
+Goal: every installed content mod has a place in the book. Method: cov/index.py reads registries (items, entities, structures,
+biomes), lang, Ponder text and guidebooks straight from the jars; cov/adv.py indexes every mod advancement; quest tasks use real
+IDs validated against both (the generator now fails on any unknown item/entity/structure/biome/advancement).
+Metric (cov/metric.py: quests referencing each content mod, by its own registry namespace):
+  before: 52/140 mods covered (88 with none, 24 with 1-2, 28 with 3+), 358 quests
+  after: 140/140 covered (0 with none, 79 with 1-2, 61 with 3+), 717 quests
+New side chapters: Field Journal (Animal Garden, Camerapture), The Stable (Icy's Better Horses, Horse Expert, Feeding Trough),
+Builder's Yard (decor, furniture, storage, Supplementaries), The Factory Must Grow (TFMG, Blazing Hot), Addon Bench (Create addons),
+Thaumic Annex (Forsaken Magic, Bases, Concilium, Tinkerer, Exploration, Wonders, Automagia, Aromara), Ruins and Relics (Lootr and
+structure mods). Existing chapters gained Steam 'n' Rails, Propulsion, Extra Botany, Deep Void depth, Nullscape, Moog's, Infinity,
+more biomes, villager/farm tools and Nether fruit.
+Layout: side chapters with 4+ branches put loose quests in the middle under the root; the two biggest themes were split into
+their own chapters rather than wrapped, since wrapped rows send root lines through the row above.
+
+## The great move off the crafting table (gen/ov_gen.py, ov_core.py, ov_foundry.py, ov_sections.py)
+The crafting table is a Prologue station. Everything after it is made on a mod machine. Scripts: `server_scripts/circles_cogs/overhaul_*.js`,
+molten metals in `startup_scripts/circles_cogs/overhaul_fluids.js`, JEI notes in `client_scripts/circles_cogs/overhaul_info.js`.
+
+Counts (build of 15 Dec 2026, every recipe loaded on the headless test server, 0 failed):
+- 1,295 items have a new way of being made: 1,167 moved off the crafting table onto a mod machine, 90 metal storage items
+  (blocks, ingots, nuggets of mod metals) moved to the compactor and the saw, 38 Sophisticated tier recipes gated.
+- 117 recipes removed with no replacement: 108 ore-smelting recipes (the foundry replaces them) and 9 bypasses found by the audit.
+- 26 consistency fixes (alloys mix molten, plain heat melts metal) and 23 new foundry recipe groups (melting and molds).
+- Machines used: mechanical crafting 380, compactor 290, infusion 122, arcane workbench 116, runic altar 101, terrestrial plate 54,
+  elven trade 31, hellfire forge 23, petal apothecary 18, chalk circle rituals 15, bio-forge 11, witch's cauldron 10, and a dozen more.
+
+How items were routed: each item keeps its own ingredients and moves to the machine its tier and family call for.
+- tech: T1 compactor (or a mixer for soft goods, or a casing pressed by hand), T2 mechanical crafters (a third of brass-age machines
+  go to the arcane workbench instead), T3 to T5 mechanical crafters with a precision mechanism, elven circuitry, or a void-laced core added.
+- magic: T1 to T2 arcane workbench, T3 and up infusion. botany: apothecary, runic altar, elven trade, terrestrial plate.
+  witchcraft: spinning wheel (textiles), witch's cauldron, then chalk circles. blood: hellfire forge, bio-forge, alchemy table.
+- Hand-written showpieces: 5x5 storage controller, track station, autocrafter, distillation controller; chalk circles for the master
+  ritual stone, waystone, eternal catalyst, ender chest, recovery compass; a seasons rune ritual for the mana infuser; a bio-forged iron farm;
+  an infused everlasting upgrade.
+- Kept on the crafting table on purpose (bootstrap): shafts, cogs, water wheels, millstone, press, basin, andesite alloy, iron tools and armour,
+  bucket, shears, shield, vanilla iron/gold/copper nuggets, ingots, and blocks, decorative blocks and furniture.
+
+The foundry: a furnace smelts raw iron, copper, and gold into 6 nuggets only. A heated basin melts raw ore (120 mB), crushed ore (135),
+ore blocks (240), raw blocks (1080), and clusters (225). Molten metal is cast on a casting depot (now a copper casing on a basin, by hand).
+Alloys mix molten (brass, bronze, steel, cast iron, constantan, nethersteel). Bauxite electrolysis pours molten aluminum.
+New fluids: molten lead, nickel, lithium, platinum, aluminum, constantan.
+Melting down (gen/ov_melt.py, plan from melt/plan.py over the live recipes): 1,044 more things melt back into molten metal in a heated basin
+(netherite and sturdy alloy need superheat). That covers every metal block, ingot, nugget and sheet of the 20 metals, plus tools, armour
+and objects that are mostly metal (bars, doors, rails, catwalks, lamps, casings, Create parts made from andesite alloy). An item gives back
+what its cheapest recipe put in, rounded down to 10 mB, so nothing melts into more metal than it took. A basin tank holds 1000 mB, so
+bigger things (anvils, cannon parts) give 1000, and raw ore blocks now give 1000 (they were 1080, which never fit, so they could not melt).
+Not melted: food (golden apples and the like), creative items, and magic items unless they are a tool or armour. Almost Unified is pinned so TFMG steel, cast iron, aluminum,
+lead, nickel, and constantan are the canonical outputs, and Create brass.
+
+Sophisticated Storage and Backpacks: in-grid tier upgrades stay in the grid (their contents survive) but need pressed plates and a chapter
+part: arcane cogs (copper), andesite casings (iron), mana gears (gold), vis capacitors (diamond), elven circuitry (netherite). Upgrade cards,
+tier items, stack upgrades, and controllers climb from the compactor to mechanical crafters to infusion.
+
+Checks: `gen/tiercheck.py` confirms no main-chapter quest item is routed above its chapter and no new recipe needs an ingredient from a
+later tier. The test server (`/home/claude/srv`, NeoForge dev launch with the instance jars) found and fixed: the audit script crashing on load
+(Rhino const redeclaration), 9 bypass recipes, disabled items, and a vat recipe with too many inputs.
+
+## The Spark workshop (gen/ov_workshop.py) - what replaced "pressed together in a compactor"
+The compactor only does what a press over a basin really does: squeezing loose material into a block (TNT, casting sand,
+powder charges, shot, stack upgrades) and stamping sheet metal into a shape (cauldrons, minecart bodies, doors, pipes, chutes,
+burner cages, whisks, propellers, the brass hand). Compacting went from 234 builds to about 60; storage packing is unchanged.
+- Before the deployer: a machine is its working part pressed into an andesite casing by hand. Mixer = whisk, fan = propeller,
+  piston = piston pole, deployer = brass hand, saw = Saw Blade, drill = Drill Head. Saw Blade and Drill Head are new items
+  (kubejs:saw_blade, kubejs:drill_head, startup_scripts/circles_cogs/workshop_parts.js), stamped in the compactor.
+- After the deployer: anything with a real base part is built on an assembly line. The base rides the belt (a casing, an upgrade base,
+  a rail, a chute, a clock...), deployers fit each other part (at most twice each, five fits), then a press or a saw finishes it.
+  The transitional item is the base itself. Each line's first fit is unique for its base, so a deployer never starts the wrong job
+  (checked against every deploying, item application and assembly recipe in the pack: 0 clashes).
+- Two-part things are one deployer step (blade onto handle, cogwheel onto pipe, chest into minecart). True 1:1 variants are a
+  wrench turn (vertical gearboxes). Inverted clutches and gearshifts get a redstone torch.
+- Natural processes: rails, iron bars and chain are sawn from iron sheet; pressure plates are pressed sheets; the soul lantern is a
+  haunted lantern; splashing and blasting sails are filled with water or lava by a spout, the other sails get their block deployed on.
+- Loose raw materials with no part to build on go to mechanical crafters, same pattern (pistons, droppers, chassis, latches...).
+- Bug fixed: filters, attribute filters, package filters, schedules and iron handles had been routed from their "clear" recipe,
+  so they could only be made from themselves. Clearing recipes now stay; the real recipe is the one routed.
+- Wrapped consumers fixed the same way: mechanical grindstone, censer, clockwork bearing, stirling engine and heater are now
+  assembly lines instead of compacting or mixing solid parts.
+
+Witchery ritual names: Witchery titles a ritual by looking its recipe id up as a translation key. gen/ritual_names.py gives each
+of our rituals "Binding of the <result>" plus a tooltip, in kubejs/assets/circles_cogs/lang/en_us.json (runs after research_gen).
+
+## EMC values (kubejs/data/circles_cogs/pe_custom_conversions/circles_cogs_emc.json)
+
+Generated, do not hand-edit. Every item with a price is listed as a fixed ProjectE value (26,869 items). `kubejs/circles_cogs/emc_values.csv` lists each price and what set it.
+
+- Source: the live recipe set, dumped from the test server after every KubeJS change (34,444 recipes).
+- Anchors: ProjectE's own defaults (vanilla items, tag values for planks, logs, ingots and gems) are kept exactly as ProjectE has them.
+- Everything made by a recipe costs its cheapest recipe: ingredients plus a charge for the work. Mana is 1 EMC per 100, vis 2, each essentia 16, a vis crystal 64, life points 1 per 10, superheat 32, heat 4. Casting molds are not consumed.
+- Chance-only outputs (washing, haunting) and recycling (biomancy decomposing) do not set prices, so red sand does not make gold cheap.
+- Items no recipe makes are priced by hand (key materials) or by category (stone 1, plants 8-32, mob drops by rarity, gear found in the world by rarity).
+- Not priced, on purpose: ores (ProjectE's own rule, so silk touch plus fortune cannot print EMC), raw ores (ProjectE blacklists these too), spawn eggs, creative and structure blocks, random-loot bags, sequenced-assembly part-builds, and anything worth under 1 EMC (slabs of cobble, glass panes).
+- Duplicate loops found and dropped from pricing: Infinity netherite slab/stairs back into blocks (also removed from the game, see consistency), Farmer's Charm mincer stone into two cobble, Nether's Exoticism jabuticaba wood, Deep Void rotten logs from planks.
+- Rebuild: dump the test server (srv/devscripts/zz_dump_recipes.js), then run emc/run.py and emc/export.py in the build workspace.

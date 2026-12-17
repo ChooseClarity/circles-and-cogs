@@ -1,0 +1,13 @@
+name = "Animal Garden - Culpeo Fox"
+filename = "animalgarden-culpeofox-1.0.0-neoforge-1.21.1.235.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8a5847385e9428863fc54b7c4f936021c3e70a50"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8436960
+project-id = 1608758

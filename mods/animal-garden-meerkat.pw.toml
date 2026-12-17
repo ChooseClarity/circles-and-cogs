@@ -1,0 +1,13 @@
+name = "Animal Garden - Meerkat"
+filename = "animalgarden-meerkat-1.0.4-neoforge-1.21.1-21.1.213.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "23b10227dfe896f7984d679736206a85ecd7d564"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7141671
+project-id = 1205244
