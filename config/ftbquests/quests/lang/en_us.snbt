@@ -1404,110 +1404,97 @@
 	quest.69B127EB39EE0ABB.title: "&cYou Will Be Back"
 	quest.69B127EB39EE0ABB.quest_subtitle: "Respawn pending"
 	quest.69B127EB39EE0ABB.quest_desc: ["When you die, your things go into a gravestone where you fell, instead of scattering across the floor. Go back and break it to get everything back. Tick this off once you have.", "&7&oYour partner can fetch it for you, if you ask nicely.", "", "&8Shield path"]
-	chapter.11329505A1464FEB.title: "&6Rails, Sails, and Skies"
-	chapter.11329505A1464FEB.chapter_subtitle: ["Trains, airships, jetpacks, and radar."]
-	image.107831FF21172B33.title: "&6Rails, Sails, and Skies"
-	image.6C1DD82BCE939FEA.title: "&7&oTrains, airships, jetpacks, and radar."
-	quest.4307526328C14F7F.title: "&b&lRails, Sails and Skies"
-	quest.4307526328C14F7F.quest_subtitle: "Getting around"
-	quest.4307526328C14F7F.quest_desc: ["&7&oA base is only as good as the roads between bases.", "", "&8Compass path"]
-	quest.6D533BA721B72BD6.title: "&6Train Track"
-	quest.6D533BA721B72BD6.quest_subtitle: "Choo choo"
-	quest.6D533BA721B72BD6.quest_desc: ["Trains run on train track, laid by hand or by schematic.", "", "&8Hammer path"]
-	quest.70B8DCB441D566CF.title: "&6Train Station"
-	quest.70B8DCB441D566CF.quest_subtitle: "Please mind the gap"
-	quest.70B8DCB441D566CF.quest_desc: ["Stations tell trains where to stop.", "", "&8Hammer path"]
-	quest.76C0C2C895F5ECCE.title: "&6Train Controls"
-	quest.76C0C2C895F5ECCE.quest_subtitle: "Driver wanted"
-	quest.76C0C2C895F5ECCE.quest_desc: ["Train controls are made by deploying an arcane cog onto railway casing. The driver's seat sits behind the panel.", "", "&8Hammer path"]
-	quest.1206645E4096647B.title: "&6&lTimetables"
-	quest.1206645E4096647B.quest_subtitle: "Running on time"
-	quest.1206645E4096647B.quest_desc: ["A schedule lets a train run its route by itself.", "", "&8Hammer path"]
-	quest.20EC30A095260FD0.title: "&6Steam and Rails"
-	quest.20EC30A095260FD0.quest_subtitle: "Steam and rails"
-	quest.20EC30A095260FD0.quest_desc: ["The conductor whistle is the start of better locomotives, couplers, and whistles of every kind.", "", "&8Hammer path"]
-	quest.680A07CEC70DCC7A.quest_subtitle: "Change at the next stop"
-	quest.680A07CEC70DCC7A.quest_desc: ["The navigator plans journeys across your network and tells you when to change trains.", "", "&8Compass path"]
-	quest.1FB666F9023A49B9.title: "&bStation Clock"
-	quest.1FB666F9023A49B9.quest_subtitle: "Every station needs one"
-	quest.1FB666F9023A49B9.quest_desc: ["The station clock keeps the time at every platform of your network.", "", "&8Compass path"]
-	quest.420BC2E5EBF3D11C.title: "&6&lPhysics Assembler"
-	quest.420BC2E5EBF3D11C.quest_subtitle: "It moves now"
-	quest.420BC2E5EBF3D11C.quest_desc: ["The physics assembler turns a build into a physical, moving thing.", "", "&8Hammer path"]
-	quest.7874DA99B4434B3D.quest_subtitle: "Smarter than it looks"
-	quest.7874DA99B4434B3D.quest_desc: ["The smart propeller is built on a skyforged frame.", "", "&8Compass path"]
-	quest.29DF63518D7A5BFA.title: "&6Thrusters"
-	quest.29DF63518D7A5BFA.quest_subtitle: "Push with fire"
-	quest.29DF63518D7A5BFA.quest_desc: ["Thrusters push with fire instead of air.", "", "&8Hammer path"]
-	quest.50CBCFCFB28DB011.title: "&bWings"
-	quest.50CBCFCFB28DB011.quest_subtitle: "Lift without spinning"
-	quest.50CBCFCFB28DB011.quest_desc: ["Wings give a ship lift without anything spinning.", "", "&8Compass path"]
-	quest.5064117E06870020.quest_subtitle: "Fireproof"
-	quest.5064117E06870020.quest_desc: ["The netherite jetpack is fireproof and flies for longer.", "", "&8Compass path"]
-	quest.58B613E44950E278.quest_subtitle: "See further than you walk"
-	quest.58B613E44950E278.quest_desc: ["Binoculars let you see much further than you can walk.", "", "&8Shield path"]
-	quest.492A72E273A365BC.quest_subtitle: "Going up"
-	quest.492A72E273A365BC.quest_desc: ["Deploy an arcane cog onto a rope pulley and it learns to stop at floors.", "", "&8Hammer path"]
-	quest.363862FC875BE2EA.quest_subtitle: "Blessed by the sky"
-	quest.363862FC875BE2EA.quest_desc: ["Lay a skyforged frame on the altar of the Aether and let the ambrosium burn.", "The bearing that comes out keeps your ship level.", "", "&8Compass path"]
-	quest.029224BB0DBDAF29.quest_subtitle: "Knows that way is down"
-	quest.029224BB0DBDAF29.quest_desc: ["A deployer sets a compass into a skyforged frame, and the frame becomes a gimbal sensor. It always knows that way is down.", "", "&8Hammer path"]
-	quest.1F37511461CBE0B8.quest_subtitle: "How high is too high?"
-	quest.1F37511461CBE0B8.quest_desc: ["The altitude sensor is drawn up at the arcane workbench from andesite casing, paper, and an iron plate.", "", "&8Hammer path"]
-	quest.7B20F42179EC24BE.title: "&c&lRadar"
-	quest.7B20F42179EC24BE.quest_subtitle: "Ping"
-	quest.7B20F42179EC24BE.quest_desc: ["A turntable left spinning in an energiser comes out listening. The radar bearing is built on top of it, with a monitor to see what it hears.", "", "&8Shield path"]
-	quest.4924FA2681CD01A0.quest_subtitle: "Arm day"
-	quest.4924FA2681CD01A0.quest_desc: ["The handcar is a train for one, pumped by hand. Pick it back up with a wrench.", "", "&8Compass path"]
-	quest.54A0A3E976BCA79D.title: "&6Conductor"
-	quest.54A0A3E976BCA79D.quest_subtitle: "All aboard"
-	quest.54A0A3E976BCA79D.quest_desc: ["A conductor is built on andesite casing and given a cap. It drives trains, and presses buttons and flips levers when you look at it.", "It carries a toolbox just like you do, and the colour of its cap has to match yours for it to listen.", "", "&8Hammer path"]
-	quest.244EEED8A96EDA39.quest_subtitle: "Through their eyes"
-	quest.244EEED8A96EDA39.quest_desc: ["Bind the remote lens to a conductor wearing goggles, and you can look through the conductor's eyes from anywhere.", "", "&8Compass path"]
-	quest.448F6468221E7D36.title: "&6Train Coupler"
-	quest.448F6468221E7D36.quest_subtitle: "Some assembly required"
-	quest.448F6468221E7D36.quest_desc: ["The train coupler couples and decouples trains without taking them apart. A wrench changes its mode, and redstone triggers it.", "", "&8Hammer path"]
-	quest.26A52550EAA73E64.title: "&6Track Switch"
-	quest.26A52550EAA73E64.quest_subtitle: "Left or right"
-	quest.26A52550EAA73E64.quest_desc: ["The track switch directs the trains passing over its marker. Use it to turn right, or sneak to turn left, or set it by redstone. Even arrows flip it.", "", "&8Hammer path"]
-	quest.2F137D0A0AE33DEB.quest_subtitle: "Signals, but fancy"
-	quest.2F137D0A0AE33DEB.quest_desc: ["A semaphore on a pole above a train signal shows the state of the signal. Two stacked over a brass signal read every path.", "", "&8Hammer path"]
+	chapter.11329505A1464FEB.title: "&9Iron Roads"
+	chapter.11329505A1464FEB.chapter_subtitle: ["Track, trains, signals, timetables, and conductors."]
+	image.107831FF21172B33.title: "&9Iron Roads"
+	image.6C1DD82BCE939FEA.title: "&7&oTrack, trains, signals, timetables, and conductors."
+	quest.4307526328C14F7F.title: "&b&lIron Roads"
+	quest.4307526328C14F7F.quest_subtitle: "The railway"
+	quest.4307526328C14F7F.quest_desc: ["&7&oA base that is far from everything else needs a railway.", "Create trains are contraptions that run on track. Lay the track, assemble a train at a station, and give it a timetable, and it carries players, ore, and fuel across the world on its own.", "Steam 'n' Rails adds conductors, locometal, monorails, couplers, and handcars, and the Railway Navigator plans journeys between stations.", "", "&8Compass path"]
+	quest.6712EBA1B2E54E86.title: "&6&lLaying the Line"
+	quest.6712EBA1B2E54E86.quest_subtitle: "Track first"
+	quest.6712EBA1B2E54E86.quest_desc: ["Everything on a railway sits on track. The parts on this road lay it, end it, and switch it.", "Drag track from one end to the other and it curves itself. Hold Ctrl for a smooth bend, and use a slope of one block in eight for hills.", "", "&8Hammer path"]
+	quest.6D533BA721B72BD6.title: "&6&lTrain Track"
+	quest.6D533BA721B72BD6.quest_subtitle: "Sleepers and nails"
+	quest.6D533BA721B72BD6.quest_desc: ["A sleeper starts down an assembly line, gets iron or zinc nuggets deployed onto it twice, and is pressed into train track.", "A whole line takes a lot of track, so set the assembly line up before the first long route.", "", "&8Hammer path"]
+	quest.26A52550EAA73E64.title: "&6Track Switches"
+	quest.26A52550EAA73E64.quest_subtitle: "Choose a branch"
+	quest.26A52550EAA73E64.quest_desc: ["A cogwheel and a lever go onto andesite casing down a deployer belt to make the track switch. Place it on a junction.", "It throws the points on a redstone signal, or automatically for a train that asks for that branch in its schedule.", "", "&8Hammer path"]
+	quest.63D29307D3E1C34B.title: "&6Track Buffers"
+	quest.63D29307D3E1C34B.quest_subtitle: "The end of the line"
+	quest.63D29307D3E1C34B.quest_desc: ["Wooden headstocks, metal girders, and industrial iron make the track buffer. It stops a train cleanly at the end of a spur.", "A buffer at every dead end saves a lot of trains from rolling off into the void.", "", "&8Hammer path"]
 	quest.34AF78C37959D73A.title: "&bMonorail"
-	quest.34AF78C37959D73A.quest_subtitle: "One rail is enough"
-	quest.34AF78C37959D73A.quest_desc: ["The monorail is one rail and one bogey, with a skyline worth looking at. Narrow and wide gauge tracks come in every wood as well.", "", "&8Compass path"]
+	quest.34AF78C37959D73A.quest_subtitle: "A single rail"
+	quest.34AF78C37959D73A.quest_desc: ["A metal girder and a metal bracket go down an assembly line onto an iron sheet to make monorail track.", "Monorails hang from girders, so the line can run over a town or along a cliff face.", "", "&8Compass path"]
 	quest.644CA5E624BD6308.title: "&bPhantom Track"
-	quest.644CA5E624BD6308.quest_subtitle: "Now you see it"
-	quest.644CA5E624BD6308.quest_desc: ["Phantom track can only be seen while you are holding it, so the trains on it seem to float.", "", "&8Compass path"]
-	quest.7ADAA5A8E3F432FD.title: "&6Locometal"
-	quest.7ADAA5A8E3F432FD.quest_subtitle: "Build a steam engine"
-	quest.7ADAA5A8E3F432FD.quest_desc: ["Locometal boilers, smokeboxes, and riveted plates make up the body of a steam engine. Wrench the face of a boiler for a smokebox door.", "", "&8Hammer path"]
-	quest.69172EA86EB99759.title: "&6Smokestack"
-	quest.69172EA86EB99759.quest_subtitle: "Every engine needs one"
-	quest.69172EA86EB99759.quest_desc: ["Dye the smokestack to colour the smoke, or feed it soul sand for soul smoke.", "", "&8Hammer path"]
-	quest.2774C4655989B12B.quest_subtitle: "Top up"
-	quest.2774C4655989B12B.quest_desc: ["Trains can run on liquid fuel, and the portable fuel interface tops them up at the station.", "", "&8Hammer path"]
-	quest.63D29307D3E1C34B.title: "&6Track Buffer"
-	quest.63D29307D3E1C34B.quest_subtitle: "End of the line"
-	quest.63D29307D3E1C34B.quest_desc: ["The track buffer stops a train at the end of the line. Wrench its face to change the style.", "", "&8Hammer path"]
+	quest.644CA5E624BD6308.quest_subtitle: "Track you cannot see"
+	quest.644CA5E624BD6308.quest_desc: ["Phantom membrane and iron go down an assembly line to make phantom track. It is invisible unless you hold track.", "Run it through a garden or a great hall and the trains seem to fly.", "", "&8Compass path"]
+	quest.7311EADC8C89B553.title: "&6&lBuilding a Train"
+	quest.7311EADC8C89B553.quest_subtitle: "Bogeys, casing, controls"
+	quest.7311EADC8C89B553.quest_desc: ["Train casing is brass casing with an obsidian sheet fitted by hand. Use casing on a track to place a bogey, then build the carriage on top of the bogeys and glue it together.", "Train controls are an arcane cog deployed onto train casing. A train with controls aboard can be driven, and one without them can only be pulled.", "", "&8Hammer path"]
+	quest.70B8DCB441D566CF.title: "&6&lTrain Station"
+	quest.70B8DCB441D566CF.quest_subtitle: "Assemble here"
+	quest.70B8DCB441D566CF.quest_desc: ["Brass casing, electron tubes, a display board, and a train signal make the station on the mechanical crafters. Place it beside the track and name it.", "Put the bogeys in front of the station and press assemble. The train turns into a contraption and is ready to run.", "", "&8Hammer path"]
+	quest.76C0C2C895F5ECCE.title: "&bDriving"
+	quest.76C0C2C895F5ECCE.quest_subtitle: "Take the seat"
+	quest.76C0C2C895F5ECCE.quest_desc: ["Sit behind the train controls and use the movement keys to drive. The train follows the track and slows down for signals and stations.", "Drive the route once by hand before you trust it to a timetable.", "", "&8Compass path"]
+	quest.2774C4655989B12B.title: "&6Fuel Tanks"
+	quest.2774C4655989B12B.quest_subtitle: "For long journeys"
+	quest.2774C4655989B12B.quest_desc: ["An obsidian sheet fitted onto a fluid tank by hand makes a fuel tank, and a chute on train casing makes the portable fuel interface.", "A train burns solid fuel from its storage by default. Fuel tanks full of lava or diesel let it run much further between stops.", "", "&8Hammer path"]
+	quest.448F6468221E7D36.title: "&6Train Coupler"
+	quest.448F6468221E7D36.quest_subtitle: "Add a wagon"
+	quest.448F6468221E7D36.quest_desc: ["Train casing, an iron sheet, and redstone go down an assembly line to make the train coupler. Placed under the track, it couples and uncouples wagons as they pass.", "A train can drop a wagon at a mine and pick it up again full on the way back.", "", "&8Hammer path"]
+	quest.4924FA2681CD01A0.quest_subtitle: "A train without a station"
+	quest.4924FA2681CD01A0.quest_desc: ["Contraption controls, a cogwheel, a wooden slab, and andesite alloy go down an assembly line onto andesite casing to make the handcar.", "Place it straight on the track and pump it along. It needs no station and no assembly, which makes it the first train of every line.", "", "&8Compass path"]
+	quest.482B56EB55BFF121.title: "&6&lSignals and Timetables"
+	quest.482B56EB55BFF121.quest_subtitle: "Trains that run themselves"
+	quest.482B56EB55BFF121.quest_desc: ["Signals divide the line into blocks, so two trains never meet. A timetable tells a train where to go, how long to wait, and when to come back.", "Get the signals right before adding a second train.", "", "&8Hammer path"]
+	quest.048E0FDFD7F88A93.title: "&6Train Signals"
+	quest.048E0FDFD7F88A93.quest_subtitle: "One train per block"
+	quest.048E0FDFD7F88A93.quest_desc: ["An electron tube with train casing makes a train signal. Place signals on both sides of every junction, and a train waits until the block ahead is clear.", "A train observer, a pressure plate on train casing, gives a redstone signal when a train passes over it.", "", "&8Hammer path"]
+	quest.1206645E4096647B.title: "&6&lTimetables"
+	quest.1206645E4096647B.quest_subtitle: "Where and when"
+	quest.1206645E4096647B.quest_desc: ["An obsidian sheet deployed onto paper makes the train schedule. Write stops and conditions into it, then give it to the conductor.", "A train with a schedule runs its route forever: wait at the mine until the wagons are full, travel to the base, wait until they are empty, and go back.", "", "&8Hammer path"]
+	quest.2F137D0A0AE33DEB.quest_subtitle: "Arms for signals"
+	quest.2F137D0A0AE33DEB.quest_desc: ["A fence, an iron sheet, and an electron tube go down an assembly line onto andesite casing to make the semaphore. Put it on a signal and it raises its arm for a clear block.", "It does nothing a plain signal does not, and it looks far better doing it.", "", "&8Hearth path"]
+	quest.20EC30A095260FD0.title: "&b&lConductors"
+	quest.20EC30A095260FD0.quest_subtitle: "Hire a crew"
+	quest.20EC30A095260FD0.quest_desc: ["Steam 'n' Rails lets a train run with a conductor instead of a player. The conductor whistle, a brass nugget deployed onto copper, calls a train that has a conductor aboard.", "Any small mob wearing a conductor cap can drive. A copper golem or a villager in a cap is a fine engineer.", "", "&8Compass path"]
+	quest.54A0A3E976BCA79D.title: "&6Conductor's Cap"
+	quest.54A0A3E976BCA79D.quest_subtitle: "The uniform"
+	quest.54A0A3E976BCA79D.quest_desc: ["White wool, a precision mechanism, and string go down an assembly line to make the conductor cap. Dye it any colour.", "Put it on a mob and that mob will sit in the controls and follow the timetable you give it.", "", "&8Hammer path"]
+	quest.244EEED8A96EDA39.quest_subtitle: "See through their eyes"
+	quest.244EEED8A96EDA39.quest_desc: ["A precision mechanism, brass sheets, and an eye of ender go down an assembly line to make the remote lens.", "Bound to a conductor, it lets you see what the conductor sees, so you can watch a long route from home.", "", "&8Compass path"]
+	quest.7ADAA5A8E3F432FD.title: "&aLocometal"
+	quest.7ADAA5A8E3F432FD.quest_subtitle: "A proper engine"
+	quest.7ADAA5A8E3F432FD.quest_desc: ["Locometal is the metal of steam engines, cut in many shapes. Slashed locometal, a bucket, and blaze rods make the boiler on the mechanical crafters.", "A locomotive built from locometal is only for show, but nobody has ever regretted building one.", "", "&8Hearth path"]
+	quest.69172EA86EB99759.title: "&aSmokestack"
+	quest.69172EA86EB99759.quest_subtitle: "Puffs of steam"
+	quest.69172EA86EB99759.quest_desc: ["Iron sheets compacted around a campfire make the coalburner smokestack. Smokestacks puff smoke while the train is running.", "There are several shapes, from the diamond stack of an old American engine to the low stack of a tank engine.", "", "&8Hearth path"]
+	quest.413D438F1AAFCB26.title: "&aHeadlights"
+	quest.413D438F1AAFCB26.quest_subtitle: "See the line at night"
+	quest.413D438F1AAFCB26.quest_desc: ["A glass pane deployed onto a lantern makes a headlight. Mount them on the front of the engine.", "Bells and Whistles also has station platforms, metro panels, and doors for the carriages.", "", "&8Hearth path"]
 	quest.1956B520FA7B3062.title: "&aJukebox Minecart"
 	quest.1956B520FA7B3062.quest_subtitle: "Music on the move"
-	quest.1956B520FA7B3062.quest_desc: ["The jukebox minecart plays music on the move. There is a workbench cart too, for crafting along the way.", "", "&8Hearth path"]
-	quest.413D438F1AAFCB26.quest_subtitle: "High beams"
-	quest.413D438F1AAFCB26.quest_desc: ["Headlights go on the front of your train, with pilots, steps, and grab bars for the rest of it.", "", "&8Hammer path"]
-	quest.6E48B8945743A048.quest_subtitle: "A proper station, at last"
-	quest.6E48B8945743A048.quest_desc: ["Platforms, metro panels, and grab rails turn a stop into a station.", "", "&8Hearth path"]
-	quest.5A7383E6094E5F6F.title: "&bAdvanced Display Board"
-	quest.5A7383E6094E5F6F.quest_subtitle: "Live departures"
-	quest.5A7383E6094E5F6F.quest_desc: ["The advanced display board shows destinations, stopovers, and live times on the platform or in the carriage.", "", "&8Compass path"]
-	quest.4F0A0D0B872F7B83.quest_subtitle: "Quiet thrust"
-	quest.4F0A0D0B872F7B83.quest_desc: ["The ion thruster gets its thrust from electricity rather than fuel, so there is no tank to refill.", "", "&8Hammer path"]
-	quest.6DC368221226B799.quest_subtitle: "Liquid heat"
-	quest.6DC368221226B799.quest_desc: ["The liquid burner burns liquid fuel for heat, and both stirling engines and boilers want it.", "", "&8Hammer path"]
-	quest.576D4B61B04B7C1C.quest_subtitle: "Seen anything?"
-	quest.576D4B61B04B7C1C.quest_desc: ["The lidar detects what is around a moving ship and passes it on to redstone.", "", "&8Shield path"]
-	quest.0F924CED7E63D6B9.title: "&6I'm Vectoring It"
-	quest.0F924CED7E63D6B9.quest_subtitle: "I'm vectoring it"
-	quest.0F924CED7E63D6B9.quest_desc: ["Craft a vector thruster, which gives thrust you can aim.", "", "&8Hammer path"]
+	quest.1956B520FA7B3062.quest_desc: ["A minecart and a jukebox make the jukebox minecart. Put a disc in it and it plays as it rolls.", "Couple one to a passenger train for the long trips.", "", "&8Hearth path"]
+	quest.26F4C211150616AC.title: "&b&lThe Network"
+	quest.26F4C211150616AC.quest_subtitle: "Stations everywhere"
+	quest.26F4C211150616AC.quest_desc: ["A railway is a network once it has three stations and a timetable between them. The Railway Navigator plans trips across the network for you.", "Name stations clearly. The navigator and the display boards show the names.", "", "&8Compass path"]
+	quest.680A07CEC70DCC7A.title: "&b&lNavigator"
+	quest.680A07CEC70DCC7A.quest_subtitle: "Plan a journey"
+	quest.680A07CEC70DCC7A.quest_desc: ["Andesite alloy, iron sheets, a glass pane, a precision mechanism, and copper make the navigator on the mechanical crafters.", "Pick a start and an end, and it tells you which trains to catch and where to change.", "", "&8Compass path"]
+	quest.1FB666F9023A49B9.title: "&aStation Clock"
+	quest.1FB666F9023A49B9.quest_subtitle: "The trains run on time"
+	quest.1FB666F9023A49B9.quest_desc: ["Iron sheets, a clock, and a precision mechanism make the station clock. Hang it over a platform.", "It shows the time of day in a way that suits a timetable.", "", "&8Hearth path"]
+	quest.5A7383E6094E5F6F.title: "&aAdvanced Display Board"
+	quest.5A7383E6094E5F6F.quest_subtitle: "Departures"
+	quest.5A7383E6094E5F6F.quest_desc: ["Andesite alloy, obsidian sheets, and display boards make the advanced display board. Placed at a station, it lists the next trains and where they are going.", "A station with a departures board feels like a real station.", "", "&8Hearth path"]
+	quest.6E48B8945743A048.title: "&aStation Platforms"
+	quest.6E48B8945743A048.quest_subtitle: "Somewhere to wait"
+	quest.6E48B8945743A048.quest_desc: ["Station platforms are cut from smooth stone at the stonecutter. Metro panels and platform doors dress them up.", "A platform the same height as the carriage floor makes boarding painless.", "", "&8Hearth path"]
+	quest.0A3CF0A1B8474C5F.title: "&e&lStationmaster"
+	quest.0A3CF0A1B8474C5F.quest_subtitle: "Trains on time"
+	quest.0A3CF0A1B8474C5F.quest_desc: ["Track across the world, signals on every junction, conductors at the controls, and departures on the board.", "The railway runs whether anyone is watching or not.", "", "&8Braid path"]
 	chapter.6889B09A2AEB65F7.title: "&eThe Workshop"
 	chapter.6889B09A2AEB65F7.chapter_subtitle: ["Logistics, packages, signals, schematics, enchanting, and electricity."]
 	image.3158F78FE4EC8B93.title: "&eThe Workshop"
@@ -1657,93 +1644,158 @@
 	quest.1F331BF34480BD8C.title: "&e&lMaster Engineer"
 	quest.1F331BF34480BD8C.quest_subtitle: "A workshop that runs itself"
 	quest.1F331BF34480BD8C.quest_desc: ["Packages that order themselves, signals across the base, fluids on demand, enchanting by the barrel, and power down a wire.", "The engineers would be proud, or at least impressed.", "", "&8Braid path"]
-	chapter.3F6B6DF2E3384B02.title: "&dArcana Obscura"
-	chapter.3F6B6DF2E3384B02.chapter_subtitle: ["The deeper corners of every magic."]
-	image.1532004C8F9DC4B9.title: "&dArcana Obscura"
-	image.271437B89DA42554.title: "&7&oThe deeper corners of every magic."
-	quest.34DD74EC40B5838C.title: "&d&lArcana Obscura"
-	quest.34DD74EC40B5838C.quest_subtitle: "Further in"
-	quest.34DD74EC40B5838C.quest_desc: ["&7&oThe main road only needed some of each magic. There is so much more.", "", "&8Candle path"]
-	quest.352140CD2DB55AA7.quest_subtitle: "Clay and clockwork"
-	quest.352140CD2DB55AA7.quest_desc: ["The golem workbench builds helpers out of clay and clockwork.", "", "&8Hammer path"]
-	quest.08D9461E6C52543A.title: "&dA Crystal Mind"
-	quest.08D9461E6C52543A.quest_subtitle: "Something to think with"
-	quest.08D9461E6C52543A.quest_desc: ["Golems need something to think with, and the crystal brain is that something.", "", "&8Candle path"]
-	quest.4C20AB750E8FA3B5.title: "&6&lGolem Taskmaster"
-	quest.4C20AB750E8FA3B5.quest_subtitle: "Delegate"
-	quest.4C20AB750E8FA3B5.quest_desc: ["The golem taskmaster gives your golems their orders.", "", "&8Hammer path"]
-	quest.33F588A34A6E97F7.title: "&d&lThaumic Curios"
-	quest.33F588A34A6E97F7.quest_subtitle: "Odd and wonderful"
-	quest.33F588A34A6E97F7.quest_desc: ["The thaumaturge has friends, and they make odd and wonderful things.", "", "&8Candle path"]
-	quest.41F790B65CCA323B.quest_subtitle: "Six shots of arcana"
-	quest.41F790B65CCA323B.quest_desc: ["The arcane revolver takes interchangeable frames.", "", "&8Shield path"]
-	quest.22D3595D8FB52B27.quest_subtitle: "Run fast, jump far"
-	quest.22D3595D8FB52B27.quest_desc: ["The boots of the comet let you run fast and jump far.", "", "&8Compass path"]
-	quest.45556F6CC3FF3FDA.quest_subtitle: "Spring, summer, autumn, winter"
-	quest.45556F6CC3FF3FDA.quest_desc: ["Set a clock at the centre and the four season runes at its corners, with runes of mana between them, then offer thaumium, a mana pearl, and a precision mechanism.", "&7&oSpring, summer, autumn, winter, and the gears that count them.", "", "&8Candle path"]
-	quest.072883DE508E5D28.quest_subtitle: "A pump with a secret"
-	quest.072883DE508E5D28.quest_desc: ["Press a mechanical pump into arcane casing. Essentia flows through it like any other fluid, if you ask nicely.", "", "&8Hammer path"]
-	quest.0C63D184A4708442.quest_subtitle: "Raw power"
-	quest.0C63D184A4708442.quest_desc: ["The primewell is a well of raw power for the tools crafted from sin.", "", "&8Candle path"]
-	quest.78BDD5F028F89F95.quest_subtitle: "Smells nice, does more"
-	quest.78BDD5F028F89F95.quest_desc: ["The arcane brazier spreads scents that do more than smell nice.", "", "&8Candle path"]
-	quest.3A4B841346D3DAC7.quest_subtitle: "Eats fuel"
-	quest.3A4B841346D3DAC7.quest_desc: ["The endoflame is a flower that eats fuel and makes mana.", "", "&8Candle path"]
-	quest.17F061AD1AA616F2.quest_subtitle: "Slowly"
-	quest.17F061AD1AA616F2.quest_desc: ["The hydroangeas drink water and make mana, slowly.", "", "&8Candle path"]
-	quest.1B85E42A67432506.quest_subtitle: "Eats leaves"
-	quest.1B85E42A67432506.quest_desc: ["The munchdew eats leaves and makes mana out of them.", "", "&8Candle path"]
-	quest.120541D1E8215EB0.title: "&6&lMana Infuser"
-	quest.120541D1E8215EB0.quest_subtitle: "Oceans of mana"
-	quest.120541D1E8215EB0.quest_desc: ["The mana infuser makes alfsteel and more, infused with oceans of mana.", "", "&8Hammer path"]
-	quest.216C42E97FB27C70.quest_subtitle: "Long live the king"
-	quest.216C42E97FB27C70.quest_desc: ["The elven king is one of the late relics of the flower mages.", "", "&8Candle path"]
+	chapter.3F6B6DF2E3384B02.title: "&5The Witch's Path"
+	chapter.3F6B6DF2E3384B02.chapter_subtitle: ["Ovens and fumes, the altar, chalk circles, brews, poppets, dreams, and darker bloodlines."]
+	image.1532004C8F9DC4B9.title: "&5The Witch's Path"
+	image.271437B89DA42554.title: "&7&oOvens and fumes, the altar, chalk circles, brews, poppets, dreams, and darker bloodlines."
+	quest.34DD74EC40B5838C.title: "&d&lThe Witch's Path"
+	quest.34DD74EC40B5838C.quest_subtitle: "The roots of the craft"
+	quest.34DD74EC40B5838C.quest_desc: ["&7&oAll witchery begins with the green.", "Witchery is an old craft, and in this world it borrowed freely from its neighbours. The oven and distillery came from the main chapters. This chapter takes the craft the rest of the way: the altar and its power, chalk circles and the rites drawn in them, brews, poppets, the spirit world, and the bloodlines of vampire and werewolf.", "Craft the witch's guidebook from a belladonna flower, an ink sac, a book, a feather, and coal. It lists every rite and brew, and it is worth reading cover to cover.", "", "&8Candle path"]
+	quest.7FDF31F185E9342D.title: "&a&lThe Green"
+	quest.7FDF31F185E9342D.quest_subtitle: "Seeds most curious"
+	quest.7FDF31F185E9342D.quest_desc: ["Break wild grass and the earth gifts strange seeds: belladonna, mandrake, wolfsbane, garlic, wormwood, snowbell, and water artichoke. Plant them like any crop.", "Mandrake roots scream when pulled. Harvest them by day, or be ready for what climbs out of the ground at night.", "", "&8Hearth path"]
+	quest.22AE58CA5154E954.title: "&bRowan, Alder, and Hawthorn"
+	quest.22AE58CA5154E954.quest_subtitle: "Three magic woods"
+	quest.22AE58CA5154E954.quest_desc: ["The witch's woods grow wild in the overworld. Rowan berries go into brews, alder holds the broom together, and hawthorn makes the spinning wheel and the scarecrow.", "Saplings of each one cooked in the oven give the scents that witchcraft runs on.", "", "&8Compass path"]
+	quest.00AD5DD808D3E343.title: "&a&lMutandis"
+	quest.00AD5DD808D3E343.quest_subtitle: "Change a plant"
+	quest.00AD5DD808D3E343.quest_desc: ["A mandrake root, exhale of the horned one, and an egg make mutandis in the cauldron. Use it on a plant to mutate it into another kind.", "For a short while after, mutandis keeps working on the same kind of plant, so repeated use cycles through what it can become. Grassper and critter snares are grown this way.", "", "&8Hearth path"]
+	quest.51A7A63C4B7282EB.quest_subtitle: "Mutations beyond growth"
+	quest.51A7A63C4B7282EB.quest_desc: ["Crimson fungus stirred into mutandis in the cauldron makes mutandis extremis. It mutates wheat, cactus, and sugar cane, turns grass to mycelium, and turns submerged dirt to clay.", "With an ent twig, it becomes the mutating sprig, which grows flesh into plant.", "", "&8Hearth path"]
+	quest.51356766FCF57085.title: "&bMosses and Brambles"
+	quest.51356766FCF57085.quest_subtitle: "Gathered in the wild"
+	quest.51356766FCF57085.quest_desc: ["Spanish moss hangs from swamp trees, ember moss grows in the Nether, and wild and ender brambles spread like a hydra when cut. Glintweed glows in caves.", "Each of them turns up in poppets and brews.", "", "&8Compass path"]
+	quest.30B6BAFDBE477219.title: "&d&lFumes and Tears"
+	quest.30B6BAFDBE477219.quest_subtitle: "The witch's pantry"
+	quest.30B6BAFDBE477219.quest_desc: ["The oven catches fumes in jars, and the distillery separates them further. Most witchery ingredients are made this way, from wood ash to demon's blood.", "JEI lists every oven and distillery recipe. Keep a chest of jars beside both.", "", "&8Candle path"]
+	quest.01F9BBA1CB418EC9.title: "&dBreath and Tear of the Goddess"
+	quest.01F9BBA1CB418EC9.quest_subtitle: "Smells nice"
+	quest.01F9BBA1CB418EC9.quest_desc: ["Birch saplings in the oven give breath of the goddess. Distilled with lapis, it becomes tear of the goddess.", "Tears of the goddess go into ritual chalk and luck. Keep a stack of them.", "", "&8Candle path"]
+	quest.5158090917AE7E37.quest_subtitle: "Smells like mold"
+	quest.5158090917AE7E37.quest_desc: ["Oak and dark oak saplings in the oven give exhale of the horned one, and other woods give foul fume and hints of rebirth.", "Exhale goes into mutandis and the altar blocks, so it is needed early.", "", "&8Candle path"]
+	quest.625E5C01ECC605D7.quest_subtitle: "Strong stuff"
+	quest.625E5C01ECC605D7.quest_desc: ["Foul fume distilled with wood ash makes oil of vitriol. Distilled with phantom membrane, it makes phantom vapour.", "Vitriol is in more brews than any other ingredient.", "", "&8Candle path"]
+	quest.7E7A2D1CAF0CF749.title: "&dDrops of Luck"
+	quest.7E7A2D1CAF0CF749.quest_subtitle: "Fortune in a bottle"
+	quest.7E7A2D1CAF0CF749.quest_desc: ["A mandrake root, nether wart, tear of the goddess, refined evil, and mutandis extremis make a drop of luck in the cauldron.", "Luck goes into redstone soup, the base of the strongest brews, and into protection poppets.", "", "&8Candle path"]
+	quest.4256E9AB688A321D.quest_subtitle: "From the heart"
+	quest.4256E9AB688A321D.quest_desc: ["A demon heart distilled with netherrack gives demon's blood. Demon hearts drop from demons, summoned by a rite or met in the Nether.", "It goes into the pentacle, the mystic unguent, and the strongest rites.", "", "&8Candle path"]
+	quest.4999E5CA3F6BB8A0.title: "&d&lThe Altar"
+	quest.4999E5CA3F6BB8A0.quest_subtitle: "Source of power"
+	quest.4999E5CA3F6BB8A0.quest_desc: ["Deepslate bricks, rowan logs, breath of the goddess, exhale of the horned one, and a potion make altar blocks. Build them into an altar and cover it.", "The altar draws power from the nature around it. More trees, flowers, and plants close by give more power. The cauldron, spinning wheel, and rites all draw on it while they are near.", "", "&8Candle path"]
+	quest.12AFDCE808D0C8B3.title: "&dAltar Modifiers"
+	quest.12AFDCE808D0C8B3.quest_subtitle: "More power"
+	quest.12AFDCE808D0C8B3.quest_desc: ["Up to six things placed on the altar change its power. Skulls and heads add and multiply it, lights multiply it, and the chalice adds to it. The pentacle doubles it.", "A chalice is made on the altar of the blood mages. The pentacle is netherite scrap, oil of vitriol, and demon's blood in the cauldron.", "", "&8Candle path"]
+	quest.1E8D3530EC05C23F.quest_subtitle: "A blade for rites"
+	quest.1E8D3530EC05C23F.quest_desc: ["A sanguine ingot on the altar of the blood mages becomes the arthana. Kill with it to collect the rarer parts of creatures.", "Wool of bat, tongue of dog, and toe of frog all come more readily to the arthana.", "", "&8Shield path"]
+	quest.41BB4C4C3163882E.title: "&d&lBrewing"
+	quest.41BB4C4C3163882E.quest_subtitle: "Boil and bubble"
+	quest.41BB4C4C3163882E.quest_desc: ["Custom brews start in a lit cauldron near the altar. Begin with nether wart, then add ingredients in order, watching the capacity of the brew and the altar power each one costs.", "A pinch of wood ash cleans the cauldron for the next brew. Plan the order before the first ingredient goes in.", "", "&8Candle path"]
+	quest.290BD6DA12A42319.quest_subtitle: "And a cookie"
+	quest.290BD6DA12A42319.quest_desc: ["A poppy, a golden carrot, a lily pad, cocoa beans, a whiff of magic, and a water artichoke globe make the brew of love. It makes animals and villagers fond of you.", "It is also the first step to the brew of sleeping.", "", "&8Hearth path"]
+	quest.2B459D386697C0B2.title: "&cBrews of the Craft"
+	quest.2B459D386697C0B2.quest_subtitle: "Frost, webs, and ink"
+	quest.2B459D386697C0B2.quest_desc: ["The brew of frost freezes what it splashes, the brew of webs traps, and the brew of ink blinds. The brew of erosion eats through stone, and the brew of raising wakes the dead to fight for you.", "Each one is in the guidebook with its ingredients in order.", "", "&8Shield path"]
+	quest.493009DE075B1092.title: "&d&lRedstone Soup"
+	quest.493009DE075B1092.quest_subtitle: "The base of great brews"
+	quest.493009DE075B1092.quest_desc: ["Redstone, a drop of luck, wool of bat, tongue of dog, belladonna, and mandrake root make redstone soup.", "The flying ointment, the soul of the world, and the spirit of otherwhere are all brewed on a base of redstone soup.", "", "&8Candle path"]
+	quest.388894CC38DF2C81.quest_subtitle: "For the broom"
+	quest.388894CC38DF2C81.quest_desc: ["Redstone soup, a feather, a potion, wool of bat, and belladonna make the flying ointment. The rite of anointing uses it.", "A broom anointed with it flies faster and turns tighter.", "", "&8Compass path"]
+	quest.7A387A80C8320C3C.title: "&dBrazier and Censer"
+	quest.7A387A80C8320C3C.quest_subtitle: "Burnt offerings"
+	quest.7A387A80C8320C3C.quest_desc: ["The brazier burns ingredients lit with flint and steel or a fire charge. The right sets call up the dead to be bound into an effigy.", "The censer burns potions as incense. Every creature within sixteen blocks feels the effect while the potion lasts.", "", "&8Candle path"]
+	quest.3D1D4D4B2533327C.title: "&d&lRitual Chalk"
+	quest.3D1D4D4B2533327C.quest_subtitle: "Draw the circle"
+	quest.3D1D4D4B2533327C.quest_desc: ["Wood ash, gypsum, and a tear of the goddess are compacted into ritual chalk. Draw circles on the ground with it.", "Gypsum hides in the stone of the overworld. Collect plenty, because every circle takes a stack of chalk.", "", "&8Candle path"]
+	quest.4562AE9775520EAD.title: "&d&lGolden Chalk"
+	quest.4562AE9775520EAD.quest_subtitle: "The heart of the circle"
+	quest.4562AE9775520EAD.quest_desc: ["A mandrake root, a gold nugget, and ritual chalk make golden chalk in the cauldron. It is the centre block of every ritual circle.", "Draw the rings around it, set the items on the ground or on a grassper, and right click the golden chalk to begin the rite.", "", "&8Candle path"]
+	quest.3902766C7F7B3201.title: "&dInfernal and Otherwhere Chalk"
+	quest.3902766C7F7B3201.quest_subtitle: "Darker circles"
+	quest.3902766C7F7B3201.quest_desc: ["Crimson fungus and blaze powder make infernal chalk. Warped fungus, tear of the goddess, and an ender pearl make otherwhere chalk.", "The strongest rites need rings of the right colour. The guidebook draws each circle.", "", "&8Candle path"]
+	quest.5A9675769567DFE3.title: "&dRite of Charging"
+	quest.5A9675769567DFE3.quest_subtitle: "Stored power"
+	quest.5A9675769567DFE3.quest_desc: ["The rite of charging fills an attuned stone with power. A charged stone can stand in for up to three thousand altar power.", "Carry one to work the craft away from home.", "", "&8Candle path"]
+	quest.639C330DE9E6AB53.quest_subtitle: "A place remembered"
+	quest.639C330DE9E6AB53.quest_desc: ["An ender pearl, two attuned stones, and flint are bound in a rite to make a waystone. Use it on a block to remember the place.", "Waystones aim rites at distant places, and the rite of teleportation takes you there.", "", "&8Compass path"]
+	quest.5C2D74AD403B3124.title: "&d&lEternal Catalyst"
+	quest.5C2D74AD403B3124.quest_subtitle: "Star and stone"
+	quest.5C2D74AD403B3124.quest_desc: ["A nether star and four attuned stones are bound in a rite into the eternal catalyst. It is the key to the binding chalk, the censer, and the suppression arrow.", "It is the most expensive thing a witch makes, and the most useful.", "", "&8Candle path"]
+	quest.0D7244C619982BE0.title: "&bRites of the World"
+	quest.0D7244C619982BE0.quest_subtitle: "Weather, time, and ground"
+	quest.0D7244C619982BE0.quest_desc: ["Rites can clear the weather, set the time to day or midnight, change the biome around the circle, and pull iron, copper, or gold up from the depths below.", "A diamond in the circle widens a biome rite from sixteen blocks to sixty four.", "", "&8Compass path"]
+	quest.5484A8763A48E726.title: "&aA Familiar"
+	quest.5484A8763A48E726.quest_subtitle: "A friend with gifts"
+	quest.5484A8763A48E726.quest_desc: ["The rite of binding makes a cat, owl, or frog into a familiar. A cat strengthens rites and curses, an owl helps the broom, and a frog brews extra potions.", "If your familiar dies, another rite brings it back.", "", "&8Hearth path"]
+	quest.02D3D31E3A9E978D.title: "&cSummon Imp"
+	quest.02D3D31E3A9E978D.quest_subtitle: "Trade in souls"
+	quest.02D3D31E3A9E978D.quest_desc: ["The rite of summoning an imp calls a small demon that trades goods for souls. Souls must be close by for the trade, and different souls are worth different amounts.", "The rite of summoning a demon calls something far worse, which drops a demon heart.", "", "&8Shield path"]
+	quest.6895D01A8563B565.title: "&dThreads and Fabrics"
+	quest.6895D01A8563B565.quest_subtitle: "The spinning wheel"
+	quest.6895D01A8563B565.quest_desc: ["The spinning wheel draws altar power to spin enchanted threads. Wool with a whiff of magic and phantom vapour becomes impregnated fabric, and hay with a whiff of magic becomes golden thread.", "Fanciful thread is wispy cotton and string, and tormented twine is disturbed cotton and string.", "", "&8Candle path"]
+	quest.0BA61CF13CDBEAC0.title: "&cWitches Robes"
+	quest.0BA61CF13CDBEAC0.quest_subtitle: "Dressed for the craft"
+	quest.0BA61CF13CDBEAC0.quest_desc: ["Impregnated fabric and golden thread make the witch's hat, robes, and slippers. A witch in her robes draws power more cheaply.", "Icy slippers freeze water under your feet as you walk.", "", "&8Shield path"]
+	quest.4DC3AA3D5D61CE42.title: "&aScarecrows and Effigies"
+	quest.4DC3AA3D5D61CE42.quest_subtitle: "Keep watch"
+	quest.4DC3AA3D5D61CE42.quest_desc: ["Wool, a carved pumpkin, hay, tormented twine, and hawthorn make the scarecrow at the arcane workbench. Terracotta and rowan make the clay effigy.", "An effigy holds a spirit bound from the brazier.", "", "&8Hearth path"]
+	quest.2651E5291B363A18.title: "&cTaglocks"
+	quest.2651E5291B363A18.quest_subtitle: "Only a pinch"
+	quest.2651E5291B363A18.quest_desc: ["A bone needle in a glass bottle makes a taglock. Use it on a creature or player to capture a trace of them, or on a bed that was recently slept in.", "Taglocks expire after two days. Approach from behind or unseen, because doing it in plain sight is likely to fail.", "", "&8Shield path"]
+	quest.2512DFBA20C4B670.title: "&cProtection Poppets"
+	quest.2512DFBA20C4B670.quest_subtitle: "Take a different blow"
+	quest.2512DFBA20C4B670.quest_desc: ["Each protection poppet guards against one thing: armour damage, hunger, voodoo, or death. Bind one to yourself with a taglock and keep it in your inventory.", "The vampiric poppet passes damage from you to whoever is bound to it.", "", "&8Shield path"]
+	quest.0F5736A896CEF1D4.title: "&c&lVoodoo"
+	quest.0F5736A896CEF1D4.quest_subtitle: "Pins and needles"
+	quest.0F5736A896CEF1D4.quest_desc: ["A poppet haunted in a fan becomes a voodoo poppet. Bind it with a taglock, and whatever happens to the poppet happens to its target.", "Drop it in water, set it alight, or stick it with a needle. Be sure you want to.", "", "&8Shield path"]
+	quest.4C7FBA2945560CAC.title: "&cCurses"
+	quest.4C7FBA2945560CAC.quest_subtitle: "Smite your enemies"
+	quest.4C7FBA2945560CAC.quest_desc: ["Rites of cursing lay misfortune, insanity, sinking, overheating, or the curse of the wolf on the bearer of a taglock.", "The rite of removing curses lifts the oldest curse from its target. It works only by day.", "", "&8Shield path"]
+	quest.19715BCDE9E78BC7.title: "&b&lThe Spirit World"
+	quest.19715BCDE9E78BC7.quest_subtitle: "Sleep beyond the veil"
+	quest.19715BCDE9E78BC7.quest_desc: ["Drink a brew of sleeping in the overworld and you leave your body behind. The dream may lead to the peaceful Dream, or to the hostile Nightmare.", "Wispy cotton, flowing spirit, and dream weavers placed nearby make a good dream more likely.", "", "&8Compass path"]
+	quest.49C47C6D595D6C67.title: "&dDream Weavers"
+	quest.49C47C6D595D6C67.quest_subtitle: "Weave a better dream"
+	quest.49C47C6D595D6C67.quest_desc: ["Phantom vapour, tormented twine, and an item frame make a dream weaver in the cauldron. The spinning wheel turns it into weavers of fasting, fleet foot, iron arm, or nightmares.", "Place them near your bed, and the dream leaves you with its gift when you wake.", "", "&8Candle path"]
+	quest.6193B3DE684F2C56.quest_subtitle: "Take your armour"
+	quest.6193B3DE684F2C56.quest_desc: ["Sticks and fanciful thread make the dreamweaver charm at the arcane workbench. Worn, it lets you carry your armour into the spirit world and back.", "Without it, you arrive with nothing.", "", "&8Compass path"]
+	quest.3F048EAFE1C6ED0C.quest_subtitle: "Kill the Nightmare"
+	quest.3F048EAFE1C6ED0C.quest_desc: ["The Nightmare hunts you in the dark half of the spirit world. Beat it and it drops mellifluous hunger, a sweet and terrible ingredient.", "Icy needles found in the spirit world are the quick way home.", "", "&8Shield path"]
+	quest.1FBF14938029FB73.title: "&d&lRite of Manifestation"
+	quest.1FBF14938029FB73.quest_subtitle: "Walk in the waking world"
+	quest.1FBF14938029FB73.quest_desc: ["The necromantic stone is made at night from an attuned stone, bone, rotten flesh, wood ash, and spectral dust. With it, the rite of manifestation lets a spirit walk briefly in the waking world.", "Two doors side by side in the spirit world, splashed with flowing spirit, become a spirit portal. Only one who has completed the rite can pass.", "", "&8Candle path"]
+	quest.52D2EF0615C255FB.title: "&c&lBloodlines"
+	quest.52D2EF0615C255FB.quest_subtitle: "The beast and the thirst"
+	quest.52D2EF0615C255FB.quest_desc: ["Witchery remembers two old curses that some take on willingly: the vampire and the werewolf. Each has nine levels, each level granting new powers and new weaknesses.", "Read the vampirism and lycanthropy pages of the guidebook before you begin. Neither path is easily undone.", "", "&8Shield path"]
+	quest.3B9102A0F26E6159.quest_subtitle: "Join the pack"
+	quest.3B9102A0F26E6159.quest_desc: ["Stone, wolfsbane, and a tongue of dog are bound in a rite into the werewolf altar. Offer it three gold ingots and it grants a moon charm.", "Wear the moon charm in a curio slot to take wolf or werewolf form, and take it off to come back.", "", "&8Shield path"]
+	quest.2311E1348AF1E8FB.quest_subtitle: "The thirst"
+	quest.2311E1348AF1E8FB.quest_desc: ["Iron, a wine glass, and stone bricks make the blood crucible at the arcane workbench. Vampires gather blood in it.", "A vampire grows in power by drinking, and the sun becomes an enemy. The sunlight collector gathers that enemy for later use.", "", "&8Shield path"]
+	quest.6C9B210C6F75CE78.title: "&c&lHunter Gear"
+	quest.6C9B210C6F75CE78.quest_subtitle: "Against both"
+	quest.6C9B210C6F75CE78.quest_desc: ["Nullified leather, infused from leather, is bound in rites into the hunter armour. It protects against the powers of vampires and werewolves.", "Supernatural arrows, tipped with wolfsbane and garlic, finish the job.", "", "&8Shield path"]
+	quest.78CF50A5BFA18D8E.title: "&aTarot"
+	quest.78CF50A5BFA18D8E.quest_subtitle: "Three cards"
+	quest.78CF50A5BFA18D8E.quest_desc: ["A tarot reading draws three cards that shape the next three days. Each card brings a strong effect, for good or ill.", "Quartz spheres, seer stones, and a crystal ball make the reversed cards less likely.", "", "&8Hearth path"]
 	quest.5473A082CD473CB5.title: "&dMaster Ritual Stone"
-	quest.5473A082CD473CB5.quest_subtitle: "A stone at the centre"
-	quest.5473A082CD473CB5.quest_desc: ["Blood rituals need a master ritual stone at their centre.", "", "&8Candle path"]
-	quest.126C9E453D01C6F7.title: "&dThe Universal Solvent"
-	quest.126C9E453D01C6F7.quest_subtitle: "The universal solvent"
-	quest.126C9E453D01C6F7.quest_desc: ["Most things thrown into alkahest simply stop existing, and leave a puff of vis behind.", "A few of them come out as something else, like rotten flesh or bones. Biomancers pay well for what floats back up.", "", "&8Candle path"]
-	quest.6C2A94965854737D.quest_subtitle: "It is warm, and it is hungry"
-	quest.6C2A94965854737D.quest_desc: ["The bio-forge is brewed at a blood alchemy table from sanguine metal, living flesh, bone, and a furnace for it to grow around.", "", "&8Hammer path"]
-	quest.0FBAFF7D56463803.title: "&bA Living Nest"
-	quest.0FBAFF7D56463803.quest_subtitle: "A living nest"
-	quest.0FBAFF7D56463803.quest_desc: ["An incubator can be grown in the bio-forge from flesh, a little living flesh, holystone, and ambrosium. It stays warm on its own.", "Moa eggs hatch happily inside it.", "", "&8Compass path"]
-	quest.28838B0686778233.quest_subtitle: "Built on crafters"
-	quest.28838B0686778233.quest_desc: ["The gadgets of the thaumaturge come off mechanical crafters. This includes grapple guns, levitators, bellows, and centrifuges.", "", "&8Hammer path"]
-	quest.3CD84213BE19180A.title: "&6Simple Arcane Mechanism"
-	quest.3CD84213BE19180A.quest_subtitle: "Rolled on a belt"
-	quest.3CD84213BE19180A.quest_desc: ["The simple arcane mechanism is rolled down a belt like any other mechanism. An iron plate is deployed with brass, a wooden rod, and more brass, and then pressed.", "", "&8Hammer path"]
-	quest.71333B1EBF9742A0.quest_subtitle: "Round and round"
-	quest.71333B1EBF9742A0.quest_desc: ["The spinning wheel is built on mechanical crafters around an attuned stone.", "It spins wool and string into thaumaturgic fabric, and string and mana powder into mana string.", "", "&8Candle path"]
-	quest.5E223DE97C3CD8C5.quest_subtitle: "Compacted"
-	quest.5E223DE97C3CD8C5.quest_desc: ["The censer is compacted from a hex plate, a brazier, two gold ingots, and an eternal catalyst.", "", "&8Candle path"]
-	quest.53422EFD322ABED0.quest_subtitle: "Snap"
-	quest.53422EFD322ABED0.quest_desc: ["Lay a hex plate on a nature pedestal and strike it six times with a hammer.", "The bear trap snaps shut on the dead as happily as on bears.", "", "&8Shield path"]
-	quest.4D2F6582F87F958B.quest_subtitle: "Blood tempered"
-	quest.4D2F6582F87F958B.quest_desc: ["Rest a sanguine ingot on a blood altar until it has drunk four thousand units, and it comes out as a ritual knife.", "", "&8Candle path"]
-	quest.5B1E0F9D0BDE4C93.quest_subtitle: "Cheers"
-	quest.5B1E0F9D0BDE4C93.quest_desc: ["A hex plate on a blood altar, at two thousand units, becomes a chalice. The witches drink from it, and the blood mages make it.", "", "&8Candle path"]
-	quest.38C8F098B5C0E7C8.quest_subtitle: "Ritual reader"
-	quest.38C8F098B5C0E7C8.quest_desc: ["Lay a sanguine ingot in an alchemy array and add a tabula spiritus.", "", "&8Candle path"]
-	quest.537DD604DD9C5305.quest_subtitle: "Bottled vitae"
-	quest.537DD604DD9C5305.quest_desc: ["The alchemy flask is brewed in a witch's cauldron from a glass bottle, sands of vitae, and a hint of rebirth.", "A spout fills a tabula rasa from a vitae stone and half a bucket of essentia vitae.", "", "&8Candle path"]
+	quest.5473A082CD473CB5.quest_subtitle: "The blood mages' circle"
+	quest.5473A082CD473CB5.quest_desc: ["Sanguine casing sets the master ritual stone of the blood mages. Their rituals are a cousin of the witch's rites, drawn in stone instead of chalk.", "The ritual reader and the alchemy flask are the next tools of that craft.", "", "&8Candle path"]
+	quest.38C8F098B5C0E7C8.quest_subtitle: "Set the stones"
+	quest.38C8F098B5C0E7C8.quest_desc: ["The ritual reader shows and adjusts the area a blood ritual covers.", "Point it at the master ritual stone before activating anything large.", "", "&8Candle path"]
+	quest.537DD604DD9C5305.quest_subtitle: "Potions of blood"
+	quest.537DD604DD9C5305.quest_desc: ["The alchemy flask holds potions brewed with life essence, and tabula rasa is the blank that the blood mages write upon.", "Both come from the blood alchemy table.", "", "&8Candle path"]
 	quest.008E622B5E0656F2.quest_subtitle: "Swap places"
-	quest.008E622B5E0656F2.quest_desc: ["The teleposer is grown in a bio-forge from two sanguine ingots, two blood pearls, a teleposer focus, and four gold.", "", "&8Compass path"]
-	quest.09DA89C209C3C84D.quest_subtitle: "Infused, not grown"
-	quest.09DA89C209C3C84D.quest_desc: ["The decomposer is infused with living flesh at the centre, and fangs, raw meat, and a mob gland around it.", "", "&8Hammer path"]
-	quest.4562AE9775520EAD.quest_subtitle: "Draw a circle"
-	quest.4562AE9775520EAD.quest_desc: ["Circles of chalk are drawn for rituals, and the chalk is pressed by a compactor.", "", "&8Candle path"]
-	quest.0F5736A896CEF1D4.title: "&cVoodoo"
-	quest.0F5736A896CEF1D4.quest_subtitle: "Wrong in a useful way"
-	quest.0F5736A896CEF1D4.quest_desc: ["A poppet carried through soul fire on a fan comes out wrong, in a useful way.", "&7&oWhat it feels, its taglock feels.", "", "&8Shield path"]
-	quest.4FD94A5CA4576807.quest_subtitle: "Woven in chalk"
-	quest.4FD94A5CA4576807.quest_desc: ["Draw a chalk circle around golden chalk. Lay down a stick, string, a feather, a mandrake root, and a pinch of salis mundus, then begin the rite.", "&7&oIt catches more than dreams.", "", "&8Candle path"]
-	quest.6F3CE689F018B0AD.quest_subtitle: "Full of nothing"
-	quest.6F3CE689F018B0AD.quest_desc: ["Feed a void laced core to a catalyzation chamber with an alienist stone set inside it.", "", "&8Hammer path"]
-	quest.2D67E7050AC4919A.title: "&e&lPolymath"
-	quest.2D67E7050AC4919A.quest_subtitle: "A little of everything"
-	quest.2D67E7050AC4919A.quest_desc: ["A golem, a flower, a broom, and a forge of flesh. The deeper magics have opened to you.", "", "&8Braid path"]
+	quest.008E622B5E0656F2.quest_desc: ["The teleposer swaps the blocks above it with the blocks above another, linked by a focus.", "It moves rooms, farms, or a whole tower in an instant.", "", "&8Compass path"]
+	quest.6C2A94965854737D.quest_subtitle: "Grow a tool"
+	quest.6C2A94965854737D.quest_desc: ["The bio-forge of the biomancers grows tools and organs from biomass. It is how a death protection poppet is folded around a totem.", "Its neighbours are the decomposer and the living nest.", "", "&8Candle path"]
+	quest.09DA89C209C3C84D.quest_subtitle: "Break it down"
+	quest.09DA89C209C3C84D.quest_desc: ["The decomposer digests creature parts into the raw biomass the bio-forge needs.", "Feed it the drops of a mob farm and it never runs short.", "", "&8Hammer path"]
+	quest.0FBAFF7D56463803.title: "&bA Living Nest"
+	quest.0FBAFF7D56463803.quest_subtitle: "Something hatches"
+	quest.0FBAFF7D56463803.quest_desc: ["An incubator from the Aether hatches the eggs of moas, and with a little bio-forged help, other things too.", "Keep it warm.", "", "&8Compass path"]
+	quest.2D67E7050AC4919A.title: "&e&lCoven Mother"
+	quest.2D67E7050AC4919A.quest_subtitle: "The whole of the craft"
+	quest.2D67E7050AC4919A.quest_desc: ["An altar humming with power, chalk circles for every need, brews in the cauldron, poppets for every danger, and the spirit world crossed and recrossed.", "The witches of the wells would be proud of you.", "", "&8Braid path"]
 	chapter.549C8632E51FED68.title: "&aThe Living Garden"
 	chapter.549C8632E51FED68.chapter_subtitle: ["Mana machines, the corporea, and what the elves trade."]
 	image.0EEA635ED28BA844.title: "&aThe Living Garden"
@@ -1800,6 +1852,17 @@
 	quest.48F7B2EA237F8274.title: "&bManasteel Airship"
 	quest.48F7B2EA237F8274.quest_subtitle: "Boat, but up"
 	quest.48F7B2EA237F8274.quest_desc: ["The manasteel airship is a boat that flies on mana. The elementium and terrasteel ships go further.", "", "&8Compass path"]
+	quest.3A4B841346D3DAC7.quest_subtitle: "Eats fuel"
+	quest.3A4B841346D3DAC7.quest_desc: ["The endoflame is a flower that eats fuel and makes mana.", "", "&8Candle path"]
+	quest.17F061AD1AA616F2.quest_subtitle: "Slowly"
+	quest.17F061AD1AA616F2.quest_desc: ["The hydroangeas drink water and make mana, slowly.", "", "&8Candle path"]
+	quest.1B85E42A67432506.quest_subtitle: "Eats leaves"
+	quest.1B85E42A67432506.quest_desc: ["The munchdew eats leaves and makes mana out of them.", "", "&8Candle path"]
+	quest.120541D1E8215EB0.title: "&6&lMana Infuser"
+	quest.120541D1E8215EB0.quest_subtitle: "Oceans of mana"
+	quest.120541D1E8215EB0.quest_desc: ["The mana infuser makes alfsteel and more, infused with oceans of mana.", "", "&8Hammer path"]
+	quest.216C42E97FB27C70.quest_subtitle: "Long live the king"
+	quest.216C42E97FB27C70.quest_desc: ["The elven king is one of the late relics of the flower mages.", "", "&8Candle path"]
 	chapter.419C893B918C371C.title: "&2The Field Journal"
 	chapter.419C893B918C371C.chapter_subtitle: ["Every creature worth a sketch."]
 	image.51C412B07246968C.title: "&2The Field Journal"
@@ -2282,75 +2345,110 @@
 	quest.51603CA167F9CB8E.title: "&e&lThe Factory Grew"
 	quest.51603CA167F9CB8E.quest_subtitle: "It runs itself now"
 	quest.51603CA167F9CB8E.quest_desc: ["Steel from the blast furnace, oil split in the tower, engines turning, circuits etched, and a grid humming across the floor.", "The factory grew, and it will keep growing.", "", "&8Braid path"]
-	chapter.500B0F8B45C1A27D.title: "&eThe Addon Bench"
-	chapter.500B0F8B45C1A27D.chapter_subtitle: ["The engineers have friends, and each of them brings a machine."]
-	image.4BE7A1D9C5CE428D.title: "&eThe Addon Bench"
-	image.2AFD7435E1006E2F.title: "&7&oThe engineers have friends, and each of them brings a machine."
+	chapter.500B0F8B45C1A27D.title: "&6The Addon Bench"
+	chapter.500B0F8B45C1A27D.chapter_subtitle: ["Gearboxes, clutches, catalysts, gadgets, and the odd things the engineers left lying around."]
+	image.4BE7A1D9C5CE428D.title: "&6The Addon Bench"
+	image.2AFD7435E1006E2F.title: "&7&oGearboxes, clutches, catalysts, gadgets, and the odd things the engineers left lying around."
 	quest.477651F3D09463DF.title: "&6&lThe Addon Bench"
-	quest.477651F3D09463DF.quest_subtitle: "More cogs"
-	quest.477651F3D09463DF.quest_desc: ["The engineers have friends, and each of them brings a handful of machines you will wonder how you lived without.", "", "&8Hammer path"]
-	quest.5EB8807F3D8F630C.quest_subtitle: "Fully charged"
-	quest.5EB8807F3D8F630C.quest_desc: ["The kinetic battery stores stress. It charges while unpowered and gives the stress back while powered, and it keeps its charge as an item.", "", "&8Hammer path"]
-	quest.0F7970FA6040FC70.quest_subtitle: "Arm day, again"
-	quest.0F7970FA6040FC70.quest_desc: ["Turn the crank wheel by hand for rotation. Hold right click for one way, and sneak for the other.", "", "&8Hammer path"]
-	quest.519ED87A0C982D5D.quest_subtitle: "Computational supremacy"
-	quest.519ED87A0C982D5D.quest_desc: ["The control chip is the brain of the sequenced pulse generator.", "", "&8Hammer path"]
-	quest.08DE1A17E8979A8A.quest_subtitle: "Two at once"
-	quest.08DE1A17E8979A8A.quest_desc: ["The inventory bridge reaches two inventories at once through one face, with a filter for each side.", "", "&8Hammer path"]
-	quest.09454325F3FBC45C.quest_subtitle: "Four lines"
-	quest.09454325F3FBC45C.quest_desc: ["The dashboard is a mini display with four lines. Written clipboards give it static text.", "", "&8Hammer path"]
-	quest.2F0307A59BE331E8.quest_subtitle: "Under hydraulic pressure"
-	quest.2F0307A59BE331E8.quest_desc: ["The hydraulic press works by fluid, and it handles the heavy jobs.", "", "&8Hammer path"]
-	quest.21CA15401D213C3B.quest_subtitle: "Big fan"
-	quest.21CA15401D213C3B.quest_desc: ["The industrial fan is a bigger fan for bigger processing lines. Catalyst sails change what its wind does.", "", "&8Hammer path"]
-	quest.29FC785396BEE4FC.quest_subtitle: "Very, very quickly"
-	quest.29FC785396BEE4FC.quest_desc: ["The gatling breaker breaks blocks very quickly.", "", "&8Hammer path"]
-	quest.556CECF6E71BAD2D.quest_subtitle: "Pocket drill"
-	quest.556CECF6E71BAD2D.quest_desc: ["The handheld drill is a drill you carry around, and there is a handheld saw as well.", "", "&8Compass path"]
-	quest.410F12C0E9565DAA.quest_subtitle: "All of the sides"
-	quest.410F12C0E9565DAA.quest_desc: ["The omni gearbox takes rotation in on one face and sends it out of all of the others.", "", "&8Hammer path"]
-	quest.6691D046736F7A2A.title: "&bBrass Drone"
-	quest.6691D046736F7A2A.quest_subtitle: "Little helper"
-	quest.6691D046736F7A2A.quest_desc: ["The brass drone is a little flying helper with a controller. Modules let it carry, drill, or pull.", "", "&8Compass path"]
-	quest.5501C277C2DB8E2F.quest_subtitle: "Get over here"
-	quest.5501C277C2DB8E2F.quest_desc: ["The grapplin whisk hooks onto walls and hauls you up to them.", "", "&8Compass path"]
+	quest.477651F3D09463DF.quest_subtitle: "Small parts, big help"
+	quest.477651F3D09463DF.quest_desc: ["&7&oEvery engineer keeps a drawer of strange parts. This is that drawer.", "The pack carries a handful of smaller Create addons. None of them is needed, but each solves a problem you will have sooner or later: a shaft in an awkward corner, a fan that should smoke instead of wash, a pocket full of iron, or a machine that should keep running while you are away.", "Each road here belongs to one addon. Read the tooltips with Shift held, because most of these parts do one clever thing.", "", "&8Hammer path"]
+	quest.6E21BAA6D3BEF500.title: "&6&lCreate: Connected"
+	quest.6E21BAA6D3BEF500.quest_subtitle: "Better gearboxes and clutches"
+	quest.6E21BAA6D3BEF500.quest_desc: ["Create: Connected adds the parts that Create itself forgot: gearboxes in every shape, clutches that act on their own, fan catalysts, and storage that connects.", "If a drive train is getting awkward, the answer is probably on this road.", "", "&8Hammer path"]
+	quest.3139E760714C7E76.title: "&6Gearboxes, Every Shape"
+	quest.3139E760714C7E76.quest_subtitle: "Turn corners neatly"
+	quest.3139E760714C7E76.quest_desc: ["A large cogwheel fitted onto a gearbox makes the six way gearbox, which puts out rotation on every face. A gearbox and a large cogwheel on an assembly line make the parallel gearbox, which keeps two outputs side by side.", "The cross connector passes two shafts through one block without touching. Each one saves a tangle of shafts.", "", "&8Hammer path"]
+	quest.36105DC9D7300811.title: "&6Clever Clutches"
+	quest.36105DC9D7300811.quest_subtitle: "Disconnect on their own"
+	quest.36105DC9D7300811.quest_desc: ["The overstress clutch disconnects when its line is overstressed, so the rest of the network keeps running. The centrifugal clutch only engages above a set speed, and the freewheel clutch only turns one way.", "A shear pin is a shaft that breaks under too much stress. It is the cheapest fuse for an expensive machine.", "", "&8Hammer path"]
+	quest.324AF7C93A4C5BC3.title: "&6Brakes and Inverted Parts"
+	quest.324AF7C93A4C5BC3.quest_subtitle: "Stop, and the other way round"
+	quest.324AF7C93A4C5BC3.quest_desc: ["The brake is obsidian, a shaft, and redstone assembled into andesite casing. On a redstone signal it stops its line dead.", "A redstone torch deployed onto a clutch or a gearshift inverts it: the inverted clutch only connects while powered, and the inverted gearshift only reverses while unpowered.", "", "&8Hammer path"]
+	quest.5EB8807F3D8F630C.title: "&6&lKinetic Battery"
+	quest.5EB8807F3D8F630C.quest_subtitle: "Store rotation"
+	quest.5EB8807F3D8F630C.quest_desc: ["Brass casing, redstone, a precision mechanism, and iron sheets go down an assembly line to make the kinetic battery. Spin it to charge it, and it gives the rotation back later.", "A windmill that charges a battery by day keeps a machine running through a still night.", "", "&8Hammer path"]
+	quest.0F7970FA6040FC70.title: "&6Crank Wheels"
+	quest.0F7970FA6040FC70.quest_subtitle: "Power by hand"
+	quest.0F7970FA6040FC70.quest_desc: ["A hand crank deployed onto a cogwheel makes the crank wheel. It meshes with other cogs directly, which a plain hand crank cannot.", "Large crank wheels mesh with large cogs. Dreams and Desires adds cog cranks that do the same.", "", "&8Hammer path"]
+	quest.519ED87A0C982D5D.quest_subtitle: "Pulses on a schedule"
+	quest.519ED87A0C982D5D.quest_desc: ["Gold, electron tubes, and redstone go down an assembly line to make the control chip. With electron tubes and brass at the arcane workbench, it becomes the sequenced pulse generator.", "The generator sends a list of redstone pulses with set delays between them. It is a whole redstone clock circuit in one block.", "", "&8Hammer path"]
+	quest.1B5AECC3A1AFD1D9.title: "&6&lFan Catalysts"
+	quest.1B5AECC3A1AFD1D9.quest_subtitle: "Fans that do more"
+	quest.1B5AECC3A1AFD1D9.quest_desc: ["Iron bars and brass assembled together make an empty fan catalyst. Fill it with lava, or fit it with powder snow, soul sand, sand, a blaze cake, netherrack, or water.", "Placed in front of a fan, a catalyst sets what the airflow does, so no burning block or water source is needed. Freezing and sanding are processes no plain fan can do.", "", "&8Hammer path"]
+	quest.08DE1A17E8979A8A.quest_subtitle: "Two stores as one"
+	quest.08DE1A17E8979A8A.quest_desc: ["Brass casing, a chute, and an electron tube make the inventory access port. Two ports deployed together make the inventory bridge.", "The bridge joins two inventories so that funnels and arms see them as one. Item silos and fluid vessels are compact stores that join up in columns.", "", "&8Hammer path"]
+	quest.09454325F3FBC45C.quest_subtitle: "Gauges on the wall"
+	quest.09454325F3FBC45C.quest_desc: ["A display board deployed onto brass casing makes the dashboard. It shows readings from the machines around it at a glance.", "Put one in every control room.", "", "&8Hammer path"]
+	quest.08C0E22D4A1C09C4.title: "&6&lDreams and Desires"
+	quest.08C0E22D4A1C09C4.quest_subtitle: "Bigger machines"
+	quest.08C0E22D4A1C09C4.quest_desc: ["Create: Dreams and Desires adds heavier versions of familiar machines: a hydraulic press, an industrial fan, golden whisks, and catalyst sails for windmills.", "Most of it is built on industrial casing, which is zinc fitted onto copper casing.", "", "&8Hammer path"]
+	quest.2F0307A59BE331E8.quest_subtitle: "Press harder"
+	quest.2F0307A59BE331E8.quest_desc: ["A mechanical press, a fluid tank, and a block of copper go down an assembly line to make the hydraulic press. It has recipes of its own, such as breccia from scorchia and lava.", "It also works as a stronger press for the ordinary recipes.", "", "&8Hammer path"]
+	quest.21CA15401D213C3B.quest_subtitle: "A stronger wind"
+	quest.21CA15401D213C3B.quest_desc: ["Industrial casing, a propeller, and a cogwheel go down an assembly line to make the industrial fan. It blows further and processes faster than the encased fan.", "One industrial fan replaces a whole wall of small ones.", "", "&8Hammer path"]
+	quest.2335C7042AFA879A.title: "&6Catalyst Sails"
+	quest.2335C7042AFA879A.quest_subtitle: "Windmills that process"
+	quest.2335C7042AFA879A.quest_desc: ["Windmill sail frames filled with lava, water, or powder snow, or fitted with a campfire, soul campfire, or sand, become catalyst sails.", "A windmill with catalyst sails processes the items its blades pass through, like a fan that turns in a circle.", "", "&8Hammer path"]
+	quest.26F94DCDAE7CD473.title: "&6Golden Mixer"
+	quest.26F94DCDAE7CD473.quest_subtitle: "Mix it faster"
+	quest.26F94DCDAE7CD473.quest_desc: ["Gold sheets and andesite alloy make the golden whisk, and the whisk with a precision mechanism and brass casing makes the golden mixer at the arcane workbench.", "It mixes faster than the mechanical mixer.", "", "&8Hammer path"]
+	quest.410F12C0E9565DAA.quest_subtitle: "Every way at once"
+	quest.410F12C0E9565DAA.quest_desc: ["Two vertical gearboxes, two gearboxes, and brass casing make the omni gearbox. The omni speed controller is a rotation speed controller with two large cogs.", "They fit where nothing else will.", "", "&8Hammer path"]
+	quest.29FC785396BEE4FC.quest_subtitle: "Break it all"
+	quest.29FC785396BEE4FC.quest_desc: ["Andesite alloy, iron sheets, obsidian, netherite, a precision mechanism, and diamonds make the gatling breaker on the mechanical crafters.", "It breaks blocks in front of it far faster than a drill.", "", "&8Hammer path"]
+	quest.1AB59D34905CD0DD.quest_subtitle: "A potato on guard"
+	quest.1AB59D34905CD0DD.quest_desc: ["A potato cannon, copper, a block of copper, andesite alloy, and copper casing make the spud sentry. Load it with food and it fires at monsters by itself.", "It will not stop a horde, but it keeps the garden clear.", "", "&8Shield path"]
+	quest.02CFDC99E97065C8.quest_subtitle: "A hopper with a filter"
+	quest.02CFDC99E97065C8.quest_desc: ["A hopper, a brass sheet, and an electron tube make the smart hopper at the arcane workbench. It only moves the items in its filter.", "It is the hopper you always wanted.", "", "&8Hammer path"]
+	quest.0CFE610951033B67.title: "&b&lStuff and Additions"
+	quest.0CFE610951033B67.quest_subtitle: "Gear for the engineer"
+	quest.0CFE610951033B67.quest_desc: ["Create Stuff and Additions makes wearable machines: exoskeletons, jetpacks, drones, magnets, and tools that run on small engines.", "Many of its gadgets need a heat engine or a hydraulic engine, which are assembled on a belt from cogs and copper.", "", "&8Compass path"]
 	quest.3C470D0EAD325161.title: "&bAndesite Jetpack"
-	quest.3C470D0EAD325161.quest_subtitle: "Training wheels"
-	quest.3C470D0EAD325161.quest_desc: ["The andesite jetpack is a simple jetpack before the real ones. There are exoskeletons and brass armour too.", "", "&8Compass path"]
-	quest.601F66B3BB1E9C2A.quest_subtitle: "Members only"
-	quest.601F66B3BB1E9C2A.quest_desc: ["Cards are pressed in the card inscriber, and readers will only open for the right card.", "", "&8Shield path"]
-	quest.25AE5F5C9A73F2D8.quest_subtitle: "Turn it up"
-	quest.25AE5F5C9A73F2D8.quest_desc: ["The brass speaker gives your contraptions a voice.", "", "&8Hammer path"]
-	quest.5FC854DA36FB7FC0.title: "&bBlaze Balloon"
-	quest.5FC854DA36FB7FC0.quest_subtitle: "Exactly as sensible as it sounds"
-	quest.5FC854DA36FB7FC0.quest_desc: ["The blaze balloon is a blaze in a balloon.", "", "&8Compass path"]
+	quest.3C470D0EAD325161.quest_subtitle: "Small hops"
+	quest.3C470D0EAD325161.quest_desc: ["Cogs, andesite alloy, a belt, encased fans, and a heat engine make the andesite jetpack on the mechanical crafters. It burns fuel to lift you a short way.", "Brass and netherite versions fly further. The exoskeleton is a sibling that makes you stronger and faster.", "", "&8Compass path"]
+	quest.6691D046736F7A2A.title: "&bBrass Drone"
+	quest.6691D046736F7A2A.quest_subtitle: "Fetch"
+	quest.6691D046736F7A2A.quest_desc: ["Propellers, a redstone link, andesite alloy, and a precision mechanism make the brass drone. It flies items around on its own.", "Send it to a chest and it brings back what you asked for.", "", "&8Compass path"]
+	quest.5501C277C2DB8E2F.quest_subtitle: "Get over here"
+	quest.5501C277C2DB8E2F.quest_desc: ["A whisk, minecart couplings, a heat engine, cogwheels, and zinc make the grapplin whisk. Fire it at a block and it pulls you there.", "It turns a cliff into a short climb.", "", "&8Compass path"]
+	quest.373099379C2F9A0C.quest_subtitle: "Pull in the drops"
+	quest.373099379C2F9A0C.quest_desc: ["Eight copper ingots around a netherite ingot make the copper magnet at the arcane workbench. Carried, it pulls loose items to you.", "The block picker is a magnet on a hydraulic engine that picks up whole blocks and puts them down elsewhere.", "", "&8Compass path"]
+	quest.37645D283FA1D4BB.title: "&cBlazing Tools"
+	quest.37645D283FA1D4BB.quest_subtitle: "Gold, hardened"
+	quest.37645D283FA1D4BB.quest_desc: ["A golden tool mixed with obsidian dust in a heated basin becomes its blazing version. Blazing tools last far longer than gold, and the pickaxe smelts what it mines.", "Brass tools and armour from the same mod come off the mechanical crafters.", "", "&8Shield path"]
 	quest.33C089C363845351.title: "&6&lOdds and Ends"
-	quest.33C089C363845351.quest_subtitle: "Little helpers"
-	quest.33C089C363845351.quest_desc: ["These small machines each do one thing well.", "", "&8Hammer path"]
-	quest.321C9867B4C5024B.title: "&6Chunk Loader"
-	quest.321C9867B4C5024B.quest_subtitle: "Keeps the world awake"
-	quest.321C9867B4C5024B.quest_desc: ["The chunk loader keeps the land around it awake while it turns fast enough. The brass loader covers three by three, rides on contraptions, and sits beside train stations.", "An empty loader is charged by catching a ghast in it.", "", "&8Hammer path"]
+	quest.33C089C363845351.quest_subtitle: "One part each"
+	quest.33C089C363845351.quest_desc: ["A few addons add a single useful thing each. They are collected on this road.", "Chunk loaders, pattern schematics, fragile tanks, echo metal, moths, and black sandpaper.", "", "&8Hammer path"]
+	quest.321C9867B4C5024B.title: "&6&lChunk Loader"
+	quest.321C9867B4C5024B.quest_subtitle: "Keep it running"
+	quest.321C9867B4C5024B.quest_desc: ["The andesite chunk loader keeps the chunks around it loaded while it turns, so the machines there keep working when you walk away.", "The brass chunk loader covers more ground. Put one at every outpost that has to keep running.", "", "&8Hammer path"]
 	quest.5B7CA5FF713ADE19.title: "&6Pattern Schematic"
-	quest.5B7CA5FF713ADE19.quest_subtitle: "Ctrl C, Ctrl V"
-	quest.5B7CA5FF713ADE19.quest_desc: ["Save a schematic and copy it onto an empty pattern schematic, and your deployers will print it again and again.", "", "&8Hammer path"]
-	quest.030FB5A21A06A1FD.quest_subtitle: "Handle with care"
-	quest.030FB5A21A06A1FD.quest_desc: ["The fragile fluid tank is a light tank for moving fluids around. Dye buckets are made here too.", "", "&8Hammer path"]
-	quest.4302A641BFA0FB1F.quest_subtitle: "Stronger than netherite?"
-	quest.4302A641BFA0FB1F.quest_desc: ["Sculk is crushed to flour and worked with echo shards into an ingot that might be stronger than netherite.", "", "&8Shield path"]
-	quest.15CE08CB8F75DDAA.title: "&cEcho Armour"
-	quest.15CE08CB8F75DDAA.quest_subtitle: "From the warden's country"
-	quest.15CE08CB8F75DDAA.quest_desc: ["A full suit of echo armour comes from the warden's country, and the smithing template comes from the deep dark as well.", "", "&8Shield path"]
-	quest.5105132BE695DD88.title: "&aCopper Distillery"
-	quest.5105132BE695DD88.quest_subtitle: "Do not let it burst"
-	quest.5105132BE695DD88.quest_desc: ["A distillation head sits on a tank over a blaze burner. Pump the mash in, add a steam whistle so the tank does not burst, and cool the vapour in a condenser.", "", "&8Hearth path"]
+	quest.5B7CA5FF713ADE19.quest_subtitle: "Repeat a build"
+	quest.5B7CA5FF713ADE19.quest_desc: ["Pink dye deployed onto an empty schematic makes the pattern schematic. It tiles a saved build over a large area.", "A whole wall of a fort, a field of farm plots, or a row of street lights goes up in one pass.", "", "&8Hammer path"]
+	quest.030FB5A21A06A1FD.quest_subtitle: "A tank you can carry"
+	quest.030FB5A21A06A1FD.quest_desc: ["A gold ingot fitted onto a fluid tank by hand makes the fragile fluid tank. It keeps its fluid when broken.", "The fluid hatch, an item drain with copper, empties held fluid containers into the tank below with a click.", "", "&8Hammer path"]
+	quest.4302A641BFA0FB1F.quest_subtitle: "Metal of the deep dark"
+	quest.4302A641BFA0FB1F.quest_desc: ["Molten echo comes from echo shards. Netherite, lava, molten echo, and blaze powder go down an assembly line to make the echo ingot.", "Echo metal is the next step past netherite for armour and tools.", "", "&8Shield path"]
+	quest.15CE08CB8F75DDAA.title: "&c&lEcho Armour"
+	quest.15CE08CB8F75DDAA.quest_subtitle: "Quiet and tough"
+	quest.15CE08CB8F75DDAA.quest_desc: ["An echo ingot and a smithing template upgrade netherite armour to echo armour.", "It is the toughest armour Create adds, and the wardens do not hear you as well in it.", "", "&8Shield path"]
+	quest.70AFDE2487B22BE6.title: "&aMoths"
 	quest.70AFDE2487B22BE6.quest_subtitle: "Soft and fuzzy"
-	quest.70AFDE2487B22BE6.quest_desc: ["Moths drift about at night and leave their fuzz behind, and the fuzz spins into soft wool.", "", "&8Hearth path"]
-	quest.0AE26EFE87C20E86.quest_subtitle: "Spin cycle"
-	quest.0AE26EFE87C20E86.quest_desc: ["The centrifuge separates fluids, and it has a few recipes of its own.", "", "&8Hammer path"]
-	quest.07706EB06008AF94.quest_subtitle: "Flush mounted"
-	quest.07706EB06008AF94.quest_desc: ["The floor sprinkler sits flush in the floor and waters everything around it.", "", "&8Hearth path"]
-	quest.0A5F67FBF3D26ADB.quest_subtitle: "Sandy"
-	quest.0A5F67FBF3D26ADB.quest_desc: ["The coloured sands of the wider world make sandpaper too.", "", "&8Hammer path"]
+	quest.70AFDE2487B22BE6.quest_desc: ["Moths flutter around lights at night. Moth fuzz makes soft wool in pastel colours.", "They are harmless and quite pretty.", "", "&8Hearth path"]
+	quest.0AE26EFE87C20E86.quest_subtitle: "Spin it apart"
+	quest.0AE26EFE87C20E86.quest_desc: ["A fluid tank, two mechanical pumps, a precision mechanism, and a copper sheet go down an assembly line to make the centrifuge.", "It separates fluids into their parts.", "", "&8Hammer path"]
+	quest.0A5F67FBF3D26ADB.quest_subtitle: "A rougher polish"
+	quest.0A5F67FBF3D26ADB.quest_desc: ["Black sand from the volcanic biomes and paper make black sandpaper. It polishes like red sandpaper.", "Volcanic beaches hold more black sand than you will ever need.", "", "&8Compass path"]
+	quest.601F66B3BB1E9C2A.quest_subtitle: "Keys for doors"
+	quest.601F66B3BB1E9C2A.quest_desc: ["Dried kelp, redstone, brass sheets, and stone go down an assembly line to make the card reader. It gives a signal for the right key card.", "Things and Misc also adds the brass speaker and the blaze balloon, a burner under a sail that lifts small contraptions.", "", "&8Shield path"]
+	quest.25AE5F5C9A73F2D8.quest_subtitle: "Sound for the station"
+	quest.25AE5F5C9A73F2D8.quest_desc: ["Train casing, a vibration mechanism, and list filters go down an assembly line to make the brass speaker. It plays sounds on a signal.", "Station announcements, a door chime, or an alarm for the horde.", "", "&8Hearth path"]
+	quest.5FC854DA36FB7FC0.title: "&bBlaze Balloon"
+	quest.5FC854DA36FB7FC0.quest_subtitle: "A little lift"
+	quest.5FC854DA36FB7FC0.quest_desc: ["A windmill sail deployed onto a blaze burner makes the blaze balloon.", "It lifts small contraptions gently.", "", "&8Compass path"]
+	quest.35CA78A63221277F.title: "&e&lTinker of Everything"
+	quest.35CA78A63221277F.quest_subtitle: "A drawer for every part"
+	quest.35CA78A63221277F.quest_desc: ["Clutches that think, fans that freeze, a battery of rotation, a jetpack, a drone, and chunk loaders keeping it all alive.", "The bench is clear, and every part has found its place.", "", "&8Braid path"]
 	chapter.267A6D8CA1713CBC.title: "&5The Thaumic Annex"
 	chapter.267A6D8CA1713CBC.chapter_subtitle: ["Old books and new tricks, from the lesser schools of the thaumaturge."]
 	image.348ED880E43221E0.title: "&5The Thaumic Annex"
@@ -2463,6 +2561,31 @@
 	quest.00AF190A1B1C3A37.quest_desc: ["The infusion core and sigil come with blocks of solid essentia to build the altar room from.", "", "&8Candle path"]
 	quest.2650F1B4F05CAAB9.quest_subtitle: "A trophy for the shelf"
 	quest.2650F1B4F05CAAB9.quest_desc: ["The bosses of the old books leave a relic behind, a trophy whose likeness floats over its base and slowly turns. A redstone signal stops it turning.", "", "&8Hearth path"]
+	quest.33F588A34A6E97F7.title: "&d&lThaumic Curios"
+	quest.33F588A34A6E97F7.quest_subtitle: "Odd and wonderful"
+	quest.33F588A34A6E97F7.quest_desc: ["The thaumaturge has friends, and they make odd and wonderful things.", "", "&8Candle path"]
+	quest.41F790B65CCA323B.quest_subtitle: "Six shots of arcana"
+	quest.41F790B65CCA323B.quest_desc: ["The arcane revolver takes interchangeable frames.", "", "&8Shield path"]
+	quest.22D3595D8FB52B27.quest_subtitle: "Run fast, jump far"
+	quest.22D3595D8FB52B27.quest_desc: ["The boots of the comet let you run fast and jump far.", "", "&8Compass path"]
+	quest.45556F6CC3FF3FDA.quest_subtitle: "Spring, summer, autumn, winter"
+	quest.45556F6CC3FF3FDA.quest_desc: ["Set a clock at the centre and the four season runes at its corners, with runes of mana between them, then offer thaumium, a mana pearl, and a precision mechanism.", "&7&oSpring, summer, autumn, winter, and the gears that count them.", "", "&8Candle path"]
+	quest.072883DE508E5D28.quest_subtitle: "A pump with a secret"
+	quest.072883DE508E5D28.quest_desc: ["Press a mechanical pump into arcane casing. Essentia flows through it like any other fluid, if you ask nicely.", "", "&8Hammer path"]
+	quest.0C63D184A4708442.quest_subtitle: "Raw power"
+	quest.0C63D184A4708442.quest_desc: ["The primewell is a well of raw power for the tools crafted from sin.", "", "&8Candle path"]
+	quest.78BDD5F028F89F95.quest_subtitle: "Smells nice, does more"
+	quest.78BDD5F028F89F95.quest_desc: ["The arcane brazier spreads scents that do more than smell nice.", "", "&8Candle path"]
+	quest.126C9E453D01C6F7.title: "&dThe Universal Solvent"
+	quest.126C9E453D01C6F7.quest_subtitle: "The universal solvent"
+	quest.126C9E453D01C6F7.quest_desc: ["Most things thrown into alkahest simply stop existing, and leave a puff of vis behind.", "A few of them come out as something else, like rotten flesh or bones. Biomancers pay well for what floats back up.", "", "&8Candle path"]
+	quest.28838B0686778233.quest_subtitle: "Built on crafters"
+	quest.28838B0686778233.quest_desc: ["The gadgets of the thaumaturge come off mechanical crafters. This includes grapple guns, levitators, bellows, and centrifuges.", "", "&8Hammer path"]
+	quest.3CD84213BE19180A.title: "&6Simple Arcane Mechanism"
+	quest.3CD84213BE19180A.quest_subtitle: "Rolled on a belt"
+	quest.3CD84213BE19180A.quest_desc: ["The simple arcane mechanism is rolled down a belt like any other mechanism. An iron plate is deployed with brass, a wooden rod, and more brass, and then pressed.", "", "&8Hammer path"]
+	quest.4FD94A5CA4576807.quest_subtitle: "Woven in chalk"
+	quest.4FD94A5CA4576807.quest_desc: ["Draw a chalk circle around golden chalk. Lay down a stick, string, a feather, a mandrake root, and a pinch of salis mundus, then begin the rite.", "&7&oIt catches more than dreams.", "", "&8Candle path"]
 	chapter.0422B4144D421307.title: "&6Ruins and Relics"
 	chapter.0422B4144D421307.chapter_subtitle: ["Other people built here first, and some of them left the loot."]
 	image.3E170F398A6C1DE3.title: "&6Ruins and Relics"
@@ -2694,6 +2817,9 @@
 	quest.6A486F329609A444.title: "&d&lGolemancer"
 	quest.6A486F329609A444.quest_subtitle: "The work does itself"
 	quest.6A486F329609A444.quest_desc: ["Golems collecting, storing, guarding, and farming, and a workbench where they craft. The base runs while you are away.", "", "&8Candle path"]
+	quest.4C20AB750E8FA3B5.title: "&6&lGolem Taskmaster"
+	quest.4C20AB750E8FA3B5.quest_subtitle: "Delegate"
+	quest.4C20AB750E8FA3B5.quest_desc: ["The golem taskmaster gives your golems their orders.", "", "&8Hammer path"]
 	chapter.66261DC23F06607A.title: "&5Essentia Works"
 	chapter.66261DC23F06607A.chapter_subtitle: ["Boil things down, keep what comes out, and send it where it is needed."]
 	image.6A7B3D591C527AD7.title: "&5Essentia Works"
@@ -2761,6 +2887,8 @@
 	quest.4F2CE13DEB8D3AB6.title: "&e&lThe Brass Colossus"
 	quest.4F2CE13DEB8D3AB6.quest_subtitle: "The engineers dream big"
 	quest.4F2CE13DEB8D3AB6.quest_desc: ["Research &dThe Arcane Engineers&r and then &dThe Brass Colossus&r. The colossus is the largest thing the arcane engineers ever built, and the Silent Engine is its heart.", "", "&8Braid path"]
+	quest.6F3CE689F018B0AD.quest_subtitle: "Full of nothing"
+	quest.6F3CE689F018B0AD.quest_desc: ["Feed a void laced core to a catalyzation chamber with an alienist stone set inside it.", "", "&8Hammer path"]
 	chapter.50E3E7D66FF7C9AD.title: "&7Mining Through the Ages"
 	chapter.50E3E7D66FF7C9AD.chapter_subtitle: ["How to get more out of the ground at every stage."]
 	image.7FE8241B1E145596.title: "&7Mining Through the Ages"
@@ -2941,6 +3069,107 @@
 	quest.4C5DE51AF5333A90.title: "&e&lMaster Gunner"
 	quest.4C5DE51AF5333A90.quest_subtitle: "Every gun has its job"
 	quest.4C5DE51AF5333A90.quest_desc: ["A built up gun on a welded mount, loaded by machine, fed by a quick firing breech, with the right fuze in every shell.", "The horde has learned to fear the sound of a shell going over.", "", "&8Braid path"]
+	chapter.0F8621CAEE4B439B.title: "&bContraptions and Flight"
+	chapter.0F8621CAEE4B439B.chapter_subtitle: ["Things that move, things that roll, and things that fly."]
+	image.1650744C3E657F96.title: "&bContraptions and Flight"
+	image.2B4D1DF8A469B253.title: "&7&oThings that move, things that roll, and things that fly."
+	quest.52B8E91A78A43A0A.title: "&6&lContraptions and Flight"
+	quest.52B8E91A78A43A0A.quest_subtitle: "Moving more than items"
+	quest.52B8E91A78A43A0A.quest_desc: ["&7&oA building is only a contraption that has not been told to move yet.", "Create moves blocks in two ways. An animated contraption follows a bearing, piston, or pulley along a fixed path. A simulated contraption has real physics: it falls, tips, rolls, floats, and can be steered.", "This chapter starts with the animated machines, then builds ground vehicles, airships, and rockets on the physics of Create Simulated and Aeronautics. Every step has a ponder in JEI.", "", "&8Hammer path"]
+	quest.1297E5EA5AA9DAEC.title: "&6&lAnimated Contraptions"
+	quest.1297E5EA5AA9DAEC.quest_subtitle: "Along a fixed path"
+	quest.1297E5EA5AA9DAEC.quest_desc: ["Bearings turn a structure, pistons and gantries push it in a line, and pulleys lower it. Super glue and chassis decide which blocks go along.", "The skills on this road are the base of every door, lift, drawbridge, and mining machine in the pack.", "", "&8Hammer path"]
+	quest.00CDCA3DB28DCA29.title: "&6Chassis and Stickers"
+	quest.00CDCA3DB28DCA29.quest_subtitle: "What comes along"
+	quest.00CDCA3DB28DCA29.quest_desc: ["Linear chassis are logs and andesite alloy on the mechanical crafters. They pull the blocks on their sticky sides along with them. A radial chassis gathers blocks in a ring.", "A sticker is slime fitted onto andesite casing. It grabs the block in front of it on a redstone pulse, and lets go on the next, which is how a contraption picks up and drops loads.", "", "&8Hammer path"]
+	quest.5CA74012097A0C3B.title: "&6Super Glue, Properly"
+	quest.5CA74012097A0C3B.quest_subtitle: "Select, do not smear"
+	quest.5CA74012097A0C3B.quest_desc: ["Super glue is mixed from slime and iron, or filled into glue packaging. Click two corners to glue a whole box of blocks into one contraption.", "Gluing a box is faster and safer than placing chassis everywhere. Glue the moving part only, or the contraption takes the floor with it.", "", "&8Hammer path"]
+	quest.2955CBA77F17AE27.quest_subtitle: "Tells the time by turning"
+	quest.2955CBA77F17AE27.quest_desc: ["Brass casing, a wooden slab, an arcane cog, and an electron tube go down a deployer belt to make the clockwork bearing.", "It turns its structure like the hands of a clock. Two structures on one bearing become the hour and minute hands, and a big one on a tower is a landmark.", "", "&8Hammer path"]
+	quest.492A72E273A365BC.quest_subtitle: "Floors on demand"
+	quest.492A72E273A365BC.quest_desc: ["An arcane cog deployed onto a rope pulley makes the elevator pulley. Build the cabin under it, glue it, and place elevator contacts on each floor.", "Contraption controls in the cabin choose the floor. Doors on the cabin and the floors open themselves when it stops.", "", "&8Hammer path"]
+	quest.0BE117B98A48A483.title: "&6Gantries and Cart Assemblers"
+	quest.0BE117B98A48A483.quest_subtitle: "Rails for contraptions"
+	quest.0BE117B98A48A483.quest_desc: ["A gantry carriage runs along gantry shafts, and a cart assembler fixes a contraption onto a minecart. Both carry a structure along a track of any length.", "A cart assembler on a powered rail can carry a harvester or drill rig down a long row and bring it back.", "", "&8Hammer path"]
+	quest.7D8DD8BD1023977B.title: "&6A Moving Door"
+	quest.7D8DD8BD1023977B.quest_subtitle: "Your first build"
+	quest.7D8DD8BD1023977B.quest_desc: ["Glue a wall to a mechanical piston, link the piston to a button with a redstone link, and you have a door that slides open on a signal.", "Put a sequenced gearshift between the shaft and a bearing, and the same idea becomes a drawbridge that lowers exactly once.", "", "&8Hammer path"]
+	quest.13D744D0FB6B8D5D.title: "&b&lSimulated Contraptions"
+	quest.13D744D0FB6B8D5D.quest_subtitle: "Real physics"
+	quest.13D744D0FB6B8D5D.quest_desc: ["A simulated contraption is a structure with weight, balance, and momentum. It stays fully usable while it moves, so you can walk around on it, open chests, and run machines aboard.", "Some blocks are light, some are heavy, and some are slippery or fragile. Disconnected parts split off, and a slime ball merges two contraptions together.", "", "&8Compass path"]
+	quest.420BC2E5EBF3D11C.title: "&6&lPhysics Assembler"
+	quest.420BC2E5EBF3D11C.quest_subtitle: "Pull the lever"
+	quest.420BC2E5EBF3D11C.quest_desc: ["An arcane cog, two andesite alloy, and andesite casing make the physics assembler. Glue the blocks you want, hold right click on the assembler, and pull its lever.", "Once assembled, the assembler is no longer needed, and any physics assembler can take the contraption apart again.", "", "&8Hammer path"]
+	quest.11F17AD086157E49.quest_subtitle: "Glue for physics"
+	quest.11F17AD086157E49.quest_desc: ["An iron sheet filled with honey becomes honey glue. It only attaches to simulated contraptions, so it never catches on nearby animated machines.", "Hold Ctrl and scroll to grow or shrink a glued area, and hold Alt to place a corner in mid air.", "", "&8Hammer path"]
+	quest.60985B30A5004695.title: "&6Steering and Throttle"
+	quest.60985B30A5004695.quest_subtitle: "Hands on the controls"
+	quest.60985B30A5004695.quest_desc: ["A large cogwheel, andesite casing, and an arcane cog make the steering wheel. An arcane cog in brass casing makes the throttle lever.", "Seat yourself behind them and the contraption answers like a vehicle. A linked typewriter sends a whole keyboard of redstone link signals.", "", "&8Hammer path"]
+	quest.51C22807E282DD4A.title: "&6&lPortable Engine"
+	quest.51C22807E282DD4A.quest_subtitle: "Power that travels"
+	quest.51C22807E282DD4A.quest_desc: ["An iron sheet goes down an assembly line to become an engine assembly. With a blast furnace and an iron sheet at the arcane workbench, it becomes the portable engine.", "It burns fuel and turns a shaft in either direction. One on board drives the wheels, propellers, and machines of a vehicle without a cable or a windmill.", "", "&8Hammer path"]
+	quest.1D30FBA54DAAE84E.title: "&6Sensors"
+	quest.1D30FBA54DAAE84E.quest_subtitle: "The contraption knows things"
+	quest.1D30FBA54DAAE84E.quest_desc: ["An optical sensor sees blocks in front of it, a velocity sensor reads speed, and a laser sensor measures distance. Each one gives a redstone signal.", "Wired to gearshifts and links, sensors let a vehicle stop at walls, hold a speed, or land itself.", "", "&8Hammer path"]
+	quest.435770FD52D3B907.title: "&6Ropes and Winches"
+	quest.435770FD52D3B907.quest_subtitle: "Tow it, lift it"
+	quest.435770FD52D3B907.quest_desc: ["A rope winch is an iron sheet, a shaft, and industrial iron on the mechanical crafters. Rope connectors attach it to another contraption.", "Winches haul loads up cliffs, tow trailers, and lower cargo from an airship. The plunger launcher fires a sucker on a rope that grabs whatever it hits.", "", "&8Hammer path"]
+	quest.002EF54A8E7AEB89.title: "&6Docking Connectors"
+	quest.002EF54A8E7AEB89.quest_subtitle: "Join two craft"
+	quest.002EF54A8E7AEB89.quest_desc: ["Iron and brass sheets, chutes, pistons, brass casing, and an electron tube make the docking connector on the mechanical crafters.", "Two connectors that meet lock their contraptions together rigidly, and they part again on a signal. A train of linked wagons or a shuttle that docks with a mothership both start here.", "", "&8Hammer path"]
+	quest.178BA778DD96DBA8.title: "&b&lWheels and Ground Vehicles"
+	quest.178BA778DD96DBA8.quest_subtitle: "Roll out"
+	quest.178BA778DD96DBA8.quest_desc: ["Offroad adds tyres. Small tyres are dried kelp on a shaft, larger ones use belts or kelp blocks. A wheel mount, a spring in andesite casing, holds one on a contraption.", "Spin the wheel mounts with an engine and the vehicle drives. Bigger tyres climb rougher ground.", "", "&8Compass path"]
+	quest.20765CE71121DF66.title: "&6Swivel Bearings"
+	quest.20765CE71121DF66.quest_subtitle: "Steer the wheels"
+	quest.20765CE71121DF66.quest_desc: ["A wooden slab, industrial iron, and a cogwheel make the swivel bearing on the mechanical crafters. Put the front wheel mounts on swivels and connect them to the steering wheel.", "Directional gearshifts send power to one side or the other for tank steering instead.", "", "&8Hammer path"]
+	quest.061E52D4849D70EA.title: "&6&lBorehead Bearing"
+	quest.061E52D4849D70EA.quest_subtitle: "A tunnelling machine"
+	quest.061E52D4849D70EA.quest_desc: ["A borehead bearing holds rock cutting wheels, which break blocks in a range around themselves and join up without glue. With a storage container aboard, it digs and keeps what it digs.", "Mount one on the front of a ground vehicle for a machine that tunnels while it drives. More boreheads offset the slowdown of a big face.", "", "&8Hammer path"]
+	quest.39C0FEE0361BDDC1.title: "&b&lTaking to the Air"
+	quest.39C0FEE0361BDDC1.quest_subtitle: "Lift, then thrust"
+	quest.39C0FEE0361BDDC1.quest_desc: ["Something has to hold an airship up, and something has to push it along. Levitite and hot air give lift, and propellers give thrust.", "Propellers lose thrust as the air thins, and a craft settles where thrust and weight balance. Engineer's goggles show the thrust and airflow of a propeller.", "", "&8Compass path"]
+	quest.349B0FB75A21A24C.quest_subtitle: "Stone that floats"
+	quest.349B0FB75A21A24C.quest_desc: ["Levitite blend crystallises into levitite when it is heated, and the crystal spreads through the whole pool. Cast it in the shape you need.", "Enough levitite keeps a contraption afloat, but it cannot climb on levitite alone. At low speed it resists motion strongly.", "", "&8Compass path"]
+	quest.6A535EE1DAF01553.title: "&b&lHot Air Balloons"
+	quest.6A535EE1DAF01553.quest_subtitle: "Fill it up"
+	quest.6A535EE1DAF01553.quest_desc: ["Envelope blocks enclose a volume that gives lift when it fills with hot air. The hot air burner is iron sheets, a burner, andesite alloy, and a mana gear.", "A redstone signal fills the balloon from the top down. The burner panel sets the maximum, and a bigger balloon lifts more.", "", "&8Compass path"]
+	quest.5A58436082ACCEC5.quest_subtitle: "Thrust"
+	quest.5A58436082ACCEC5.quest_desc: ["Research &dSkyward&r. Wooden slabs, an iron sheet, and brass casing make the propeller bearing at the arcane workbench. It turns the structure in front of it into a propeller.", "More sails make a more efficient propeller. Reverse the rotation or use a wrench to reverse the thrust.", "", "&8Hammer path"]
+	quest.7874DA99B4434B3D.quest_subtitle: "It points itself"
+	quest.7874DA99B4434B3D.quest_desc: ["A propeller, a skyforged frame, and brass casing make the smart propeller. It pitches itself on one axis to try to face upward.", "Two smart propellers on a small craft are a simple helicopter.", "", "&8Hammer path"]
+	quest.363862FC875BE2EA.title: "&6&lGyroscopic Propeller Bearing"
+	quest.363862FC875BE2EA.quest_subtitle: "For helicopters"
+	quest.363862FC875BE2EA.quest_desc: ["A skyforged frame enchanted at the table becomes the gyroscopic propeller bearing. It keeps its propeller upright as the craft tilts.", "Facing down, it steadies a top heavy structure. A redstone signal resets its tilt to zero.", "", "&8Hammer path"]
+	quest.1F37511461CBE0B8.quest_subtitle: "How high"
+	quest.1F37511461CBE0B8.quest_desc: ["Research &dSkyward&r. Paper, an iron sheet, and andesite casing make the altitude sensor. It gives a stronger signal the higher it climbs, between limits you set.", "Wired to the burners or propellers, it holds an airship at a steady height.", "", "&8Hammer path"]
+	quest.029224BB0DBDAF29.title: "&6Gimbal Sensor and Navigation"
+	quest.029224BB0DBDAF29.quest_subtitle: "Level and on course"
+	quest.029224BB0DBDAF29.quest_desc: ["A compass deployed onto a skyforged frame makes the gimbal sensor, which reports the tilt of the craft. The navigation table points a redstone signal toward the destination of a map or compass.", "With both, an airship can keep itself level and steer itself home.", "", "&8Hammer path"]
+	quest.29DF63518D7A5BFA.title: "&6&lThrusters"
+	quest.29DF63518D7A5BFA.quest_subtitle: "Fuel and fire"
+	quest.29DF63518D7A5BFA.quest_desc: ["A fluid tank, a portable fluid interface, a precision mechanism, a chute, and sheets go down a deployer belt to make the thruster. Pipe fuel into it and give it a signal.", "A thruster pushes a contraption much harder than a propeller, and it works where there is no air to push.", "", "&8Hammer path"]
+	quest.6DC368221226B799.quest_subtitle: "A burner for fuel"
+	quest.6DC368221226B799.quest_desc: ["A blaze burner, a propeller, a fluid pipe, a chute, and a copper sheet go down a deployer belt to make the liquid burner. It heats from piped fuel instead of solid fuel.", "It suits a vehicle that carries one tank of fuel for everything.", "", "&8Hammer path"]
+	quest.50CBCFCFB28DB011.title: "&bWings"
+	quest.50CBCFCFB28DB011.quest_subtitle: "Lift from speed"
+	quest.50CBCFCFB28DB011.quest_desc: ["Wings give lift as a craft moves forward, so a fast craft needs less levitite or balloon. Copycat wings take the look of any block.", "Angle them and they steer the craft in the air.", "", "&8Compass path"]
+	quest.4F0A0D0B872F7B83.title: "&6&lIon Thruster"
+	quest.4F0A0D0B872F7B83.quest_subtitle: "Quiet and endless"
+	quest.4F0A0D0B872F7B83.quest_desc: ["Brass and sturdy sheets, a redstone magnet, a chute, and an elven circuit make the ion thruster on the mechanical crafters. It runs on electricity instead of fuel.", "It pushes gently but never stops, which suits a craft that stays in the air for days.", "", "&8Hammer path"]
+	quest.576D4B61B04B7C1C.quest_subtitle: "See the ground"
+	quest.576D4B61B04B7C1C.quest_desc: ["An optical sensor, a cable relay, tinted glass, a precision mechanism, and platinum go down a deployer belt to make the lidar. It scans the shape of what lies below.", "Platinum comes from crushed scorchia in the Nether.", "", "&8Hammer path"]
+	quest.58B613E44950E278.quest_subtitle: "See further"
+	quest.58B613E44950E278.quest_desc: ["Two spyglasses, a copper sheet, and string make binoculars on the mechanical crafters. They zoom further than a spyglass and work with both eyes.", "They are the first step to aiming the big guns at things you cannot reach.", "", "&8Shield path"]
+	quest.7B20F42179EC24BE.title: "&c&lRadar"
+	quest.7B20F42179EC24BE.quest_subtitle: "See everything"
+	quest.7B20F42179EC24BE.quest_desc: ["An energised turntable becomes the radar bearing. Put a dish on it, spin it, and connect a monitor, which is brass casing, glass, a precision mechanism, and electron tubes on an assembly line.", "The monitor shows every craft and creature in range. It is how a base keeps watch on the sky.", "", "&8Shield path"]
+	quest.5064117E06870020.quest_subtitle: "Fly without a ship"
+	quest.5064117E06870020.quest_desc: ["A jetpack upgraded with a netherite smithing template keeps working in lava and holds much more air.", "It is the last word in personal flight, short of growing wings.", "", "&8Compass path"]
+	quest.7FA8E0ED8D490F3D.title: "&e&lCaptain of the Skies"
+	quest.7FA8E0ED8D490F3D.quest_subtitle: "Everything moves"
+	quest.7FA8E0ED8D490F3D.quest_desc: ["A lift in the tower, a tunnelling machine on wheels, and an airship that holds its own height and finds its own way home.", "The world is much smaller from up here.", "", "&8Braid path"]
 	reward_table.27A8013091FB4804.title: "Tinker's Satchel"
 	reward_table.4F124B179C45C330.title: "Alchemist's Pouch"
 	reward_table.554A57C28B11681F.title: "Explorer's Cache"

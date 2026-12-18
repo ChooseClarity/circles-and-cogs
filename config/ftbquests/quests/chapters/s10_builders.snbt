@@ -2032,7 +2032,7 @@
 			y: 12.380180733918554d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["6890C2BBBF1221E9", "2D7FAD2A0993E1E8"]
+			dependencies: ["6890C2BBBF1221E9", "7153F756BC237B4C"]
 			tasks: [
 				{
 					type: "item"
@@ -2237,7 +2237,7 @@
 			y: 4.696863268636016d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["6890C2BBBF1221E9", "2D7FAD2A0993E1E8"]
+			dependencies: ["6890C2BBBF1221E9", "7153F756BC237B4C"]
 			tasks: [
 				{
 					type: "item"
