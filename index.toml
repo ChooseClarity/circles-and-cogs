@@ -26,95 +26,135 @@ hash = "7c12f48117cf7237616a2d5e0785cdf8db69cacad2150fdb0930fc0823a54e51"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/almanac.snbt"
-hash = "b79094945ee6d4afbd22d31c83e6e02983b859bdda4390e9b9325b77e5ee5eb8"
+hash = "f8f182ee7be026282e59a2821c4f9402b3476accf1b27bfac18106d70aff6de8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/c1_hotmetal.snbt"
+hash = "d547c129f74bfe6b008353078af46d1f70dc37904b92dd643bee9f3894d17780"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/c3_moving.snbt"
+hash = "c7fb4159a8455929a6263abd34bbeb2e8851f4ea25980d291f541926f7505c4c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/c6_industry.snbt"
+hash = "3dddc98e5b638355c680bbf12e80ce62eb040ec0561fc888fcf3204a0c793a81"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/c7_infusion.snbt"
+hash = "6a46b9d9bbb5fc25652761a361c55d34d1407496e56fb7e4b4b5831e32f023a6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/c9_flesh.snbt"
+hash = "01012c5378cee4bd0372308639c3c57b0eee55bfb9120110f4e335665ab22905"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s10_builders.snbt"
-hash = "1ffa54d9993174d01d46c0a2d8c1d035b3a93910ac4a3040aecb128d91e4b0dc"
+hash = "45727cebfadb9f8fcf5fe468822653330b01a732a7a227d0e1317fe8e18dfaac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s11_factory.snbt"
-hash = "0b1420edfae967836fbce75f7b183f215151ea23a23ca714de43f64679834ac6"
+hash = "5eca53bc9ee8b4b3046e87ac2b09e305b22e7beea23b60f39a424ea82b141557"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s12_annex.snbt"
-hash = "17b586797b725e2011b057573f4c0a933b943768a815d8db2a19751e59c4e450"
+hash = "e1bd05e419f67b7fb99c0ec29ae004a155c9eecea91a1a7d30fbe7072828bd8f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s13_ruins.snbt"
-hash = "c71eef3888d7240140b5d02189cf86e4f0a54fd65cbce56ee305d471c1ba956e"
+hash = "5801be26d7049f17abbce3b12e1415e8cb5261b1ba0abc47984cad3871e07afc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s14_stable.snbt"
-hash = "06d2c1060db30432de813cbad26fd951540c9ed7d33e8c2876a6a3f4f3c8c776"
+hash = "c6755a39e348890a81a6fd8c00970afe6e77afe522c0d976a7649f3f28dfd54a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s15_bench.snbt"
-hash = "f5b53272a0a11b793fe3599df0d92eac58cc4c5a47e58d45ff433ce8216e3b4e"
+hash = "f10b812da0a87849b0e1d0ab713d88f1f00845b0cb55287d9fafa46e05376f2f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/s16_auromancy.snbt"
+hash = "04674d25074caaddd0938182c05f59a41854c93dbc01c517c835346f68aee4aa"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/s17_golems.snbt"
+hash = "b7d071c7703a22fc8300aefe688c7a6a0478091ad17fee2886ca809a4db6cbf2"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/s18_essentia.snbt"
+hash = "89c89b0e1626657ba2e03061cd43b5f5873a0e3f1830904ab318369c3cb858c1"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/s19_arcane_eng.snbt"
+hash = "167ffa6f0a930059750f5df8b37621e8ca7d0bd64531fb202a7f697b71320acc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_hearth.snbt"
-hash = "805c2923890f7ad2b52171112280a5813238f5ac2a540bed234caec378bb7e6a"
+hash = "9007d9dab21353111ed070b23906c64b4f41714aeed0822e001940cefe0c9aef"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/s20_mining.snbt"
+hash = "0ab6108c3bbe7786057f3a7a35b04da278680e3d15440eef7b32b61df8a7bfea"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s2_horizons.snbt"
-hash = "b0d0ab1158209521fa2072815307085b817ee57f145a76ed6f0c387d7bac5340"
+hash = "8ba62f3bf2c7272ccde16ac36768731793d2e0c14774d35dbe6e280f8b545162"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s3_worlds.snbt"
-hash = "d818a9e50eb60ba64daa057d7b1abdcac3a9da1e8621bbfb91a6aa07e985faab"
+hash = "8e6381a729065a420d219ba0934f6dd69064f624ad3dcc1556c585130fbd548c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s4_bestiary.snbt"
-hash = "15df25b1dae2e3460ba5201dfa9449351d68749a68b2174deaa910626ee7224d"
+hash = "8cab779159398ec3b578ab2eb1360c5cbf0bb6436cc85b2750262a18b138dafc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s5_rails.snbt"
-hash = "34046cede44bf8e18db99c2a896d0c141bd6245df847c96f7901c6151c79b807"
+hash = "02389da79636c7c8d88c22ac988f30e25e999de5c1ba32f08e635c88039874c1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s6_workshop.snbt"
-hash = "8d3855eb95d41f6bcc7972e785169451dc540e89284b2838bd6adedbc6d4c60b"
+hash = "7ae06b2128d73e821fd18a8f883f5c3710d3d65c74c3ab69db24b4c5db3472ed"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s7_arcana.snbt"
-hash = "82d52314a1a8c3206c4ea6e54ed6e7efd315eb911702ad607e68ccded5e33b2f"
+hash = "f3adf7bc5c4461269763e11ae9c61c93001594d2902f97c2f9a842313d0d5253"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s8_garden.snbt"
-hash = "057142b17fb00d9395cec6c9149ec2c56c80621a7b8813e9884fe133dfa74887"
+hash = "8ab16e34a36395f9bf2a7a38ca0fe2dbfa628285eb06492635a810df9e0ec3ad"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s9_journal.snbt"
-hash = "489c54448057d0f3fad94b0f227e37ed64d7f0ce51107c854b86d862c16b98e1"
+hash = "8280f912c9a6f4ccd57c7f2173ddb835e75f7a37696bac02ab54a0b7d084bcc5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t0_homestead.snbt"
-hash = "a34212f84a0333a110ae11c3f10ce41f476fe628775955fda3d60b818fe0ce60"
+hash = "e91446255e8baba2dcea1c8ff790e90807454214352d45d35a71c896757806e9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t1_spark.snbt"
-hash = "382f99714cbb8eb55e09fbd89f56b66bdb5f3632908b1de60abad64b51bad3f4"
+hash = "df118a8ac561e15c7f54664f6615092cccc6095282812fb02f61eb189aa15dbc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t2_brass_runes.snbt"
-hash = "886987eb38c3fcf0e4c8f0d506bf2bab2abb7ba6fbd226b53ba55c8aa3d478a1"
+hash = "0ac8d5b6f4d96484bf1d001736d638be899e0c2437606afad9a18188a186e6f7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t3_steel_sky.snbt"
-hash = "424c718b55c12f7ee9a2824fd8d1601435c21f8ccbc2becc747008bf7b7adc44"
+hash = "e7bcb3ae2444ba469ea4f5d42614b23966605014b44a845c7634d1b38868dda6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t4_alfheim.snbt"
-hash = "63fa0c105b7cde7121b0415785b07d438f19228c71bcb4875add80e4ae963492"
+hash = "712dc93e89ce65f430434c3225d1ffdcf3ead7c04cb9d049abefd6aa54270604"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t5_void_atom.snbt"
-hash = "c427c86facb30fb3c974a55bf420a3cb2ec6040d9e4064744c84235700e57b29"
+hash = "cb2a1fe010e2d0551c6bcd0a40b2ff438284bfcaa3e7d1b8a7d63c4adf9f95ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t6_capstone.snbt"
-hash = "4baec9c3999d219ce8f05233f5809fdf2c75286ffe3713417666adf6203f6538"
+hash = "b707087d92f1a61673f6691c07174bbd252733e808fd3aa5feb57f9e79c4af27"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"

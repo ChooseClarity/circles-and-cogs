@@ -12,7 +12,7 @@
 		{
 			id: "4B7FE73D083DC8A1"
 			x: 0.0d
-			y: -15.481007964451706d
+			y: -3.9314999999999998d
 			width: 6.885000000000001d
 			height: 1.6150000000000002d
 			rotation: 0.0d
@@ -32,7 +32,7 @@
 		{
 			id: "0503C1E0F123386F"
 			x: 0.0d
-			y: -15.481007964451706d
+			y: -3.9314999999999998d
 			width: 3.4850000000000003d
 			height: 0.765d
 			rotation: 0.0d
@@ -52,7 +52,7 @@
 		{
 			id: "5602BDEE9F55E2F4"
 			x: 0.0d
-			y: -14.223507964451706d
+			y: -2.6739999999999995d
 			width: 6.75d
 			height: 0.45d
 			rotation: 0.0d
@@ -71,10 +71,10 @@
 		}
 		{
 			id: "79211950E0A74421"
-			x: -0.857707284493503d
+			x: -5.603680680917936d
 			y: 0.0d
-			width: 2.698d
-			height: 2.698d
+			width: 2.9d
+			height: 2.9d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -91,7 +91,7 @@
 		}
 		{
 			id: "004FEE77368F4AD8"
-			x: -0.857707284493503d
+			x: -5.603680680917936d
 			y: 0.0d
 			width: 3.9899999999999998d
 			height: 3.9899999999999998d
@@ -112,10 +112,10 @@
 		}
 		{
 			id: "067543CC1346BD43"
-			x: -0.8577072844935024d
-			y: -9.0d
-			width: 1.6329999999999998d
-			height: 1.6329999999999998d
+			x: 1.3326257815841709d
+			y: 3.45d
+			width: 1.65d
+			height: 1.65d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
@@ -132,10 +132,10 @@
 		}
 		{
 			id: "41C1D19D76C67E0E"
-			x: -9.731665711684698d
-			y: -8.37214798199855d
-			width: 1.562d
-			height: 1.562d
+			x: -4.4560141771367565d
+			y: 6.45d
+			width: 1.6d
+			height: 1.6d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
@@ -152,10 +152,10 @@
 		}
 		{
 			id: "4698D285F92C83F5"
-			x: -7.561716816957336d
-			y: -10.192951299237823d
-			width: 1.562d
-			height: 1.562d
+			x: -2.306014177136758d
+			y: 6.45d
+			width: 1.6d
+			height: 1.6d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
@@ -172,10 +172,10 @@
 		}
 		{
 			id: "57A4E03E820DA89E"
-			x: -5.030353033066661d
-			y: -11.464249973588082d
-			width: 1.562d
-			height: 1.562d
+			x: -0.15601417713675936d
+			y: 6.45d
+			width: 1.6d
+			height: 1.6d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
@@ -192,10 +192,10 @@
 		}
 		{
 			id: "51ACED9E9F1F9B37"
-			x: -2.274040836821311d
-			y: -12.117507964451704d
-			width: 1.562d
-			height: 1.562d
+			x: 1.9939858228632392d
+			y: 6.45d
+			width: 1.6d
+			height: 1.6d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
@@ -212,10 +212,10 @@
 		}
 		{
 			id: "23AAFB73A3916B40"
-			x: 0.5586262678343066d
-			y: -12.117507964451704d
-			width: 1.562d
-			height: 1.562d
+			x: 4.143985822863238d
+			y: 6.45d
+			width: 1.6d
+			height: 1.6d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
@@ -232,10 +232,10 @@
 		}
 		{
 			id: "080E13DB2DDA74E6"
-			x: 3.314938464079656d
-			y: -11.46424997358808d
-			width: 1.562d
-			height: 1.562d
+			x: 6.293985822863236d
+			y: 6.45d
+			width: 1.6d
+			height: 1.6d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
@@ -252,10 +252,10 @@
 		}
 		{
 			id: "2674C061ECB5C385"
-			x: 5.846302247970331d
-			y: -10.192951299237823d
-			width: 1.562d
-			height: 1.562d
+			x: 8.443985822863235d
+			y: 6.45d
+			width: 1.6d
+			height: 1.6d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
@@ -272,10 +272,10 @@
 		}
 		{
 			id: "70060088D5BAE29F"
-			x: 8.016251142697694d
-			y: -8.372147981998548d
-			width: 1.562d
-			height: 1.562d
+			x: 10.593985822863234d
+			y: 6.45d
+			width: 1.6d
+			height: 1.6d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
@@ -292,10 +292,10 @@
 		}
 		{
 			id: "2340DD91B7C11A65"
-			x: -2.357707284493503d
-			y: 14.109818211945628d
-			width: 1.917d
-			height: 1.917d
+			x: 5.924175650054947d
+			y: 9.6575d
+			width: 1.85d
+			height: 1.85d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
@@ -312,10 +312,10 @@
 		}
 		{
 			id: "02D95D81FFDF625C"
-			x: 7.764198326345897d
-			y: 2.5812290943998115d
-			width: 1.6329999999999998d
-			height: 1.6329999999999998d
+			x: -12.542769265668179d
+			y: 3.45d
+			width: 1.65d
+			height: 1.65d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -332,10 +332,10 @@
 		}
 		{
 			id: "6DE5094D702D68A5"
-			x: 9.707802641676647d
-			y: -6.1d
-			width: 1.42d
-			height: 1.42d
+			x: -21.55601417713676d
+			y: 6.45d
+			width: 1.5d
+			height: 1.5d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -352,10 +352,10 @@
 		}
 		{
 			id: "35F8F527AA6518DD"
-			x: 10.82976476575546d
-			y: -3.498999439075301d
-			width: 1.42d
-			height: 1.42d
+			x: -19.506014177136755d
+			y: 6.45d
+			width: 1.5d
+			height: 1.5d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -372,10 +372,10 @@
 		}
 		{
 			id: "07138D284A676ED6"
-			x: 11.321652246415969d
-			y: -0.7093669127078057d
-			width: 1.42d
-			height: 1.42d
+			x: -17.45601417713676d
+			y: 6.45d
+			width: 1.5d
+			height: 1.5d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -392,10 +392,10 @@
 		}
 		{
 			id: "0C3DFCEBBA63FCF0"
-			x: 11.156947302255436d
-			y: 2.118507767536549d
-			width: 1.42d
-			height: 1.42d
+			x: -15.40601417713676d
+			y: 6.45d
+			width: 1.5d
+			height: 1.5d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -412,10 +412,10 @@
 		}
 		{
 			id: "65BCFB2C8A62C712"
-			x: 10.344529219445839d
-			y: 4.832173145677712d
-			width: 1.42d
-			height: 1.42d
+			x: -13.356014177136759d
+			y: 6.45d
+			width: 1.5d
+			height: 1.5d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -432,10 +432,10 @@
 		}
 		{
 			id: "414C567A43CD8668"
-			x: 8.928195667118032d
-			y: 7.285334818773991d
-			width: 1.42d
-			height: 1.42d
+			x: -11.306014177136758d
+			y: 6.45d
+			width: 1.5d
+			height: 1.5d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -452,10 +452,10 @@
 		}
 		{
 			id: "3B57B0CB1B4FC185"
-			x: 6.984301553682277d
-			y: 9.345742206051531d
-			width: 2.13d
-			height: 2.13d
+			x: -9.006014177136757d
+			y: 6.45d
+			width: 2.0d
+			height: 2.0d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -472,8 +472,8 @@
 		}
 		{
 			id: "1FC64F7FF3DB0BED"
-			x: 6.984301553682277d
-			y: 9.345742206051531d
+			x: -9.006014177136757d
+			y: 6.45d
 			width: 3.1500000000000004d
 			height: 3.1500000000000004d
 			rotation: 0.0d
@@ -493,10 +493,10 @@
 		}
 		{
 			id: "4E31262DB22EFD55"
-			x: 4.6176427139521365d
-			y: 10.902318211945628d
-			width: 1.6329999999999998d
-			height: 1.6329999999999998d
+			x: -6.631014177136757d
+			y: 6.45d
+			width: 1.65d
+			height: 1.65d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -513,10 +513,10 @@
 		}
 		{
 			id: "2983DF100C8FCFDD"
-			x: 1.6178355521884593d
-			y: 8.757403835218414d
-			width: 1.42d
-			height: 1.42d
+			x: -6.627289619793869d
+			y: 3.45d
+			width: 1.5d
+			height: 1.5d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -533,10 +533,10 @@
 		}
 		{
 			id: "46EDD81AA764325B"
-			x: -2.433250121175464d
-			y: 8.757403835218414d
-			width: 2.13d
-			height: 2.13d
+			x: -0.687988412445053d
+			y: 0.0d
+			width: 2.0d
+			height: 2.0d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -553,10 +553,10 @@
 		}
 		{
 			id: "390C6EF7159BF6AF"
-			x: -7.896899906297662d
-			y: 8.04269376291071d
-			width: 2.13d
-			height: 2.13d
+			x: 3.7060141771367556d
+			y: 0.0d
+			width: 2.0d
+			height: 2.0d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -573,10 +573,10 @@
 		}
 		{
 			id: "0EBA0E980B2D3171"
-			x: -10.142795771672358d
-			y: 6.894399988070802d
-			width: 2.13d
-			height: 2.13d
+			x: 6.2560141771367554d
+			y: 0.0d
+			width: 2.0d
+			height: 2.0d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -593,10 +593,10 @@
 		}
 		{
 			id: "4AF1E4D249721C5D"
-			x: -7.376816019288897d
-			y: 5.374427325325076d
-			width: 2.13d
-			height: 2.13d
+			x: 8.806014177136754d
+			y: 0.0d
+			width: 2.0d
+			height: 2.0d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -613,10 +613,10 @@
 		}
 		{
 			id: "103000C2FD240932"
-			x: -11.321652246415969d
-			y: 3.564717894352411d
-			width: 2.13d
-			height: 2.13d
+			x: 11.356014177136755d
+			y: 0.0d
+			width: 2.0d
+			height: 2.0d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -633,10 +633,10 @@
 		}
 		{
 			id: "2BA181A88D80E1CD"
-			x: -8.420977061603375d
-			y: 1.5628335990023725d
-			width: 2.13d
-			height: 2.13d
+			x: 13.906014177136756d
+			y: 0.0d
+			width: 2.0d
+			height: 2.0d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -653,10 +653,10 @@
 		}
 		{
 			id: "423597EEBF5A15B3"
-			x: -10.942480708934916d
-			y: -0.5233034601942834d
-			width: 2.13d
-			height: 2.13d
+			x: 16.45601417713676d
+			y: 0.0d
+			width: 2.0d
+			height: 2.0d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -673,10 +673,10 @@
 		}
 		{
 			id: "7ADEB283F50AE081"
-			x: -6.9796128953329015d
-			y: -2.5812290943998133d
-			width: 2.13d
-			height: 2.13d
+			x: 19.006014177136755d
+			y: 0.0d
+			width: 2.0d
+			height: 2.0d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -693,10 +693,10 @@
 		}
 		{
 			id: "260F752456DE2EA0"
-			x: -8.65193591855345d
-			y: -4.500000000000001d
-			width: 2.13d
-			height: 2.13d
+			x: 21.55601417713676d
+			y: 0.0d
+			width: 2.0d
+			height: 2.0d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -713,10 +713,10 @@
 		}
 		{
 			id: "380739D0F18FE2D2"
-			x: -4.896899906297662d
-			y: 8.04269376291071d
-			width: 2.13d
-			height: 2.13d
+			x: 3.7076257815841718d
+			y: 3.45d
+			width: 2.0d
+			height: 2.0d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -733,8 +733,8 @@
 		}
 		{
 			id: "06491702E30DD6D2"
-			x: -4.896899906297662d
-			y: 8.04269376291071d
+			x: 3.7076257815841718d
+			y: 3.45d
 			width: 3.1500000000000004d
 			height: 3.1500000000000004d
 			rotation: 0.0d
@@ -754,10 +754,10 @@
 		}
 		{
 			id: "4EF7A212CB58D92F"
-			x: 0.642292715506497d
-			y: 14.500318211945629d
-			width: 2.698d
-			height: 2.698d
+			x: 8.924175650054947d
+			y: 10.048d
+			width: 2.9d
+			height: 2.9d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -774,8 +774,8 @@
 		}
 		{
 			id: "5281372116892A59"
-			x: 0.642292715506497d
-			y: 14.500318211945629d
+			x: 8.924175650054947d
+			y: 10.048d
 			width: 3.9899999999999998d
 			height: 3.9899999999999998d
 			rotation: 0.0d
@@ -795,10 +795,10 @@
 		}
 		{
 			id: "2E2A38089D2E9ABF"
-			x: -0.25770728449350233d
-			y: 9.0d
-			width: 1.42d
-			height: 1.42d
+			x: -4.577289619793868d
+			y: 3.45d
+			width: 1.5d
+			height: 1.5d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -819,72 +819,72 @@
 		{
 			id: "520A9C2ED0EA6BCF"
 			linked_quest: "2F2D5B0D88A817F6"
-			x: -2.433250121175464d
-			y: 8.757403835218414d
+			x: -0.687988412445053d
+			y: 0.0d
 			shape: "octagon"
 			size: 1.5d
 		}
 		{
 			id: "6ED690C59D386E07"
 			linked_quest: "5A6F17B83024FDC0"
-			x: -7.896899906297662d
-			y: 8.04269376291071d
+			x: 3.7060141771367556d
+			y: 0.0d
 			shape: "octagon"
 			size: 1.5d
 		}
 		{
 			id: "7C7B8E66576F1BA1"
 			linked_quest: "2A4B38A66B654454"
-			x: -10.142795771672358d
-			y: 6.894399988070802d
+			x: 6.2560141771367554d
+			y: 0.0d
 			shape: "octagon"
 			size: 1.5d
 		}
 		{
 			id: "44E00F4D9C0C0664"
 			linked_quest: "297A31F65F7B151C"
-			x: -7.376816019288897d
-			y: 5.374427325325076d
+			x: 8.806014177136754d
+			y: 0.0d
 			shape: "octagon"
 			size: 1.5d
 		}
 		{
 			id: "5FA5558BCC62AB42"
 			linked_quest: "2B99C0213B072934"
-			x: -11.321652246415969d
-			y: 3.564717894352411d
+			x: 11.356014177136755d
+			y: 0.0d
 			shape: "octagon"
 			size: 1.5d
 		}
 		{
 			id: "5507419B5EB1D72C"
 			linked_quest: "649B464FF0B8D6D8"
-			x: -8.420977061603375d
-			y: 1.5628335990023725d
+			x: 13.906014177136756d
+			y: 0.0d
 			shape: "octagon"
 			size: 1.5d
 		}
 		{
 			id: "7099C2E5B3CA1AE8"
 			linked_quest: "44760377CF1C9112"
-			x: -10.942480708934916d
-			y: -0.5233034601942834d
+			x: 16.45601417713676d
+			y: 0.0d
 			shape: "octagon"
 			size: 1.5d
 		}
 		{
 			id: "49984FE27F9FEA77"
 			linked_quest: "5221BDE2732FD4AB"
-			x: -6.9796128953329015d
-			y: -2.5812290943998133d
+			x: 19.006014177136755d
+			y: 0.0d
 			shape: "octagon"
 			size: 1.5d
 		}
 		{
 			id: "4E0D013365CE30AE"
 			linked_quest: "0F36675F05375DBD"
-			x: -8.65193591855345d
-			y: -4.500000000000001d
+			x: 21.55601417713676d
+			y: 0.0d
 			shape: "octagon"
 			size: 1.5d
 		}
@@ -892,7 +892,7 @@
 	quests: [
 		{
 			id: "2023459C2DC10294"
-			x: -0.857707284493503d
+			x: -5.603680680917936d
 			y: 0.0d
 			shape: "gear"
 			size: 1.9d
@@ -917,8 +917,8 @@
 		}
 		{
 			id: "29EFA2DA0C095A18"
-			x: -0.8577072844935024d
-			y: -9.0d
+			x: 1.3326257815841709d
+			y: 3.45d
 			shape: "rsquare"
 			size: 1.15d
 			dependencies: ["2023459C2DC10294"]
@@ -948,8 +948,8 @@
 		}
 		{
 			id: "348A3BC962D2CF25"
-			x: -9.731665711684698d
-			y: -8.37214798199855d
+			x: -4.4560141771367565d
+			y: 6.45d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["29EFA2DA0C095A18"]
@@ -976,8 +976,8 @@
 		}
 		{
 			id: "0189A715BF14E88A"
-			x: -7.561716816957336d
-			y: -10.192951299237823d
+			x: -2.306014177136758d
+			y: 6.45d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["29EFA2DA0C095A18"]
@@ -1004,8 +1004,8 @@
 		}
 		{
 			id: "029B8E896B7D94DE"
-			x: -5.030353033066661d
-			y: -11.464249973588082d
+			x: -0.15601417713675936d
+			y: 6.45d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["29EFA2DA0C095A18"]
@@ -1032,8 +1032,8 @@
 		}
 		{
 			id: "0C611F1407AE1C81"
-			x: -2.274040836821311d
-			y: -12.117507964451704d
+			x: 1.9939858228632392d
+			y: 6.45d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["29EFA2DA0C095A18"]
@@ -1060,8 +1060,8 @@
 		}
 		{
 			id: "438398365FA1DFC0"
-			x: 0.5586262678343066d
-			y: -12.117507964451704d
+			x: 4.143985822863238d
+			y: 6.45d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["29EFA2DA0C095A18"]
@@ -1088,8 +1088,8 @@
 		}
 		{
 			id: "4AD8ADE305DDEE87"
-			x: 3.314938464079656d
-			y: -11.46424997358808d
+			x: 6.293985822863236d
+			y: 6.45d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["29EFA2DA0C095A18"]
@@ -1116,8 +1116,8 @@
 		}
 		{
 			id: "3EA7486F321AF26E"
-			x: 5.846302247970331d
-			y: -10.192951299237823d
+			x: 8.443985822863235d
+			y: 6.45d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["29EFA2DA0C095A18"]
@@ -1144,8 +1144,8 @@
 		}
 		{
 			id: "3393F2D87F4498DC"
-			x: 8.016251142697694d
-			y: -8.372147981998548d
+			x: 10.593985822863234d
+			y: 6.45d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["29EFA2DA0C095A18"]
@@ -1172,8 +1172,8 @@
 		}
 		{
 			id: "4C06C656AD68D826"
-			x: -2.357707284493503d
-			y: 14.109818211945628d
+			x: 5.924175650054947d
+			y: 9.6575d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["348A3BC962D2CF25", "0189A715BF14E88A", "029B8E896B7D94DE", "0C611F1407AE1C81", "438398365FA1DFC0", "4AD8ADE305DDEE87", "3EA7486F321AF26E", "3393F2D87F4498DC"]
@@ -1195,8 +1195,8 @@
 		}
 		{
 			id: "468F5A73F7409DD9"
-			x: 7.764198326345897d
-			y: 2.5812290943998115d
+			x: -12.542769265668179d
+			y: 3.45d
 			shape: "rsquare"
 			size: 1.15d
 			dependencies: ["2023459C2DC10294"]
@@ -1226,8 +1226,8 @@
 		}
 		{
 			id: "7F41A41FC18EBD74"
-			x: 9.707802641676647d
-			y: -6.1d
+			x: -21.55601417713676d
+			y: 6.45d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["468F5A73F7409DD9"]
@@ -1253,8 +1253,8 @@
 		}
 		{
 			id: "0A2A8509D1EF0E62"
-			x: 10.82976476575546d
-			y: -3.498999439075301d
+			x: -19.506014177136755d
+			y: 6.45d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["468F5A73F7409DD9"]
@@ -1280,8 +1280,8 @@
 		}
 		{
 			id: "2A8849DA24760B9B"
-			x: 11.321652246415969d
-			y: -0.7093669127078057d
+			x: -17.45601417713676d
+			y: 6.45d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["468F5A73F7409DD9"]
@@ -1310,8 +1310,8 @@
 		}
 		{
 			id: "09E6B62B0AB54B6F"
-			x: 11.156947302255436d
-			y: 2.118507767536549d
+			x: -15.40601417713676d
+			y: 6.45d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["468F5A73F7409DD9"]
@@ -1337,8 +1337,8 @@
 		}
 		{
 			id: "015E65746703B0F9"
-			x: 10.344529219445839d
-			y: 4.832173145677712d
+			x: -13.356014177136759d
+			y: 6.45d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["468F5A73F7409DD9"]
@@ -1364,8 +1364,8 @@
 		}
 		{
 			id: "37D709311EFDC82F"
-			x: 8.928195667118032d
-			y: 7.285334818773991d
+			x: -11.306014177136758d
+			y: 6.45d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["468F5A73F7409DD9"]
@@ -1391,8 +1391,8 @@
 		}
 		{
 			id: "3CF66540A3590A72"
-			x: 6.984301553682277d
-			y: 9.345742206051531d
+			x: -9.006014177136757d
+			y: 6.45d
 			shape: "octagon"
 			size: 1.5d
 			dependencies: ["468F5A73F7409DD9"]
@@ -1421,8 +1421,8 @@
 		}
 		{
 			id: "36275F5F2EAE6929"
-			x: 4.6176427139521365d
-			y: 10.902318211945628d
+			x: -6.631014177136757d
+			y: 6.45d
 			shape: "heart"
 			size: 1.15d
 			dependencies: ["468F5A73F7409DD9"]
@@ -1487,8 +1487,8 @@
 		}
 		{
 			id: "0D3B7D7106F65D81"
-			x: 1.6178355521884593d
-			y: 8.757403835218414d
+			x: -6.627289619793869d
+			y: 3.45d
 			shape: "pentagon"
 			size: 1.0d
 			dependencies: ["2023459C2DC10294"]
@@ -1518,8 +1518,8 @@
 		}
 		{
 			id: "06E8B898B82FAD55"
-			x: -4.896899906297662d
-			y: 8.04269376291071d
+			x: 3.7076257815841718d
+			y: 3.45d
 			shape: "octagon"
 			size: 1.5d
 			dependencies: ["5A6F17B83024FDC0"]
@@ -1548,8 +1548,8 @@
 		}
 		{
 			id: "6ABB467DED6BDB43"
-			x: 0.642292715506497d
-			y: 14.500318211945629d
+			x: 8.924175650054947d
+			y: 10.048d
 			shape: "gear"
 			size: 1.9d
 			dependencies: ["2F2D5B0D88A817F6", "5A6F17B83024FDC0", "06E8B898B82FAD55", "2A4B38A66B654454", "297A31F65F7B151C", "2B99C0213B072934", "649B464FF0B8D6D8", "44760377CF1C9112", "5221BDE2732FD4AB", "0F36675F05375DBD", "3CF66540A3590A72"]
@@ -1584,8 +1584,8 @@
 		}
 		{
 			id: "69B127EB39EE0ABB"
-			x: -0.25770728449350233d
-			y: 9.0d
+			x: -4.577289619793868d
+			y: 3.45d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["2023459C2DC10294"]

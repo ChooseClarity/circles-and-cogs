@@ -73,8 +73,8 @@
 			id: "4423D823E00718DB"
 			x: -1.391864924161128d
 			y: 0.0d
-			width: 2.698d
-			height: 2.698d
+			width: 2.9d
+			height: 2.9d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 15913834
@@ -114,8 +114,8 @@
 			id: "6ECCDC3E9A601633"
 			x: -1.716815092131629d
 			y: 3.4879999999999995d
-			width: 1.278d
-			height: 1.278d
+			width: 1.4d
+			height: 1.4d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14721072
@@ -134,8 +134,8 @@
 			id: "761F673199888FCA"
 			x: 1.7168150921316299d
 			y: 3.4879999999999995d
-			width: 1.278d
-			height: 1.278d
+			width: 1.4d
+			height: 1.4d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 11563248
@@ -154,8 +154,8 @@
 			id: "6D42EC3821A08EA8"
 			x: -3.4001507145912493d
 			y: 3.4879999999999995d
-			width: 1.278d
-			height: 1.278d
+			width: 1.4d
+			height: 1.4d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 14700624
@@ -174,8 +174,8 @@
 			id: "25DE8822F629B7DE"
 			x: 0.0d
 			y: 3.4879999999999995d
-			width: 1.278d
-			height: 1.278d
+			width: 1.4d
+			height: 1.4d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 15913834
@@ -194,8 +194,8 @@
 			id: "3FD3821FFAD75E7A"
 			x: 3.4001507145912493d
 			y: 3.4879999999999995d
-			width: 1.278d
-			height: 1.278d
+			width: 1.4d
+			height: 1.4d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
@@ -214,8 +214,8 @@
 			id: "4FABA09163CF8C02"
 			x: -1.3968694985086527d
 			y: 6.5855d
-			width: 1.917d
-			height: 1.917d
+			width: 1.85d
+			height: 1.85d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 15913834
