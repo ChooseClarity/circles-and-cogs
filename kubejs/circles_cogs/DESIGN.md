@@ -584,3 +584,7 @@ Generated, do not hand-edit. Every item with a price is listed as a fixed Projec
 - Loops removed in game: jabuticaba planks no longer cut back into branches, and the mincer gives one cobblestone per stone.
 - Verified on the test server: 26874 of 26886 values match the live ProjectE map exactly. The other 12 are raw ores,
   which ProjectE itself keeps at 0.
+
+## Version numbers
+The pack is numbered 0.x until it has been played through. Builds 1.0.1 to 1.0.25 were renumbered: 1.0.25 is 0.2.0.
+Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the next deliberate milestone.
