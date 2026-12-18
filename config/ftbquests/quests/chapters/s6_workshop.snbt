@@ -877,7 +877,7 @@
 			y: 2.92d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["4DBAB35ED0D8FC25"]
+			dependencies: ["4DBAB35ED0D8FC25", "52BF09D7F88224C3"]
 			tasks: [
 				{
 					type: "item"
@@ -976,7 +976,7 @@
 			y: 12.106d
 			shape: "rsquare"
 			size: 0.9d
-			dependencies: ["767FFFD53B407692"]
+			dependencies: ["767FFFD53B407692", "1B61AD02932585F6"]
 			tasks: [
 				{
 					type: "item"
@@ -1006,7 +1006,7 @@
 			y: 0.0d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["71469D4D83C8818E"]
+			dependencies: ["71469D4D83C8818E", "2D7FAD2A0993E1E8", "52BF09D7F88224C3"]
 			tasks: [
 				{
 					type: "item"
@@ -1156,7 +1156,7 @@
 			y: 3.1685d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["36A5F16FA778B202"]
+			dependencies: ["36A5F16FA778B202", "0D5C673247AC09D0"]
 			tasks: [
 				{
 					type: "item"
@@ -1216,7 +1216,7 @@
 			y: 3.1685d
 			shape: "hexagon"
 			size: 1.35d
-			dependencies: ["36A5F16FA778B202"]
+			dependencies: ["36A5F16FA778B202", "0D5C673247AC09D0"]
 			tasks: [
 				{
 					type: "item"
@@ -1396,7 +1396,7 @@
 			y: 2.92d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["3E4EF5B7DE035539"]
+			dependencies: ["3E4EF5B7DE035539", "52BF09D7F88224C3"]
 			tasks: [
 				{
 					type: "item"
@@ -1486,7 +1486,7 @@
 			y: 2.92d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["363A82DD3DEEC77F"]
+			dependencies: ["363A82DD3DEEC77F", "52BF09D7F88224C3"]
 			tasks: [
 				{
 					type: "item"
@@ -1576,7 +1576,7 @@
 			y: 5.84d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["09345EDE06D519FF"]
+			dependencies: ["09345EDE06D519FF", "1B61AD02932585F6"]
 			tasks: [
 				{
 					type: "item"
@@ -1606,7 +1606,7 @@
 			y: 6.5855d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["5181AADA44B54CC1"]
+			dependencies: ["5181AADA44B54CC1", "0D5C673247AC09D0"]
 			tasks: [
 				{
 					type: "item"
@@ -1636,7 +1636,7 @@
 			y: 6.5855d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["5181AADA44B54CC1"]
+			dependencies: ["5181AADA44B54CC1", "0D5C673247AC09D0"]
 			tasks: [
 				{
 					type: "item"
@@ -1696,7 +1696,7 @@
 			y: 3.1685d
 			shape: "hexagon"
 			size: 1.35d
-			dependencies: ["3EC41131121DEFB1"]
+			dependencies: ["3EC41131121DEFB1", "52BF09D7F88224C3"]
 			tasks: [
 				{
 					type: "item"

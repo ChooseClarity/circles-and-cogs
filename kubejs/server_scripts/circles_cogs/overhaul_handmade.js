@@ -519,6 +519,9 @@ ServerEvents.recipes(event => {
   // create_dragons_plus:fragile_fluid_tank: Fragile Fluid Tank: a placed fluid tank gilded with gold by hand
   event.remove({ id: 'create_dragons_plus:crafting/fragile_fluid_tank' })
   event.custom({"type": "create:item_application", "ingredients": [{"item": "create:fluid_tank"}, {"tag": "c:ingots/gold"}], "results": [{"id": "create_dragons_plus:fragile_fluid_tank"}]}).id("circles_cogs:ov/handmade/handmade_fragile_fluid_tank")
+  // create_jetpack:jetpack: Jetpack: the original layout with a rune of air where the elytra was (an elytra is a Chapter IV find; the jetpack is Chapter II)
+  event.remove({ id: 'create_jetpack:jetpack' })
+  event.custom({"key": {"E": {"item": "botania:rune_air"}, "C": {"item": "create:chute"}, "X": {"item": "create:copper_backtank"}, "S": {"item": "create:shaft"}, "Y": {"item": "create:precision_mechanism"}, "P": {"tag": "c:plates/brass"}}, "pattern": [" PSP ", "PYXYP", "PCECP", " C C "], "result": {"id": "create_jetpack:jetpack", "count": 1}, "accept_mirrored": true, "type": "create_jetpack:copy_components_mechanical_crafting"}).id("circles_cogs:ov/handmade/handmade_jetpack")
   // thaumaturge:plate_thaumium: Thaumium Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)
   event.remove({ id: 'thaumaturge:plate_thaumium' })
   // thaumaturge:plate_void: Void Metal Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)

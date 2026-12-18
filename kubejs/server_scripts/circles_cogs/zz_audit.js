@@ -804,6 +804,7 @@ let EXISTS = [
   'circles_cogs:ov/handmade/handmade_fuel_tank',
   'circles_cogs:ov/handmade/handmade_kiln',
   'circles_cogs:ov/handmade/handmade_fragile_fluid_tank',
+  'circles_cogs:ov/handmade/handmade_jetpack',
   'circles_cogs:ov/vanilla/clockwork/minecraft_dropper',
   'circles_cogs:ov/vanilla/clockwork/minecraft_powered_rail',
   'circles_cogs:ov/vanilla/clockwork/minecraft_detector_rail',

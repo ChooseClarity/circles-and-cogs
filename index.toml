@@ -26,7 +26,7 @@ hash = "0e50e39c835c05d8fe69306601b9f712217c1869820f4239f51e72ef98db0e21"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s10_builders.snbt"
-hash = "39836c5d735e41a62cc0ffcd8db6d186a36f3a8abb12050388b27c3b7cab9ce5"
+hash = "a72f5b5751ed871a20c0db77fac1ed72234c333976e2315a243cc1328e29940b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s11_factory.snbt"
@@ -34,7 +34,7 @@ hash = "6830ae963e39403fd84f2ca5f1a47febef55109eadadf812dc82f8bdf57e5ac5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s12_annex.snbt"
-hash = "626cdb445fbb88d22aac82295b1b62956d8ea257c6248af9810285c5fc3317e0"
+hash = "0ae7a5001bd7e6d28ae40376bfb52fe96692615173062ea284706837f502fa92"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s13_ruins.snbt"
@@ -46,11 +46,11 @@ hash = "6c3db6697d59e52b6ae9a80ecf222ed95d24cf1ac70efc198b8b08393058dcd8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s15_bench.snbt"
-hash = "f6872d2ef671892c9ba16a9ada778d6c64f24f303dd9ddd9566714ad4255e449"
+hash = "a6ce2b060fb6d44056fb0eac9980636f869703dba0ecddb711212a0322e5629b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_hearth.snbt"
-hash = "f71dae454aca3676617d781aa7082922a3a60038eaa32cd9c85f747267cdefe7"
+hash = "6f0ba928113ba456f24cc1bf9f96386a1fcd255fdc4ab538ecb33e396444d737"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s2_horizons.snbt"
@@ -66,19 +66,19 @@ hash = "3987014588dcc8ea70f344e021b71462bf2c796ecd29bb78340e946ebc94b753"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s5_rails.snbt"
-hash = "e37690c6466a77f4588d67602715e79c124b1d56b80fab69e4262749a435c79d"
+hash = "9bb8685080236d42554ea06d22a11b89216c892bec8972438caecd26859c0117"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s6_workshop.snbt"
-hash = "a618f1ada1309f61c88eec359e738119ac2df737a8bcf26c46e7a29e11d1ad56"
+hash = "9b486a61b0af1a30640fa43042b9b9ba7d72db1f6c0fb1fe9f720fcca6caa509"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s7_arcana.snbt"
-hash = "60c9d199e11014197b94b64cdab3cbe493e79e3e4b209962ae523e16fad632b4"
+hash = "7a6d0f00f19fe732a0243a352a683fc5b42325e4578c53d48b808bd7781e7199"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s8_garden.snbt"
-hash = "1158df382f37de6f9fdeb81d1566e3280bd2044b2be77b15db04ef269ad9d24e"
+hash = "39ef3ae623c9d5eb18d28efdb66e38f0e410c2704cfc0c2f6a5d29c836fff3d8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s9_journal.snbt"
@@ -118,7 +118,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ed170f9fe9745ed0a47b1367f79ecb0ae00b31cd440e9ef6bc68ee91644260ad"
+hash = "8f34e4e200cbebc2f0a8aafb9e1caf81a5d2cefca31e4452f990a1300dec3003"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -378,7 +378,7 @@ hash = "a60aff91687b2303a4701e3510da87b542a696a3a55336be62fae700f3471172"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "771b71ca265ddca896f597548846fd0da2adb6bfd9ee1a9acbf23db2f877be3f"
+hash = "ffe93f75f7885f291843a0de800f4996e57b837b8a52982a58e5c41f184a62db"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -510,7 +510,7 @@ hash = "bccc5bae9f322a7d889434159907c01a187378ef29f4dd9c69881b35cd30618c"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/ov_arcana_inf.json"
-hash = "c383b697d34d724e850d88e4822b5ec5ddd5338e7caf829bd582758f0cb71a4a"
+hash = "407a1dc0e74839a0422317dc967546092654654f0fa7c4347c3e1a8668f881bd"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/ov_blood_inf.json"
@@ -682,7 +682,7 @@ hash = "3f6f1812c2ec22d65bf21ed17dad2c592f9877c997457501d860e53159f56ddf"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_handmade.js"
-hash = "acc1d0075d29439371be283a835df14bfd80cca99e99a7ba0d931d86e266261f"
+hash = "c81b7c990fe835c90b7294a794516e735a560d90c09448cfe0b665d82b6c941f"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_kitchen.js"
@@ -726,7 +726,7 @@ hash = "8e37d58bf5f25c9a8c07b0522633338833b27bac9f9ba99db19b1e98b8e3e53f"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zz_audit.js"
-hash = "33f501ead50736e36143d7eba3fa63d2dbe333ee84883251c8d8bab9c2073b40"
+hash = "0138668a1262288ec34a5a5cd21ea66fb599ca5ce298edc3c38893578c17a850"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"

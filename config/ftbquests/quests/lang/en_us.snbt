@@ -234,14 +234,14 @@
 	quest.2F2D5B0D88A817F6.quest_subtitle: "Do not blink"
 	quest.2F2D5B0D88A817F6.quest_desc: ["Deep in the bronze dungeon, a stone block hunts anyone who wanders in. It only moves when you are not looking at it, so bring a pickaxe and a friend.", "", "&8Shield path"]
 	quest.229D76CB6C13C8DD.title: "&dArcane Stone"
-	quest.229D76CB6C13C8DD.quest_subtitle: "Stone with a crystal heart"
-	quest.229D76CB6C13C8DD.quest_desc: ["Arcane stone is the building block of the infusion altar. The stone has a crystal at its heart.", "", "&8Candle path"]
+	quest.229D76CB6C13C8DD.quest_subtitle: "Steeped in the crucible"
+	quest.229D76CB6C13C8DD.quest_desc: ["Arcane stone is the building block of the infusion altar. Plain stone is steeped in the crucible with terra and praecantatio, and each stone comes out as two.", "", "&8Candle path"]
 	quest.06A8D09FEA2014E6.title: "&dPedestals"
 	quest.06A8D09FEA2014E6.quest_subtitle: "Arranged, not piled"
 	quest.06A8D09FEA2014E6.quest_desc: ["The offerings of an infusion are set out on pedestals around the altar. The arrangement matters as much as the offerings.", "", "&8Candle path"]
 	quest.43744B404A45436A.title: "&dNitor"
 	quest.43744B404A45436A.quest_subtitle: "A little sun in a jar"
-	quest.43744B404A45436A.quest_desc: ["Nitor is a captive flame. Your first comes from the crucible (glowstone with potentia, ignis and lux); once runes open, the runic altar binds two at a time around a rune of fire. It lights a room and powers the brighter recipes of the thaumaturge.", "", "&8Candle path"]
+	quest.43744B404A45436A.quest_desc: ["Nitor is a captive flame. Your first nitor comes from the crucible, where glowstone is steeped with potentia, ignis, and lux. Once the runes open, the runic altar binds two at a time around a rune of fire. It lights a room and powers the brighter recipes of the thaumaturge.", "", "&8Candle path"]
 	quest.6EA312692806736D.title: "&e&lThe Infusion Matrix"
 	quest.6EA312692806736D.quest_subtitle: "A mechanism at its crown"
 	quest.6EA312692806736D.quest_desc: ["Infusion pulls its ingredients into one centre, and the infusion matrix is that centre. The matrix needs a precision mechanism as its heart.", "", "&8Braid path"]
@@ -1076,7 +1076,7 @@
 	quest.363862FC875BE2EA.quest_subtitle: "Blessed by the sky"
 	quest.363862FC875BE2EA.quest_desc: ["Lay a skyforged frame on the altar of the Aether and let the ambrosium burn.", "The bearing that comes out keeps your ship level.", "", "&8Compass path"]
 	quest.029224BB0DBDAF29.quest_subtitle: "Knows that way is down"
-	quest.029224BB0DBDAF29.quest_desc: ["The gimbal sensor is also blessed from a skyforged frame on the altar of the Aether. It always knows that way is down.", "", "&8Hammer path"]
+	quest.029224BB0DBDAF29.quest_desc: ["A deployer sets a compass into a skyforged frame, and the frame becomes a gimbal sensor. It always knows that way is down.", "", "&8Hammer path"]
 	quest.1F37511461CBE0B8.quest_subtitle: "How high is too high?"
 	quest.1F37511461CBE0B8.quest_desc: ["The altitude sensor is drawn up at the arcane workbench from andesite casing, paper, and an iron plate.", "", "&8Hammer path"]
 	quest.7B20F42179EC24BE.title: "&c&lRadar"

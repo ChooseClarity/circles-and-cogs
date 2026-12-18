@@ -1014,7 +1014,7 @@
 			y: 6.0885d
 			shape: "hexagon"
 			size: 1.35d
-			dependencies: ["08D9461E6C52543A"]
+			dependencies: ["08D9461E6C52543A", "6EA312692806736D"]
 			tasks: [
 				{
 					type: "item"
@@ -1075,7 +1075,7 @@
 			y: 3.0265d
 			shape: "rsquare"
 			size: 0.9d
-			dependencies: ["33F588A34A6E97F7"]
+			dependencies: ["33F588A34A6E97F7", "6EA312692806736D"]
 			tasks: [
 				{
 					type: "item"
@@ -1105,7 +1105,7 @@
 			y: 3.0265d
 			shape: "rsquare"
 			size: 0.9d
-			dependencies: ["33F588A34A6E97F7"]
+			dependencies: ["33F588A34A6E97F7", "6EA312692806736D"]
 			tasks: [
 				{
 					type: "item"
@@ -1135,7 +1135,7 @@
 			y: 3.0265d
 			shape: "rsquare"
 			size: 0.9d
-			dependencies: ["33F588A34A6E97F7"]
+			dependencies: ["33F588A34A6E97F7", "2D7FAD2A0993E1E8"]
 			tasks: [
 				{
 					type: "item"
@@ -1195,7 +1195,7 @@
 			y: 5.875500000000001d
 			shape: "rsquare"
 			size: 0.9d
-			dependencies: ["33F588A34A6E97F7"]
+			dependencies: ["33F588A34A6E97F7", "6EA312692806736D"]
 			tasks: [
 				{
 					type: "item"
@@ -1345,7 +1345,7 @@
 			y: 3.1685d
 			shape: "hexagon"
 			size: 1.35d
-			dependencies: ["3A4B841346D3DAC7", "17F061AD1AA616F2"]
+			dependencies: ["3A4B841346D3DAC7", "17F061AD1AA616F2", "2D7FAD2A0993E1E8"]
 			tasks: [
 				{
 					type: "item"
@@ -1375,7 +1375,7 @@
 			y: 6.266d
 			shape: "rsquare"
 			size: 0.9d
-			dependencies: ["120541D1E8215EB0"]
+			dependencies: ["120541D1E8215EB0", "1B61AD02932585F6"]
 			tasks: [
 				{
 					type: "item"
@@ -1405,7 +1405,7 @@
 			y: 0.0d
 			shape: "rsquare"
 			size: 0.9d
-			dependencies: ["34DD74EC40B5838C"]
+			dependencies: ["34DD74EC40B5838C", "0D5C673247AC09D0"]
 			tasks: [
 				{
 					type: "item"
@@ -1465,7 +1465,7 @@
 			y: 0.0d
 			shape: "rsquare"
 			size: 0.9d
-			dependencies: ["34DD74EC40B5838C"]
+			dependencies: ["34DD74EC40B5838C", "0D5C673247AC09D0"]
 			tasks: [
 				{
 					type: "item"
@@ -1525,7 +1525,7 @@
 			y: 0.0d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["34DD74EC40B5838C"]
+			dependencies: ["34DD74EC40B5838C", "52BF09D7F88224C3"]
 			tasks: [
 				{
 					type: "item"
@@ -1585,7 +1585,7 @@
 			y: 0.0d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["34DD74EC40B5838C"]
+			dependencies: ["34DD74EC40B5838C", "2D7FAD2A0993E1E8", "52BF09D7F88224C3"]
 			tasks: [
 				{
 					type: "item"
@@ -1624,7 +1624,7 @@
 			y: 2.92d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["4562AE9775520EAD"]
+			dependencies: ["4562AE9775520EAD", "60FE03ACB91A6C8D"]
 			tasks: [
 				{
 					type: "item"
@@ -1843,7 +1843,7 @@
 			y: 2.849d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["6C2A94965854737D"]
+			dependencies: ["6C2A94965854737D", "6EA312692806736D"]
 			tasks: [
 				{
 					type: "item"
@@ -1873,7 +1873,7 @@
 			y: 0.0d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["34DD74EC40B5838C"]
+			dependencies: ["34DD74EC40B5838C", "66F9F0A2F95D5645"]
 			tasks: [
 				{
 					type: "item"

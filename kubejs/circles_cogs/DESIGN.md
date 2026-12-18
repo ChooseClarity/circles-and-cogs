@@ -463,6 +463,15 @@ compass dropped in a mana pool; thaumium and void plates are press-only. Left al
 recipes (wand caps and rods, runes, casings, precision mechanism, the basin, mana pool, salis mundus, woodcutter).
 Unpacking recipes (block -> items, rugs, repairs) are kept when an item gets a hand-made recipe.
 
+## Progression depth (audit/depth.py, gen/quest_autodeps.json)
+For every quest item: the cheapest route counting machines, heat and research, with each machine (and End and boss
+drops) anchored at the main chapter whose quest first asks for it. Main chapters must need nothing from later;
+side-chapter quests that do are given an extra prerequisite on the main quest that introduces the machine (written
+to quest_autodeps.json, read by quests_v3.py; the audit reads the book with NO_AUTODEPS so the gates don't hide
+themselves). Found so far: the jetpack wanted an elytra (now a rune of air in its place), and the Lesser Wonders
+research asked for a nether star, which locked the athanor and hellforged metal behind the Wither (now a ghast tear).
+Quest text was also audited against the live recipes (audit/questtext.py, audit/changed_quests.py).
+
 ## Dependency checker (gen/depcheck.py)
 Works forward from what the world gives you over the live recipe dump: an item counts as reachable once one of its
 recipes has every ingredient, its machine, its heat source and its Thaumonomicon research reachable. Research entries
