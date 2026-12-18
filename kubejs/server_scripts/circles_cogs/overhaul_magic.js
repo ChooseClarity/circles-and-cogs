@@ -17,6 +17,9 @@ ServerEvents.recipes(event => {
   // thaumaturge:void_sword: Void Sword: a thaumium sword infused with void metal around a void-laced core
   event.remove({ id: 'thaumaturge:void_sword' })
   event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 48}, {"aspect": "thaumaturge:aversio", "amount": 24}, {"aspect": "thaumaturge:alienis", "amount": 24}], "catalyst": {"item": "thaumaturge:thaumium_sword"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"item": "kubejs:void_core"}], "instability": 7, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_sword", "count": 1}}).id("circles_cogs:ov/magic/void/handmade_void_sword")
+  // thaumaturge:stone_arcane: Arcane Stone: plain stone steeped in the crucible with terra and praecantatio (2 per stone)
+  event.remove({ id: 'thaumaturge:stone_arcane' })
+  event.custom({"type": "thaumaturge:crucible", "aspects": [{"aspect": "thaumaturge:terra", "amount": 2}, {"aspect": "thaumaturge:praecantatio", "amount": 2}], "catalyst": {"item": "minecraft:stone"}, "research": {"entry": "circles_cogs:ov_arcana"}, "result": {"id": "thaumaturge:stone_arcane", "count": 2}}).id("circles_cogs:ov/magic/arcana/handmade_stone_arcane")
   // witchery:copper_witches_oven: Copper Witches Oven: made at the arcane workbench
   event.remove({ id: 'witchery:copper_witches_oven' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:perditio", "amount": 2}, {"aspect": "thaumaturge:aqua", "amount": 1}], "key": {"C": {"item": "minecraft:copper_ingot"}, "T": {"item": "minecraft:copper_trapdoor"}}, "pattern": [" T ", "CCC", "CTC"], "research": {"entry": "circles_cogs:ov_witch"}, "result": {"id": "witchery:copper_witches_oven", "count": 1}, "vis": 15}).id("circles_cogs:ov/magic/witchcraft/witchery_copper_witches_oven")

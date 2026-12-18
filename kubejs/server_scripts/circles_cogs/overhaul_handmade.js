@@ -445,4 +445,39 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'aether:skyroot_tripwire_hook' })
   event.remove({ id: 'minecraft:tripwire_hook' })
   event.custom({"type": "create:deploying", "ingredients": [{"item": "create:iron_sheet"}, {"item": "minecraft:stick"}], "results": [{"id": "minecraft:tripwire_hook", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_tripwire_hook")
+  // create:transmitter: Transmitter: a lightning rod on the belt; deployers fit a copper sheet and a redstone feed, then pressed
+  event.remove({ id: 'create:crafting/materials/transmitter' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:lightning_rod"}, "loops": 1, "results": [{"id": "create:transmitter"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:lightning_rod"}, {"tag": "c:plates/copper"}], "results": [{"id": "minecraft:lightning_rod"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:lightning_rod"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "minecraft:lightning_rod"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:lightning_rod"}], "results": [{"id": "minecraft:lightning_rod"}]}], "transitional_item": {"id": "minecraft:lightning_rod"}}).id("circles_cogs:ov/handmade/handmade_transmitter")
+  // supplementaries:candle_holder: Candle Holder: a deployer seats a candle on an iron ingot
+  event.remove({ id: 'supplementaries:candle_holders/candle_holder' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:candle"}, {"tag": "c:ingots/iron"}], "results": [{"id": "supplementaries:candle_holder"}]}).id("circles_cogs:ov/handmade/handmade_candle_holder")
+  // supplementaries:awning: Awning: flax woven over stick ribs on the spinning wheel
+  event.remove({ id: 'supplementaries:awnings/awning' })
+  event.custom({"type": "witchery:spinning_wheel", "altar_power": 5, "cooking_time": 100, "input_items": [{"count": 3, "id": "supplementaries:flax"}, {"count": 2, "id": "minecraft:stick"}], "output_item": {"count": 2, "id": "supplementaries:awning"}}).id("circles_cogs:ov/handmade/handmade_awning")
+  // farmersdelight:canvas: Canvas: straw woven into canvas on the spinning wheel
+  event.remove({ id: 'farmersdelight:canvas' })
+  event.custom({"type": "witchery:spinning_wheel", "altar_power": 5, "cooking_time": 100, "input_items": [{"count": 4, "id": "farmersdelight:straw"}], "output_item": {"count": 1, "id": "farmersdelight:canvas"}}).id("circles_cogs:ov/handmade/handmade_canvas")
+  // botania:redstone_root: Redstone Root: redstone and grass grown together in a petal apothecary
+  event.remove({ id: 'botania:botania_extras/redstone_root' })
+  event.remove({ id: 'botania:redstone_root' })
+  event.custom({"type": "botania:petal_apothecary", "ingredients": [{"item": "minecraft:redstone"}, {"item": "minecraft:short_grass"}], "output": {"id": "botania:redstone_root", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/handmade/handmade_redstone_root")
+  // the_deep_void:dark_cloth: Dark Cloth: string spun round solid void on the spinning wheel
+  event.remove({ id: 'the_deep_void:dark_cloth' })
+  event.custom({"type": "witchery:spinning_wheel", "altar_power": 5, "cooking_time": 100, "input_items": [{"count": 8, "id": "minecraft:string"}, {"count": 1, "id": "the_deep_void:solid_void"}], "output_item": {"count": 2, "id": "the_deep_void:dark_cloth"}}).id("circles_cogs:ov/handmade/handmade_dark_cloth")
+  // the_deep_void:refined_cinnabar: Refined Cinnabar: sulfur and cinnabar refined together in a heated mixer
+  event.remove({ id: 'the_deep_void:refined_cinnabar' })
+  event.custom({"type": "create:mixing", "ingredients": [{"item": "the_deep_void:sulfur"}, {"item": "the_deep_void:sulfur"}, {"item": "the_deep_void:sulfur"}, {"item": "the_deep_void:sulfur"}, {"item": "the_deep_void:cinnabar"}, {"item": "the_deep_void:cinnabar"}, {"item": "the_deep_void:cinnabar"}, {"item": "the_deep_void:cinnabar"}], "results": [{"id": "the_deep_void:refined_cinnabar"}], "heat_requirement": "heated"}).id("circles_cogs:ov/handmade/handmade_refined_cinnabar")
+  // biomancy:gelling_agent: Gellant: bile and elastic fibres stirred together in a mixer
+  event.remove({ id: 'biomancy:crafting/gelling_agent' })
+  event.custom({"type": "create:mixing", "ingredients": [{"item": "biomancy:bile"}, {"item": "biomancy:bile"}, {"item": "biomancy:bile"}, {"item": "biomancy:bile"}, {"item": "biomancy:elastic_fibers"}, {"item": "biomancy:elastic_fibers"}, {"item": "biomancy:elastic_fibers"}, {"item": "biomancy:elastic_fibers"}, {"item": "biomancy:elastic_fibers"}], "results": [{"id": "biomancy:gelling_agent"}]}).id("circles_cogs:ov/handmade/handmade_gelling_agent")
+  // supplementaries:soap: Soap: ash lye and pork fat boiled in a heated mixer (6 bars)
+  event.remove({ id: 'supplementaries:soap' })
+  event.custom({"type": "create:mixing", "ingredients": [{"tag": "c:ash"}, {"tag": "c:ash"}, {"tag": "c:ash"}, {"tag": "c:ash"}, {"item": "minecraft:porkchop"}, {"type": "neoforge:single", "fluid": "minecraft:water", "amount": 1000}], "results": [{"id": "supplementaries:soap", "count": 6}], "heat_requirement": "heated"}).id("circles_cogs:ov/handmade/handmade_soap")
+  // create_sa:zinc_handle: Quality Tool Handle: a zinc ingot turned into a handle on the mechanical saw
+  event.remove({ id: 'create_sa:zinc_handle_recipe' })
+  event.custom({"type": "create:cutting", "ingredients": [{"tag": "c:ingots/zinc"}], "processing_time": 100, "results": [{"id": "create_sa:zinc_handle"}]}).id("circles_cogs:ov/handmade/handmade_zinc_handle")
+  // thaumaturge:plate_thaumium: Thaumium Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)
+  event.remove({ id: 'thaumaturge:plate_thaumium' })
+  // thaumaturge:plate_void: Void Metal Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)
+  event.remove({ id: 'thaumaturge:plate_void' })
 })
