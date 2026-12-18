@@ -382,7 +382,7 @@ hash = "a60aff91687b2303a4701e3510da87b542a696a3a55336be62fae700f3471172"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "b8e1e3c6fcb1e2e24c88dbfa782f9ee2559b20117e618ac845acf063b9793bd5"
+hash = "4b8b6f4361a1d441b1f655abc4409390b363395791ed9e01873e16ee9d105dc3"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -390,7 +390,7 @@ hash = "39fd7efa9bdd63a507ff78468971b32d590b56c5c287470e8e5adb001b0e8e1d"
 
 [[files]]
 file = "kubejs/circles_cogs/emc_values.csv"
-hash = "1207b497db64139158cd81b58bbdc3ee24f2747013ea819d4bf70471c5e4785c"
+hash = "c070f244c6371477bf25266a96ef22dc3b22f9bf6ac409d13027aeb6d27736d6"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/aether_gate_info.js"
@@ -442,7 +442,7 @@ hash = "3c7e5f7d6588c28338439b83d8b639eae0c114fc4288edcdacca9033d7d76363"
 
 [[files]]
 file = "kubejs/data/circles_cogs/pe_custom_conversions/circles_cogs_emc.json"
-hash = "0a10b3b61eb053ffafaec41078e7f293636842180493b4c74cf26db4c2906ba7"
+hash = "6a045808553606ab9c09cd445d68a9dfb57d8923e07b55bfea7009b2b90e1742"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_category/circles_cogs.json"
@@ -678,15 +678,15 @@ hash = "417a36f7d8b864d9b3f175581b30f1e015dfc83130d760accaf218a4ff998561"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_create.js"
-hash = "855b2e20fa945119bf5555115e30ab2ac2af8a95e13a552f1e8b36b16b49c963"
+hash = "a0ef394b856e6661dc6da5868a8c36fa9024964d5f9f9233184bcbde11811f5a"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_foundry.js"
-hash = "0f0417db549964d8fe6811b8be33ae15e05b3f0caac9f34f338dbb531adda452"
+hash = "c1ed477762a6d145b972998f819bab2a1b404e96fd208c0a04d882ce8a529377"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_handmade.js"
-hash = "9fa61636141f8db228c69e275d1b861a9321d905218702283ac2647699f8bbf0"
+hash = "69c1beb2f1642acd19a8f0f9883943e693580cbdb37a4151a482597bc8c58a54"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_kitchen.js"
@@ -734,7 +734,7 @@ hash = "3098ef5a4be0b39bb5a11d857a9965afc53a9c3b89aab6c01eb6a0d1927a2fb2"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zz_audit.js"
-hash = "d45045b843a54ad2deed3c529d1cbc2c90275600539c94bf422e2eda7e9d53e5"
+hash = "f7ba970293d826839289d618115e643069c69534631f7b0f884ef6b3f55059ae"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"

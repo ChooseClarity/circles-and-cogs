@@ -463,6 +463,18 @@ compass dropped in a mana pool; thaumium and void plates are press-only. Left al
 recipes (wand caps and rods, runes, casings, precision mechanism, the basin, mana pool, salis mundus, woodcutter).
 Unpacking recipes (block -> items, rugs, repairs) are kept when an item gets a hand-made recipe.
 
+## Hand-made recipes, batch 9 (HAND9, Dec 18): quest items still on their own mod's table recipe
+Found with audit/candidates.py: items whose crafting recipe is still the mod's own, unchanged from its jar, ranked by
+how many recipes use them and whether a quest asks for one (bootstrap items and mod signatures left alone).
+Steam 'n' Rails parts are built on the belt on an andesite or train casing (handcar, semaphore, track switch, coupler,
+remote lens on a precision mechanism); the fuel interface is a chute in a placed train casing, the whistle a brass reed
+deployed into a copper ingot, the coalburner smokestack seven iron sheets compacted round a campfire. TFMG's turbine
+engine and concrete hose are built on a heavy machinery casing; the thermite grenade is compacted. The configurable
+gearbox is a gearbox seated in large cogwheels on the belt, the girder strut a girder split on the saw (2), the blaze
+arrow an arrow spouted with molten blaze gold, the resonarium plate compacted, the album paper bound into a book and
+quill, the jar a glass block corked with a slab. The Deep Void pendant and lantern keep their own recipes: the soul
+forge is only found in the Deep Void, and the pendant is the way home.
+
 ## Progression depth (audit/depth.py, gen/quest_autodeps.json)
 For every quest item: the cheapest route counting machines, heat and research, with each machine (and End and boss
 drops) anchored at the main chapter whose quest first asks for it. Main chapters must need nothing from later;
@@ -540,4 +552,11 @@ Generated, do not hand-edit. Every item with a price is listed as a fixed Projec
 - Items no recipe makes are priced by hand (key materials) or by category (stone 1, plants 8-32, mob drops by rarity, gear found in the world by rarity).
 - Not priced, on purpose: ores (ProjectE's own rule, so silk touch plus fortune cannot print EMC), raw ores (ProjectE blacklists these too), spawn eggs, creative and structure blocks, random-loot bags, sequenced-assembly part-builds, and anything worth under 1 EMC (slabs of cobble, glass panes).
 - Duplicate loops found and dropped from pricing: Infinity netherite slab/stairs back into blocks (also removed from the game, see consistency), Farmer's Charm mincer stone into two cobble, Nether's Exoticism jabuticaba wood, Deep Void rotten logs from planks.
-- Rebuild: dump the test server (srv/devscripts/zz_dump_recipes.js), then run emc/run.py and emc/export.py in the build workspace.
+- Metal is priced consistently (Dec 18): every metal's ingots and nuggets are anchors (ProjectE's price where it has one,
+  else the METAL table), molten metal is worth exactly the ingot it casts into (no cheap route lowers it), and anything
+  that melts is worth at least the metal it melts back into (103 items raised, "melt floor"). Before this, cheap
+  routes (a gold nugget transmuted in the crucible, a createdeco sheet standing in for a createcasing one) let you buy
+  an item, melt it, cast an ingot and burn it for more EMC. Tag members are only interchangeable for pricing where the
+  unifier really merges them. A fixed price over three times an always-available crafting recipe for it is capped at
+  the recipe (trident, name tag, rotten flesh). emc/meltcheck.py lists any melt that still pays: it should print 0.
+- Rebuild: dump the test server (srv/devscripts/zz_dump_recipes.js), then run emc/run.py, emc/export.py and emc/meltcheck.py in the build workspace.

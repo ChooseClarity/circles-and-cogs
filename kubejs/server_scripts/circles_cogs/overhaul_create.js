@@ -7,11 +7,11 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'create_connected:crafting/kinetics/clutch_from_conversion' })
   event.remove({ id: 'createcasing:crafting/clutches/andesite_manual_only' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:andesite_casing"}, "loops": 1, "results": [{"id": "create:clutch"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "create:andesite_casing"}, {"item": "create:shaft"}], "results": [{"id": "create:andesite_casing"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:andesite_casing"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "create:andesite_casing"}]}], "transitional_item": {"id": "create:andesite_casing"}}).id("circles_cogs:ov/create/clockwork/create_clutch")
-  // create:gearshift: Gearshift: built on an assembly line: andesite casing on the belt, deployers fit cogwheel, redstone dust dust
+  // create:gearshift: Gearshift: built on an assembly line: andesite casing on the belt, deployers fit redstone dust dust, cogwheel
   event.remove({ id: 'create:crafting/kinetics/gearshift' })
   event.remove({ id: 'create_connected:crafting/kinetics/gearshift_from_conversion' })
   event.remove({ id: 'createcasing:crafting/gearshifts/andesite_manual_only' })
-  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:andesite_casing"}, "loops": 1, "results": [{"id": "create:gearshift"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "create:andesite_casing"}, {"item": "create:cogwheel"}], "results": [{"id": "create:andesite_casing"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:andesite_casing"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "create:andesite_casing"}]}], "transitional_item": {"id": "create:andesite_casing"}}).id("circles_cogs:ov/create/clockwork/create_gearshift")
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:andesite_casing"}, "loops": 1, "results": [{"id": "create:gearshift"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "create:andesite_casing"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "create:andesite_casing"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:andesite_casing"}, {"item": "create:cogwheel"}], "results": [{"id": "create:andesite_casing"}]}], "transitional_item": {"id": "create:andesite_casing"}}).id("circles_cogs:ov/create/clockwork/create_gearshift")
   // create:encased_chain_drive: Encased Chain Drive: pressed into a casing by hand
   event.remove({ id: 'create:crafting/kinetics/encased_chain_drive' })
   event.remove({ id: 'create:crafting/kinetics/encased_chain_drive_from_zinc' })
