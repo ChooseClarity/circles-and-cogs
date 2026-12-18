@@ -476,6 +476,39 @@ ServerEvents.recipes(event => {
   // create_sa:zinc_handle: Quality Tool Handle: a zinc ingot turned into a handle on the mechanical saw
   event.remove({ id: 'create_sa:zinc_handle_recipe' })
   event.custom({"type": "create:cutting", "ingredients": [{"tag": "c:ingots/zinc"}], "processing_time": 100, "results": [{"id": "create_sa:zinc_handle"}]}).id("circles_cogs:ov/handmade/handmade_zinc_handle")
+  // create:millstone: Millstone: a grindstone set into a placed andesite casing by hand
+  event.remove({ id: 'create:crafting/kinetics/millstone' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:andesite_casing"}, {"item": "minecraft:grindstone"}], "results": [{"id": "create:millstone"}]}).id("circles_cogs:ov/handmade/handmade_millstone")
+  // create:water_wheel: Water Wheel: slab paddles fixed onto a placed shaft by hand (planks on a shaft make a cogwheel)
+  event.remove({ id: 'create:crafting/kinetics/water_wheel' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:shaft"}, {"tag": "minecraft:wooden_slabs"}], "results": [{"id": "create:water_wheel"}]}).id("circles_cogs:ov/handmade/handmade_water_wheel")
+  // farmersdelight:cooking_pot: Cooking Pot: a cauldron lined with iron by hand
+  event.remove({ id: 'farmersdelight:cooking_pot' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:cauldron"}, {"tag": "c:plates/iron"}], "results": [{"id": "farmersdelight:cooking_pot"}]}).id("circles_cogs:ov/handmade/handmade_cooking_pot")
+  // supplementaries:rope: Rope: flax spun into rope on the spinning wheel
+  event.remove({ id: 'supplementaries:rope' })
+  event.remove({ id: 'supplementaries:rope_2' })
+  event.custom({"type": "witchery:spinning_wheel", "altar_power": 5, "cooking_time": 100, "input_items": [{"count": 3, "id": "supplementaries:flax"}], "output_item": {"count": 3, "id": "supplementaries:rope"}}).id("circles_cogs:ov/handmade/handmade_rope")
+  // camerapture:camera: Camera: a spyglass on the belt; deployers box it in iron and wire a redstone shutter, then pressed
+  event.remove({ id: 'camerapture:camera' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:spyglass"}, "loops": 1, "results": [{"id": "camerapture:camera"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:spyglass"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:spyglass"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:spyglass"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "minecraft:spyglass"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:spyglass"}], "results": [{"id": "minecraft:spyglass"}]}], "transitional_item": {"id": "minecraft:spyglass"}}).id("circles_cogs:ov/handmade/handmade_camera")
+  // horseexpert:monocle: Monocle: a deployer rims a glass pane with gold
+  event.remove({ id: 'horseexpert:monocle' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:glass_pane"}, {"tag": "c:nuggets/gold"}], "results": [{"id": "horseexpert:monocle"}]}).id("circles_cogs:ov/handmade/handmade_monocle")
+  // furniture:telescope: Telescope: a deployer mounts a spyglass on a stick tripod
+  event.remove({ id: 'furniture:telescope' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:spyglass"}, {"item": "minecraft:stick"}], "results": [{"id": "furniture:telescope"}]}).id("circles_cogs:ov/handmade/handmade_telescope")
+  // naturescompass:naturescompass: Nature's Compass: a compass dropped in a mana pool learns to point at living things
+  event.custom({"type": "botania:mana_infusion", "input": {"item": "minecraft:compass"}, "mana": 5000, "output": {"id": "naturescompass:naturescompass", "count": 1}}).id("circles_cogs:ov/handmade/handmade_naturescompass")
+  // railways:fuel_tank: Fuel Tank: a placed fluid tank clad in obsidian plate by hand
+  event.remove({ id: 'railways:crafting/fuel_tank' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:fluid_tank"}, {"tag": "c:plates/obsidian"}], "results": [{"id": "railways:fuel_tank"}]}).id("circles_cogs:ov/handmade/handmade_fuel_tank")
+  // lilis_pottery:kiln: Kiln: a placed furnace lined with mud bricks by hand
+  event.remove({ id: 'lilis_pottery:kiln' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:furnace"}, {"item": "minecraft:mud_bricks"}], "results": [{"id": "lilis_pottery:kiln"}]}).id("circles_cogs:ov/handmade/handmade_kiln")
+  // create_dragons_plus:fragile_fluid_tank: Fragile Fluid Tank: a placed fluid tank gilded with gold by hand
+  event.remove({ id: 'create_dragons_plus:crafting/fragile_fluid_tank' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:fluid_tank"}, {"tag": "c:ingots/gold"}], "results": [{"id": "create_dragons_plus:fragile_fluid_tank"}]}).id("circles_cogs:ov/handmade/handmade_fragile_fluid_tank")
   // thaumaturge:plate_thaumium: Thaumium Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)
   event.remove({ id: 'thaumaturge:plate_thaumium' })
   // thaumaturge:plate_void: Void Metal Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)

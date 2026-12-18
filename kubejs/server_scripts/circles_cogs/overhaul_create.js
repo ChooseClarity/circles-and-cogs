@@ -81,9 +81,9 @@ ServerEvents.recipes(event => {
   // create:secondary_linear_chassis: Secondary Linear Chassis: a deployer slimes a linear chassis
   event.remove({ id: 'create:crafting/kinetics/secondary_linear_chassis_from_conversion' })
   event.custom({"type": "create:deploying", "ingredients": [{"item": "create:linear_chassis"}, {"tag": "c:slime_balls"}], "results": [{"id": "create:secondary_linear_chassis"}]}).id("circles_cogs:ov/create/clockwork/create_secondary_linear_chassis")
-  // create:turntable: Turntable: a deployer fits wooden slab to shaft
+  // create:turntable: Turntable: built on an assembly line: shaft on the belt, pressed, then deployers fit wooden slab
   event.remove({ id: 'create:crafting/kinetics/turntable' })
-  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:shaft"}, {"tag": "minecraft:wooden_slabs"}], "results": [{"id": "create:turntable"}]}).id("circles_cogs:ov/create/clockwork/create_turntable")
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:shaft"}, "loops": 1, "results": [{"id": "create:turntable"}], "sequence": [{"type": "create:pressing", "ingredients": [{"item": "create:shaft"}], "results": [{"id": "create:shaft"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:shaft"}, {"tag": "minecraft:wooden_slabs"}], "results": [{"id": "create:shaft"}]}], "transitional_item": {"id": "create:shaft"}}).id("circles_cogs:ov/create/clockwork/create_turntable")
   // create:speedometer: Speedometer: pressed into a casing by hand
   event.remove({ id: 'create:crafting/kinetics/speedometer' })
   event.remove({ id: 'create:crafting/kinetics/speedometer_from_conversion' })

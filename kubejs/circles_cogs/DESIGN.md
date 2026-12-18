@@ -453,6 +453,16 @@ a large cogwheel, pulse repeater/extender/timer are a repeater fitted with brass
 is glass with gold caps and sand, the gas mask a leather cap with visor and filter, powder charges are packed by a
 deployer, casting sand is mixed, and so on.
 
+## Hand-made recipes, batch 4 (HAND5, HAND6, DROP): important items that only had their own mod's recipe
+Ranked by how many recipes use them and by the quest book. Arcane stone is plain stone steeped in the crucible; the
+transmitter is a lightning rod fitted with copper and redstone; soap is ash and pork fat boiled in a heated mixer;
+canvas, awnings, rope and dark cloth are spun; refined cinnabar and gelling agent are mixed; the redstone root grows
+in an apothecary; the millstone is a grindstone in a casing; the water wheel is slab paddles on a shaft (planks on a
+shaft are Create's own cogwheel recipe); the cooking pot is a cauldron lined with iron; the nature's compass is a
+compass dropped in a mana pool; thaumium and void plates are press-only. Left alone on purpose: each mod's signature
+recipes (wand caps and rods, runes, casings, precision mechanism, the basin, mana pool, salis mundus, woodcutter).
+Unpacking recipes (block -> items, rugs, repairs) are kept when an item gets a hand-made recipe.
+
 ## Dependency checker (gen/depcheck.py)
 Works forward from what the world gives you over the live recipe dump: an item counts as reachable once one of its
 recipes has every ingredient, its machine, its heat source and its Thaumonomicon research reachable. Research entries

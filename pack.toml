@@ -1,12 +1,12 @@
 name = "Circles & Cogs"
 author = "Sophie"
-version = "1.0.8"
+version = "1.0.9"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a1d9c9fc7d154ae6f201edfedd28afbe76d175bd0667517bdc354c481a401927"
+hash = "e745891564e6d04117da710c30b8e3343c4269bf74e3faa56654a1b400299854"
 
 [versions]
 minecraft = "1.21.1"
