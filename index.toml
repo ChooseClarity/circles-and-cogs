@@ -378,7 +378,7 @@ hash = "a60aff91687b2303a4701e3510da87b542a696a3a55336be62fae700f3471172"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "aa23860a2cf707338a8b0043199d2837f0e9190f72e6e99f2acf5cba4a4761aa"
+hash = "f8a52b8104a3a6fa8f6ab4947a55c781762dfabdd0fcd199628bc27c289af2ba"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"

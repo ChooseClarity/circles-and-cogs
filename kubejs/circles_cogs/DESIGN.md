@@ -489,7 +489,10 @@ so across the whole pack every saw input has exactly one recipe. Plank shapes (5
 woodcutter; Big Cannons moulds moved from the saw to the woodcutter (any log); Diesel Generators molds, spring wire,
 cartridge sheets, Create Casing shafts, the lightning rod, the zinc handle, the iron door and the spring moved to the
 stonecutter; cast iron, steel and bronze ingots grind into nuggets in a millstone (their saw slot starts Big Cannons
-assembly lines). Machines with a picker (woodcutter, stonecutter) are fine with many results; machines without one
+assembly lines). Create's server config is shipped in defaultconfigs/create-server.toml with allowStonecuttingOnSaw,
+allowShapelessInMixer and allowShapedSquareInPress all false: otherwise the saw also runs every stonecutter recipe,
+the mixer every shapeless crafting recipe and the press every square one, invisibly. (Existing worlds keep their
+own copy in saves/<world>/serverconfig.) Machines with a picker (woodcutter, stonecutter) are fine with many results; machines without one
 must have one recipe per input (depcheck --conflicts for the rest, --saw for the saw).
 
 ## Every crafter (gen/ov_crafters.py)
