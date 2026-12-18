@@ -17,6 +17,10 @@ file = "config/almostunified/unification/materials.json"
 hash = "9e4bef9b2a8f3666875c9e8b61b5dea02a36a0d33fc9027f90aee1ae098f985f"
 
 [[files]]
+file = "config/create-server.toml"
+hash = "0533ae17aaa61cc894811cea33e8da781f9df162e1e6f0993091e87604eeab94"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "7c12f48117cf7237616a2d5e0785cdf8db69cacad2150fdb0930fc0823a54e51"
 
@@ -171,10 +175,6 @@ hash = "e2777dad301fd7a242d0d513963d89288630082397eeb460b39e65ad355c70e7"
 [[files]]
 file = "config/undeadnights_horde_mobs_config.json"
 hash = "4bddcdffdf4f4679bf9c0c6bb65503c8758df2127441cb6e7f695576d9716c06"
-
-[[files]]
-file = "defaultconfigs/create-server.toml"
-hash = "0533ae17aaa61cc894811cea33e8da781f9df162e1e6f0993091e87604eeab94"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -382,7 +382,7 @@ hash = "a60aff91687b2303a4701e3510da87b542a696a3a55336be62fae700f3471172"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "f8a52b8104a3a6fa8f6ab4947a55c781762dfabdd0fcd199628bc27c289af2ba"
+hash = "b8e1e3c6fcb1e2e24c88dbfa782f9ee2559b20117e618ac845acf063b9793bd5"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
