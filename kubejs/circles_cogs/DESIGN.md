@@ -560,3 +560,14 @@ Generated, do not hand-edit. Every item with a price is listed as a fixed Projec
   unifier really merges them. A fixed price over three times an always-available crafting recipe for it is capped at
   the recipe (trident, name tag, rotten flesh). emc/meltcheck.py lists any melt that still pays: it should print 0.
 - Rebuild: dump the test server (srv/devscripts/zz_dump_recipes.js), then run emc/run.py, emc/export.py and emc/meltcheck.py in the build workspace.
+
+## Quest book v3 (gen/quests_v3.py, gen/book_main.py, gen/side/, gen/layered.py) - 1.0.20 to 1.0.24
+- Side chapters are rewritten in gen/side/*.py with REDO(key, ...), run in sorted order after book_main. A quest moved
+  between chapters keeps its progress through home=<old chapter>. zz_desc_*.py files deepen text without changing keys,
+  tasks or deps; zz_more_thaum.py appends quests to Auromancy, Golemancy and Automagy, and Essentia Works.
+- Single checkmark "gate" quests are gone (GATES in quests_v3.py); their dependents inherit the gate's prerequisites.
+- Layout: main chapters top-down (Sugiyama). Side chapters: spokes, then a force pass (gravity to the hub, pairwise
+  repulsion push=2.0, edge springs spring=0.6, then exact overlap clearing). Orphans and bare links hang off the
+  first real hub for layout only. Collector finales sit centred below everything with their lines hidden.
+- Halos: HALO(s) rounds the ring to half grid units so it lands on FTB's 4 px zoom steps and stays centred.
+- Mechanics claims in quest text are checked against the mods' own lang/research pages where possible.

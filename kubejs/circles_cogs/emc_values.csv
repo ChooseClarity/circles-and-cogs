@@ -10,14 +10,14 @@ aeronautics:brown_envelope,Brown Hot Air Envelope,17,recipe: aeronautics:deployi
 aeronautics:brown_envelope_encased_shaft,Brown Envelope Encased Shaft,22,recipe: pack:pseudo/aeronautics:brown_envelope_encased_shaft
 aeronautics:cyan_envelope,Cyan Hot Air Envelope,17,recipe: aeronautics:deploying/deploying_envelope_cyan
 aeronautics:cyan_envelope_encased_shaft,Cyan Envelope Encased Shaft,22,recipe: pack:pseudo/aeronautics:cyan_envelope_encased_shaft
-aeronautics:end_stone_powder,End Stone Powder,1,judgement (raw material)
+aeronautics:end_stone_powder,End Stone Powder,1,judgement (set by hand)
 aeronautics:gray_envelope,Gray Hot Air Envelope,17,recipe: aeronautics:deploying/deploying_envelope_gray
 aeronautics:gray_envelope_encased_shaft,Gray Envelope Encased Shaft,22,recipe: pack:pseudo/aeronautics:gray_envelope_encased_shaft
 aeronautics:green_envelope,Green Hot Air Envelope,17,recipe: aeronautics:deploying/deploying_envelope_green
 aeronautics:green_envelope_encased_shaft,Green Envelope Encased Shaft,22,recipe: pack:pseudo/aeronautics:green_envelope_encased_shaft
 aeronautics:gyroscopic_propeller_bearing,Gyroscopic Propeller Bearing,1749,recipe: circles_cogs:wrapped/gyro_bearing_altar
 aeronautics:levitite,Levitite,1024,judgement (raw material)
-aeronautics:levitite_blend_bucket,Levitite Blend Bucket,1630,recipe: pack:pseudo/aeronautics:levitite_blend_bucket
+aeronautics:levitite_blend_bucket,Levitite Blend Bucket,606,recipe: pack:pseudo/aeronautics:levitite_blend_bucket
 aeronautics:light_blue_envelope,Light Blue Hot Air Envelope,17,recipe: aeronautics:deploying/deploying_envelope_light_blue
 aeronautics:light_blue_envelope_encased_shaft,Light Blue Envelope Encased Shaft,22,recipe: pack:pseudo/aeronautics:light_blue_envelope_encased_shaft
 aeronautics:light_gray_envelope,Light Gray Hot Air Envelope,17,recipe: aeronautics:deploying/deploying_envelope_light_gray
@@ -449,12 +449,12 @@ automagia:vis_reader,Vis Reader,881,recipe: automagia:arcane/vis_reader
 automagia:vishroom_soup_bucket,Bucket of Vishroom Soup,1024,judgement (loop with no entry)
 automagia:vishroom_stew,Vishroom Stew,138,recipe: automagia:arcane/vishroom_stew
 automagia:void_range_focus,Void Metal Range Focus,18680,recipe: automagia:arcane/void_range_focus
-automagia:workbench_upgrade_aer,Workbench Upgrade: Air,1196,recipe: automagia:arcane/workbench_upgrade_aer
-automagia:workbench_upgrade_aqua,Workbench Upgrade: Water,1196,recipe: automagia:arcane/workbench_upgrade_aqua
-automagia:workbench_upgrade_ignis,Workbench Upgrade: Fire,1196,recipe: automagia:arcane/workbench_upgrade_ignis
-automagia:workbench_upgrade_ordo,Workbench Upgrade: Order,1196,recipe: automagia:arcane/workbench_upgrade_ordo
-automagia:workbench_upgrade_perditio,Workbench Upgrade: Entropy,1196,recipe: automagia:arcane/workbench_upgrade_perditio
-automagia:workbench_upgrade_terra,Workbench Upgrade: Earth,1196,recipe: automagia:arcane/workbench_upgrade_terra
+automagia:workbench_upgrade_aer,Workbench Upgrade: Air,940,recipe: automagia:arcane/workbench_upgrade_aer
+automagia:workbench_upgrade_aqua,Workbench Upgrade: Water,940,recipe: automagia:arcane/workbench_upgrade_aqua
+automagia:workbench_upgrade_ignis,Workbench Upgrade: Fire,940,recipe: automagia:arcane/workbench_upgrade_ignis
+automagia:workbench_upgrade_ordo,Workbench Upgrade: Order,940,recipe: automagia:arcane/workbench_upgrade_ordo
+automagia:workbench_upgrade_perditio,Workbench Upgrade: Entropy,940,recipe: automagia:arcane/workbench_upgrade_perditio
+automagia:workbench_upgrade_terra,Workbench Upgrade: Earth,940,recipe: automagia:arcane/workbench_upgrade_terra
 azimuth:ponder_coordinate,,16,judgement (rarity fallback)
 beautify:acacia_blinds,Acacia Blinds,16,recipe: sawmill:beautify_acacia_blinds_0
 beautify:acacia_picture_frame,Acacia Picture Frame,59,recipe: beautify:acacia_picture_frame
@@ -1414,12 +1414,12 @@ botania:aesir_ring,Ring of the Aesir,524288,judgement (raw material)
 botania:agricarnation,Agricarnation,16,ProjectE default
 botania:agricarnation_chibi,Agricarnation Petite,16,ProjectE default
 botania:alchemy_catalyst,Alchemy Catalyst,5008,recipe: circles_cogs:wrapped/alchemy_catalyst_cauldron
-botania:alfsteel_backpack,Alfsteel Backpack,369962,recipe: botania:sophisticated/alfsteel_backpack
-botania:alfsteel_barrel,Alfsteel Barrel,647975,recipe: botania:sophisticated/alfsteel_barrel
-botania:alfsteel_chest,Alfsteel Chest,219619,recipe: botania:sophisticated/double_alfsteel_chest
+botania:alfsteel_backpack,Alfsteel Backpack,365866,recipe: botania:sophisticated/alfsteel_backpack
+botania:alfsteel_barrel,Alfsteel Barrel,643879,recipe: botania:sophisticated/alfsteel_barrel
+botania:alfsteel_chest,Alfsteel Chest,215523,recipe: botania:sophisticated/double_alfsteel_chest
 botania:alfsteel_spreader,AlfSteel Spreader,74168,recipe: botania:alfsteel_spreader
-botania:alfsteel_stack_upgrade,Alfsteel Stack Upgrade,1096249,recipe: botania:sophisticated/alfsteel_stack_upgrade
-botania:alfsteel_tank,Alfsteel Tank,362904,recipe: botania:sophisticated/alfsteel_tank
+botania:alfsteel_stack_upgrade,Alfsteel Stack Upgrade,1086303,recipe: botania:sophisticated/alfsteel_stack_upgrade
+botania:alfsteel_tank,Alfsteel Tank,358808,recipe: botania:sophisticated/alfsteel_tank
 botania:ancient_will_ahrim,Will of Ahrim,16384,judgement (raw material)
 botania:ancient_will_dharok,Will of Dharok,16384,judgement (raw material)
 botania:ancient_will_guthan,Will of Guthan,16384,judgement (raw material)
@@ -1625,7 +1625,7 @@ botania:corporea_brick_stairs,Corporea Brick Stairs,67,recipe: botania:stonecutt
 botania:corporea_brick_wall,Corporea Brick Wall,67,recipe: botania:stonecutting/corporea_block_to_corporea_brick_wall
 botania:corporea_crystal_cube,Corporea Crystal Cube,572,recipe: circles_cogs:crossmod/corporea_crystal_cube_mech
 botania:corporea_funnel,Corporea Funnel,609,recipe: circles_cogs:crossmod/corporea_funnel_mech
-botania:corporea_index,Corporea Index,10727,recipe: circles_cogs:wrapped/corporea_index_elven_trade
+botania:corporea_index,Corporea Index,2830,recipe: circles_cogs:wrapped/corporea_index_elven_trade
 botania:corporea_interceptor,Corporea Interceptor,1114,recipe: circles_cogs:ov/magic/botany/botania_corporea_interceptor
 botania:corporea_retainer,Corporea Retainer,554,recipe: circles_cogs:crossmod/corporea_retainer_mech
 botania:corporea_slab,Corporea Slab,33,recipe: botania:stonecutting/corporea_block_to_corporea_slab
@@ -1734,11 +1734,11 @@ botania:dry_seeds,Dry Pasture Seeds,27,recipe: botania:dry_seeds
 botania:dry_slab,Dry Slab,4,recipe: sawmill:botania_dry_slab_1
 botania:dry_stairs,Dry Stairs,8,recipe: sawmill:botania_dry_stairs_1
 botania:elementium_axe,Elementium Axe,2730,recipe: circles_cogs:ov/handmade/handmade_elementium_axe
-botania:elementium_backpack,Elementium Backpack,87578,recipe: botania:sophisticated/elementium_backpack
-botania:elementium_barrel,Elementium Barrel,83207,recipe: botania:sophisticated/elementium_barrel
+botania:elementium_backpack,Elementium Backpack,83482,recipe: botania:sophisticated/elementium_backpack
+botania:elementium_barrel,Elementium Barrel,79111,recipe: botania:sophisticated/elementium_barrel
 botania:elementium_block,Block of Elementium,4608,recipe: circles_cogs:ov/foundry/pack/botania_elementium_block
 botania:elementium_boots,Elementium Boots,3272,recipe: circles_cogs:ov/handmade/handmade_elementium_boots
-botania:elementium_chest,Elementium Chest,78427,recipe: botania:sophisticated/double_elementium_chest
+botania:elementium_chest,Elementium Chest,74331,recipe: botania:sophisticated/double_elementium_chest
 botania:elementium_chestplate,Elementium Chestplate,6464,recipe: circles_cogs:ov/handmade/handmade_elementium_chestplate
 botania:elementium_helmet,Elementium Helmet,4070,recipe: circles_cogs:ov/handmade/handmade_elementium_helmet
 botania:elementium_helmet_revealing,Elementium Helmet of Revealing,21577,recipe: botania:elementium_helmet_revealing
@@ -1751,9 +1751,9 @@ botania:elementium_pickaxe,Elementium Pickaxe,2602,recipe: circles_cogs:ov/handm
 botania:elementium_shears,Elementium Shears,1676,recipe: circles_cogs:ov/handmade/handmade_elementium_shears
 botania:elementium_shovel,Elementium Shovel,1006,recipe: circles_cogs:ov/handmade/handmade_elementium_shovel
 botania:elementium_spreader,Elementium Spreader,4320,recipe: circles_cogs:ov/magic/botany/botania_elementium_spreader
-botania:elementium_stack_upgrade,Elementium Stack Upgrade,529981,recipe: botania:sophisticated/elementium_stack_upgrade
+botania:elementium_stack_upgrade,Elementium Stack Upgrade,520035,recipe: botania:sophisticated/elementium_stack_upgrade
 botania:elementium_sword,Elementium Sword,1740,recipe: circles_cogs:ov/handmade/handmade_elementium_sword
-botania:elementium_tank,Elementium Tank,80520,recipe: botania:sophisticated/elementium_tank
+botania:elementium_tank,Elementium Tank,76424,recipe: botania:sophisticated/elementium_tank
 botania:elementium_to_terrasteel_tier_upgrade,Elementium to Terrasteel Tier Upgrade,117301,recipe: botania:sophisticated/elementium_to_terrasteel_tier_upgrade
 botania:elf_glass,Alfglass,2,recipe: botania:elven_trade/elf_glass
 botania:elf_quartz,Block of Elven Quartz,1024,recipe: botania:elf_quartz
@@ -1845,15 +1845,15 @@ botania:fork_light_relay,Fork Luminizer,10944,recipe: circles_cogs:ov/handmade/h
 botania:framed_dreamwood,Framed Dreamwood Planks,8,ProjectE default
 botania:framed_livingwood,Framed Livingwood Planks,8,ProjectE default
 botania:frozen_star,Frozen Star,405,recipe: botania:botania_extras/frozen_star_brown
-botania:gaia_backpack,Gaia Backpack,270410,recipe: botania:sophisticated/gaia_backpack
-botania:gaia_barrel,Gaia Barrel,448871,recipe: botania:sophisticated/gaia_barrel
-botania:gaia_chest,Gaia Chest,169843,recipe: botania:sophisticated/double_gaia_chest
+botania:gaia_backpack,Gaia Backpack,266314,recipe: botania:sophisticated/gaia_backpack
+botania:gaia_barrel,Gaia Barrel,444775,recipe: botania:sophisticated/gaia_barrel
+botania:gaia_chest,Gaia Chest,165747,recipe: botania:sophisticated/double_gaia_chest
 botania:gaia_head,Gaia Guardian's Head,32768,judgement (raw material)
 botania:gaia_ingot,Gaia Spirit Ingot,31046,recipe: botania:gaia_ingot
-botania:gaia_pylon,Gaia Pylon,34761,recipe: circles_cogs:wrapped/gaia_pylon_infuser
+botania:gaia_pylon,Gaia Pylon,18966,recipe: circles_cogs:wrapped/gaia_pylon_infuser
 botania:gaia_spreader,Gaia Mana Spreader,16100,recipe: circles_cogs:ov/magic/botany/botania_gaia_spreader
-botania:gaia_stack_upgrade,Gaia Stack Upgrade,897145,recipe: circles_cogs:ov/magic/botany/botania_gaia_stack_upgrade
-botania:gaia_tank,Gaia Tank,263352,recipe: botania:sophisticated/gaia_tank
+botania:gaia_stack_upgrade,Gaia Stack Upgrade,887199,recipe: circles_cogs:ov/magic/botany/botania_gaia_stack_upgrade
+botania:gaia_tank,Gaia Tank,259256,recipe: botania:sophisticated/gaia_tank
 botania:gaia_terra_axe,Gaia Truncator,123904,recipe: botania:gaia_terra_axe
 botania:gaia_terra_pick,Gaia Shatterer,184260,recipe: botania:gaia_terra_pick
 botania:gaia_terra_shears,Gaia Shears,91416,recipe: botania:gaia_terra_shears
@@ -2119,11 +2119,11 @@ botania:mana_tablet,Mana Tablet,1172,recipe: circles_cogs:ov/magic/botany/botani
 botania:mana_void,Mana Void,142,recipe: circles_cogs:ov/magic/botany/botania_mana_void
 botania:manastar,Manastar,16,ProjectE default
 botania:manasteel_axe,Manasteel Axe,1194,recipe: circles_cogs:ov/magic/botany/botania_manasteel_axe
-botania:manasteel_backpack,Manasteel Backpack,85530,recipe: botania:sophisticated/manasteel_backpack
-botania:manasteel_barrel,Manasteel Barrel,79111,recipe: botania:sophisticated/manasteel_barrel
+botania:manasteel_backpack,Manasteel Backpack,81434,recipe: botania:sophisticated/manasteel_backpack
+botania:manasteel_barrel,Manasteel Barrel,75015,recipe: botania:sophisticated/manasteel_barrel
 botania:manasteel_block,Block of Manasteel,2574,recipe: botania:mana_infusion/manasteel_block
 botania:manasteel_boots,Manasteel Boots,1224,recipe: circles_cogs:ov/magic/botany/botania_manasteel_boots
-botania:manasteel_chest,Manasteel Chest,77403,recipe: botania:sophisticated/double_manasteel_chest
+botania:manasteel_chest,Manasteel Chest,73307,recipe: botania:sophisticated/double_manasteel_chest
 botania:manasteel_chestplate,Manasteel Chestplate,2368,recipe: circles_cogs:ov/magic/botany/botania_manasteel_chestplate
 botania:manasteel_helmet,Manasteel Helmet,1510,recipe: circles_cogs:ov/magic/botany/botania_manasteel_helmet
 botania:manasteel_helmet_revealing,Manasteel Helmet of Revealing,19017,recipe: botania:manasteel_helmet_revealing
@@ -2135,9 +2135,9 @@ botania:manasteel_nugget,Manasteel Nugget,31,recipe: circles_cogs:ov/foundry/unp
 botania:manasteel_pick,Manasteel Pickaxe,1066,recipe: circles_cogs:ov/magic/botany/botania_manasteel_pick
 botania:manasteel_shears,Manasteel Shears,652,recipe: circles_cogs:ov/magic/botany/botania_manasteel_shears
 botania:manasteel_shovel,Manasteel Shovel,494,recipe: circles_cogs:ov/magic/botany/botania_manasteel_shovel
-botania:manasteel_stack_upgrade,Manasteel Stack Upgrade,525885,recipe: botania:sophisticated/manasteel_stack_upgrade
+botania:manasteel_stack_upgrade,Manasteel Stack Upgrade,515939,recipe: botania:sophisticated/manasteel_stack_upgrade
 botania:manasteel_sword,Manasteel Sword,716,recipe: circles_cogs:ov/magic/botany/botania_manasteel_sword
-botania:manasteel_tank,Manasteel Tank,78472,recipe: botania:sophisticated/manasteel_tank
+botania:manasteel_tank,Manasteel Tank,74376,recipe: botania:sophisticated/manasteel_tank
 botania:manasteel_to_elementium_tier_upgrade,Manasteel to Elementium Tier Upgrade,4101,recipe: botania:sophisticated/manasteel_to_elementium_tier_upgrade
 botania:manaweave_boots,Manaweave Boots,462,recipe: circles_cogs:ov/magic/botany/botania_manaweave_boots
 botania:manaweave_chestplate,Manaweave Robe Top,675,recipe: circles_cogs:ov/magic/botany/botania_manaweave_chestplate
@@ -2264,7 +2264,7 @@ botania:mycelium_seeds,Infestation Spores,129,recipe: botania:mana_infusion/myce
 botania:mystical_bifrost_flower,Mystical Bifrost Flower,16,ProjectE default
 botania:mystical_bifrost_petal,Mystical Bifrost Petal,8,recipe: botania:botania_extras/mystical_bifrost_petal_double
 botania:narslimmus,Narslimmus,16,ProjectE default
-botania:natura_pylon,Natura Pylon,23399,recipe: circles_cogs:wrapped/natura_pylon_elven_trade
+botania:natura_pylon,Natura Pylon,15502,recipe: circles_cogs:wrapped/natura_pylon_elven_trade
 botania:netherite_to_manasteel_tier_upgrade,Netherite to Manasteel Tier Upgrade,2293,recipe: botania:sophisticated/netherite_to_manasteel_tier_upgrade
 botania:nightshade_motif,Nightshade Motif,16,ProjectE default
 botania:obedience_stick,Floral Obedience Stick,422,recipe: circles_cogs:ov/magic/botany/botania_obedience_stick
@@ -2429,8 +2429,8 @@ botania:rune_summer,Rune of Summer,755,recipe: botania:runic_altar/summer
 botania:rune_water,Rune of Water,308,recipe: circles_cogs:crossmod/rune_water_crucible
 botania:rune_winter,Rune of Winter,814,recipe: botania:runic_altar/winter
 botania:rune_wrath,Rune of Wrath,18066,recipe: botania:runic_altar/wrath
-botania:runic_altar,Runic Altar,1408,recipe: botania:runic_altar
-botania:runic_altar_upgrade,Runic Altar Upgrade,80010,recipe: botania:sophisticated/runic_altar_upgrade
+botania:runic_altar,Runic Altar,1152,recipe: botania:runic_altar
+botania:runic_altar_upgrade,Runic Altar Upgrade,79754,recipe: botania:sophisticated/runic_altar_upgrade
 botania:scorched_grass,Scorched Grass,8,judgement (raw material)
 botania:scorched_leaves,Scorched Leaves,1,ProjectE default
 botania:scorched_log,Scorched Log,32,ProjectE default
@@ -2514,11 +2514,11 @@ botania:terra_pick,Terra Shatterer,59948,recipe: botania:terra_pick
 botania:terra_plate,Terrestrial Agglomeration Plate,20818,recipe: botania:terra_plate
 botania:terra_sword,Terra Blade,30156,recipe: circles_cogs:crossmod/terra_sword_infusion
 botania:terraform_rod,Rod of the Terra Firma,18468,recipe: circles_cogs:crossmod/terraform_rod_arcane
-botania:terrasteel_backpack,Terrasteel Backpack,146226,recipe: botania:sophisticated/terrasteel_backpack
-botania:terrasteel_barrel,Terrasteel Barrel,200503,recipe: botania:sophisticated/terrasteel_barrel
+botania:terrasteel_backpack,Terrasteel Backpack,142130,recipe: botania:sophisticated/terrasteel_backpack
+botania:terrasteel_barrel,Terrasteel Barrel,196407,recipe: botania:sophisticated/terrasteel_barrel
 botania:terrasteel_block,Block of Terrasteel,131958,recipe: circles_cogs:ov/foundry/pack/botania_terrasteel_block
 botania:terrasteel_boots,Terrasteel Boots,46152,recipe: botania:terrasteel_boots
-botania:terrasteel_chest,Terrasteel Chest,107751,recipe: botania:sophisticated/double_terrasteel_chest
+botania:terrasteel_chest,Terrasteel Chest,103655,recipe: botania:sophisticated/double_terrasteel_chest
 botania:terrasteel_chestplate,Terrasteel Chestplate,47237,recipe: botania:terrasteel_chestplate
 botania:terrasteel_helmet,Terrasteel Helmet,46373,recipe: botania:terrasteel_helmet
 botania:terrasteel_helmet_revealing,Terrasteel Helmet of Revealing,63880,recipe: botania:terrasteel_helmet_revealing_upgrade
@@ -2528,8 +2528,8 @@ botania:terrasteel_leggings,Terrasteel Leggings,47032,recipe: botania:terrasteel
 botania:terrasteel_nugget,Terrasteel Nugget,1629,recipe: circles_cogs:ov/foundry/unpack/botania_terrasteel_nugget
 botania:terrasteel_shears,Terrasteel Shears,29324,recipe: botania:terrasteel_shears
 botania:terrasteel_spreader,Terrasteel Spreader,33644,recipe: botania:terrasteel_spreader
-botania:terrasteel_stack_upgrade,Terrasteel Stack Upgrade,647277,recipe: botania:sophisticated/terrasteel_stack_upgrade
-botania:terrasteel_tank,Terrasteel Tank,139168,recipe: botania:sophisticated/terrasteel_tank
+botania:terrasteel_stack_upgrade,Terrasteel Stack Upgrade,637331,recipe: botania:sophisticated/terrasteel_stack_upgrade
+botania:terrasteel_tank,Terrasteel Tank,135072,recipe: botania:sophisticated/terrasteel_tank
 botania:terrasteel_to_gaia_tier_upgrade,Terrasteel to Gaia Tier Upgrade,248373,recipe: botania:sophisticated/terrasteel_to_gaia_tier_upgrade
 botania:teru_teru_bozu,Teru Teru Bozu,138,recipe: botania:teru_teru_bozu
 botania:thermalily,Thermalily,16,ProjectE default
@@ -10087,7 +10087,7 @@ create:rose_quartz_block,Block of Rose Quartz,138,recipe: create:rose_quartz_blo
 create:rose_quartz_lamp,Rose Quartz Lamp,532,recipe: create:crafting/kinetics/rose_quartz_lamp
 create:rose_quartz_tiles,Rose Quartz Tiles,138,recipe: create:crafting/materials/rose_quartz_tiles_from_conversion
 create:rotation_speed_controller,Rotation Speed Controller,3143,recipe: create:crafting/kinetics/rotation_speed_controller
-create:sail_frame,Windmill Sail Frame,16,judgement (loop with no entry)
+create:sail_frame,Windmill Sail Frame,16,recipe: circles_cogs:ov/handmade/handmade_sail_frame
 create:sand_paper,Sand Paper,9,recipe: create:crafting/materials/sand_paper
 create:schedule,Train Schedule,128,judgement (set by hand)
 create:schematic,Schematic,128,judgement (raw material)
@@ -10354,7 +10354,7 @@ create_dragons_plus:fluid_hatch,Fluid Hatch,357,recipe: circles_cogs:ov/create/c
 create_dragons_plus:fragile_fluid_tank,Fragile Fluid Tank,2184,recipe: circles_cogs:ov/handmade/handmade_fragile_fluid_tank
 create_dragons_plus:gray_dye_bucket,Gray Dye Bucket,258,recipe: pack:pseudo/create_dragons_plus:gray_dye_bucket
 create_dragons_plus:green_dye_bucket,Green Dye Bucket,258,recipe: pack:pseudo/create_dragons_plus:green_dye_bucket
-create_dragons_plus:levitite_fragile_fluid_tank,Levitite Fragile Fluid Tank,2291,recipe: create_dragons_plus:crafting/levitite_fragile_fluid_tank
+create_dragons_plus:levitite_fragile_fluid_tank,Levitite Fragile Fluid Tank,2184,recipe: create_dragons_plus:crafting/levitite_fragile_fluid_tank
 create_dragons_plus:light_blue_dye_bucket,Light Blue Dye Bucket,258,recipe: pack:pseudo/create_dragons_plus:light_blue_dye_bucket
 create_dragons_plus:light_gray_dye_bucket,Light Gray Dye Bucket,258,recipe: pack:pseudo/create_dragons_plus:light_gray_dye_bucket
 create_dragons_plus:lime_dye_bucket,Lime Dye Bucket,258,recipe: pack:pseudo/create_dragons_plus:lime_dye_bucket
@@ -10367,7 +10367,7 @@ create_dragons_plus:rare_marble_gate_package,,1024,judgement (rarity fallback)
 create_dragons_plus:red_dye_bucket,Red Dye Bucket,258,recipe: pack:pseudo/create_dragons_plus:red_dye_bucket
 create_dragons_plus:white_dye_bucket,White Dye Bucket,258,recipe: pack:pseudo/create_dragons_plus:white_dye_bucket
 create_dragons_plus:yellow_dye_bucket,Yellow Dye Bucket,258,recipe: pack:pseudo/create_dragons_plus:yellow_dye_bucket
-create_enchantment_industry:blaze_enchanter,Blaze Enchanter,17361,recipe: circles_cogs:crossmod3/blaze_enchanter_hellfire
+create_enchantment_industry:blaze_enchanter,Blaze Enchanter,17105,recipe: circles_cogs:crossmod3/blaze_enchanter_hellfire
 create_enchantment_industry:blaze_forger,Blaze Forger,18180,recipe: create_enchantment_industry:smithing/blaze_forger
 create_enchantment_industry:blazes_enchanting_handbook,Blaze's Enchanting Handbook,64,judgement (rarity fallback)
 create_enchantment_industry:classic_blaze_enchanter,Classic Blaze Enchanter,16,judgement (rarity fallback)
@@ -10392,13 +10392,13 @@ create_jetpack:jetpack,Jetpack,8858,recipe: circles_cogs:ov/handmade/handmade_je
 create_jetpack:jetpack_placeable,Jetpack Placeable,16,judgement (rarity fallback)
 create_jetpack:netherite_jetpack,Netherite Jetpack,45043,recipe: create_jetpack:netherite_jetpack_upgrade
 create_jetpack:netherite_jetpack_placeable,Netherite Jetpack Placeable,16,judgement (rarity fallback)
-create_new_age:advanced_energiser,Advanced Energiser,3351,recipe: create_new_age:shaped/advanced_energiser
-create_new_age:advanced_motor,Advanced Motor,2883,recipe: create_new_age:shaped/advanced_motor
-create_new_age:advanced_motor_extension,Advanced Motor Extension,26562,recipe: create_new_age:mechanical_crafting/advanced_motor_extension
+create_new_age:advanced_energiser,Advanced Energiser,1303,recipe: create_new_age:shaped/advanced_energiser
+create_new_age:advanced_motor,Advanced Motor,1859,recipe: create_new_age:shaped/advanced_motor
+create_new_age:advanced_motor_extension,Advanced Motor Extension,24588,recipe: create_new_age:mechanical_crafting/advanced_motor_extension
 create_new_age:advanced_solar_heating_plate,Advanced Solar Heating Plate,1848,recipe: circles_cogs:crossmod/adv_solar_plate_infusion
 create_new_age:basic_energiser,Basic Energiser,229,recipe: create_new_age:shapeless/basic_energiser
 create_new_age:basic_motor,Basic Motor,288,recipe: create_new_age:shaped/basic_motor
-create_new_age:basic_motor_extension,Basic Motor Extension,4690,recipe: create_new_age:shaped/basic_motor_extension
+create_new_age:basic_motor_extension,Basic Motor Extension,2642,recipe: create_new_age:shaped/basic_motor_extension
 create_new_age:basic_solar_heating_plate,Basic Solar Heating Plate,1537,recipe: circles_cogs:crossmod/solar_plate_runic
 create_new_age:blank_circuit,Blank Circuit,152,recipe: create_new_age:compacting/blank_circuit
 create_new_age:carbon_brushes,Carbon Brushes,503,recipe: create_new_age:shaped/carbon_brushes
@@ -10411,7 +10411,7 @@ create_new_age:fluxuated_magnetite,Fluxuated Magnetite,9717,recipe: circles_cogs
 create_new_age:generator_coil,Generator Coil,1630,recipe: create_new_age:shaped/generator_coil
 create_new_age:heat_pipe,Heat Pipe,90,recipe: circles_cogs:ov/create/clockwork/create_new_age_heat_pipe
 create_new_age:heat_pump,Heat Pump,807,recipe: circles_cogs:ov/create/clockwork/create_new_age_heat_pump
-create_new_age:heater,Heater,1956,recipe: circles_cogs:wrapped/heater_assembly
+create_new_age:heater,Heater,932,recipe: circles_cogs:wrapped/heater_assembly
 create_new_age:lamp_post,Lamp Post,40,recipe: create_new_age:shaped/lamp_post
 create_new_age:layered_magnet,Layered Magnet,1964,recipe: circles_cogs:crossmod/layered_magnet_arcane
 create_new_age:magnetite_block,Magnetite Block,16,judgement (rarity fallback)
@@ -10430,13 +10430,13 @@ create_new_age:overcharged_iron_wire,Overcharged Iron Wire,64,recipe: create_new
 create_new_age:overcharged_iron_wire_block,Overcharged Iron Wire Block,256,recipe: create_new_age:shaped/overcharged_iron_wire_block
 create_new_age:radioactive_thorium,Radioactive Thorium,64,judgement (loop with no entry)
 create_new_age:reactor_casing,Reactor Casing,80,recipe: create_new_age:sequenced_assembly/reactor_casing
-create_new_age:reactor_fuel_acceptor,Reactor Fuel Acceptor,22032,recipe: create_new_age:shaped/reactor_fuel_acceptor
+create_new_age:reactor_fuel_acceptor,Reactor Fuel Acceptor,14134,recipe: create_new_age:shaped/reactor_fuel_acceptor
 create_new_age:reactor_glass,Reactor Glass,325,recipe: create_new_age:shaped/reactor_glass
-create_new_age:reactor_heat_vent,Reactor Heat Vent,21608,recipe: create_new_age:shapeless/reactor_heat_vent
+create_new_age:reactor_heat_vent,Reactor Heat Vent,13710,recipe: create_new_age:shapeless/reactor_heat_vent
 create_new_age:reactor_rod,Reactor Rod,14138,recipe: create_new_age:mechanical_crafting/reactor_rod
 create_new_age:redstone_magnet,Redstone Magnet,448,recipe: circles_cogs:crossmod/redstone_magnet_arcane
-create_new_age:reinforced_energiser,Reinforced Energiser,30853,recipe: circles_cogs:wrapped/reinforced_energiser_infuser
-create_new_age:reinforced_motor,Reinforced Motor,33812,recipe: create_new_age:mechanical_crafting/reinforced_motor
+create_new_age:reinforced_energiser,Reinforced Energiser,20907,recipe: circles_cogs:wrapped/reinforced_energiser_infuser
+create_new_age:reinforced_motor,Reinforced Motor,29863,recipe: create_new_age:mechanical_crafting/reinforced_motor
 create_new_age:solid_corium,Solid Corium,16,judgement (rarity fallback)
 create_new_age:stirling_engine,Stirling Engine,1392,recipe: circles_cogs:wrapped/stirling_engine_assembly
 create_new_age:street_light,Street Light,280,recipe: circles_cogs:ov/create/clockwork/create_new_age_street_light
@@ -10453,7 +10453,7 @@ create_radar:auto_pitch_controller,Auto Pitch Controller,6074,recipe: circles_co
 create_radar:auto_yaw_controller,Auto Yaw Controller,6074,recipe: circles_cogs:ov/create/clockwork/create_radar_auto_yaw_controller
 create_radar:binoculars,Binoculars,708,recipe: circles_cogs:ov/handmade/handmade_binoculars
 create_radar:data_link,Data Link,400,recipe: circles_cogs:ov/handmade/handmade_data_link
-create_radar:directional_jammer,Directional Jammer,15482,recipe: circles_cogs:ov/create/clockwork/create_radar_directional_jammer
+create_radar:directional_jammer,Directional Jammer,7585,recipe: circles_cogs:ov/create/clockwork/create_radar_directional_jammer
 create_radar:fire_controller,Fire Controller,7358,recipe: circles_cogs:ov/create/clockwork/create_radar_fire_controller
 create_radar:guided_fuze,Guided Fuze [DEPRECATED],64,judgement (rarity fallback)
 create_radar:ident_filter_item,Identification Filter,788,recipe: circles_cogs:ov/create/clockwork/create_radar_ident_filter_item
@@ -10518,8 +10518,8 @@ create_sa:grapplin_whisk,§eGrapplin Whisk,941,recipe: create_sa:grapplin_whisk_
 create_sa:heap_of_experience,§eHeap of Experience,4096,recipe: create_sa:heap_of_experience_recipe
 create_sa:heat_engine,Heat Engine,267,recipe: create_sa:heat_engine_recipe
 create_sa:hydraulic_engine,Hydraulic Engine,140,recipe: create_sa:hydraulic_engine_recipe
-create_sa:large_filling_tank,Large Filling Tank,13311,recipe: circles_cogs:ov/create/clockwork/create_sa_large_filling_tank
-create_sa:large_fueling_tank,Large Fueling Tank,13439,recipe: circles_cogs:ov/create/clockwork/create_sa_large_fueling_tank
+create_sa:large_filling_tank,Large Filling Tank,5414,recipe: circles_cogs:ov/create/clockwork/create_sa_large_filling_tank
+create_sa:large_fueling_tank,Large Fueling Tank,5542,recipe: circles_cogs:ov/create/clockwork/create_sa_large_fueling_tank
 create_sa:medium_filling_tank,Medium Filling Tank,3634,recipe: circles_cogs:ov/create/clockwork/create_sa_medium_filling_tank
 create_sa:medium_fueling_tank,Medium Fueling Tank,3890,recipe: circles_cogs:ov/create/clockwork/create_sa_medium_fueling_tank
 create_sa:netherite_exoskeleton_chestplate,Netherite Exoskeleton,34943,recipe: create_sa:netherite_exoskeleton_recipe
@@ -10548,12 +10548,12 @@ create_sa:zinc_sword,Zinc Sword,388,recipe: create_sa:zinc_sword_recipe
 create_thaumaturgy:aer_crystal_block,Aer Crystal Block,544,recipe: create_thaumaturgy:decor/aer_crystal_block
 create_thaumaturgy:animation_press,Animation Press,32768,judgement (rarity fallback)
 create_thaumaturgy:aqua_crystal_block,Aqua Crystal Block,544,recipe: create_thaumaturgy:decor/aqua_crystal_block
-create_thaumaturgy:arcane_assembler,Arcane Assembler,8303,recipe: create_thaumaturgy:arcane_workbench/arcane_assembler
+create_thaumaturgy:arcane_assembler,Arcane Assembler,7791,recipe: create_thaumaturgy:arcane_workbench/arcane_assembler
 create_thaumaturgy:arcane_casing,Arcane Casing,448,recipe: create_thaumaturgy:item_application/arcane_casing
 create_thaumaturgy:arcane_formula,Arcane Formula,169,recipe: create_thaumaturgy:arcane_workbench/arcane_formula
 create_thaumaturgy:arcane_lantern,Arcane Lantern,430,recipe: create_thaumaturgy:decor/arcane_lantern
 create_thaumaturgy:arcane_plaster,Arcane Plaster,10,recipe: create_thaumaturgy:decor/arcane_plaster
-create_thaumaturgy:arcane_projector,Arcane Projector,2390,recipe: create_thaumaturgy:arcane_workbench/arcane_projector
+create_thaumaturgy:arcane_projector,Arcane Projector,1878,recipe: create_thaumaturgy:arcane_workbench/arcane_projector
 create_thaumaturgy:arcane_stone_pillar,Arcane Stone Pillar,32,recipe: create_thaumaturgy:decor/arcane_stone_pillar
 create_thaumaturgy:astral_gyroscopic_stabiliser,Astral Gyroscopic Stabiliser,40590,recipe: create_thaumaturgy:infusion/astral_gyroscopic_stabiliser
 create_thaumaturgy:aura_barometer,Aura Barometer,1104,recipe: create_thaumaturgy:arcane_workbench/aura_barometer
@@ -10584,7 +10584,7 @@ create_thaumaturgy:dense_valve,Dense Essentia Valve,409,recipe: create_thaumatur
 create_thaumaturgy:derelict_gearbox,Rusted Gearbox,16,judgement (rarity fallback)
 create_thaumaturgy:derelict_ignis_burner,Cold Ignis Burner,16,judgement (rarity fallback)
 create_thaumaturgy:derelict_thaumic_turbine,Cracked Thaumic Turbine,16,judgement (rarity fallback)
-create_thaumaturgy:difference_engine,Difference Engine,1394,recipe: create_thaumaturgy:arcane_workbench/difference_engine
+create_thaumaturgy:difference_engine,Difference Engine,882,recipe: create_thaumaturgy:arcane_workbench/difference_engine
 create_thaumaturgy:drafting_table,Drafting Table,487,recipe: create_thaumaturgy:arcane_workbench/drafting_table
 create_thaumaturgy:eldritch_watcher,Eldritch Watcher,11968,recipe: create_thaumaturgy:infusion/eldritch_watcher
 create_thaumaturgy:engineering_curio,Engineering Curio,1024,judgement (rarity fallback)
@@ -10599,7 +10599,7 @@ create_thaumaturgy:flux_stained_cut_arcane_stone_wall,Flux-Stained Cut Arcane St
 create_thaumaturgy:flux_stained_small_arcane_bricks,Flux-Stained Small Arcane Bricks,34,recipe: create_thaumaturgy:decor/flux_stained_small_arcane_bricks
 create_thaumaturgy:flux_syringe_blade,Flux Syringe Blade,3284,recipe: create_thaumaturgy:infusion/flux_syringe_blade
 create_thaumaturgy:flux_vent,Flux Vent,253,recipe: create_thaumaturgy:arcane_workbench/flux_vent
-create_thaumaturgy:formula_ledger,Formula Ledger,852,recipe: create_thaumaturgy:arcane_workbench/formula_ledger
+create_thaumaturgy:formula_ledger,Formula Ledger,340,recipe: create_thaumaturgy:arcane_workbench/formula_ledger
 create_thaumaturgy:framed_warded_glass,Framed Warded Glass,57,recipe: create_thaumaturgy:decor/framed_warded_glass
 create_thaumaturgy:framed_warded_glass_pane,Framed Warded Glass Pane,21,recipe: create_thaumaturgy:decor/framed_warded_glass_pane
 create_thaumaturgy:funnel_mirror,Funnel Mirror,16,judgement (rarity fallback)
@@ -10616,10 +10616,10 @@ create_thaumaturgy:horizontal_framed_warded_glass,Horizontal Framed Warded Glass
 create_thaumaturgy:horizontal_framed_warded_glass_pane,Horizontal Framed Warded Glass Pane,21,recipe: create_thaumaturgy:decor/horizontal_framed_warded_glass_pane
 create_thaumaturgy:ignis_burner,Ignis Burner,2763,recipe: create_thaumaturgy:infusion/ignis_burner
 create_thaumaturgy:ignis_crystal_block,Ignis Crystal Block,544,recipe: create_thaumaturgy:decor/ignis_crystal_block
-create_thaumaturgy:infernal_crusher,Infernal Crusher,5950,recipe: create_thaumaturgy:arcane_workbench/infernal_crusher
+create_thaumaturgy:infernal_crusher,Infernal Crusher,2001,recipe: create_thaumaturgy:arcane_workbench/infernal_crusher
 create_thaumaturgy:infernal_mechanism,Infernal Mechanism,64,judgement (loop with no entry)
-create_thaumaturgy:infusion_frogport,Infusion Frogport,312745,recipe: create_thaumaturgy:infusion/infusion_frogport
-create_thaumaturgy:infusion_trigger,Infusion Trigger,2102,recipe: create_thaumaturgy:arcane_workbench/infusion_trigger
+create_thaumaturgy:infusion_frogport,Infusion Frogport,311721,recipe: create_thaumaturgy:infusion/infusion_frogport
+create_thaumaturgy:infusion_trigger,Infusion Trigger,1590,recipe: create_thaumaturgy:arcane_workbench/infusion_trigger
 create_thaumaturgy:layered_arcane_stone,Layered Arcane Stone,32,recipe: create_thaumaturgy:decor/layered_arcane_stone
 create_thaumaturgy:mirror_frogport,Mirror Frogport,13612,recipe: create_thaumaturgy:infusion/mirror_frogport
 create_thaumaturgy:mirror_gate,Mirror Gate,21108,recipe: create_thaumaturgy:infusion/mirror_gate
@@ -10642,7 +10642,7 @@ create_thaumaturgy:mossy_small_arcane_brick_wall,Mossy Small Arcane Brick Wall,4
 create_thaumaturgy:mossy_small_arcane_bricks,Mossy Small Arcane Bricks,40,recipe: create_thaumaturgy:decor/mossy_small_arcane_bricks
 create_thaumaturgy:motus_governor,Motus Governor,622,recipe: create_thaumaturgy:arcane_workbench/motus_governor
 create_thaumaturgy:node_dynamo,Node Dynamo,6289,recipe: create_thaumaturgy:arcane_workbench/node_dynamo
-create_thaumaturgy:node_overclocker,Node Overclocker,3404,recipe: create_thaumaturgy:arcane_workbench/node_overclocker
+create_thaumaturgy:node_overclocker,Node Overclocker,2380,recipe: create_thaumaturgy:arcane_workbench/node_overclocker
 create_thaumaturgy:ordo_crystal_block,Ordo Crystal Block,544,recipe: create_thaumaturgy:decor/ordo_crystal_block
 create_thaumaturgy:perditio_crystal_block,Perditio Crystal Block,544,recipe: create_thaumaturgy:decor/perditio_crystal_block
 create_thaumaturgy:perditio_shaft,Perditio Shaft,16,judgement (loop with no entry)
@@ -10650,8 +10650,8 @@ create_thaumaturgy:polished_cut_arcane_stone,Polished Cut Arcane Stone,32,recipe
 create_thaumaturgy:polished_cut_arcane_stone_slab,Polished Cut Arcane Stone Slab,16,recipe: create_thaumaturgy:decor/polished_cut_arcane_stone_slab
 create_thaumaturgy:polished_cut_arcane_stone_stairs,Polished Cut Arcane Stone Stairs,32,recipe: create_thaumaturgy:decor/polished_cut_arcane_stone_stairs
 create_thaumaturgy:polished_cut_arcane_stone_wall,Polished Cut Arcane Stone Wall,32,recipe: create_thaumaturgy:decor/polished_cut_arcane_stone_wall
-create_thaumaturgy:pressure_crucible,Pressure Crucible,1882,recipe: create_thaumaturgy:arcane_workbench/pressure_crucible
-create_thaumaturgy:primal_distiller,Primal Distiller,2456,recipe: create_thaumaturgy:arcane_workbench/primal_distiller
+create_thaumaturgy:pressure_crucible,Pressure Crucible,1626,recipe: create_thaumaturgy:arcane_workbench/pressure_crucible
+create_thaumaturgy:primal_distiller,Primal Distiller,1432,recipe: create_thaumaturgy:arcane_workbench/primal_distiller
 create_thaumaturgy:reality_anchor,Ontokinetic Reality Anchor,38568,recipe: create_thaumaturgy:infusion/reality_anchor
 create_thaumaturgy:relief_valve,Relief Valve,2654,recipe: create_thaumaturgy:arcane_workbench/relief_valve
 create_thaumaturgy:seal_altar_keeper,Control Seal: Altar Keeper,751,recipe: create_thaumaturgy:crucible/seal_altar_keeper
@@ -10713,7 +10713,7 @@ create_thaumaturgy:tiled_warded_glass_pane,Tiled Warded Glass Pane,21,recipe: cr
 create_thaumaturgy:triaxial_cogwheel,Triaxial Cogwheel,815,recipe: create_thaumaturgy:arcane_workbench/triaxial_cogwheel
 create_thaumaturgy:vertical_framed_warded_glass,Vertical Framed Warded Glass,57,recipe: create_thaumaturgy:decor/vertical_framed_warded_glass
 create_thaumaturgy:vertical_framed_warded_glass_pane,Vertical Framed Warded Glass Pane,21,recipe: create_thaumaturgy:decor/vertical_framed_warded_glass_pane
-create_thaumaturgy:vis_still,Vis Still,6384,recipe: create_thaumaturgy:arcane_workbench/vis_still
+create_thaumaturgy:vis_still,Vis Still,5872,recipe: create_thaumaturgy:arcane_workbench/vis_still
 create_thaumaturgy:void_bars,Void Metal Bars,1084,recipe: create_thaumaturgy:decor/void_bars
 create_thaumaturgy:void_bracket,Void Metal Bracket,1084,recipe: create_thaumaturgy:decor/void_bracket
 create_thaumaturgy:void_catwalk,Void Metal Catwalk,2168,recipe: create_thaumaturgy:decor/void_catwalk
@@ -10921,7 +10921,7 @@ createbigcannons:nethersteel_cannon_chamber,Nethersteel Cannon Chamber,9792,reci
 createbigcannons:nethersteel_ingot,Nethersteel Ingot,1088,recipe: circles_cogs:compat/nethersteel_soul_forge
 createbigcannons:nethersteel_nugget,Nethersteel Nugget,120,recipe: circles_cogs:ov/foundry/unpack/createbigcannons_nethersteel_nugget
 createbigcannons:nethersteel_screw_breech,Nethersteel Screw Breech,19584,recipe: pack:pseudo/createbigcannons:nethersteel_screw_breech
-createbigcannons:nethersteel_screw_lock,Nethersteel Screw Lock,12434,recipe: circles_cogs:ov/create/clockwork/createbigcannons_nethersteel_screw_lock
+createbigcannons:nethersteel_screw_lock,Nethersteel Screw Lock,4537,recipe: circles_cogs:ov/create/clockwork/createbigcannons_nethersteel_screw_lock
 createbigcannons:nitropowder,Nitropowder,168,recipe: createbigcannons:milling/nitropowder
 createbigcannons:packed_guncotton,Packed Guncotton,792,recipe: createbigcannons:compacting/packed_guncotton
 createbigcannons:packed_gunpowder,Packed Gunpowder,576,recipe: createbigcannons:compacting/packed_gunpowder
@@ -12119,9 +12119,9 @@ createdieselgenerators:gasoline_bucket,Gasoline Bucket,1024,judgement (loop with
 createdieselgenerators:gray_cement_bucket,Gray Cement Bucket,1024,recipe: pack:pseudo/colour/createdieselgenerators:gray_cement_bucket
 createdieselgenerators:green_cement_bucket,Green Cement Bucket,1024,recipe: pack:pseudo/colour/createdieselgenerators:green_cement_bucket
 createdieselgenerators:hammer,Hammer,292,recipe: circles_cogs:ov/handmade/handmade_hammer
-createdieselgenerators:huge_diesel_engine,Huge Diesel Engine,5625,recipe: createdieselgenerators:crafting/huge_diesel_engine
+createdieselgenerators:huge_diesel_engine,Huge Diesel Engine,4601,recipe: createdieselgenerators:crafting/huge_diesel_engine
 createdieselgenerators:kelp_handle,Kelp Handle,35,recipe: createdieselgenerators:crafting/kelp_handle
-createdieselgenerators:large_diesel_engine,Modular Diesel Engine,2424,recipe: createdieselgenerators:crafting/large_diesel_engine
+createdieselgenerators:large_diesel_engine,Modular Diesel Engine,1400,recipe: createdieselgenerators:crafting/large_diesel_engine
 createdieselgenerators:light_blue_cement_bucket,Light Blue Cement Bucket,1024,recipe: pack:pseudo/colour/createdieselgenerators:light_blue_cement_bucket
 createdieselgenerators:light_gray_cement_bucket,Light Gray Cement Bucket,1024,recipe: pack:pseudo/colour/createdieselgenerators:light_gray_cement_bucket
 createdieselgenerators:lighter,Lighter,432,recipe: circles_cogs:ov/create/clockwork/createdieselgenerators_lighter
@@ -12598,16 +12598,16 @@ createframed:zinc_window_pane,Zinc Window Pane,12,recipe: createframed:window/pa
 createoplenty:black_sand_paper,Black Sand Paper,9,recipe: pack:pseudo/colour/createoplenty:black_sand_paper
 createoplenty:orange_sand_paper,Orange Sand Paper,9,recipe: pack:pseudo/colour/createoplenty:orange_sand_paper
 createoplenty:white_sand_paper,White Sand Paper,9,recipe: createoplenty:white_sand_paper
-createoreexcavation:diamond_drill,Diamond Drill,131772,recipe: circles_cogs:ov/storage/household/createoreexcavation_diamond_drill
+createoreexcavation:diamond_drill,Diamond Drill,123875,recipe: circles_cogs:ov/storage/household/createoreexcavation_diamond_drill
 createoreexcavation:drill,Iron Drill,7919,recipe: circles_cogs:ov/handmade/handmade_drill
 createoreexcavation:drilling_machine,Drilling Machine,11051,recipe: createoreexcavation:drilling_machine
 createoreexcavation:extractor,Fluid Well Extractor,11268,recipe: createoreexcavation:extractor
-createoreexcavation:netherite_drill,Netherite Drill,167957,recipe: minecraft:netherite_drill_smithing
+createoreexcavation:netherite_drill,Netherite Drill,160060,recipe: minecraft:netherite_drill_smithing
 createoreexcavation:raw_diamond,Raw Diamond,64,judgement (rarity fallback)
 createoreexcavation:raw_emerald,Raw Emerald,64,judgement (rarity fallback)
 createoreexcavation:raw_redstone,Raw Redstone,64,judgement (rarity fallback)
 createoreexcavation:sample_drill,Sample Drill,4259,recipe: createoreexcavation:sample_drill
-createoreexcavation:vein_atlas,Ore Vein Atlas,10599,recipe: circles_cogs:ov/storage/household/createoreexcavation_vein_atlas
+createoreexcavation:vein_atlas,Ore Vein Atlas,2702,recipe: circles_cogs:ov/storage/household/createoreexcavation_vein_atlas
 createoreexcavation:vein_finder,Ore Vein Finder,1440,recipe: circles_cogs:ov/magic/arcana/handmade_vein_finder
 createpropulsion:advanced_tilt_adapter,,16,judgement (rarity fallback)
 createpropulsion:assembler_stick,Auto Assembly,1024,judgement (rarity fallback)
@@ -12628,10 +12628,10 @@ createpropulsion:glued_contraption_mover,Contraption Mover,1024,judgement (rarit
 createpropulsion:hush_kit,Hush Kit,3859,recipe: circles_cogs:ov/create/clockwork/createpropulsion_hush_kit
 createpropulsion:hydrazine_bucket,Hydrazine Bucket,904,recipe: pack:pseudo/createpropulsion:hydrazine_bucket
 createpropulsion:hydropump,Hydropump,15904,recipe: circles_cogs:ov/create/clockwork/createpropulsion_hydropump
-createpropulsion:ion_thruster,Ion Thruster,13175,recipe: circles_cogs:ov/create/clockwork/createpropulsion_ion_thruster
+createpropulsion:ion_thruster,Ion Thruster,5278,recipe: circles_cogs:ov/create/clockwork/createpropulsion_ion_thruster
 createpropulsion:lidar,Lidar,20011,recipe: circles_cogs:ov/handmade/handmade_lidar
 createpropulsion:liquid_burner,Liquid Burner,3498,recipe: circles_cogs:ov/handmade/handmade_liquid_burner
-createpropulsion:liquid_vector_thruster,Liquid Vector Thruster,14485,recipe: circles_cogs:ov/create/clockwork/createpropulsion_liquid_vector_thruster
+createpropulsion:liquid_vector_thruster,Liquid Vector Thruster,6587,recipe: circles_cogs:ov/create/clockwork/createpropulsion_liquid_vector_thruster
 createpropulsion:oxidizer_bucket,Oxidizer Bucket,393,recipe: pack:pseudo/createpropulsion:oxidizer_bucket
 createpropulsion:pine_resin,Pine Resin,64,judgement (loop with no entry)
 createpropulsion:platinum_block,Block of Platinum,36864,recipe: circles_cogs:ov/foundry/pack/createpropulsion_platinum_block
@@ -12663,8 +12663,8 @@ createpropulsion:thruster,Thruster,3991,recipe: circles_cogs:ov/handmade/handmad
 createpropulsion:tilt_adapter,,16,judgement (rarity fallback)
 createpropulsion:toolgun,Toolgun,1024,judgement (rarity fallback)
 createpropulsion:turpentine_bucket,Turpentine Bucket,1024,judgement (loop with no entry)
-createpropulsion:vector_core,Vector Core,11448,recipe: createpropulsion:sequenced_assembly/vector_core
-createpropulsion:vector_thruster,Vector Thruster,31605,recipe: circles_cogs:ov/create/clockwork/createpropulsion_vector_thruster
+createpropulsion:vector_core,Vector Core,9912,recipe: createpropulsion:sequenced_assembly/vector_core
+createpropulsion:vector_thruster,Vector Thruster,15810,recipe: circles_cogs:ov/create/clockwork/createpropulsion_vector_thruster
 createpropulsion:wing,Wing,64,judgement (raw material)
 createrailwaysnavigator:advanced_display,Advanced Display Board,178,recipe: circles_cogs:ov/create/clockwork/createrailwaysnavigator_advanced_display
 createrailwaysnavigator:advanced_display_block,Advanced Display Block,270,recipe: createrailwaysnavigator:advanced_display_block
@@ -14182,7 +14182,7 @@ farmerstoolkit:watering_can,Watering Can,540,recipe: circles_cogs:ov/handmade/ha
 farmerstoolkit:watering_can_filled,Filled Watering Can,1024,judgement (rarity fallback)
 forsakenmagic:arcane_cake,Arcane Cake,1588,recipe: forsakenmagic:infusion/arcane_cake
 forsakenmagic:black_ink,Black Ink,8,recipe: forsakenmagic:black_ink
-forsakenmagic:blood_rapier,Rapier of the Strix,33962,recipe: forsakenmagic:infusion/blood_rapier
+forsakenmagic:blood_rapier,Rapier of the Strix,26065,recipe: forsakenmagic:infusion/blood_rapier
 forsakenmagic:bloodthorn,Bloodthorn,16,ProjectE default
 forsakenmagic:bloodwell,Bloody Scrivener's Tools,8609,recipe: forsakenmagic:arcane/bloodwell
 forsakenmagic:bound_djinni,Bound Djinni,32768,judgement (rarity fallback)
@@ -14660,7 +14660,7 @@ icys-better-horses:horse_medkit_gear,Horse Medkit,41273,recipe: icys-better-hors
 icys-better-horses:horse_stabilizer_gear,Glidewing Harness,5131,recipe: circles_cogs:ov/storage/household/icys-better-horses_horse_stabilizer_gear
 icys-better-horses:upgraded_saddle,Upgraded Saddle,16832,recipe: circles_cogs:ov/storage/household/icys-better-horses_upgraded_saddle
 icys-better-horses:wheel,Wheel,8,recipe: sawmill:icys-better-horses_wheel_8
-infinity:altar,Transfinite Altar,21442,recipe: infinity:altar
+infinity:altar,Transfinite Altar,13545,recipe: infinity:altar
 infinity:ant,Langton's Ant,164,recipe: infinity:ant1
 infinity:biome_bottle,Biome Bottle,1,recipe: infinity:biome_bottle_from_portal
 infinity:black_matter,Black Matter,20,recipe: infinity:black_matter
@@ -14669,7 +14669,7 @@ infinity:chromatic_carpet,Chromatic Carpet,32,recipe: infinity:chromatic_colorin
 infinity:chromatic_matter,Chromatic Matter,20,recipe: infinity:chromatic_matter
 infinity:chromatic_potion,Chromatic Potion,64,judgement (rarity fallback)
 infinity:chromatic_wool,Chromatic Wool,48,ProjectE default
-infinity:cosmic_altar,Cosmic Altar,203917,recipe: circles_cogs:ov/magic/void/infinity_cosmic_altar
+infinity:cosmic_altar,Cosmic Altar,172328,recipe: circles_cogs:ov/magic/void/infinity_cosmic_altar
 infinity:cursor,Cursor,16,judgement (loop with no entry)
 infinity:f4,F4,1536,recipe: infinity:f4
 infinity:fine_item,A Very Fine Item,64,judgement (loop with no entry)
@@ -14738,8 +14738,8 @@ interiors:yellow_cushion,Yellow Cushion,28,recipe: interiors:crafting/cushion/ye
 interiors:yellow_floor_chair,Yellow Floor Chair,50,recipe: pack:pseudo/colour/interiors:yellow_floor_chair
 kubejs:arcane_cog,,38,recipe: circles_cogs:components/arcane_cog_mixing
 kubejs:drill_head,,325,judgement (set by hand)
-kubejs:elven_circuit,,9165,recipe: circles_cogs:components/elven_circuit_trade
-kubejs:glyphed_plate,,320,recipe: circles_cogs:components/glyphed_plate_assembly
+kubejs:elven_circuit,,1268,recipe: circles_cogs:components/elven_circuit_trade
+kubejs:glyphed_plate,,64,recipe: circles_cogs:components/glyphed_plate_assembly
 kubejs:hex_plate,,338,recipe: circles_cogs:components/hex_plate_mixing
 kubejs:mana_gear,,53,recipe: circles_cogs:components/mana_gear_infusion
 kubejs:molten_aluminum_bucket,,1678,recipe: pack:pseudo/kubejs:molten_aluminum_bucket
@@ -14750,11 +14750,11 @@ kubejs:molten_nickel_bucket,,11633,recipe: pack:pseudo/kubejs:molten_nickel_buck
 kubejs:molten_platinum_bucket,,45767,recipe: pack:pseudo/kubejs:molten_platinum_bucket
 kubejs:sanguine_ingot,,264,recipe: circles_cogs:components/sanguine_ingot_altar
 kubejs:saw_blade,,679,judgement (set by hand)
-kubejs:skyborn_water,,2353,recipe: circles_cogs:aether_gate/skyborn_water
+kubejs:skyborn_water,,1585,recipe: circles_cogs:aether_gate/skyborn_water
 kubejs:skyforged_frame,,1749,recipe: circles_cogs:components/skyforged_frame_crafting
-kubejs:vis_capacitor,,1432,recipe: circles_cogs:components/vis_capacitor_assembly
+kubejs:vis_capacitor,,408,recipe: circles_cogs:components/vis_capacitor_assembly
 kubejs:vital_gel,,256,judgement (loop with no entry)
-kubejs:void_core,,21357,recipe: circles_cogs:components/void_core_infusion
+kubejs:void_core,,13460,recipe: circles_cogs:components/void_core_infusion
 lilis_pottery:amphore,Amphore,16,recipe: lilis_pottery:pottery/amphore
 lilis_pottery:black_amphore,Black Amphore,16,recipe: pack:pseudo/colour/lilis_pottery:black_amphore
 lilis_pottery:black_brick,Black Brick,32,recipe: pack:pseudo/colour/lilis_pottery:black_brick
@@ -14877,7 +14877,7 @@ masterfulbotany:alfsteel_ingot,Alfsteel Ingot,24888,recipe: masterfulbotany:mast
 masterfulbotany:alfsteel_leggings,Alfsteel Leggings,71984,recipe: masterfulbotany:alfsteel_leggings_smithing
 masterfulbotany:alfsteel_nugget,Alfsteel Nugget,2765,recipe: masterfulbotany:alfsteel_ingot_decompress
 masterfulbotany:alfsteel_pick,Alf Shatterer,84900,recipe: masterfulbotany:alfsteel_pick_smithing
-masterfulbotany:alfsteel_pylon,Alfsteel Pylon,37122,recipe: circles_cogs:ov/magic/botany/masterfulbotany_alfsteel_pylon
+masterfulbotany:alfsteel_pylon,Alfsteel Pylon,29224,recipe: circles_cogs:ov/magic/botany/masterfulbotany_alfsteel_pylon
 masterfulbotany:alfsteel_sword,Alf Blade,55108,recipe: masterfulbotany:alfsteel_sword_smithing
 masterfulbotany:alfsteel_template,,64,judgement (rarity fallback)
 masterfulbotany:andwari_ring,Ring of Andwari,151426,recipe: masterfulbotany:masterfulbotany_rune_rituals/andwari_ring
@@ -16885,11 +16885,11 @@ projecte:blue_alchemical_bag,Alchemical Bag (Blue),11402,recipe: circles_cogs:pr
 projecte:body_stone,Body Stone,578910,recipe: circles_cogs:projecte/body_stone
 projecte:brown_alchemical_bag,Alchemical Bag (Brown),11402,recipe: circles_cogs:projecte/brown_alchemical_bag
 projecte:catalytic_lens,Catalytic Lens,879672,recipe: circles_cogs:projecte/catalytic_lens
-projecte:collector_mk1,Energy Collector MK1,30582,recipe: projecte:collector_mk1
-projecte:collector_mk2,Energy Collector MK2,132814,recipe: circles_cogs:projecte/collector_mk2
-projecte:collector_mk3,Energy Collector MK3,433166,recipe: circles_cogs:projecte/collector_mk3
-projecte:condenser_mk1,Energy Condenser,55719,recipe: projecte:condenser_mk1
-projecte:condenser_mk2,Energy Condenser MK2,6126247,recipe: circles_cogs:projecte/condenser_mk2
+projecte:collector_mk1,Energy Collector MK1,22685,recipe: projecte:collector_mk1
+projecte:collector_mk2,Energy Collector MK2,124917,recipe: circles_cogs:projecte/collector_mk2
+projecte:collector_mk3,Energy Collector MK3,425269,recipe: circles_cogs:projecte/collector_mk3
+projecte:condenser_mk1,Energy Condenser,47822,recipe: projecte:condenser_mk1
+projecte:condenser_mk2,Energy Condenser MK2,6118350,recipe: circles_cogs:projecte/condenser_mk2
 projecte:cyan_alchemical_bag,Alchemical Bag (Cyan),11402,recipe: pack:pseudo/colour/projecte:cyan_alchemical_bag
 projecte:dark_matter,Dark Matter,90880,recipe: circles_cogs:projecte/dark_matter
 projecte:dark_matter_block,Dark Matter Block,363520,recipe: circles_cogs:projecte/dark_matter_block
@@ -16944,7 +16944,7 @@ projecte:mobius_fuel_block,Mobius Fuel Block,8064,recipe: circles_cogs:projecte/
 projecte:nova_cataclysm,Nova Cataclysm,2884,recipe: circles_cogs:projecte/nova_cataclysm
 projecte:nova_catalyst,Nova Catalyst,932,recipe: circles_cogs:projecte/nova_catalyst
 projecte:orange_alchemical_bag,Alchemical Bag (Orange),11402,recipe: circles_cogs:projecte/orange_alchemical_bag
-projecte:philosophers_stone,Philosopher's Stone,404712,recipe: projecte:philosophers_stone
+projecte:philosophers_stone,Philosopher's Stone,388918,recipe: projecte:philosophers_stone
 projecte:pink_alchemical_bag,Alchemical Bag (Pink),11402,recipe: circles_cogs:projecte/pink_alchemical_bag
 projecte:purple_alchemical_bag,Alchemical Bag (Purple),11402,recipe: pack:pseudo/colour/projecte:purple_alchemical_bag
 projecte:red_alchemical_bag,Alchemical Bag (Red),11402,recipe: pack:pseudo/colour/projecte:red_alchemical_bag
@@ -22361,7 +22361,7 @@ simulated:magenta_handle,Magenta Handle,32,recipe: simulated:magenta_handle
 simulated:magenta_nameplate,Magenta Nameplate,11,recipe: pack:pseudo/colour/simulated:magenta_nameplate
 simulated:magenta_portable_engine,Magenta Portable Engine,2267,recipe: pack:pseudo/colour/simulated:magenta_portable_engine
 simulated:modulating_linked_receiver,Modulating Linked Receiver,2448,recipe: circles_cogs:ov/create/clockwork/simulated_modulating_linked_receiver
-simulated:navigation_table,Navigation Table,3387,recipe: simulated:navigation_table
+simulated:navigation_table,Navigation Table,3131,recipe: simulated:navigation_table
 simulated:optical_sensor,Optical Sensor,112,recipe: circles_cogs:ov/handmade/handmade_optical_sensor
 simulated:orange_handle,Orange Handle,32,recipe: simulated:orange_handle
 simulated:orange_nameplate,Orange Nameplate,11,recipe: pack:pseudo/colour/simulated:orange_nameplate
@@ -22433,8 +22433,8 @@ sophisticatedbackpacks:compacting_upgrade,Compacting Upgrade,2223,recipe: circle
 sophisticatedbackpacks:copper_backpack,Copper Backpack,744,recipe: circles_cogs:ov/storage/tiers/copper_backpack
 sophisticatedbackpacks:crafting_upgrade,Crafting Upgrade,803,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_crafting_upgrade
 sophisticatedbackpacks:deposit_upgrade,Deposit Upgrade,1252,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_deposit_upgrade
-sophisticatedbackpacks:diamond_backpack,Diamond Backpack,48201,recipe: circles_cogs:ov/storage/tiers/diamond_backpack
-sophisticatedbackpacks:everlasting_upgrade,Everlasting Upgrade,323290,recipe: circles_cogs:ov/storage/storage/everlasting_infusion
+sophisticatedbackpacks:diamond_backpack,Diamond Backpack,44105,recipe: circles_cogs:ov/storage/tiers/diamond_backpack
+sophisticatedbackpacks:everlasting_upgrade,Everlasting Upgrade,307496,recipe: circles_cogs:ov/storage/storage/everlasting_infusion
 sophisticatedbackpacks:feeding_upgrade,Feeding Upgrade,16510,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_feeding_upgrade
 sophisticatedbackpacks:filter_upgrade,Filter Upgrade,403,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_filter_upgrade
 sophisticatedbackpacks:gold_backpack,Gold Backpack,9701,recipe: circles_cogs:ov/storage/tiers/gold_backpack
@@ -22444,7 +22444,7 @@ sophisticatedbackpacks:iron_backpack,Iron Backpack,1296,recipe: circles_cogs:ov/
 sophisticatedbackpacks:jukebox_upgrade,Jukebox Upgrade,9321,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_jukebox_upgrade
 sophisticatedbackpacks:magnet_upgrade,Magnet Upgrade,4508,recipe: sophisticatedbackpacks:magnet_upgrade
 sophisticatedbackpacks:mob_catcher_upgrade,Mob Catcher Upgrade,4838,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_mob_catcher_upgrade
-sophisticatedbackpacks:netherite_backpack,Netherite Backpack,84386,recipe: sophisticatedbackpacks:netherite_backpack
+sophisticatedbackpacks:netherite_backpack,Netherite Backpack,80290,recipe: sophisticatedbackpacks:netherite_backpack
 sophisticatedbackpacks:pickup_upgrade,Pickup Upgrade,764,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_pickup_upgrade
 sophisticatedbackpacks:pump_upgrade,Pump Upgrade,1473,recipe: sophisticatedbackpacks:pump_upgrade
 sophisticatedbackpacks:refill_upgrade,Refill Upgrade,1947,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_refill_upgrade
@@ -22458,22 +22458,22 @@ sophisticatedbackpacks:smoking_upgrade,Smoking Upgrade,1043,recipe: circles_cogs
 sophisticatedbackpacks:stack_downgrade_tier_1,Stack Downgrade Tier 1,283,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_downgrade_tier_1
 sophisticatedbackpacks:stack_downgrade_tier_2,Stack Downgrade Tier 2,299,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_downgrade_tier_2
 sophisticatedbackpacks:stack_downgrade_tier_3,Stack Downgrade Tier 3,3285,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_downgrade_tier_3
-sophisticatedbackpacks:stack_upgrade_omega_tier,Stack Upgrade Omega Tier,14797230,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_omega_tier
+sophisticatedbackpacks:stack_upgrade_omega_tier,Stack Upgrade Omega Tier,14660618,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_omega_tier
 sophisticatedbackpacks:stack_upgrade_starter_tier,Stack Upgrade Starter Tier,2571,recipe: circles_cogs:ov/handmade/handmade_stack_upgrade_starter_tier
 sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_1_conversion,Stack Upgrade Conversion: Starter Tier to Tier 1,204,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_starter_tier_to_tier_1_conversion
 sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_2_conversion,Stack Upgrade Conversion: Starter Tier to Tier 2,631,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_starter_tier_to_tier_2_conversion
-sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_3_conversion,Stack Upgrade Conversion: Starter Tier to Tier 3,15081,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_starter_tier_to_tier_3_conversion
-sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_4_conversion,Stack Upgrade Conversion: Starter Tier to Tier 4,2081641,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_starter_tier_to_tier_4_conversion
+sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_3_conversion,Stack Upgrade Conversion: Starter Tier to Tier 3,6889,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_starter_tier_to_tier_3_conversion
+sophisticatedbackpacks:stack_upgrade_starter_tier_to_tier_4_conversion,Stack Upgrade Conversion: Starter Tier to Tier 4,2073449,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_starter_tier_to_tier_4_conversion
 sophisticatedbackpacks:stack_upgrade_tier_1,Stack Upgrade Tier 1,654,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_1
 sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_2_conversion,Stack Upgrade Conversion: Tier 1 to Tier 2,438,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_1_to_tier_2_conversion
-sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_3_conversion,Stack Upgrade Conversion: Tier 1 to Tier 3,14888,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_1_to_tier_3_conversion
-sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_4_conversion,Stack Upgrade Conversion: Tier 1 to Tier 4,2081448,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_1_to_tier_4_conversion
+sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_3_conversion,Stack Upgrade Conversion: Tier 1 to Tier 3,6696,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_1_to_tier_3_conversion
+sophisticatedbackpacks:stack_upgrade_tier_1_to_tier_4_conversion,Stack Upgrade Conversion: Tier 1 to Tier 4,2073256,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_1_to_tier_4_conversion
 sophisticatedbackpacks:stack_upgrade_tier_2,Stack Upgrade Tier 2,4067,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_2
-sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_3_conversion,Stack Upgrade Conversion: Tier 2 to Tier 3,14461,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_2_to_tier_3_conversion
-sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_4_conversion,Stack Upgrade Conversion: Tier 2 to Tier 4,2081021,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_2_to_tier_4_conversion
-sophisticatedbackpacks:stack_upgrade_tier_3,Stack Upgrade Tier 3,16554,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_3
+sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_3_conversion,Stack Upgrade Conversion: Tier 2 to Tier 3,6269,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_2_to_tier_3_conversion
+sophisticatedbackpacks:stack_upgrade_tier_2_to_tier_4_conversion,Stack Upgrade Conversion: Tier 2 to Tier 4,2072829,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_2_to_tier_4_conversion
+sophisticatedbackpacks:stack_upgrade_tier_3,Stack Upgrade Tier 3,8362,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_3
 sophisticatedbackpacks:stack_upgrade_tier_3_to_tier_4_conversion,Stack Upgrade Conversion: Tier 3 to Tier 4,2066571,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_3_to_tier_4_conversion
-sophisticatedbackpacks:stack_upgrade_tier_4,Stack Upgrade Tier 4,1846792,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_4
+sophisticatedbackpacks:stack_upgrade_tier_4,Stack Upgrade Tier 4,1830702,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_4
 sophisticatedbackpacks:stonecutter_upgrade,Stonecutter Upgrade,1102,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_stonecutter_upgrade
 sophisticatedbackpacks:survival_infinity_upgrade,Survival Infinity Upgrade,64,judgement (rarity fallback)
 sophisticatedbackpacks:tank_upgrade,Tank Upgrade,275,recipe: sophisticatedbackpacks:tank_upgrade
@@ -22519,7 +22519,7 @@ sophisticatedstorage:chipped/mason_table_upgrade,,1504,recipe: sophisticatedstor
 sophisticatedstorage:chipped/tinkering_table_upgrade,,1624,recipe: sophisticatedstorage:chipped/tinkering_table_upgrade
 sophisticatedstorage:compacting_upgrade,Compacting Upgrade,2685,recipe: circles_cogs:ov/handmade/handmade_compacting_upgrade
 sophisticatedstorage:compression_upgrade,Compression Upgrade,1562,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_compression_upgrade
-sophisticatedstorage:controller,Storage Controller,6734,recipe: circles_cogs:ov/storage/storage/controller_showpiece
+sophisticatedstorage:controller,Storage Controller,5710,recipe: circles_cogs:ov/storage/storage/controller_showpiece
 sophisticatedstorage:copper_barrel,%s%sCopper Barrel,678,recipe: circles_cogs:ov/storage/tiers/copper_barrel
 sophisticatedstorage:copper_chest,%s%sCopper Chest,686,recipe: circles_cogs:ov/storage/tiers/double_copper_chest
 sophisticatedstorage:copper_shulker_box,Copper Shulker Box,1694,recipe: circles_cogs:ov/storage/tiers/copper_shulker_box
@@ -22532,10 +22532,10 @@ sophisticatedstorage:crafting_upgrade,Crafting Upgrade,800,recipe: circles_cogs:
 sophisticatedstorage:crimson_storage_connector,,8,recipe: sawmill:sophisticatedstorage_crimson_storage_connector_1
 sophisticatedstorage:dark_oak_storage_connector,,8,recipe: sawmill:sophisticatedstorage_dark_oak_storage_connector_1
 sophisticatedstorage:decoration_table,Decoration Table,392,recipe: sophisticatedstorage:decoration_table
-sophisticatedstorage:diamond_barrel,%s%sDiamond Barrel,48135,recipe: circles_cogs:ov/storage/tiers/diamond_barrel
-sophisticatedstorage:diamond_chest,%s%sDiamond Chest,48143,recipe: circles_cogs:ov/storage/tiers/diamond_chest
-sophisticatedstorage:diamond_shulker_box,Diamond Shulker Box,49151,recipe: circles_cogs:ov/storage/tiers/diamond_shulker_box
-sophisticatedstorage:diamond_tank,Diamond Tank,48640,recipe: circles_cogs:ov/storage/tiers/diamond_tank
+sophisticatedstorage:diamond_barrel,%s%sDiamond Barrel,44039,recipe: circles_cogs:ov/storage/tiers/diamond_barrel
+sophisticatedstorage:diamond_chest,%s%sDiamond Chest,44047,recipe: circles_cogs:ov/storage/tiers/diamond_chest
+sophisticatedstorage:diamond_shulker_box,Diamond Shulker Box,45055,recipe: circles_cogs:ov/storage/tiers/diamond_shulker_box
+sophisticatedstorage:diamond_tank,Diamond Tank,44544,recipe: circles_cogs:ov/storage/tiers/diamond_tank
 sophisticatedstorage:diamond_to_netherite_tier_upgrade,Diamond to Netherite Tier Upgrade,29717,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_diamond_to_netherite_tier_upgrade
 sophisticatedstorage:feeding_upgrade,Feeding upgrade,16506,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_feeding_upgrade
 sophisticatedstorage:filter_upgrade,Filter Upgrade,400,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_filter_upgrade
@@ -22565,10 +22565,10 @@ sophisticatedstorage:limited_copper_barrel_1,Limited %s%sCopper Barrel I,727,rec
 sophisticatedstorage:limited_copper_barrel_2,Limited %s%sCopper Barrel II,720,recipe: circles_cogs:ov/storage/tiers/limited_copper_barrel_2
 sophisticatedstorage:limited_copper_barrel_3,Limited %s%sCopper Barrel III,713,recipe: circles_cogs:ov/storage/tiers/limited_copper_barrel_3
 sophisticatedstorage:limited_copper_barrel_4,Limited %s%sCopper Barrel IV,706,recipe: circles_cogs:ov/storage/tiers/limited_copper_barrel_4
-sophisticatedstorage:limited_diamond_barrel_1,Limited %s%sDiamond Barrel I,48184,recipe: circles_cogs:ov/storage/tiers/limited_diamond_barrel_1
-sophisticatedstorage:limited_diamond_barrel_2,Limited %s%sDiamond Barrel II,48177,recipe: circles_cogs:ov/storage/tiers/limited_diamond_barrel_2
-sophisticatedstorage:limited_diamond_barrel_3,Limited %s%sDiamond Barrel III,48170,recipe: circles_cogs:ov/storage/tiers/limited_diamond_barrel_3
-sophisticatedstorage:limited_diamond_barrel_4,Limited %s%sDiamond Barrel IV,48163,recipe: circles_cogs:ov/storage/tiers/limited_diamond_barrel_4
+sophisticatedstorage:limited_diamond_barrel_1,Limited %s%sDiamond Barrel I,44088,recipe: circles_cogs:ov/storage/tiers/limited_diamond_barrel_1
+sophisticatedstorage:limited_diamond_barrel_2,Limited %s%sDiamond Barrel II,44081,recipe: circles_cogs:ov/storage/tiers/limited_diamond_barrel_2
+sophisticatedstorage:limited_diamond_barrel_3,Limited %s%sDiamond Barrel III,44074,recipe: circles_cogs:ov/storage/tiers/limited_diamond_barrel_3
+sophisticatedstorage:limited_diamond_barrel_4,Limited %s%sDiamond Barrel IV,44067,recipe: circles_cogs:ov/storage/tiers/limited_diamond_barrel_4
 sophisticatedstorage:limited_gold_barrel_1,Limited %s%sGold Barrel I,9684,recipe: circles_cogs:ov/storage/tiers/limited_gold_barrel_1
 sophisticatedstorage:limited_gold_barrel_2,Limited %s%sGold Barrel II,9677,recipe: circles_cogs:ov/storage/tiers/limited_gold_barrel_2
 sophisticatedstorage:limited_gold_barrel_3,Limited %s%sGold Barrel III,9670,recipe: circles_cogs:ov/storage/tiers/limited_gold_barrel_3
@@ -22577,16 +22577,16 @@ sophisticatedstorage:limited_iron_barrel_1,Limited %s%sIron Barrel I,1279,recipe
 sophisticatedstorage:limited_iron_barrel_2,Limited %s%sIron Barrel II,1272,recipe: circles_cogs:ov/storage/tiers/limited_iron_barrel_2
 sophisticatedstorage:limited_iron_barrel_3,Limited %s%sIron Barrel III,1265,recipe: circles_cogs:ov/storage/tiers/limited_iron_barrel_3
 sophisticatedstorage:limited_iron_barrel_4,Limited %s%sIron Barrel IV,1258,recipe: circles_cogs:ov/storage/tiers/limited_iron_barrel_4
-sophisticatedstorage:limited_netherite_barrel_1,Limited %s%sNetherite Barrel I,76872,recipe: sophisticatedstorage:limited_netherite_barrel_1
-sophisticatedstorage:limited_netherite_barrel_2,Limited %s%sNetherite Barrel II,76865,recipe: sophisticatedstorage:limited_netherite_barrel_2
-sophisticatedstorage:limited_netherite_barrel_3,Limited %s%sNetherite Barrel III,76858,recipe: sophisticatedstorage:limited_netherite_barrel_3
-sophisticatedstorage:limited_netherite_barrel_4,Limited %s%sNetherite Barrel IV,76851,recipe: sophisticatedstorage:limited_netherite_barrel_4
+sophisticatedstorage:limited_netherite_barrel_1,Limited %s%sNetherite Barrel I,72776,recipe: sophisticatedstorage:limited_netherite_barrel_1
+sophisticatedstorage:limited_netherite_barrel_2,Limited %s%sNetherite Barrel II,72769,recipe: sophisticatedstorage:limited_netherite_barrel_2
+sophisticatedstorage:limited_netherite_barrel_3,Limited %s%sNetherite Barrel III,72762,recipe: sophisticatedstorage:limited_netherite_barrel_3
+sophisticatedstorage:limited_netherite_barrel_4,Limited %s%sNetherite Barrel IV,72755,recipe: sophisticatedstorage:limited_netherite_barrel_4
 sophisticatedstorage:magnet_upgrade,Magnet Upgrade,4513,recipe: sophisticatedstorage:magnet_upgrade
 sophisticatedstorage:mangrove_storage_connector,,8,recipe: sawmill:sophisticatedstorage_mangrove_storage_connector_1
-sophisticatedstorage:netherite_barrel,%s%sNetherite Barrel,76823,recipe: sophisticatedstorage:netherite_barrel
-sophisticatedstorage:netherite_chest,%s%sNetherite Chest,76831,recipe: sophisticatedstorage:netherite_chest
-sophisticatedstorage:netherite_shulker_box,Netherite Shulker Box,77839,recipe: sophisticatedstorage:netherite_shulker_box
-sophisticatedstorage:netherite_tank,Netherite Tank,77328,recipe: sophisticatedstorage:netherite_tank
+sophisticatedstorage:netherite_barrel,%s%sNetherite Barrel,72727,recipe: sophisticatedstorage:netherite_barrel
+sophisticatedstorage:netherite_chest,%s%sNetherite Chest,72735,recipe: sophisticatedstorage:netherite_chest
+sophisticatedstorage:netherite_shulker_box,Netherite Shulker Box,73743,recipe: sophisticatedstorage:netherite_shulker_box
+sophisticatedstorage:netherite_tank,Netherite Tank,73232,recipe: sophisticatedstorage:netherite_tank
 sophisticatedstorage:oak_storage_connector,,8,recipe: sawmill:sophisticatedstorage_oak_storage_connector_1
 sophisticatedstorage:packing_tape,Packing Tape,40,recipe: circles_cogs:ov/handmade/handmade_packing_tape
 sophisticatedstorage:paintbrush,Paintbrush,52,recipe: circles_cogs:ov/handmade/handmade_paintbrush
@@ -22600,28 +22600,28 @@ sophisticatedstorage:spruce_storage_connector,,8,recipe: sawmill:sophisticatedst
 sophisticatedstorage:stack_downgrade_tier_1,Stack Downgrade Tier 1,280,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_downgrade_tier_1
 sophisticatedstorage:stack_downgrade_tier_2,Stack Downgrade Tier 2,296,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_downgrade_tier_2
 sophisticatedstorage:stack_downgrade_tier_3,Stack Downgrade Tier 3,3282,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_downgrade_tier_3
-sophisticatedstorage:stack_upgrade_omega_tier,Stack Upgrade Omega Tier,4211669,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_omega_tier
+sophisticatedstorage:stack_upgrade_omega_tier,Stack Upgrade Omega Tier,4124209,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_omega_tier
 sophisticatedstorage:stack_upgrade_tier_1,Stack Upgrade Tier 1,328,recipe: circles_cogs:ov/handmade/handmade_stack_upgrade_tier_1
 sophisticatedstorage:stack_upgrade_tier_1_plus,Stack Upgrade Tier 1 Plus,3400,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_plus
 sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_2_conversion,Stack Upgrade Conversion: Tier 1 Plus to Tier 2,824,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_plus_to_tier_2_conversion
 sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_3_conversion,Stack Upgrade Conversion: Tier 1 Plus to Tier 3,16205,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_plus_to_tier_3_conversion
-sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_4_conversion,Stack Upgrade Conversion: Tier 1 Plus to Tier 4,69247,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_plus_to_tier_4_conversion
-sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_5_conversion,Stack Upgrade Conversion: Tier 1 Plus to Tier 5,522460,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_plus_to_tier_5_conversion
+sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_4_conversion,Stack Upgrade Conversion: Tier 1 Plus to Tier 4,67199,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_plus_to_tier_4_conversion
+sophisticatedstorage:stack_upgrade_tier_1_plus_to_tier_5_conversion,Stack Upgrade Conversion: Tier 1 Plus to Tier 5,512515,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_plus_to_tier_5_conversion
 sophisticatedstorage:stack_upgrade_tier_1_to_tier_1_plus_conversion,Stack Upgrade Conversion: Tier 1 to Tier 1 Plus,3080,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_to_tier_1_plus_conversion
 sophisticatedstorage:stack_upgrade_tier_1_to_tier_2_conversion,Stack Upgrade Conversion: Tier 1 to Tier 2,4712,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_to_tier_2_conversion
 sophisticatedstorage:stack_upgrade_tier_1_to_tier_3_conversion,Stack Upgrade Conversion: Tier 1 to Tier 3,20093,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_to_tier_3_conversion
-sophisticatedstorage:stack_upgrade_tier_1_to_tier_4_conversion,Stack Upgrade Conversion: Tier 1 to Tier 4,73135,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_to_tier_4_conversion
-sophisticatedstorage:stack_upgrade_tier_1_to_tier_5_conversion,Stack Upgrade Conversion: Tier 1 to Tier 5,526349,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_to_tier_5_conversion
+sophisticatedstorage:stack_upgrade_tier_1_to_tier_4_conversion,Stack Upgrade Conversion: Tier 1 to Tier 4,71087,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_to_tier_4_conversion
+sophisticatedstorage:stack_upgrade_tier_1_to_tier_5_conversion,Stack Upgrade Conversion: Tier 1 to Tier 5,516403,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_to_tier_5_conversion
 sophisticatedstorage:stack_upgrade_tier_2,Stack Upgrade Tier 2,1960,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_2
 sophisticatedstorage:stack_upgrade_tier_2_to_tier_3_conversion,Stack Upgrade Conversion: Tier 2 to Tier 3,15389,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_2_to_tier_3_conversion
-sophisticatedstorage:stack_upgrade_tier_2_to_tier_4_conversion,Stack Upgrade Conversion: Tier 2 to Tier 4,68430,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_2_to_tier_4_conversion
-sophisticatedstorage:stack_upgrade_tier_2_to_tier_5_conversion,Stack Upgrade Conversion: Tier 2 to Tier 5,521644,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_2_to_tier_5_conversion
+sophisticatedstorage:stack_upgrade_tier_2_to_tier_4_conversion,Stack Upgrade Conversion: Tier 2 to Tier 4,66382,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_2_to_tier_4_conversion
+sophisticatedstorage:stack_upgrade_tier_2_to_tier_5_conversion,Stack Upgrade Conversion: Tier 2 to Tier 5,511699,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_2_to_tier_5_conversion
 sophisticatedstorage:stack_upgrade_tier_3,Stack Upgrade Tier 3,17341,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_3
-sophisticatedstorage:stack_upgrade_tier_3_to_tier_4_conversion,Stack Upgrade Conversion: Tier 3 to Tier 4,53049,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_3_to_tier_4_conversion
-sophisticatedstorage:stack_upgrade_tier_3_to_tier_5_conversion,Stack Upgrade Conversion: Tier 3 to Tier 5,506263,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_3_to_tier_5_conversion
-sophisticatedstorage:stack_upgrade_tier_4,Stack Upgrade Tier 4,70383,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_4
-sophisticatedstorage:stack_upgrade_tier_4_to_tier_5_conversion,Stack Upgrade Conversion: Tier 4 to Tier 5,453221,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_4_to_tier_5_conversion
-sophisticatedstorage:stack_upgrade_tier_5,Stack Upgrade Tier 5,523597,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_5
+sophisticatedstorage:stack_upgrade_tier_3_to_tier_4_conversion,Stack Upgrade Conversion: Tier 3 to Tier 4,51001,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_3_to_tier_4_conversion
+sophisticatedstorage:stack_upgrade_tier_3_to_tier_5_conversion,Stack Upgrade Conversion: Tier 3 to Tier 5,496318,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_3_to_tier_5_conversion
+sophisticatedstorage:stack_upgrade_tier_4,Stack Upgrade Tier 4,68335,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_4
+sophisticatedstorage:stack_upgrade_tier_4_to_tier_5_conversion,Stack Upgrade Conversion: Tier 4 to Tier 5,445324,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_4_to_tier_5_conversion
+sophisticatedstorage:stack_upgrade_tier_5,Stack Upgrade Tier 5,513651,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_5
 sophisticatedstorage:stonecutter_upgrade,Stonecutter Upgrade,1099,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_stonecutter_upgrade
 sophisticatedstorage:storage_input,Storage Input,2271,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_storage_input
 sophisticatedstorage:storage_io,Storage I/O,2271,recipe: circles_cogs:ov/storage/storage/sophisticatedstorage_storage_io
@@ -23315,7 +23315,7 @@ tfmg:electric_diode,Diode,4858,recipe: circles_cogs:ov/create/clockwork/tfmg_ele
 tfmg:electric_measurement_block,Electric Measurement Block,2931,recipe: tfmg:crafting/materials/electric_measurement_block
 tfmg:electric_motor,Electric Motor,34386,recipe: tfmg:sequenced_assembly/motor
 tfmg:electric_post,Electric Post,51,recipe: tfmg:crafting/materials/electric_post
-tfmg:electric_pump,Electric Pump,19609,recipe: tfmg:electric_pump
+tfmg:electric_pump,Electric Pump,17561,recipe: tfmg:electric_pump
 tfmg:electrical_switch,Electric Switch,4513,recipe: circles_cogs:ov/create/clockwork/tfmg_electrical_switch
 tfmg:electricians_wrench,Configuration Wrench,4166,recipe: circles_cogs:ov/create/clockwork/tfmg_electricians_wrench
 tfmg:electrode_holder,Electrode Holder,4538,recipe: circles_cogs:ov/create/clockwork/tfmg_electrode_holder
@@ -23401,9 +23401,9 @@ tfmg:kerosene_bucket,Kerosene Bucket,1024,judgement (loop with no entry)
 tfmg:laminated_magnetic_alloy_block,Laminated Magnetic Alloy Block,12402,recipe: tfmg:laminated_magnetic_alloy_block
 tfmg:large_aluminum_cogwheel,Large Aluminum Cogwheel,1623,recipe: circles_cogs:ov/create/clockwork/tfmg_large_aluminum_cogwheel
 tfmg:large_coil,Large Coil,12930,recipe: tfmg:winding/large_coil
-tfmg:large_engine,Large Engine,46158,recipe: tfmg:mechanical_crafting/large_engine
-tfmg:large_pumpjack_hammer_connector,Large Pumpjack Hammer Connector,9517,recipe: circles_cogs:ov/create/clockwork/tfmg_large_pumpjack_hammer_connector
-tfmg:large_pumpjack_hammer_head,Large Pumpjack Hammer Head,9805,recipe: circles_cogs:ov/create/clockwork/tfmg_large_pumpjack_hammer_head
+tfmg:large_engine,Large Engine,38261,recipe: tfmg:mechanical_crafting/large_engine
+tfmg:large_pumpjack_hammer_connector,Large Pumpjack Hammer Connector,1620,recipe: circles_cogs:ov/create/clockwork/tfmg_large_pumpjack_hammer_connector
+tfmg:large_pumpjack_hammer_head,Large Pumpjack Hammer Head,1908,recipe: circles_cogs:ov/create/clockwork/tfmg_large_pumpjack_hammer_head
 tfmg:large_pumpjack_hammer_part,Large Pumpjack Hammer Part,288,recipe: tfmg:large_pumpjack_hammer_part_from_storage_blocks_steel_stonecutting
 tfmg:large_steel_cogwheel,Large Steel Cogwheel,1559,recipe: circles_cogs:ov/create/clockwork/tfmg_large_steel_cogwheel
 tfmg:large_switch,Large Switch,13619,recipe: circles_cogs:ov/create/clockwork/tfmg_large_switch
@@ -23523,7 +23523,7 @@ tfmg:nickel_truss,Nickel Truss,945,recipe: circles_cogs:ov/create/clockwork/tfmg
 tfmg:nitrate_dust,Nitrate Dust,32,judgement (loop with no entry)
 tfmg:oil_can,Oil Can,334,recipe: circles_cogs:ov/create/clockwork/tfmg_oil_can
 tfmg:oil_deposit,Oil Deposit,16,judgement (rarity fallback)
-tfmg:oil_hammer,Oil Hammer,9485,recipe: circles_cogs:ov/create/clockwork/tfmg_oil_hammer
+tfmg:oil_hammer,Oil Hammer,1588,recipe: circles_cogs:ov/create/clockwork/tfmg_oil_hammer
 tfmg:orange_caution_block,Orange Caution Block,64,recipe: tfmg:orange_caution_block_from_ingots_aluminum_stonecutting
 tfmg:orange_concrete,Orange Concrete,4,recipe: pack:pseudo/colour/tfmg:orange_concrete
 tfmg:orange_concrete_slab,Orange Concrete Slab,2,recipe: pack:pseudo/colour/tfmg:orange_concrete_slab
@@ -23564,11 +23564,11 @@ tfmg:polished_cut_galena_wall,Polished Cut Galena Wall,16,recipe: create_dragons
 tfmg:potentiometer,Potentiometer,16,judgement (loop with no entry)
 tfmg:propane_bucket,Propane Tank,1024,judgement (loop with no entry)
 tfmg:propylene_bucket,Propylene Tank,1024,judgement (loop with no entry)
-tfmg:pumpjack_base,Pumpjack Base,29831,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_base
-tfmg:pumpjack_crank,Pumpjack Crank,18187,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_crank
-tfmg:pumpjack_hammer,Pumpjack Hammer Holder,10939,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_hammer
-tfmg:pumpjack_hammer_connector,Pumpjack Hammer Connector,9517,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_hammer_connector
-tfmg:pumpjack_hammer_head,Pumpjack Hammer Head,9805,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_hammer_head
+tfmg:pumpjack_base,Pumpjack Base,21934,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_base
+tfmg:pumpjack_crank,Pumpjack Crank,10290,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_crank
+tfmg:pumpjack_hammer,Pumpjack Hammer Holder,3042,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_hammer
+tfmg:pumpjack_hammer_connector,Pumpjack Hammer Connector,1620,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_hammer_connector
+tfmg:pumpjack_hammer_head,Pumpjack Hammer Head,1908,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_hammer_head
 tfmg:pumpjack_hammer_part,Pumpjack Hammer Part,288,recipe: tfmg:pumpjack_hammer_part_from_storage_blocks_steel_stonecutting
 tfmg:purple_caution_block,Purple Caution Block,64,recipe: tfmg:purple_caution_block_from_ingots_aluminum_stonecutting
 tfmg:purple_concrete,Purple Concrete,4,recipe: pack:pseudo/colour/tfmg:purple_concrete
@@ -23611,7 +23611,7 @@ tfmg:red_rebar_concrete_stairs,Red Rebar Concrete Stairs,16,recipe: pack:pseudo/
 tfmg:red_rebar_concrete_wall,Red Rebar Concrete Wall,16,recipe: pack:pseudo/colour/tfmg:red_rebar_concrete_wall
 tfmg:regular_engine,Regular Engine,1661,recipe: circles_cogs:ov/handmade/handmade_regular_engine
 tfmg:resistor,Resistor,16,judgement (loop with no entry)
-tfmg:rotor,Rotor,22477,recipe: tfmg:mechanical_crafting/rotor
+tfmg:rotor,Rotor,14580,recipe: tfmg:mechanical_crafting/rotor
 tfmg:rubber_sheet,Rubber Sheet,16,recipe: tfmg:vat/rubber
 tfmg:rusted_blast_furnace_reinforcement,Rusted Blast Furnace Reinforcement,244,recipe: tfmg:crafting/materials/rusted_blast_furnace_reinforcement
 tfmg:screw,Screws,16,recipe: tfmg:screw_from_ingots_steel_stonecutting
@@ -23619,7 +23619,7 @@ tfmg:screwdriver,Screwdriver,160,recipe: circles_cogs:ov/create/clockwork/tfmg_s
 tfmg:segmented_display,Segmented Display,3171,recipe: circles_cogs:ov/create/clockwork/tfmg_segmented_display
 tfmg:silicon_ingot,Silicon Ingot,576,recipe: tfmg:casting/silicon
 tfmg:simple_engine_cylinder,Simple Engine Cylinder,4270,recipe: circles_cogs:ov/create/clockwork/tfmg_simple_engine_cylinder
-tfmg:simple_large_engine,Simple Large Engine,2136,recipe: tfmg:mechanical_crafting/simple_large_engine
+tfmg:simple_large_engine,Simple Large Engine,1112,recipe: tfmg:mechanical_crafting/simple_large_engine
 tfmg:slag,Slag,8,recipe: tfmg:crushing/slag_block
 tfmg:slag_block,Block of Slag,16,judgement (loop with no entry)
 tfmg:slag_bricks,Slag Bricks,4,recipe: tfmg:slag_bricks_from_slag_block_stonecutting
@@ -23632,7 +23632,7 @@ tfmg:small_galena_brick_stairs,Small Galena Brick Stairs,16,recipe: tfmg:small_g
 tfmg:small_galena_brick_wall,Small Galena Brick Wall,16,recipe: tfmg:small_galena_brick_wall_from_stone_types_galena_stonecutting
 tfmg:small_galena_bricks,Small Galena Bricks,16,judgement (loop with no entry)
 tfmg:spark_plug,Spark Plug,132,recipe: tfmg:mechanical_crafting/spark_plug
-tfmg:stator,Stator,5990,recipe: tfmg:mechanical_crafting/stator
+tfmg:stator,Stator,3358,recipe: tfmg:mechanical_crafting/stator
 tfmg:steel_axe,Steel Axe,3186,recipe: circles_cogs:ov/create/warfare/tfmg_steel_axe
 tfmg:steel_bars,Steel Bars,16,recipe: tfmg:steel_bars_from_ingots_steel_stonecutting
 tfmg:steel_block,Block of Steel,576,recipe: pack:unify/c:storage_blocks/steel/tfmg:steel_block
@@ -23641,7 +23641,7 @@ tfmg:steel_casing,Steel Casing,80,recipe: tfmg:item_application/steel_casing
 tfmg:steel_casing_cable_hub,Steel Casing Cable Hub,1725,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_casing_cable_hub
 tfmg:steel_chemical_vat,Steel Chemical Vat,3361,recipe: circles_cogs:ov/handmade/handmade_steel_chemical_vat
 tfmg:steel_cogwheel,Steel Cogwheel,763,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_cogwheel
-tfmg:steel_distillation_controller,Steel Distillation Controller,3984,recipe: circles_cogs:ov/create/clockwork/distillation_controller_showpiece
+tfmg:steel_distillation_controller,Steel Distillation Controller,2960,recipe: circles_cogs:ov/create/clockwork/distillation_controller_showpiece
 tfmg:steel_distillation_output,Steel Distillation Output,7841,recipe: circles_cogs:ov/handmade/handmade_steel_distillation_output
 tfmg:steel_door,Steel Door,82,recipe: tfmg:crafting/materials/steel_door
 tfmg:steel_encased_aluminum_cogwheel,Steel Encased Aluminum Cogwheel,859,recipe: pack:pseudo/tfmg:steel_encased_aluminum_cogwheel
@@ -23805,7 +23805,7 @@ thaumaturge:cluster_tin,Native Tin Cluster,512,judgement (raw material)
 thaumaturge:condenser,Flux Condenser,4117,recipe: thaumaturge:arcane_workbench/condenser
 thaumaturge:condenser_lattice,Flux Condenser Lattice,8,recipe: create_thaumaturgy:purifying/condenser_lattice
 thaumaturge:condenser_lattice_dirty,Clogged Flux Condenser Lattice,8,judgement (raw material)
-thaumaturge:crimson_blade,Crimson Blade,45274,recipe: thaumaturgicconcilium:infusion/crimson_blade
+thaumaturge:crimson_blade,Crimson Blade,37377,recipe: thaumaturgicconcilium:infusion/crimson_blade
 thaumaturge:crimson_boots,Crimson Cult Boots,2686,recipe: thaumaturgicconcilium:arcane/crimson_boots
 thaumaturge:crimson_captain_chest,Crimson Captain Chestplate,8192,judgement (rarity fallback)
 thaumaturge:crimson_captain_helm,Crimson Captain Helm,8192,judgement (rarity fallback)
@@ -23990,7 +23990,7 @@ thaumaturge:potion_sprayer,Potion Sprayer,4178,recipe: thaumaturge:arcane_workbe
 thaumaturge:pressure_plate_greatwood,Greatwood Pressure Plate,16,recipe: thaumaturge:pressure_plate_greatwood
 thaumaturge:pressure_plate_silverwood,Silverwood Pressure Plate,16,recipe: sawmill:thaumaturge_pressure_plate_silverwood_0
 thaumaturge:primal_charm,Primal Charm,4854,recipe: thaumaturge:wand/part/primal_charm
-thaumaturge:primal_crusher,Primal Crusher,142709,recipe: thaumaturge:infusion/primal_crusher
+thaumaturge:primal_crusher,Primal Crusher,126915,recipe: thaumaturge:infusion/primal_crusher
 thaumaturge:primordial_pearl,,65536,judgement (set by hand)
 thaumaturge:purifying_bucket,Bucket of Purifying Fluid,256,recipe: pack:pseudo/thaumaturge:purifying_bucket
 thaumaturge:quicksilver,Quicksilver,512,judgement (set by hand)
@@ -24128,21 +24128,21 @@ thaumaturge:vis_generator,Vis Generator,1357,recipe: thaumaturge:arcane_workbenc
 thaumaturge:vis_relay,Vis Relay,5024,recipe: thaumaturge:vis_relay
 thaumaturge:vis_resonator,Vis Resonator,740,recipe: thaumaturge:arcane_workbench/vis_resonator
 thaumaturge:vishroom,Vishroom,64,judgement (raw material)
-thaumaturge:void_axe,Void Axe,37429,recipe: circles_cogs:ov/magic/void/handmade_void_axe
-thaumaturge:void_boots,Void Boots,42173,recipe: circles_cogs:ov/magic/void/handmade_void_boots
-thaumaturge:void_chest,Void Chestplate,52509,recipe: circles_cogs:ov/magic/void/handmade_void_chest
-thaumaturge:void_helm,Void Helm,46925,recipe: circles_cogs:ov/magic/void/handmade_void_helm
-thaumaturge:void_hoe,Void Hoe,32677,recipe: circles_cogs:ov/magic/void/handmade_void_hoe
-thaumaturge:void_legs,Void Greaves,56429,recipe: circles_cogs:ov/magic/void/handmade_void_legs
-thaumaturge:void_pickaxe,Void Pickaxe,37429,recipe: circles_cogs:ov/magic/void/handmade_void_pickaxe
-thaumaturge:void_robe_chest,Void Thaumaturge Robe,64401,recipe: thaumaturge:infusion/void_robe_chest
-thaumaturge:void_robe_helm,Void Thaumaturge Hood,67121,recipe: thaumaturge:infusion/void_robe_helm
-thaumaturge:void_robe_legs,Void Thaumaturge Leggings,68033,recipe: thaumaturge:infusion/void_robe_legs
+thaumaturge:void_axe,Void Axe,29532,recipe: circles_cogs:ov/magic/void/handmade_void_axe
+thaumaturge:void_boots,Void Boots,34276,recipe: circles_cogs:ov/magic/void/handmade_void_boots
+thaumaturge:void_chest,Void Chestplate,44612,recipe: circles_cogs:ov/magic/void/handmade_void_chest
+thaumaturge:void_helm,Void Helm,39028,recipe: circles_cogs:ov/magic/void/handmade_void_helm
+thaumaturge:void_hoe,Void Hoe,24780,recipe: circles_cogs:ov/magic/void/handmade_void_hoe
+thaumaturge:void_legs,Void Greaves,48532,recipe: circles_cogs:ov/magic/void/handmade_void_legs
+thaumaturge:void_pickaxe,Void Pickaxe,29532,recipe: circles_cogs:ov/magic/void/handmade_void_pickaxe
+thaumaturge:void_robe_chest,Void Thaumaturge Robe,56504,recipe: thaumaturge:infusion/void_robe_chest
+thaumaturge:void_robe_helm,Void Thaumaturge Hood,59223,recipe: thaumaturge:infusion/void_robe_helm
+thaumaturge:void_robe_legs,Void Thaumaturge Leggings,60136,recipe: thaumaturge:infusion/void_robe_legs
 thaumaturge:void_seed,Void Seed,4096,judgement (raw material)
 thaumaturge:void_shield,Void Shield,16304,recipe: thaumaturge:infusion/void_shield
-thaumaturge:void_shovel,Void Shovel,27925,recipe: circles_cogs:ov/magic/void/handmade_void_shovel
+thaumaturge:void_shovel,Void Shovel,20028,recipe: circles_cogs:ov/magic/void/handmade_void_shovel
 thaumaturge:void_siphon,Void Siphon,184646,recipe: thaumaturge:infusion/void_siphon
-thaumaturge:void_sword,Void Sword,32673,recipe: circles_cogs:ov/magic/void/handmade_void_sword
+thaumaturge:void_sword,Void Sword,24776,recipe: circles_cogs:ov/magic/void/handmade_void_sword
 thaumaturge:voidseer_charm,Voidseer's Pearl,87180,recipe: thaumaturge:infusion/voidseer_charm
 thaumaturge:wall_ancient,Ancient Stone Wall,112,recipe: minecraft:wall_ancient_from_stone_ancient_stonecutting
 thaumaturge:wall_ancient_rock,Ancient Rock Wall,1,recipe: thaumaturge:wall_ancient_rock
@@ -24359,7 +24359,7 @@ thaumaturgicconcilium:knowledge_scribing_tools,Scribing Tools of Knowledge,1001,
 thaumaturgicconcilium:lithographer,Lithographer,8192,judgement (rarity fallback)
 thaumaturgicconcilium:nether_membrane,Nether Membrane,512,judgement (raw material)
 thaumaturgicconcilium:polishment_device,Polishment,32768,judgement (rarity fallback)
-thaumaturgicconcilium:pontifex_hammer,Pontifex's Hammer,228895,recipe: thaumaturgicconcilium:infusion/pontifex_hammer_fallback
+thaumaturgicconcilium:pontifex_hammer,Pontifex's Hammer,220998,recipe: thaumaturgicconcilium:infusion/pontifex_hammer_fallback
 thaumaturgicconcilium:pontifex_robe_chest,Pontifex's Robe,32768,judgement (rarity fallback)
 thaumaturgicconcilium:pontifex_robe_feet,Pontifex's Boots,32768,judgement (rarity fallback)
 thaumaturgicconcilium:pontifex_robe_head,Pontifex's Cap,1024,judgement (raw material)
@@ -24684,7 +24684,7 @@ thaumaturgicwonders:primal_arrow_entropy,Entropy Arrow,21,recipe: thaumaturgicwo
 thaumaturgicwonders:primal_arrow_fire,Fire Arrow,21,recipe: thaumaturgicwonders:arcane/primal_arrow_fire
 thaumaturgicwonders:primal_arrow_order,Order Arrow,21,recipe: thaumaturgicwonders:arcane/primal_arrow_order
 thaumaturgicwonders:primal_arrow_water,Water Arrow,21,recipe: thaumaturgicwonders:arcane/primal_arrow_water
-thaumaturgicwonders:primal_destroyer,Primal Destroyer,255066,recipe: thaumaturgicwonders:infusion/primal_destroyer
+thaumaturgicwonders:primal_destroyer,Primal Destroyer,247169,recipe: thaumaturgicwonders:infusion/primal_destroyer
 thaumaturgicwonders:primordial_accelerator,Primordial Accelerator,77266,recipe: thaumaturgicwonders:infusion/primordial_accelerator
 thaumaturgicwonders:primordial_accelerator_terminus,Primordial Accelerator Terminus,17974,recipe: thaumaturgicwonders:arcane/primordial_accelerator_terminus
 thaumaturgicwonders:primordial_accelerator_tunnel,Primordial Accelerator Tunnel,21842,recipe: thaumaturgicwonders:arcane/primordial_accelerator_tunnel
@@ -24696,9 +24696,9 @@ thaumaturgicwonders:timewinder,Timewinder,26273,recipe: circles_cogs:crossmod3/t
 thaumaturgicwonders:transmuter_stone,Transmuter's Stone,10912,recipe: thaumaturgicwonders:crucible/transmuter_stone
 thaumaturgicwonders:vishroom_spore,Vishroom Spore,72,recipe: thaumaturgicwonders:infusion/vishroom_spore
 thaumaturgicwonders:void_beacon,Void Beacon,444389,recipe: thaumaturgicwonders:infusion/void_beacon
-thaumaturgicwonders:void_fortress_chest,Void Fortress Cuirass,139417,recipe: thaumaturgicwonders:infusion/void_fortress_chest
-thaumaturgicwonders:void_fortress_helm,Void Fortress Helm,147964,recipe: thaumaturgicwonders:infusion/void_fortress_helm
-thaumaturgicwonders:void_fortress_legs,Void Fortress Thigh Guards,138761,recipe: thaumaturgicwonders:infusion/void_fortress_legs
+thaumaturgicwonders:void_fortress_chest,Void Fortress Cuirass,131519,recipe: thaumaturgicwonders:infusion/void_fortress_chest
+thaumaturgicwonders:void_fortress_helm,Void Fortress Helm,140067,recipe: thaumaturgicwonders:infusion/void_fortress_helm
+thaumaturgicwonders:void_fortress_legs,Void Fortress Thigh Guards,130863,recipe: thaumaturgicwonders:infusion/void_fortress_legs
 the_deep_void:absorption_needle,Absorption Needle,64,judgement (rarity fallback)
 the_deep_void:active_flesh_block,Flesh Block,16,judgement (raw material)
 the_deep_void:adaptive_claw,§7§l§kMist §7§lAdaptive Claws §7§l§kMist,192,recipe: the_deep_void:adaptive_claw
@@ -26639,7 +26639,7 @@ witchery:brew_of_the_grotesque,Brew of the Grotesque,12956,recipe: witchery:caul
 witchery:brew_of_verdant_foul,Brew of Verdant Foul,348,recipe: witchery:cauldron_brewing/brew_of_verdant_foul
 witchery:brew_of_wasting,Brew of Wasting,591,recipe: witchery:cauldron_brewing/brew_of_wasting
 witchery:brew_of_webs,Brew of Webs,294,recipe: witchery:cauldron_brewing/brew_of_webs
-witchery:broom,Broom,1492,recipe: circles_cogs:crossmod/broom_infusion
+witchery:broom,Broom,980,recipe: circles_cogs:crossmod/broom_infusion
 witchery:brown_iron_candelabra,Brown Iron Candelabra,1338,recipe: witchery:brown_iron_candelabra
 witchery:cage,Cage,981,recipe: witchery:cage_1
 witchery:cane_sword,Cane Sword,18901,recipe: circles_cogs:ov/magic/witchcraft/witchery_cane_sword

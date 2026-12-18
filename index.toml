@@ -50,91 +50,99 @@ hash = "7b74785ddc2804b0fc6a108fdeab67321e28b586ff53b26ad2b9b9adfe446f8b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s10_builders.snbt"
-hash = "14bc13e17656310e0a570c49534f941247c2239d79c35b7c676f36c8035c8491"
+hash = "80f9c39f2b33f5a1f4bea507816c8f2cebac83521200d52f46b1407f141c90f6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s11_factory.snbt"
-hash = "57b8115e44b3c8a1d4869a478f5e1f1de4adf57eb1dd54f16591954024d44451"
+hash = "b980224dd32f4b55fc85a56b53ea2323a65c3a6e497f773e69506054836ae3d0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s12_annex.snbt"
-hash = "d66e1c0be7e9d38f762a536b44c18aac75144dba2edee6dfa2d00b7e992efeef"
+hash = "2e334c98a3b1280eda7752ac32e014ec2df169218b62a094542962a32883b907"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s13_ruins.snbt"
-hash = "5801be26d7049f17abbce3b12e1415e8cb5261b1ba0abc47984cad3871e07afc"
+hash = "ab0f0ac72b1e8cff039be4f7c39e573d79a1191e061ec92c186f9873b1258fd0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s14_stable.snbt"
-hash = "d7a2513b5d56eee7a1c2c11d3e3f9bbef339f87ce8e74ec218968240f14e0402"
+hash = "d17e6f18ec58a72bf2044487e98f86d3d063bbbb17fced5cbead6bc52ecfe68e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s15_bench.snbt"
-hash = "644840fb0cd5deb14d2aefd4a760df81f54fc7d631ee11c145d6a475aa03971d"
+hash = "9db45b98f0435fb2427d0718f19f24541686df469bdd416d86aa1496a4d705cb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s16_auromancy.snbt"
-hash = "04674d25074caaddd0938182c05f59a41854c93dbc01c517c835346f68aee4aa"
+hash = "371056c687b4ae37627b9cf9bf23ad3302a63abc9bf50a9ace80d08464173905"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s17_golems.snbt"
-hash = "f83390d09a3406c3dfdf7b38dbf8eef863b94da0d95b340a11712a8e274e5eb9"
+hash = "0b9a00388bcfbeb505c6fff3776e52d12706071cb3ebed6b8a6c409a726ef19b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s18_essentia.snbt"
-hash = "2e3b71eea7ac5a5405c8a0ac869f78a9483b097523cfb027477a1638a65d1752"
+hash = "0cc27f66125b940f4195726b0fb0592597e1a17b3ee7f5a23409402f044c16ef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s19_arcane_eng.snbt"
-hash = "67f4d036ae223c8c6f7661c5e3d800f7c9ad172e3dfd9e9d560177da061d6ab3"
+hash = "c08c02ba6462858e6e13f1454391cdb49c160b09432948e00d30f19aea167366"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_hearth.snbt"
-hash = "9007d9dab21353111ed070b23906c64b4f41714aeed0822e001940cefe0c9aef"
+hash = "ad4e4502bf03cc0ddf5ea36d28c36802f963436a67df1e8b69cbe93f7f1bc39d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s20_mining.snbt"
-hash = "0ab6108c3bbe7786057f3a7a35b04da278680e3d15440eef7b32b61df8a7bfea"
+hash = "54664517eeff06f0525120b2781058a0213f20c9f7d460a2aaa2019e2e04f8d3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s21_artillery.snbt"
-hash = "19d0db87150cfc66de0efe3faccb355fbdcb39990a2a3c4203d17be858495dfa"
+hash = "1ae6b09916e6b036d3f8f16e9242ab8b28b16596cd32e5f8cdcfb6ec15994396"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s22_motion.snbt"
-hash = "79edaf02ad05d784a223453faf2b79ddf211ba9b6730cb8489a497e8753df623"
+hash = "c8df348b84830677609334f07717eceff090b61f3d5cb58239ce20379e8c5025"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/s23_blood.snbt"
+hash = "c26c71513fd8d1d18c42576f131506bb380c02d4a690d65c5621da97cc2a16d8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/s24_flesh.snbt"
+hash = "eaa613c9d154214440c29aef69535411cfd5733c888f2363d80a8e21491e8e41"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s2_horizons.snbt"
-hash = "8ba62f3bf2c7272ccde16ac36768731793d2e0c14774d35dbe6e280f8b545162"
+hash = "5e6697d1ea2fddcc2453ec37c2675c9e50596a5ab96b3ba9b5579242dbdab99f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s3_worlds.snbt"
-hash = "3b6c5c4812820bfc2639fe6de6014da75150dc940edd183b16ce1672e350882d"
+hash = "77674d5321325ff44195b0a168a89b29901093388e8ddf5b55d0de83f35e13b8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s4_bestiary.snbt"
-hash = "8cab779159398ec3b578ab2eb1360c5cbf0bb6436cc85b2750262a18b138dafc"
+hash = "a1652717464358129c75750d40bee6f8e475707bcd5a520ffbf640dec4265b9d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s5_rails.snbt"
-hash = "8f170f213ebe0d3784536b1bd85ff34aedfa7d4d8687a3140ae9a64a1ac464ca"
+hash = "6a5763d2ce9b0db91654daf813e4c5667911d2f7cd40c5856f8be39b04551fe4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s6_workshop.snbt"
-hash = "7ae06b2128d73e821fd18a8f883f5c3710d3d65c74c3ab69db24b4c5db3472ed"
+hash = "55980e93017641d1a9f169ff0f9980c7659438fe1cee3583ebbdb8272a3c5831"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s7_arcana.snbt"
-hash = "41d735e10dc218dcf13f98f5cf2fbb534d9e865dbd554a6a5b1d4d22e64582be"
+hash = "f550a745b5aca34d9628431cd3c6d7d0e8d83916389bd706f09349450f23bf77"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s8_garden.snbt"
-hash = "502c076092fb1f6a852d4434725a3254c6106850088a4c3509647d29bf312cfa"
+hash = "87c4811adadc0112bf8da7b1b73ff5477ce590e0c7da7b9cce23f6157df319a7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s9_journal.snbt"
-hash = "8280f912c9a6f4ccd57c7f2173ddb835e75f7a37696bac02ab54a0b7d084bcc5"
+hash = "2f98e89f7a6e7f0292a56122b184a4e2fefb97f74ec6f93d7d8c975cc2164f53"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t0_homestead.snbt"
@@ -170,7 +178,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "abd5e53a41a90cf590ce0c68dd38d6ae368170b63dea6e38a43fe88f3a76f1cd"
+hash = "1bda99012e31fd733b6763c45f019df36f5cce808de82a9a02ab3b98f1505063"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -430,7 +438,7 @@ hash = "a60aff91687b2303a4701e3510da87b542a696a3a55336be62fae700f3471172"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "4b8b6f4361a1d441b1f655abc4409390b363395791ed9e01873e16ee9d105dc3"
+hash = "a32029d28422ecc995fc66ba82d89b49c30feb1c43c0191a1b915f90e2e70fca"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -438,7 +446,7 @@ hash = "39fd7efa9bdd63a507ff78468971b32d590b56c5c287470e8e5adb001b0e8e1d"
 
 [[files]]
 file = "kubejs/circles_cogs/emc_values.csv"
-hash = "c070f244c6371477bf25266a96ef22dc3b22f9bf6ac409d13027aeb6d27736d6"
+hash = "291459797d01005939bd0a466719d8ce1cfa8d6502f0c88c308d6e6f2f27e777"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/aether_gate_info.js"
@@ -490,7 +498,7 @@ hash = "3c7e5f7d6588c28338439b83d8b639eae0c114fc4288edcdacca9033d7d76363"
 
 [[files]]
 file = "kubejs/data/circles_cogs/pe_custom_conversions/circles_cogs_emc.json"
-hash = "6a045808553606ab9c09cd445d68a9dfb57d8923e07b55bfea7009b2b90e1742"
+hash = "21bfbb9899e81dd457f4700e37bce89d6f51856a4a789ddd677eab07630629c8"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_category/circles_cogs.json"
