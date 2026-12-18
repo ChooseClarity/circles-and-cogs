@@ -521,9 +521,9 @@ ServerEvents.recipes(event => {
   // createbigcannons:bronze_ingot: Bronze Ingot is sliced from its larger form on a mechanical saw
   event.remove({ id: 'createbigcannons:bronze_ingot_from_block' })
   event.custom({"type": "create:cutting", "ingredients": [{"item": "createbigcannons:bronze_block"}], "processing_time": 100, "results": [{"id": "createbigcannons:bronze_ingot", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/createbigcannons_bronze_ingot")
-  // createbigcannons:bronze_scrap: Bronze Scrap is sliced from its larger form on a mechanical saw
+  // createbigcannons:bronze_scrap: Bronze Scrap is ground from its ingot in a millstone
   event.remove({ id: 'createbigcannons:bronze_scrap' })
-  event.custom({"type": "create:cutting", "ingredients": [{"item": "createbigcannons:bronze_ingot"}], "processing_time": 100, "results": [{"id": "createbigcannons:bronze_scrap", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/createbigcannons_bronze_scrap")
+  event.custom({"type": "create:milling", "ingredients": [{"item": "createbigcannons:bronze_ingot"}], "processing_time": 150, "results": [{"id": "createbigcannons:bronze_scrap", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/createbigcannons_bronze_scrap")
   // createbigcannons:cast_iron_ingot: Cast Iron Ingot is packed in a compactor
   event.remove({ id: 'createbigcannons:cast_iron_ingot_from_nuggets' })
   event.custom({"type": "create:compacting", "ingredients": [{"item": "createbigcannons:cast_iron_nugget"}, {"item": "createbigcannons:cast_iron_nugget"}, {"item": "createbigcannons:cast_iron_nugget"}, {"item": "createbigcannons:cast_iron_nugget"}, {"item": "createbigcannons:cast_iron_nugget"}, {"item": "createbigcannons:cast_iron_nugget"}, {"item": "createbigcannons:cast_iron_nugget"}, {"item": "createbigcannons:cast_iron_nugget"}, {"item": "createbigcannons:cast_iron_nugget"}], "results": [{"id": "createbigcannons:cast_iron_ingot"}]}).id("circles_cogs:ov/foundry/pack/createbigcannons_cast_iron_ingot")
@@ -533,9 +533,9 @@ ServerEvents.recipes(event => {
   // createbigcannons:cast_iron_ingot: Cast Iron Ingot is sliced from its larger form on a mechanical saw
   event.remove({ id: 'createbigcannons:cast_iron_ingot_from_block' })
   event.custom({"type": "create:cutting", "ingredients": [{"item": "createbigcannons:cast_iron_block"}], "processing_time": 100, "results": [{"id": "createbigcannons:cast_iron_ingot", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/createbigcannons_cast_iron_ingot")
-  // createbigcannons:cast_iron_nugget: Cast Iron Nugget is sliced from its larger form on a mechanical saw
+  // createbigcannons:cast_iron_nugget: Cast Iron Nugget is ground from its ingot in a millstone
   event.remove({ id: 'createbigcannons:cast_iron_nugget' })
-  event.custom({"type": "create:cutting", "ingredients": [{"item": "createbigcannons:cast_iron_ingot"}], "processing_time": 100, "results": [{"id": "createbigcannons:cast_iron_nugget", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/createbigcannons_cast_iron_nugget")
+  event.custom({"type": "create:milling", "ingredients": [{"item": "createbigcannons:cast_iron_ingot"}], "processing_time": 150, "results": [{"id": "createbigcannons:cast_iron_nugget", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/createbigcannons_cast_iron_nugget")
   // tfmg:cast_iron_ingot: Cast Iron Ingot is packed in a compactor
   event.remove({ id: 'tfmg:crafting/materials/cast_iron_ingot_from_compacting' })
   event.custom({"type": "create:compacting", "ingredients": [{"item": "tfmg:cast_iron_nugget"}, {"item": "tfmg:cast_iron_nugget"}, {"item": "tfmg:cast_iron_nugget"}, {"item": "tfmg:cast_iron_nugget"}, {"item": "tfmg:cast_iron_nugget"}, {"item": "tfmg:cast_iron_nugget"}, {"item": "tfmg:cast_iron_nugget"}, {"item": "tfmg:cast_iron_nugget"}, {"item": "tfmg:cast_iron_nugget"}], "results": [{"id": "tfmg:cast_iron_ingot"}]}).id("circles_cogs:ov/foundry/pack/tfmg_cast_iron_ingot")
@@ -545,9 +545,9 @@ ServerEvents.recipes(event => {
   // tfmg:cast_iron_ingot: Cast Iron Ingot is sliced from its larger form on a mechanical saw
   event.remove({ id: 'tfmg:crafting/materials/cast_iron_ingot_from_decompacting' })
   event.custom({"type": "create:cutting", "ingredients": [{"item": "tfmg:cast_iron_block"}], "processing_time": 100, "results": [{"id": "tfmg:cast_iron_ingot", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/tfmg_cast_iron_ingot")
-  // tfmg:cast_iron_nugget: Cast Iron Nugget is sliced from its larger form on a mechanical saw
+  // tfmg:cast_iron_nugget: Cast Iron Nugget is ground from its ingot in a millstone
   event.remove({ id: 'tfmg:crafting/materials/cast_iron_nugget_from_decompacting' })
-  event.custom({"type": "create:cutting", "ingredients": [{"item": "tfmg:cast_iron_ingot"}], "processing_time": 100, "results": [{"id": "tfmg:cast_iron_nugget", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/tfmg_cast_iron_nugget")
+  event.custom({"type": "create:milling", "ingredients": [{"item": "tfmg:cast_iron_ingot"}], "processing_time": 150, "results": [{"id": "tfmg:cast_iron_nugget", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/tfmg_cast_iron_nugget")
   // tfmg:constantan_ingot: Constantan Ingot is packed in a compactor
   event.remove({ id: 'tfmg:crafting/materials/constantan_ingot_from_compacting' })
   event.custom({"type": "create:compacting", "ingredients": [{"item": "tfmg:constantan_nugget"}, {"item": "tfmg:constantan_nugget"}, {"item": "tfmg:constantan_nugget"}, {"item": "tfmg:constantan_nugget"}, {"item": "tfmg:constantan_nugget"}, {"item": "tfmg:constantan_nugget"}, {"item": "tfmg:constantan_nugget"}, {"item": "tfmg:constantan_nugget"}, {"item": "tfmg:constantan_nugget"}], "results": [{"id": "tfmg:constantan_ingot"}]}).id("circles_cogs:ov/foundry/pack/tfmg_constantan_ingot")
@@ -719,9 +719,9 @@ ServerEvents.recipes(event => {
   // createbigcannons:steel_ingot: Steel Ingot is sliced from its larger form on a mechanical saw
   event.remove({ id: 'createbigcannons:steel_ingot_from_block' })
   event.custom({"type": "create:cutting", "ingredients": [{"item": "createbigcannons:steel_block"}], "processing_time": 100, "results": [{"id": "createbigcannons:steel_ingot", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/createbigcannons_steel_ingot")
-  // createbigcannons:steel_scrap: Steel Scrap is sliced from its larger form on a mechanical saw
+  // createbigcannons:steel_scrap: Steel Scrap is ground from its ingot in a millstone
   event.remove({ id: 'createbigcannons:steel_scrap' })
-  event.custom({"type": "create:cutting", "ingredients": [{"item": "createbigcannons:steel_ingot"}], "processing_time": 100, "results": [{"id": "createbigcannons:steel_scrap", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/createbigcannons_steel_scrap")
+  event.custom({"type": "create:milling", "ingredients": [{"item": "createbigcannons:steel_ingot"}], "processing_time": 150, "results": [{"id": "createbigcannons:steel_scrap", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/createbigcannons_steel_scrap")
   // tfmg:steel_ingot: Steel Ingot is packed in a compactor
   event.remove({ id: 'tfmg:crafting/materials/steel_ingot_from_compacting' })
   event.custom({"type": "create:compacting", "ingredients": [{"item": "tfmg:steel_nugget"}, {"item": "tfmg:steel_nugget"}, {"item": "tfmg:steel_nugget"}, {"item": "tfmg:steel_nugget"}, {"item": "tfmg:steel_nugget"}, {"item": "tfmg:steel_nugget"}, {"item": "tfmg:steel_nugget"}, {"item": "tfmg:steel_nugget"}, {"item": "tfmg:steel_nugget"}], "results": [{"id": "tfmg:steel_ingot"}]}).id("circles_cogs:ov/foundry/pack/tfmg_steel_ingot")
@@ -731,9 +731,9 @@ ServerEvents.recipes(event => {
   // tfmg:steel_ingot: Steel Ingot is sliced from its larger form on a mechanical saw
   event.remove({ id: 'tfmg:crafting/materials/steel_ingot_from_decompacting' })
   event.custom({"type": "create:cutting", "ingredients": [{"item": "tfmg:steel_block"}], "processing_time": 100, "results": [{"id": "tfmg:steel_ingot", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/tfmg_steel_ingot")
-  // tfmg:steel_nugget: Steel Nugget is sliced from its larger form on a mechanical saw
+  // tfmg:steel_nugget: Steel Nugget is ground from its ingot in a millstone
   event.remove({ id: 'tfmg:crafting/materials/steel_nugget_from_decompacting' })
-  event.custom({"type": "create:cutting", "ingredients": [{"item": "tfmg:steel_ingot"}], "processing_time": 100, "results": [{"id": "tfmg:steel_nugget", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/tfmg_steel_nugget")
+  event.custom({"type": "create:milling", "ingredients": [{"item": "tfmg:steel_ingot"}], "processing_time": 150, "results": [{"id": "tfmg:steel_nugget", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/tfmg_steel_nugget")
   // botania:terrasteel_ingot: Terrasteel Ingot is packed in a compactor
   event.remove({ id: 'botania:conversions/terrasteel_from_nugget' })
   event.custom({"type": "create:compacting", "ingredients": [{"item": "botania:terrasteel_nugget"}, {"item": "botania:terrasteel_nugget"}, {"item": "botania:terrasteel_nugget"}, {"item": "botania:terrasteel_nugget"}, {"item": "botania:terrasteel_nugget"}, {"item": "botania:terrasteel_nugget"}, {"item": "botania:terrasteel_nugget"}, {"item": "botania:terrasteel_nugget"}, {"item": "botania:terrasteel_nugget"}], "results": [{"id": "botania:terrasteel_ingot"}]}).id("circles_cogs:ov/foundry/pack/botania_terrasteel_ingot")

@@ -159,9 +159,9 @@ ServerEvents.recipes(event => {
   // minecraft:spyglass: Spyglass: a copper sheet on the belt; deployers set an amethyst lens and roll a second sheet into a tube, then pressed
   event.remove({ id: 'minecraft:spyglass' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:copper_sheet"}, "loops": 1, "results": [{"id": "minecraft:spyglass"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "create:copper_sheet"}, {"tag": "c:gems/amethyst"}], "results": [{"id": "create:copper_sheet"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:copper_sheet"}, {"tag": "c:plates/copper"}], "results": [{"id": "create:copper_sheet"}]}, {"type": "create:pressing", "ingredients": [{"item": "create:copper_sheet"}], "results": [{"id": "create:copper_sheet"}]}], "transitional_item": {"id": "create:copper_sheet"}}).id("circles_cogs:ov/handmade/handmade_spyglass")
-  // minecraft:lightning_rod: Lightning Rod: a copper ingot drawn out into a rod on the mechanical saw
+  // minecraft:lightning_rod: Lightning Rod: a copper ingot cut into a rod at the stonecutter (the saw keeps one recipe per input)
   event.remove({ id: 'minecraft:lightning_rod' })
-  event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:copper_ingot"}], "processing_time": 100, "results": [{"id": "minecraft:lightning_rod"}]}).id("circles_cogs:ov/handmade/handmade_lightning_rod")
+  event.custom({"type": "minecraft:stonecutting", "ingredient": {"item": "minecraft:copper_ingot"}, "result": {"id": "minecraft:lightning_rod", "count": 1}}).id("circles_cogs:ov/handmade/handmade_lightning_rod")
   // minecraft:lantern: Lantern: a torch set into an iron-bar cage by hand
   event.remove({ id: 'minecraft:lantern' })
   event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:iron_bars"}, {"item": "minecraft:torch"}], "results": [{"id": "minecraft:lantern"}]}).id("circles_cogs:ov/handmade/handmade_lantern")
@@ -265,9 +265,9 @@ ServerEvents.recipes(event => {
   // minecraft:cauldron: Cauldron: hollowed out of an iron block on the mechanical saw
   event.remove({ id: 'minecraft:cauldron' })
   event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:iron_block"}], "processing_time": 100, "results": [{"id": "minecraft:cauldron"}]}).id("circles_cogs:ov/handmade/handmade_minecraft_cauldron")
-  // minecraft:iron_door: Iron Door: an iron block sawn into door panels
+  // minecraft:iron_door: Iron Door: an iron block cut into door panels at the stonecutter
   event.remove({ id: 'minecraft:iron_door' })
-  event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:iron_block"}], "processing_time": 100, "results": [{"id": "minecraft:iron_door", "count": 3}]}).id("circles_cogs:ov/handmade/handmade_iron_door")
+  event.custom({"type": "minecraft:stonecutting", "ingredient": {"item": "minecraft:iron_block"}, "result": {"id": "minecraft:iron_door", "count": 3}}).id("circles_cogs:ov/handmade/handmade_iron_door")
   // minecraft:iron_trapdoor: Iron Trapdoor: an iron door pressed flat into two hatches
   event.remove({ id: 'minecraft:iron_trapdoor' })
   event.custom({"type": "create:pressing", "ingredients": [{"item": "minecraft:iron_door"}], "results": [{"id": "minecraft:iron_trapdoor", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_iron_trapdoor")
@@ -286,9 +286,9 @@ ServerEvents.recipes(event => {
   // createbigcannons:shot_balls: Shot Balls: iron nuggets tumbled round in a millstone
   event.remove({ id: 'createbigcannons:shot_balls' })
   event.custom({"type": "create:milling", "ingredients": [{"tag": "c:nuggets/iron"}], "results": [{"id": "createbigcannons:shot_balls"}], "processing_time": 100}).id("circles_cogs:ov/handmade/handmade_shot_balls")
-  // simulated:spring: Spring: an iron sheet cut into a coil on the mechanical saw
+  // simulated:spring: Spring: an iron sheet cut into a coil at the stonecutter
   event.remove({ id: 'simulated:spring' })
-  event.custom({"type": "create:cutting", "ingredients": [{"item": "create:iron_sheet"}], "processing_time": 100, "results": [{"id": "simulated:spring", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_spring")
+  event.custom({"type": "minecraft:stonecutting", "ingredient": {"item": "create:iron_sheet"}, "result": {"id": "simulated:spring", "count": 2}}).id("circles_cogs:ov/handmade/handmade_spring")
   // supplementaries:bubble_blower: Bubble Blower: a deployer bends an iron nugget ring onto an iron sheet handle
   event.remove({ id: 'supplementaries:bubble_blower' })
   event.custom({"type": "create:deploying", "ingredients": [{"item": "create:iron_sheet"}, {"tag": "c:nuggets/iron"}], "results": [{"id": "supplementaries:bubble_blower"}]}).id("circles_cogs:ov/handmade/handmade_bubble_blower")
@@ -483,9 +483,9 @@ ServerEvents.recipes(event => {
   // supplementaries:soap: Soap: ash lye and pork fat boiled in a heated mixer (6 bars)
   event.remove({ id: 'supplementaries:soap' })
   event.custom({"type": "create:mixing", "ingredients": [{"tag": "c:ash"}, {"tag": "c:ash"}, {"tag": "c:ash"}, {"tag": "c:ash"}, {"item": "minecraft:porkchop"}, {"type": "neoforge:single", "fluid": "minecraft:water", "amount": 1000}], "results": [{"id": "supplementaries:soap", "count": 6}], "heat_requirement": "heated"}).id("circles_cogs:ov/handmade/handmade_soap")
-  // create_sa:zinc_handle: Quality Tool Handle: a zinc ingot turned into a handle on the mechanical saw
+  // create_sa:zinc_handle: Quality Tool Handle: a zinc ingot cut into a handle at the stonecutter
   event.remove({ id: 'create_sa:zinc_handle_recipe' })
-  event.custom({"type": "create:cutting", "ingredients": [{"tag": "c:ingots/zinc"}], "processing_time": 100, "results": [{"id": "create_sa:zinc_handle"}]}).id("circles_cogs:ov/handmade/handmade_zinc_handle")
+  event.custom({"type": "minecraft:stonecutting", "ingredient": {"tag": "c:ingots/zinc"}, "result": {"id": "create_sa:zinc_handle", "count": 1}}).id("circles_cogs:ov/handmade/handmade_zinc_handle")
   // create:millstone: Millstone: a grindstone set into a placed andesite casing by hand
   event.remove({ id: 'create:crafting/kinetics/millstone' })
   event.custom({"type": "create:item_application", "ingredients": [{"item": "create:andesite_casing"}, {"item": "minecraft:grindstone"}], "results": [{"id": "create:millstone"}]}).id("circles_cogs:ov/handmade/handmade_millstone")

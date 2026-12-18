@@ -483,6 +483,15 @@ Manaweave cloth and red string are spun; light relay variants take their redston
 ghost rail and manasteel shield are deployed; red string blocks are cased in livingrock on an assembly line. Create
 addon parts (portable interfaces, torsion spring, optical sensor, data link) are fitted into casings by hand.
 
+## One recipe per saw input (gen/saw_unique.py, depcheck --saw)
+The mechanical saw cycles through every recipe an input has, and a filter can only pick an output you already own,
+so across the whole pack every saw input has exactly one recipe. Plank shapes (526 runtime recipes) are left to the
+woodcutter; Big Cannons moulds moved from the saw to the woodcutter (any log); Diesel Generators molds, spring wire,
+cartridge sheets, Create Casing shafts, the lightning rod, the zinc handle, the iron door and the spring moved to the
+stonecutter; cast iron, steel and bronze ingots grind into nuggets in a millstone (their saw slot starts Big Cannons
+assembly lines). Machines with a picker (woodcutter, stonecutter) are fine with many results; machines without one
+must have one recipe per input (depcheck --conflicts for the rest, --saw for the saw).
+
 ## Every crafter (gen/ov_crafters.py)
 Helpers for the 54 machines ov_core didn't cover, each copied from a real recipe of its type: the Create addons
 (fan washes, sanding/seething/freezing sails, hydraulic press, pressure crucible, grindstone, cannon foundry, TFMG
