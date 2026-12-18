@@ -71,7 +71,7 @@
 		}
 		{
 			id: "7875B6F691AEAD20"
-			x: -0.3072871792370315d
+			x: -0.558595188730171d
 			y: 2.75d
 			width: 1.65d
 			height: 1.65d
@@ -91,7 +91,7 @@
 		}
 		{
 			id: "12F4BC93D167A63F"
-			x: -0.3072871792370315d
+			x: -0.558595188730171d
 			y: 0.0d
 			width: 1.85d
 			height: 1.85d
@@ -111,7 +111,7 @@
 		}
 		{
 			id: "23908712D0E99A8E"
-			x: -2.316574813524108d
+			x: -2.563325375700102d
 			y: 5.325d
 			width: 1.5d
 			height: 1.5d
@@ -131,7 +131,7 @@
 		}
 		{
 			id: "08DC842C867B32F0"
-			x: -2.4535374682174274d
+			x: -2.682968710359061d
 			y: 8.0d
 			width: 1.85d
 			height: 1.85d
@@ -151,7 +151,7 @@
 		}
 		{
 			id: "7B5E43495DCEB1F7"
-			x: -1.5274288013310766d
+			x: -1.7124765799697381d
 			y: 10.625d
 			width: 1.4d
 			height: 1.4d
@@ -171,7 +171,7 @@
 		}
 		{
 			id: "3BC20BA9E8256523"
-			x: -0.2665748135241084d
+			x: -0.5133253757001022d
 			y: 5.325d
 			width: 1.5d
 			height: 1.5d
@@ -191,7 +191,7 @@
 		}
 		{
 			id: "648F130129748E99"
-			x: -0.053537468217427d
+			x: -0.2829687103590608d
 			y: 8.0d
 			width: 1.85d
 			height: 1.85d
@@ -211,7 +211,7 @@
 		}
 		{
 			id: "2C1E448F36EF041F"
-			x: 1.7834251864758914d
+			x: 1.5366746242998977d
 			y: 5.325d
 			width: 1.5d
 			height: 1.5d
@@ -231,7 +231,7 @@
 		}
 		{
 			id: "4E52ED5D523FB534"
-			x: 2.1714625317825726d
+			x: 1.9420312896409389d
 			y: 8.0d
 			width: 1.5d
 			height: 1.5d
@@ -251,7 +251,7 @@
 		}
 		{
 			id: "4435853621E5B3D5"
-			x: 1.203542229385123d
+			x: 1.0496044855824196d
 			y: 13.25d
 			width: 1.85d
 			height: 1.85d
@@ -271,7 +271,7 @@
 		}
 		{
 			id: "3992F59EB988B06B"
-			x: 2.921457770614877d
+			x: -0.9746044855824194d
 			y: 15.925d
 			width: 1.4d
 			height: 1.4d
@@ -291,7 +291,7 @@
 		}
 		{
 			id: "0A577047D2D39A89"
-			x: -0.9714577706148773d
+			x: -1.1253955144175807d
 			y: 13.25d
 			width: 1.4d
 			height: 1.4d
@@ -311,7 +311,7 @@
 		}
 		{
 			id: "790FB2158174CC18"
-			x: -2.921457770614877d
+			x: -3.075395514417581d
 			y: 13.25d
 			width: 1.4d
 			height: 1.4d
@@ -331,7 +331,7 @@
 		}
 		{
 			id: "5A5B71D56D1946E4"
-			x: -1.128542229385123d
+			x: 1.0253955144175806d
 			y: 15.925d
 			width: 1.5d
 			height: 1.5d
@@ -351,7 +351,7 @@
 		}
 		{
 			id: "44C02CFEFAF3E471"
-			x: 0.9214577706148765d
+			x: 3.0753955144175804d
 			y: 15.925d
 			width: 1.5d
 			height: 1.5d
@@ -369,54 +369,13 @@
 			text_h_align: "middle"
 			text_v_align: "middle"
 		}
-		{
-			id: "675A247FA8C3A87F"
-			x: -0.1171036896663642d
-			y: 19.125d
-			width: 2.9d
-			height: 2.9d
-			rotation: 0.0d
-			image: "circles_cogs:textures/quests/halo.png"
-			color: 15913834
-			alpha: 150
-			order: -10
-			dev: false
-			corner: false
-			position_locked: true
-			text_on_image: false
-			text_shadow: true
-			text_inset: 0
-			text_h_align: "middle"
-			text_v_align: "middle"
-		}
-		{
-			id: "5036DFB3DD8643E6"
-			x: -0.1171036896663642d
-			y: 19.125d
-			width: 3.9899999999999998d
-			height: 3.9899999999999998d
-			rotation: 0.0d
-			image: "circles_cogs:textures/quests/glow.png"
-			color: 15913834
-			alpha: 200
-			order: -15
-			dev: false
-			corner: false
-			position_locked: true
-			text_on_image: false
-			text_shadow: true
-			text_inset: 0
-			text_h_align: "middle"
-			text_v_align: "middle"
-			dependency: "5E0A60C4B4192D32"
-		}
 	]
 	order_index: 2
 	quest_links: [
 		{
 			id: "0DA4B2A2E0D0A497"
 			linked_quest: "2AF705C8CE368639"
-			x: -0.3072871792370315d
+			x: -0.558595188730171d
 			y: 0.0d
 			shape: "hexagon"
 			size: 1.35d
@@ -425,7 +384,7 @@
 	quests: [
 		{
 			id: "4555734E9AE139A9"
-			x: -0.3072871792370315d
+			x: -0.558595188730171d
 			y: 2.75d
 			shape: "rsquare"
 			size: 1.15d
@@ -451,7 +410,7 @@
 		}
 		{
 			id: "55C1561C78781ABF"
-			x: -2.316574813524108d
+			x: -2.563325375700102d
 			y: 5.325d
 			shape: "circle"
 			size: 1.0d
@@ -481,7 +440,7 @@
 		}
 		{
 			id: "3E1790236E5C65C0"
-			x: -2.4535374682174274d
+			x: -2.682968710359061d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.35d
@@ -511,7 +470,7 @@
 		}
 		{
 			id: "0CE3E2DD15E57612"
-			x: -1.5274288013310766d
+			x: -1.7124765799697381d
 			y: 10.625d
 			shape: "square"
 			size: 0.9d
@@ -537,7 +496,7 @@
 		}
 		{
 			id: "20D7F36FDE523A14"
-			x: -0.2665748135241084d
+			x: -0.5133253757001022d
 			y: 5.325d
 			shape: "circle"
 			size: 1.0d
@@ -567,7 +526,7 @@
 		}
 		{
 			id: "66105C849843267A"
-			x: -0.053537468217427d
+			x: -0.2829687103590608d
 			y: 8.0d
 			shape: "hexagon"
 			size: 1.35d
@@ -597,7 +556,7 @@
 		}
 		{
 			id: "7DCA7BA41F536D07"
-			x: 1.7834251864758914d
+			x: 1.5366746242998977d
 			y: 5.325d
 			shape: "circle"
 			size: 1.0d
@@ -627,7 +586,7 @@
 		}
 		{
 			id: "79C686083F8F4DC4"
-			x: 2.1714625317825726d
+			x: 1.9420312896409389d
 			y: 8.0d
 			shape: "circle"
 			size: 1.0d
@@ -657,7 +616,7 @@
 		}
 		{
 			id: "77788F640BCCFE7D"
-			x: 1.203542229385123d
+			x: 1.0496044855824196d
 			y: 13.25d
 			shape: "hexagon"
 			size: 1.35d
@@ -696,7 +655,7 @@
 		}
 		{
 			id: "44E9EA0BD0862326"
-			x: 2.921457770614877d
+			x: -0.9746044855824194d
 			y: 15.925d
 			shape: "rsquare"
 			size: 0.9d
@@ -735,7 +694,7 @@
 		}
 		{
 			id: "7D36F4B906C13A78"
-			x: -0.9714577706148773d
+			x: -1.1253955144175807d
 			y: 13.25d
 			shape: "square"
 			size: 0.9d
@@ -761,7 +720,7 @@
 		}
 		{
 			id: "7A36FF4D691D0379"
-			x: -2.921457770614877d
+			x: -3.075395514417581d
 			y: 13.25d
 			shape: "square"
 			size: 0.9d
@@ -787,7 +746,7 @@
 		}
 		{
 			id: "2EA51298F9624C12"
-			x: -1.128542229385123d
+			x: 1.0253955144175806d
 			y: 15.925d
 			shape: "circle"
 			size: 1.0d
@@ -817,7 +776,7 @@
 		}
 		{
 			id: "090F6CE071D42231"
-			x: 0.9214577706148765d
+			x: 3.0753955144175804d
 			y: 15.925d
 			shape: "circle"
 			size: 1.0d
@@ -842,54 +801,6 @@
 					}
 					count: 4
 					id: "48798068CE570BEF"
-				}
-			]
-		}
-		{
-			id: "5E0A60C4B4192D32"
-			x: -0.1171036896663642d
-			y: 19.125d
-			shape: "gear"
-			size: 1.9d
-			dependencies: ["2EA51298F9624C12", "090F6CE071D42231"]
-			min_width: 300
-			tasks: [
-				{
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:iron_block"
-					}
-					count: 2L
-					id: "46DD4CDA89451622"
-				}
-				{
-					type: "item"
-					item: {
-						count: 1
-						id: "minecraft:copper_block"
-					}
-					count: 2L
-					id: "4DFEF3D10F7BD0DB"
-				}
-			]
-			rewards: [
-				{
-					type: "xp_levels"
-					xp_levels: 5
-					id: "3DB33BA51AB56A27"
-				}
-				{
-					type: "item"
-					item: {
-						count: 1
-						id: "ftbquests:lootcrate"
-						components: {
-							"ftbquests:loot_crate": "tinkers_satchel"
-						}
-					}
-					count: 1
-					id: "63FFA684046478DA"
 				}
 			]
 		}

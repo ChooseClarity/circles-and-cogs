@@ -5,7 +5,7 @@
 // Hand-written, not generated.
 
 let CC_HORDE_STEPS = {
-  '16D3A32225B2D1D8': { step: 1, level: 1, waves: [1, 1], name: 'The Restless Dead' },            // Prologue: The Road Ahead
+  '7B13204011EF26DF': { step: 1, level: 1, waves: [1, 1], name: 'The Restless Dead' },            // Prologue: Blaze Rods (the old gate quest is gone)
   '503A71163D7B23D3': { step: 2, level: 2, waves: [2, 1], name: 'Rot and Bone' },                 // I: The Arcane Cog
   '16C21FAD171ABEB1': { step: 3, level: 3, waves: [3, 2], name: 'The Brainy Shamble' },           // II: The Sky Door
   '5771878C469DC9A3': { step: 4, level: 4, waves: [4, 3], name: 'The Crimson Procession' },       // III: Skyforged Frame

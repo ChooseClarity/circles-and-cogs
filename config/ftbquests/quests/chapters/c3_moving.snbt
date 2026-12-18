@@ -71,7 +71,7 @@
 		}
 		{
 			id: "7836009C0447B171"
-			x: 5.14077059442492d
+			x: 3.690608788888434d
 			y: 3.275d
 			width: 1.65d
 			height: 1.65d
@@ -91,7 +91,7 @@
 		}
 		{
 			id: "041CAB4E66FE3F7A"
-			x: 5.14077059442492d
+			x: 3.690608788888434d
 			y: 0.0d
 			width: 2.9d
 			height: 2.9d
@@ -111,7 +111,7 @@
 		}
 		{
 			id: "10E12C0955EA317C"
-			x: 0.4002367398319251d
+			x: -0.6302465516618936d
 			y: 6.025d
 			width: 1.5d
 			height: 1.5d
@@ -131,7 +131,7 @@
 		}
 		{
 			id: "706E4305D85F3E19"
-			x: 9.300236739831924d
+			x: 1.4197534483381062d
 			y: 6.025d
 			width: 1.5d
 			height: 1.5d
@@ -151,7 +151,7 @@
 		}
 		{
 			id: "504B9B8C72215EEA"
-			x: 2.6252367398319247d
+			x: 5.694753448338106d
 			y: 6.025d
 			width: 1.85d
 			height: 1.85d
@@ -171,7 +171,7 @@
 		}
 		{
 			id: "5054C1453EDB1EB1"
-			x: 0.7663107639055227d
+			x: 3.9636033534064055d
 			y: 8.875d
 			width: 1.5d
 			height: 1.5d
@@ -191,7 +191,7 @@
 		}
 		{
 			id: "122811AAEF1EF577"
-			x: 2.7663107639055227d
+			x: 5.9636033534064055d
 			y: 8.875d
 			width: 1.4d
 			height: 1.4d
@@ -211,7 +211,7 @@
 		}
 		{
 			id: "2CF0A8B30ECBF5F9"
-			x: -1.2336892360944773d
+			x: -0.5426466465935951d
 			y: 8.875d
 			width: 1.4d
 			height: 1.4d
@@ -231,7 +231,7 @@
 		}
 		{
 			id: "558199E55773881A"
-			x: -3.408689236094478d
+			x: -2.764963015858523d
 			y: 8.875d
 			width: 1.85d
 			height: 1.85d
@@ -251,7 +251,7 @@
 		}
 		{
 			id: "54713B3667C95313"
-			x: 5.025236739831925d
+			x: 8.094753448338107d
 			y: 6.025d
 			width: 1.85d
 			height: 1.85d
@@ -271,7 +271,7 @@
 		}
 		{
 			id: "733996236F810025"
-			x: 7.251310763905522d
+			x: 10.088603353406404d
 			y: 8.875d
 			width: 1.85d
 			height: 1.85d
@@ -291,7 +291,7 @@
 		}
 		{
 			id: "50E7197D8E2A6661"
-			x: 5.076310763905521d
+			x: 7.913603353406405d
 			y: 8.875d
 			width: 1.4d
 			height: 1.4d
@@ -311,7 +311,7 @@
 		}
 		{
 			id: "6033FC3156805F1F"
-			x: -4.198683712874075d
+			x: -4.79487120049099d
 			y: 11.725d
 			width: 1.4d
 			height: 1.4d
@@ -331,7 +331,7 @@
 		}
 		{
 			id: "4F2CBCE2D6370A37"
-			x: -2.248683712874076d
+			x: -2.8448712004909886d
 			y: 11.725d
 			width: 1.4d
 			height: 1.4d
@@ -351,7 +351,7 @@
 		}
 		{
 			id: "6901CBCAD4021F2C"
-			x: -6.373683712874076d
+			x: -6.969871200490989d
 			y: 11.725d
 			width: 1.85d
 			height: 1.85d
@@ -371,7 +371,7 @@
 		}
 		{
 			id: "0FD186CE572D08B5"
-			x: -9.300236739831924d
+			x: -10.088603353406404d
 			y: 14.575d
 			width: 1.5d
 			height: 1.5d
@@ -391,7 +391,7 @@
 		}
 		{
 			id: "4313F9A6C9D56CF7"
-			x: -7.250236739831923d
+			x: -8.038603353406403d
 			y: 14.575d
 			width: 1.5d
 			height: 1.5d
@@ -411,7 +411,7 @@
 		}
 		{
 			id: "5973E08DDD4003E5"
-			x: 7.250236739831925d
+			x: 3.469753448338106d
 			y: 6.025d
 			width: 1.5d
 			height: 1.5d
@@ -431,7 +431,7 @@
 		}
 		{
 			id: "418FB8A4275A381E"
-			x: -0.2986837128740767d
+			x: -0.8948712004909884d
 			y: 11.725d
 			width: 1.4d
 			height: 1.4d
@@ -451,7 +451,7 @@
 		}
 		{
 			id: "69140C903F42CB52"
-			x: 7.134171739500934d
+			x: -1.913603353406403d
 			y: 14.575d
 			width: 1.85d
 			height: 1.85d
@@ -471,8 +471,8 @@
 		}
 		{
 			id: "2023003AFA1E251D"
-			x: 8.732247364839715d
-			y: 17.95d
+			x: -1.0897437830279957d
+			y: 17.2d
 			width: 1.4d
 			height: 1.4d
 			rotation: 0.0d
@@ -491,7 +491,7 @@
 		}
 		{
 			id: "214ADD09BB087344"
-			x: -5.250236739831923d
+			x: -6.038603353406403d
 			y: 14.575d
 			width: 1.4d
 			height: 1.4d
@@ -511,7 +511,7 @@
 		}
 		{
 			id: "1B6DD03E2B519ADC"
-			x: -3.3002367398319237d
+			x: -4.088603353406404d
 			y: 14.575d
 			width: 1.4d
 			height: 1.4d
@@ -529,54 +529,13 @@
 			text_h_align: "middle"
 			text_v_align: "middle"
 		}
-		{
-			id: "02B809B5E8D5976F"
-			x: 6.032247364839716d
-			y: 17.95d
-			width: 2.9d
-			height: 2.9d
-			rotation: 0.0d
-			image: "circles_cogs:textures/quests/halo.png"
-			color: 15913834
-			alpha: 150
-			order: -10
-			dev: false
-			corner: false
-			position_locked: true
-			text_on_image: false
-			text_shadow: true
-			text_inset: 0
-			text_h_align: "middle"
-			text_v_align: "middle"
-		}
-		{
-			id: "4ABDED644D3E08BD"
-			x: 6.032247364839716d
-			y: 17.95d
-			width: 3.9899999999999998d
-			height: 3.9899999999999998d
-			rotation: 0.0d
-			image: "circles_cogs:textures/quests/glow.png"
-			color: 15913834
-			alpha: 200
-			order: -15
-			dev: false
-			corner: false
-			position_locked: true
-			text_on_image: false
-			text_shadow: true
-			text_inset: 0
-			text_h_align: "middle"
-			text_v_align: "middle"
-			dependency: "5B7E5C5C07162469"
-		}
 	]
 	order_index: 4
 	quest_links: [
 		{
 			id: "1BC76AC70A841341"
 			linked_quest: "503A71163D7B23D3"
-			x: 5.14077059442492d
+			x: 3.690608788888434d
 			y: 0.0d
 			shape: "gear"
 			size: 1.9d
@@ -585,7 +544,7 @@
 	quests: [
 		{
 			id: "498210CAAF49ED59"
-			x: 5.14077059442492d
+			x: 3.690608788888434d
 			y: 3.275d
 			shape: "rsquare"
 			size: 1.15d
@@ -611,7 +570,7 @@
 		}
 		{
 			id: "40013FD553DB4B68"
-			x: 0.4002367398319251d
+			x: -0.6302465516618936d
 			y: 6.025d
 			shape: "circle"
 			size: 1.0d
@@ -641,7 +600,7 @@
 		}
 		{
 			id: "29068B0B1060BADD"
-			x: 9.300236739831924d
+			x: 1.4197534483381062d
 			y: 6.025d
 			shape: "circle"
 			size: 1.0d
@@ -671,7 +630,7 @@
 		}
 		{
 			id: "4C9FE96A5790F75F"
-			x: 2.6252367398319247d
+			x: 5.694753448338106d
 			y: 6.025d
 			shape: "hexagon"
 			size: 1.35d
@@ -710,7 +669,7 @@
 		}
 		{
 			id: "0D9C0646ED36B5AE"
-			x: 0.7663107639055227d
+			x: 3.9636033534064055d
 			y: 8.875d
 			shape: "circle"
 			size: 1.0d
@@ -740,7 +699,7 @@
 		}
 		{
 			id: "3798A01FA2FB12B3"
-			x: 2.7663107639055227d
+			x: 5.9636033534064055d
 			y: 8.875d
 			shape: "rsquare"
 			size: 0.9d
@@ -770,7 +729,7 @@
 		}
 		{
 			id: "7AF3CE292FD6C9BA"
-			x: -1.2336892360944773d
+			x: -0.5426466465935951d
 			y: 8.875d
 			shape: "rsquare"
 			size: 0.9d
@@ -800,7 +759,7 @@
 		}
 		{
 			id: "57108B4CD2F2E490"
-			x: -3.408689236094478d
+			x: -2.764963015858523d
 			y: 8.875d
 			shape: "hexagon"
 			size: 1.35d
@@ -830,7 +789,7 @@
 		}
 		{
 			id: "52BF09D7F88224C3"
-			x: 5.025236739831925d
+			x: 8.094753448338107d
 			y: 6.025d
 			shape: "hexagon"
 			size: 1.35d
@@ -860,7 +819,7 @@
 		}
 		{
 			id: "1FC5BBE50ECEF544"
-			x: 7.251310763905522d
+			x: 10.088603353406404d
 			y: 8.875d
 			shape: "hexagon"
 			size: 1.35d
@@ -899,7 +858,7 @@
 		}
 		{
 			id: "6089D4B5A59FA51D"
-			x: 5.076310763905521d
+			x: 7.913603353406405d
 			y: 8.875d
 			shape: "rsquare"
 			size: 0.9d
@@ -929,7 +888,7 @@
 		}
 		{
 			id: "1BFD06EBB0681AC7"
-			x: -4.198683712874075d
+			x: -4.79487120049099d
 			y: 11.725d
 			shape: "rsquare"
 			size: 0.9d
@@ -968,7 +927,7 @@
 		}
 		{
 			id: "4C575DDDAC95DD46"
-			x: -2.248683712874076d
+			x: -2.8448712004909886d
 			y: 11.725d
 			shape: "rsquare"
 			size: 0.9d
@@ -998,7 +957,7 @@
 		}
 		{
 			id: "1ECB589EAC321F01"
-			x: -6.373683712874076d
+			x: -6.969871200490989d
 			y: 11.725d
 			shape: "hexagon"
 			size: 1.35d
@@ -1028,7 +987,7 @@
 		}
 		{
 			id: "3E98515F55058158"
-			x: -9.300236739831924d
+			x: -10.088603353406404d
 			y: 14.575d
 			shape: "circle"
 			size: 1.0d
@@ -1058,7 +1017,7 @@
 		}
 		{
 			id: "65557E3578544620"
-			x: -7.250236739831923d
+			x: -8.038603353406403d
 			y: 14.575d
 			shape: "circle"
 			size: 1.0d
@@ -1097,7 +1056,7 @@
 		}
 		{
 			id: "461DDEC6525DDCDC"
-			x: 7.250236739831925d
+			x: 3.469753448338106d
 			y: 6.025d
 			shape: "circle"
 			size: 1.0d
@@ -1136,7 +1095,7 @@
 		}
 		{
 			id: "4934248692B14617"
-			x: -0.2986837128740767d
+			x: -0.8948712004909884d
 			y: 11.725d
 			shape: "rsquare"
 			size: 0.9d
@@ -1175,7 +1134,7 @@
 		}
 		{
 			id: "5910F210C463EB04"
-			x: 7.134171739500934d
+			x: -1.913603353406403d
 			y: 14.575d
 			shape: "hexagon"
 			size: 1.35d
@@ -1205,8 +1164,8 @@
 		}
 		{
 			id: "5FC1F46EBE1B17B7"
-			x: 8.732247364839715d
-			y: 17.95d
+			x: -1.0897437830279957d
+			y: 17.2d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["29068B0B1060BADD", "5910F210C463EB04"]
@@ -1235,7 +1194,7 @@
 		}
 		{
 			id: "525AE0D99D95C050"
-			x: -5.250236739831923d
+			x: -6.038603353406403d
 			y: 14.575d
 			shape: "rsquare"
 			size: 0.9d
@@ -1274,7 +1233,7 @@
 		}
 		{
 			id: "7C90D2F551635B14"
-			x: -3.3002367398319237d
+			x: -4.088603353406404d
 			y: 14.575d
 			shape: "rsquare"
 			size: 0.9d
@@ -1299,54 +1258,6 @@
 					}
 					count: 8
 					id: "04794106F2808EC5"
-				}
-			]
-		}
-		{
-			id: "5B7E5C5C07162469"
-			x: 6.032247364839716d
-			y: 17.95d
-			shape: "gear"
-			size: 1.9d
-			dependencies: ["1FC5BBE50ECEF544", "5910F210C463EB04", "4C9FE96A5790F75F"]
-			min_width: 300
-			tasks: [
-				{
-					type: "item"
-					item: {
-						count: 1
-						id: "create:mechanical_drill"
-					}
-					count: 1L
-					id: "3DF88E58A4510162"
-				}
-				{
-					type: "item"
-					item: {
-						count: 1
-						id: "create:mechanical_pump"
-					}
-					count: 1L
-					id: "0096E44FFBCCED71"
-				}
-			]
-			rewards: [
-				{
-					type: "xp_levels"
-					xp_levels: 8
-					id: "2B80F96F585971C1"
-				}
-				{
-					type: "item"
-					item: {
-						count: 1
-						id: "ftbquests:lootcrate"
-						components: {
-							"ftbquests:loot_crate": "tinkers_satchel"
-						}
-					}
-					count: 1
-					id: "37F44ADCC685FAA6"
 				}
 			]
 		}

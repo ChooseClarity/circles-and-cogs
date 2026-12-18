@@ -30,23 +30,23 @@ hash = "f8f182ee7be026282e59a2821c4f9402b3476accf1b27bfac18106d70aff6de8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/c1_hotmetal.snbt"
-hash = "d547c129f74bfe6b008353078af46d1f70dc37904b92dd643bee9f3894d17780"
+hash = "489e6ff29cddd15c5ef78540b0bdb151e33fda003186dec1dec79058b3a34100"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/c3_moving.snbt"
-hash = "c7fb4159a8455929a6263abd34bbeb2e8851f4ea25980d291f541926f7505c4c"
+hash = "af905483537629f4cc7cece5a6c065a6941b6ea4f7ce070a265001703fad4cf6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/c6_industry.snbt"
-hash = "3dddc98e5b638355c680bbf12e80ce62eb040ec0561fc888fcf3204a0c793a81"
+hash = "28e7c4b6216791c27d85db538ffc11f32fbc5678c0aca1a5a779abb9a927308c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/c7_infusion.snbt"
-hash = "6a46b9d9bbb5fc25652761a361c55d34d1407496e56fb7e4b4b5831e32f023a6"
+hash = "503156ee1c722a89c0318bed4efb377a2091436b7b8f1321fbbecc0c779d3bc2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/c9_flesh.snbt"
-hash = "01012c5378cee4bd0372308639c3c57b0eee55bfb9120110f4e335665ab22905"
+hash = "7b74785ddc2804b0fc6a108fdeab67321e28b586ff53b26ad2b9b9adfe446f8b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s10_builders.snbt"
@@ -86,7 +86,7 @@ hash = "89c89b0e1626657ba2e03061cd43b5f5873a0e3f1830904ab318369c3cb858c1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s19_arcane_eng.snbt"
-hash = "167ffa6f0a930059750f5df8b37621e8ca7d0bd64531fb202a7f697b71320acc"
+hash = "3b705a5a78623cdbe1a31d060edfb4dddc3c225fa7ae9235b9c5bfc29e22f568"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_hearth.snbt"
@@ -134,23 +134,23 @@ hash = "8280f912c9a6f4ccd57c7f2173ddb835e75f7a37696bac02ab54a0b7d084bcc5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t0_homestead.snbt"
-hash = "e91446255e8baba2dcea1c8ff790e90807454214352d45d35a71c896757806e9"
+hash = "bdb4b57a33f78ce7f394fe840aec7dbd74a6400ab37eaa62995d23a770c8a6e4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t1_spark.snbt"
-hash = "df118a8ac561e15c7f54664f6615092cccc6095282812fb02f61eb189aa15dbc"
+hash = "af79662bbac6968bb5bf4cd3bffdf8c8d6c062c8531efc01837d2a360200b291"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t2_brass_runes.snbt"
-hash = "0ac8d5b6f4d96484bf1d001736d638be899e0c2437606afad9a18188a186e6f7"
+hash = "75669b7949b142ece165627878d9dd0c7bead994129f585aff382ee56891338a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t3_steel_sky.snbt"
-hash = "e7bcb3ae2444ba469ea4f5d42614b23966605014b44a845c7634d1b38868dda6"
+hash = "e1de2de88f5a1b65f95ac9a168d390360b707d51a94a2f412757a08eee4d09a3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t4_alfheim.snbt"
-hash = "712dc93e89ce65f430434c3225d1ffdcf3ead7c04cb9d049abefd6aa54270604"
+hash = "d64a030eb6270110548bade37bd114733e4edb911027fb7e8a76032d00df8a05"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/t5_void_atom.snbt"
@@ -166,7 +166,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7abdc1306c4c9ee8658e0f1ede661fc637dc338b01e8c590bba195bb4e1278e7"
+hash = "e22aec1a43cbc252eb3e99a129fde21eab6b9bb16ef12cf12eb3b612f6c56b2f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -710,7 +710,7 @@ hash = "2c9eeae0378de368c60f56c136cac18c45a93876f548af466e1e53ecdcb70592"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/hordes_by_chapter.js"
-hash = "50082030a337bec7222c5f40b8838607f05d93a85d9f7732404c1cd10c9122c0"
+hash = "f63716957cc98d11934c84773a186fd7b8fd512f630152607e7e890f83b8aa13"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/mob_crates.js"

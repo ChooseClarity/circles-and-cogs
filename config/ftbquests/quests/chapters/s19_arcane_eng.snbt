@@ -340,7 +340,7 @@
 			y: 0.0d
 			shape: "rsquare"
 			size: 1.15d
-			dependencies: ["5B7E5C5C07162469"]
+			dependencies: ["1FC5BBE50ECEF544", "5910F210C463EB04", "4C9FE96A5790F75F"]
 			hide_lock_icon: true
 			tasks: [
 				{

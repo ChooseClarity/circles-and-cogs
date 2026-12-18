@@ -133,12 +133,9 @@
 	quest.58426CEC7E8C0392.title: "&bA Nether Fortress"
 	quest.58426CEC7E8C0392.quest_subtitle: "Dark brick halls"
 	quest.58426CEC7E8C0392.quest_desc: ["Nether fortresses are long bridges and halls of dark brick. Blazes spawn inside them, usually near a spawner cage.", "Mark the way back. You will come here again with an empty blaze burner.", "", "&8Compass path"]
-	quest.7B13204011EF26DF.title: "&cBlaze Rods"
+	quest.7B13204011EF26DF.title: "&c&lBlaze Rods"
 	quest.7B13204011EF26DF.quest_subtitle: "Kill a few, catch one later"
-	quest.7B13204011EF26DF.quest_desc: ["Blazes drop their rods when they die. Rods are used for brewing, for blaze powder, and for a good deal of later work.", "Bring back a few rods, and remember where the spawner is.", "", "&8Shield path"]
-	quest.16D3A32225B2D1D8.title: "&e&lThe Road Ahead"
-	quest.16D3A32225B2D1D8.quest_subtitle: "Opens Chapter I"
-	quest.16D3A32225B2D1D8.quest_desc: ["A mixer that turns, a pool that holds mana, a book of dust, a fire from below, and armour on your back.", "The two crafts have noticed each other, and the dead have noticed you. &lChapter I opens&r, and a horde comes at sundown.", "", "&8Braid path"]
+	quest.7B13204011EF26DF.quest_desc: ["Blazes drop their rods when they die. Rods are used for brewing, for blaze powder, and for a good deal of later work.", "Bring back a few rods, and remember where the spawner is. &lThe dead stir&r when you come home with them, so have your walls ready.", "", "&8Shield path"]
 	chapter.189DA44C5719A9D9.title: "&cI&r - Hot Metal"
 	chapter.189DA44C5719A9D9.chapter_subtitle: ["Six nuggets are not enough. Somewhere there is a better way."]
 	image.181C7295329A61FA.title: "&cI&r - Hot Metal"
@@ -182,9 +179,6 @@
 	quest.2EA51298F9624C12.quest_desc: ["Raw gold melts the same way as iron. Gold goes into the thaumometer, the wrench, and the finer mechanisms of the engineers, so start a supply now.", "&7Red sand washed by a fan sometimes gives gold nuggets.", "", "&8Hammer path"]
 	quest.090F6CE071D42231.quest_subtitle: "Half of brass"
 	quest.090F6CE071D42231.quest_desc: ["Zinc ore sits deep in the stone of the overworld, often in large veins. Mine it, melt the raw zinc, and cast it like any other metal.", "Copper and zinc together become brass, and brass is where the engineers go next.", "", "&8Hammer path"]
-	quest.5E0A60C4B4192D32.title: "&e&lA Stack of Ingots"
-	quest.5E0A60C4B4192D32.quest_subtitle: "The foundry is open"
-	quest.5E0A60C4B4192D32.quest_desc: ["Iron, copper, gold, and zinc, poured and cast. The furnace is for food now.", "Brass, the crucible, and the arcane workbench are waiting in the next chapter.", "", "&8Braid path"]
 	chapter.6CC61508DABEEEB6.title: "&eII&r - The Spark"
 	chapter.6CC61508DABEEEB6.chapter_subtitle: ["Learn to see what things are made of, and teach a cog something new."]
 	image.39CEC13C4443D709.title: "&eII&r - The Spark"
@@ -348,9 +342,6 @@
 	quest.7C90D2F551635B14.title: "&bCart Contraptions"
 	quest.7C90D2F551635B14.quest_subtitle: "Ride the rails"
 	quest.7C90D2F551635B14.quest_desc: ["Use a rail on a placed andesite casing to make a cart assembler. A minecart passing over a powered assembler picks up the blocks attached to it and carries them along the track.", "This is the simplest kind of vehicle, and a good way to send a drill rig down a long mine.", "", "&8Compass path"]
-	quest.5B7E5C5C07162469.title: "&e&lThings That Move"
-	quest.5B7E5C5C07162469.quest_subtitle: "Opens Chapter IV"
-	quest.5B7E5C5C07162469.quest_desc: ["Items find their own way, fluids flow where you send them, and a drill digs while you are elsewhere.", "&lChapter IV opens.&r The precise work of the engineers, the runes of the flower mages, and the first wands are next.", "", "&8Braid path"]
 	chapter.4852E0662ED79999.title: "&aIV&r - Brass and Runes"
 	chapter.4852E0662ED79999.chapter_subtitle: ["Finer gears, carved runes, a wand of your own, and a door that leads up."]
 	image.284A3CC8355BA765.title: "&aIV&r - Brass and Runes"
@@ -476,9 +467,6 @@
 	quest.19D40E27EB440236.title: "&bThe Dream World"
 	quest.19D40E27EB440236.quest_subtitle: "Sleep, differently"
 	quest.19D40E27EB440236.quest_desc: ["Sleep with the right charms and you wake up somewhere else. The witches know which charms. Bring something back with you.", "", "&8Compass path"]
-	quest.29B3A9DB15E672A6.title: "&e&lAbove the Clouds"
-	quest.29B3A9DB15E672A6.quest_subtitle: "Opens Chapter VI"
-	quest.29B3A9DB15E672A6.quest_desc: ["Steel in the molds, a ship in the air, and zanite on your back.", "&lChapter VI opens.&r The engineers have heavier work in mind.", "", "&8Braid path"]
 	chapter.4636AF899AA1C3D9.title: "&7VI&r - Artillery and Industry"
 	chapter.4636AF899AA1C3D9.chapter_subtitle: ["Bigger guns, bigger engines, and power that travels down a wire."]
 	image.39D9314C3E8E2DA6.title: "&7VI&r - Artillery and Industry"
@@ -518,9 +506,6 @@
 	quest.0552376BF5FF3D83.title: "&b&lOre Veins"
 	quest.0552376BF5FF3D83.quest_subtitle: "Mining, at scale"
 	quest.0552376BF5FF3D83.quest_desc: ["Ore veins lie deep under the surface, and each one holds a single ore that never runs out. An ore vein finder, an eye of ender brewed in the crucible, points to the nearest one.", "A drilling machine on top of a vein mines it forever, as long as it has power. It is a large build on the mechanical crafters, with a drill, precision mechanisms, and plenty of brass.", "", "&8Compass path"]
-	quest.38B8E7E3B8970951.title: "&e&lThe Engine Room"
-	quest.38B8E7E3B8970951.quest_subtitle: "Opens Chapter VII"
-	quest.38B8E7E3B8970951.quest_desc: ["A cannon on the wall, a boiler in the basement, and a wire carrying power across the base.", "&lChapter VII opens.&r The thaumaturge has been waiting for you to have time for infusion.", "", "&8Braid path"]
 	chapter.4B2324CAE6860BFF.title: "&dVII&r - Infusion and Blood"
 	chapter.4B2324CAE6860BFF.chapter_subtitle: ["Join many things into one, pay in blood, and build a mind that obeys."]
 	image.79452DE7933BFAEC.title: "&dVII&r - Infusion and Blood"
@@ -610,9 +595,6 @@
 	quest.0DFC7B4780C56E19.title: "&bAlfheim"
 	quest.0DFC7B4780C56E19.quest_subtitle: "They were not expecting guests"
 	quest.0DFC7B4780C56E19.quest_desc: ["The portal can be walked through as well as traded through. Alfheim has elementium ore of its own, and things worth taking home.", "", "&8Compass path"]
-	quest.0D59DD678D0BBD09.title: "&e&lAcross the Threshold"
-	quest.0D59DD678D0BBD09.quest_subtitle: "Opens Chapter IX"
-	quest.0D59DD678D0BBD09.quest_desc: ["Terrasteel in hand, the elves on the other side of a door, and the sky queen behind you.", "&lChapter IX opens.&r Living things, and the end of the world, are next.", "", "&8Braid path"]
 	chapter.52EF44378C6A8CF9.title: "&cIX&r - Flesh and the End"
 	chapter.52EF44378C6A8CF9.chapter_subtitle: ["Grow what you cannot build, and go to the edge of the world."]
 	image.17CB5B87231F4A34.title: "&cIX&r - Flesh and the End"
