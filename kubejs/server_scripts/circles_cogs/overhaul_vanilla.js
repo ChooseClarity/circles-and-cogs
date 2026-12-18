@@ -5,9 +5,6 @@ ServerEvents.recipes(event => {
   // minecraft:dropper: Dropper: laid out on mechanical crafters
   event.remove({ id: 'minecraft:dropper' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"#": {"tag": "c:cobblestones/normal"}, "R": {"item": "minecraft:redstone"}}, "pattern": ["###", "# #", "#R#"], "result": {"id": "minecraft:dropper", "count": 1}}).id("circles_cogs:ov/vanilla/clockwork/minecraft_dropper")
-  // minecraft:rail: Rail: sawn from iron sheet
-  event.remove({ id: 'minecraft:rail' })
-  event.custom({"type": "create:cutting", "ingredients": [{"tag": "c:plates/iron"}], "processing_time": 100, "results": [{"id": "minecraft:rail", "count": 2}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_rail")
   // minecraft:powered_rail: Powered Rail: built on an assembly line: a rail on the belt, deployers fit gold sheet and redstone dust dust
   event.remove({ id: 'minecraft:powered_rail' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:rail"}, "loops": 1, "results": [{"id": "minecraft:powered_rail"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:rail"}, {"tag": "c:plates/gold"}], "results": [{"id": "minecraft:rail"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:rail"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "minecraft:rail"}]}], "transitional_item": {"id": "minecraft:rail"}}).id("circles_cogs:ov/vanilla/clockwork/minecraft_powered_rail")
@@ -27,13 +24,6 @@ ServerEvents.recipes(event => {
   // minecraft:soul_lantern: Soul Lantern: a lantern haunted in a soul-fire fan
   event.remove({ id: 'minecraft:soul_lantern' })
   event.custom({"type": "create:haunting", "ingredients": [{"item": "minecraft:lantern"}], "results": [{"id": "minecraft:soul_lantern"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_soul_lantern")
-  // minecraft:iron_bars: Iron Bars: sawn from iron sheet
-  event.remove({ id: 'minecraft:iron_bars' })
-  event.custom({"type": "create:cutting", "ingredients": [{"tag": "c:plates/iron"}], "processing_time": 100, "results": [{"id": "minecraft:iron_bars", "count": 3}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_iron_bars")
-  // minecraft:chain: Chain: sawn from iron sheet
-  event.remove({ id: 'create:crafting/appliances/chain_from_zinc' })
-  event.remove({ id: 'minecraft:chain' })
-  event.custom({"type": "create:cutting", "ingredients": [{"tag": "c:plates/iron"}], "processing_time": 100, "results": [{"id": "minecraft:chain"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_chain")
   // minecraft:heavy_weighted_pressure_plate: Heavy Weighted Pressure Plate: an iron sheet pressed flat
   event.remove({ id: 'minecraft:heavy_weighted_pressure_plate' })
   event.custom({"type": "create:pressing", "ingredients": [{"tag": "c:plates/iron"}], "results": [{"id": "minecraft:heavy_weighted_pressure_plate"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_heavy_weighted_pressure_plate")

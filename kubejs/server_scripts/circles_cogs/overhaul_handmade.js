@@ -268,9 +268,9 @@ ServerEvents.recipes(event => {
   // minecraft:iron_door: Iron Door: an iron block sawn into door panels
   event.remove({ id: 'minecraft:iron_door' })
   event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:iron_block"}], "processing_time": 100, "results": [{"id": "minecraft:iron_door", "count": 3}]}).id("circles_cogs:ov/handmade/handmade_iron_door")
-  // minecraft:iron_trapdoor: Iron Trapdoor: an iron sheet cut to a hatch on the mechanical saw
+  // minecraft:iron_trapdoor: Iron Trapdoor: an iron door pressed flat into two hatches
   event.remove({ id: 'minecraft:iron_trapdoor' })
-  event.custom({"type": "create:cutting", "ingredients": [{"item": "create:iron_sheet"}], "processing_time": 100, "results": [{"id": "minecraft:iron_trapdoor"}]}).id("circles_cogs:ov/handmade/handmade_iron_trapdoor")
+  event.custom({"type": "create:pressing", "ingredients": [{"item": "minecraft:iron_door"}], "results": [{"id": "minecraft:iron_trapdoor", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_iron_trapdoor")
   // farmerstoolkit:watering_can: Watering Can: a bucket on the belt; deployers fit a sheet-iron spout and a nugget rose, then pressed
   event.remove({ id: 'farmerstoolkit:watering_can' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:bucket"}, "loops": 1, "results": [{"id": "farmerstoolkit:watering_can"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:bucket"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:bucket"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:bucket"}, {"tag": "c:nuggets/iron"}], "results": [{"id": "minecraft:bucket"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:bucket"}], "results": [{"id": "minecraft:bucket"}]}], "transitional_item": {"id": "minecraft:bucket"}}).id("circles_cogs:ov/handmade/handmade_watering_can")
@@ -295,9 +295,19 @@ ServerEvents.recipes(event => {
   // create:whisk: Whisk: iron sheet blades fixed onto a placed shaft by hand (the mixer is made from it, so no mixer here)
   event.remove({ id: 'create:crafting/kinetics/whisk' })
   event.custom({"type": "create:item_application", "ingredients": [{"item": "create:shaft"}, {"tag": "c:plates/iron"}], "results": [{"id": "create:whisk"}]}).id("circles_cogs:ov/handmade/handmade_whisk")
-  // create:chute: Chute: an iron ingot drawn into a duct on the mechanical saw
+  // create:chute: Chute: a deployer wraps an iron sheet duct round iron bars
   event.remove({ id: 'create:crafting/kinetics/chute' })
-  event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:iron_ingot"}], "processing_time": 100, "results": [{"id": "create:chute", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_chute")
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:iron_bars"}, {"tag": "c:plates/iron"}], "results": [{"id": "create:chute", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_chute")
+  // minecraft:iron_bars: Iron Bars: an iron ingot slit into bars on the mechanical saw (its own input: the iron sheet saw has ten recipes)
+  event.remove({ id: 'minecraft:iron_bars' })
+  event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:iron_ingot"}], "processing_time": 100, "results": [{"id": "minecraft:iron_bars", "count": 3}]}).id("circles_cogs:ov/handmade/handmade_iron_bars")
+  // minecraft:rail: Rail: an iron bar pressed into a rail
+  event.remove({ id: 'minecraft:rail' })
+  event.custom({"type": "create:pressing", "ingredients": [{"item": "minecraft:iron_bars"}], "results": [{"id": "minecraft:rail"}]}).id("circles_cogs:ov/handmade/handmade_rail")
+  // minecraft:chain: Chain: an iron bar cut into chain links on the mechanical saw
+  event.remove({ id: 'create:crafting/appliances/chain_from_zinc' })
+  event.remove({ id: 'minecraft:chain' })
+  event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:iron_bars"}], "processing_time": 100, "results": [{"id": "minecraft:chain"}]}).id("circles_cogs:ov/handmade/handmade_chain")
   // farmersdelight:iron_knife: Iron Knife: an iron sheet ground to an edge with sandpaper
   event.remove({ id: 'farmersdelight:iron_knife' })
   event.custom({"type": "create:sandpaper_polishing", "ingredients": [{"item": "create:iron_sheet"}], "results": [{"id": "farmersdelight:iron_knife"}]}).id("circles_cogs:ov/handmade/handmade_iron_knife")

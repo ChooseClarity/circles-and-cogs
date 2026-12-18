@@ -476,6 +476,11 @@ for entries with research notes). Run after every server test:
 Shapeless machines (runic altar, infusion, mixer, ...) now refuse a second item with the same ingredients; the
 second goes to a shaped station instead (that is why some axes are at the arcane workbench while their pickaxes
 are infused). Rose quartz is a quartz BLOCK in a mana pool (4 out): single quartz in a pool is Botania's mana quartz.
+  depcheck.py --saw        saw inputs our recipes crowd. The saw CYCLES through every recipe for an input (a filter
+                           picks one), so crowding is waste, not a dead end; the press, fan, spout, millstone and
+                           deployer don't cycle, so --conflicts also counts an assembly line's first step as a recipe there.
+Early iron parts each have their own input: bars = ingot on the saw (3), rails = a bar in the press, chain = a bar on
+the saw, trapdoors = an iron door in the press (2), chute = an iron sheet deployed onto bars.
 Natural items: nothing makes them, NATURAL list/tags, stone families, other mods' crate pairs, weathered copper.
 
 ## EMC values (kubejs/data/circles_cogs/pe_custom_conversions/circles_cogs_emc.json)
