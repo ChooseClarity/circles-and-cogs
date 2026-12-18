@@ -12,7 +12,7 @@
 		{
 			id: "2B6E14FC6B7DD85E"
 			x: 0.0d
-			y: -8.0295d
+			y: -18.941000000000003d
 			width: 10.285d
 			height: 1.6150000000000002d
 			rotation: 0.0d
@@ -32,7 +32,7 @@
 		{
 			id: "1532004C8F9DC4B9"
 			x: 0.0d
-			y: -8.0295d
+			y: -18.941000000000003d
 			width: 6.885000000000001d
 			height: 0.765d
 			rotation: 0.0d
@@ -52,7 +52,7 @@
 		{
 			id: "271437B89DA42554"
 			x: 0.0d
-			y: -6.772d
+			y: -17.683500000000002d
 			width: 9.200000000000001d
 			height: 0.45d
 			rotation: 0.0d
@@ -71,8 +71,8 @@
 		}
 		{
 			id: "357299195E381D30"
-			x: 0.19525000000000148d
-			y: -4.098d
+			x: -2.613446838533541d
+			y: 0.0d
 			width: 2.698d
 			height: 2.698d
 			rotation: 0.0d
@@ -91,8 +91,8 @@
 		}
 		{
 			id: "0AB77312E7C4F64C"
-			x: 0.19525000000000148d
-			y: -4.098d
+			x: -2.613446838533541d
+			y: 0.0d
 			width: 3.9899999999999998d
 			height: 3.9899999999999998d
 			rotation: 0.0d
@@ -112,8 +112,8 @@
 		}
 		{
 			id: "6D705F37A31632BE"
-			x: -25.219906308210028d
-			y: 0.0d
+			x: 1.0865531614664596d
+			y: -9.0d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -132,8 +132,8 @@
 		}
 		{
 			id: "1DDA63C85BF4AB79"
-			x: -25.219906308210028d
-			y: 2.92d
+			x: -2.61344683853354d
+			y: -12.2d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -152,8 +152,8 @@
 		}
 		{
 			id: "34BE9D5E11597B11"
-			x: -25.219906308210028d
-			y: 6.0885d
+			x: -2.61344683853354d
+			y: -15.399999999999999d
 			width: 1.917d
 			height: 1.917d
 			rotation: 0.0d
@@ -172,8 +172,8 @@
 		}
 		{
 			id: "11B2ADC635629744"
-			x: -20.785511785189108d
-			y: 0.0d
+			x: 4.821172346448563d
+			y: -5.736815907738206d
 			width: 1.6329999999999998d
 			height: 1.6329999999999998d
 			rotation: 0.0d
@@ -192,8 +192,8 @@
 		}
 		{
 			id: "6F44EAC100371679"
-			x: -22.622406308210028d
-			y: 3.0265d
+			x: 0.4205697848776895d
+			y: -11.8167145657693d
 			width: 1.278d
 			height: 1.278d
 			rotation: 0.0d
@@ -212,8 +212,8 @@
 		}
 		{
 			id: "6CF018A61479F648"
-			x: -19.56622955959371d
-			y: 3.0265d
+			x: 3.263947985507386d
+			y: -10.690941496535135d
 			width: 1.278d
 			height: 1.278d
 			rotation: 0.0d
@@ -232,8 +232,8 @@
 		}
 		{
 			id: "44D4CBD11032337D"
-			x: -17.86229417104353d
-			y: 3.0265d
+			x: 5.73802785379646d
+			y: -8.89341725454122d
 			width: 1.278d
 			height: 1.278d
 			rotation: 0.0d
@@ -252,8 +252,8 @@
 		}
 		{
 			id: "202531448F3D97B2"
-			x: -16.102442770826634d
-			y: 3.0265d
+			x: 7.687353852591041d
+			y: -6.53708689874376d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -272,8 +272,8 @@
 		}
 		{
 			id: "7E8687E81714EF74"
-			x: -22.21975420672764d
-			y: 5.875500000000001d
+			x: 8.989442660267331d
+			y: -3.770007331374359d
 			width: 1.278d
 			height: 1.278d
 			rotation: 0.0d
@@ -292,8 +292,8 @@
 		}
 		{
 			id: "14B9DAE88A87216D"
-			x: -20.51882150733752d
-			y: 5.875500000000001d
+			x: 9.562479248291371d
+			y: -0.7660443382576252d
 			width: 1.278d
 			height: 1.278d
 			rotation: 0.0d
@@ -312,8 +312,8 @@
 		}
 		{
 			id: "05C3FF61988FF6EE"
-			x: -12.39294382752409d
-			y: 0.0d
+			x: 5.94606180812284d
+			y: 2.7811529493745275d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -332,8 +332,8 @@
 		}
 		{
 			id: "5CA42695857E0CB7"
-			x: -0.9437858181042245d
-			y: 0.0d
+			x: 4.321172346448561d
+			y: 5.736815907738208d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -352,8 +352,8 @@
 		}
 		{
 			id: "2568A8B0A152DC52"
-			x: -13.753442770826634d
-			y: 3.1685d
+			x: 9.37045762035646d
+			y: 2.2860520379458413d
 			width: 1.278d
 			height: 1.278d
 			rotation: 0.0d
@@ -372,8 +372,8 @@
 		}
 		{
 			id: "4689C02C1CDE13FA"
-			x: -11.72960655067184d
-			y: 3.1685d
+			x: 8.425443201551897d
+			y: 5.194507357093888d
 			width: 1.917d
 			height: 1.917d
 			rotation: 0.0d
@@ -392,8 +392,8 @@
 		}
 		{
 			id: "5094F106D399FB3E"
-			x: -11.429588092173654d
-			y: 6.266d
+			x: 11.320889769443157d
+			y: 6.55700109010212d
 			width: 1.278d
 			height: 1.278d
 			rotation: 0.0d
@@ -412,8 +412,8 @@
 		}
 		{
 			id: "022A96FBCB249360"
-			x: 2.956079503046908d
-			y: 0.0d
+			x: 0.6996741356285598d
+			y: 8.367988372994263d
 			width: 1.278d
 			height: 1.278d
 			rotation: 0.0d
@@ -432,8 +432,8 @@
 		}
 		{
 			id: "68EC0A10EAE1F320"
-			x: -8.923785818104228d
-			y: 0.0d
+			x: -3.7414459406122784d
+			y: 8.929032311830301d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -452,8 +452,8 @@
 		}
 		{
 			id: "002C48B10B52C579"
-			x: 8.725755108969096d
-			y: 0.0d
+			x: -7.9035141091657986d
+			y: 7.281152949374527d
 			width: 1.278d
 			height: 1.278d
 			rotation: 0.0d
@@ -472,8 +472,8 @@
 		}
 		{
 			id: "373A339A45DEE1FD"
-			x: 7.900295535618078d
-			y: 2.849d
+			x: -7.1045663812866096d
+			y: 11.343273127836667d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -492,8 +492,8 @@
 		}
 		{
 			id: "710F6729EDD90470"
-			x: -7.0537858181042274d
-			y: 0.0d
+			x: -10.756890310727716d
+			y: 3.832013624085656d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -512,8 +512,8 @@
 		}
 		{
 			id: "7DEC5CCCF45F00B7"
-			x: -5.233785818104227d
-			y: 0.0d
+			x: -11.454032095091737d
+			y: 1.686431831271529d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -532,8 +532,8 @@
 		}
 		{
 			id: "0D679A719CCC9818"
-			x: -3.363785818104226d
-			y: 0.0d
+			x: -11.595687394387985d
+			y: -0.5651146757638161d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -552,8 +552,8 @@
 		}
 		{
 			id: "012A796DFA9E6FE3"
-			x: 14.021793249740554d
-			y: 2.92d
+			x: -14.216336337334418d
+			y: -3.7700073313743463d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -572,8 +572,8 @@
 		}
 		{
 			id: "21764CAAB63BED13"
-			x: -11.343785818104227d
-			y: 9.115d
+			x: 14.216336337334418d
+			y: 7.919494823110353d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -592,8 +592,8 @@
 		}
 		{
 			id: "7D6062BE3FF40FF5"
-			x: 1.8061387516477367d
-			y: 2.849d
+			x: 4.55753323943463d
+			y: 9.87000733137436d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -612,8 +612,8 @@
 		}
 		{
 			id: "6596B6409D315840"
-			x: 1.4762141818957772d
-			y: 5.769d
+			x: 6.438446046770542d
+			y: 12.45886171337419d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -632,8 +632,8 @@
 		}
 		{
 			id: "364F7E4F07A06D5B"
-			x: 3.629546678556835d
-			y: 2.849d
+			x: 1.8776727042195285d
+			y: 11.343273127836667d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -652,8 +652,8 @@
 		}
 		{
 			id: "6E830002BC63715E"
-			x: 5.480295535618076d
-			y: 2.849d
+			x: -1.084381389049029d
+			y: 12.10379935603663d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -672,8 +672,8 @@
 		}
 		{
 			id: "0959C643128AAF90"
-			x: 9.751044392679319d
-			y: 2.849d
+			x: -9.784426916501712d
+			y: 9.870007331374358d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -692,8 +692,8 @@
 		}
 		{
 			id: "7493454D91D421DF"
-			x: 11.60179324974056d
-			y: 2.849d
+			x: -12.013708400398164d
+			y: 7.77657267493402d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -712,8 +712,8 @@
 		}
 		{
 			id: "46E8AB0432201622"
-			x: 22.470501155624213d
-			y: 0.0d
+			x: -8.77437079189174d
+			y: -6.5607176467927015d
 			width: 1.917d
 			height: 1.917d
 			rotation: 0.0d
@@ -732,8 +732,8 @@
 		}
 		{
 			id: "13D4E3F203BEF533"
-			x: 18.29254210680179d
-			y: 0.0d
+			x: -7.149229905448979d
+			y: -7.886760120394772d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -752,8 +752,8 @@
 		}
 		{
 			id: "124AF3EC56082784"
-			x: 14.43452303641606d
-			y: 0.0d
+			x: -10.75689031072772d
+			y: -3.832013624085647d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -772,8 +772,8 @@
 		}
 		{
 			id: "01A66ED66509DE42"
-			x: 22.469998117937905d
-			y: 3.5589999999999997d
+			x: -10.964921530863545d
+			y: -8.893417254541218d
 			width: 1.278d
 			height: 1.278d
 			rotation: 0.0d
@@ -792,8 +792,8 @@
 		}
 		{
 			id: "778FBE035B96F77F"
-			x: 15.872542106801788d
-			y: 2.92d
+			x: -12.914247529658128d
+			y: -6.537086898743752d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -812,8 +812,8 @@
 		}
 		{
 			id: "506281C7A6EF9551"
-			x: 25.219906308210028d
-			y: 0.0d
+			x: -1.3516558230172309d
+			y: -8.717248450157681d
 			width: 2.698d
 			height: 2.698d
 			rotation: 0.0d
@@ -832,8 +832,8 @@
 		}
 		{
 			id: "6CE474081F56C261"
-			x: 24.66375516306652d
-			y: 3.5589999999999997d
+			x: -4.85165582301723d
+			y: -8.717248450157681d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -852,8 +852,8 @@
 		}
 		{
 			id: "1706400169595693"
-			x: 0.19525000000000148d
-			y: 12.713000000000001d
+			x: -2.613446838533541d
+			y: 16.05686171337419d
 			width: 2.698d
 			height: 2.698d
 			rotation: 0.0d
@@ -872,8 +872,8 @@
 		}
 		{
 			id: "117850E09DCFFAC6"
-			x: 0.19525000000000148d
-			y: 12.713000000000001d
+			x: -2.613446838533541d
+			y: 16.05686171337419d
 			width: 3.9899999999999998d
 			height: 3.9899999999999998d
 			rotation: 0.0d
@@ -892,29 +892,29 @@
 			dependency: "2D67E7050AC4919A"
 		}
 	]
-	order_index: 14
+	order_index: 19
 	quest_links: [
 		{
 			id: "716A829B4C40186F"
 			linked_quest: "04CB3FEF409783FB"
-			x: 22.470501155624213d
-			y: 0.0d
+			x: -8.77437079189174d
+			y: -6.5607176467927015d
 			shape: "hexagon"
 			size: 1.35d
 		}
 		{
 			id: "5BF4F9D223630776"
 			linked_quest: "03FBCAB0BF339EF2"
-			x: 18.29254210680179d
-			y: 0.0d
+			x: -7.149229905448979d
+			y: -7.886760120394772d
 			shape: "circle"
 			size: 1.0d
 		}
 		{
 			id: "183EE1D5DF39F738"
 			linked_quest: "2B979F2C1FDBF24C"
-			x: 25.219906308210028d
-			y: 0.0d
+			x: -1.3516558230172309d
+			y: -8.717248450157681d
 			shape: "gear"
 			size: 1.9d
 		}
@@ -922,8 +922,8 @@
 	quests: [
 		{
 			id: "34DD74EC40B5838C"
-			x: 0.19525000000000148d
-			y: -4.098d
+			x: -2.613446838533541d
+			y: 0.0d
 			shape: "gear"
 			size: 1.9d
 			min_width: 300
@@ -950,11 +950,11 @@
 		}
 		{
 			id: "352140CD2DB55AA7"
-			x: -25.219906308210028d
-			y: 0.0d
+			x: 1.0865531614664596d
+			y: -9.0d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["34DD74EC40B5838C"]
+			dependencies: ["34DD74EC40B5838C", "11488E27C1FAAC27"]
 			tasks: [
 				{
 					type: "item"
@@ -971,17 +971,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:iron_sheet"
 					}
-					count: 1
+					count: 2
 					id: "2C78B09C6096858A"
 				}
 			]
 		}
 		{
 			id: "08D9461E6C52543A"
-			x: -25.219906308210028d
-			y: 2.92d
+			x: -2.61344683853354d
+			y: -12.2d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["352140CD2DB55AA7"]
@@ -1001,17 +1001,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "thaumaturge:salis_mundus"
 					}
-					count: 1
+					count: 2
 					id: "08499D8B0D6B9154"
 				}
 			]
 		}
 		{
 			id: "4C20AB750E8FA3B5"
-			x: -25.219906308210028d
-			y: 6.0885d
+			x: -2.61344683853354d
+			y: -15.399999999999999d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["08D9461E6C52543A", "6EA312692806736D"]
@@ -1031,17 +1031,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:brass_ingot"
 					}
-					count: 1
+					count: 4
 					id: "47A5575B6A76ECEC"
 				}
 			]
 		}
 		{
 			id: "33F588A34A6E97F7"
-			x: -20.785511785189108d
-			y: 0.0d
+			x: 4.821172346448563d
+			y: -5.736815907738206d
 			shape: "rsquare"
 			size: 1.15d
 			dependencies: ["34DD74EC40B5838C"]
@@ -1062,17 +1062,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:redstone"
 					}
-					count: 1
+					count: 4
 					id: "0C67F51AAB552D2D"
 				}
 			]
 		}
 		{
 			id: "41F790B65CCA323B"
-			x: -22.622406308210028d
-			y: 3.0265d
+			x: 0.4205697848776895d
+			y: -11.8167145657693d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["33F588A34A6E97F7", "6EA312692806736D"]
@@ -1092,17 +1092,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:golden_carrot"
 					}
-					count: 1
+					count: 8
 					id: "55697E41A7236E61"
 				}
 			]
 		}
 		{
 			id: "22D3595D8FB52B27"
-			x: -19.56622955959371d
-			y: 3.0265d
+			x: 3.263947985507386d
+			y: -10.690941496535135d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["33F588A34A6E97F7", "6EA312692806736D"]
@@ -1122,20 +1122,20 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "aether:zanite_gemstone"
 					}
-					count: 1
+					count: 2
 					id: "05DCB19A4D3FD24F"
 				}
 			]
 		}
 		{
 			id: "45556F6CC3FF3FDA"
-			x: -17.86229417104353d
-			y: 3.0265d
+			x: 5.73802785379646d
+			y: -8.89341725454122d
 			shape: "rsquare"
 			size: 0.9d
-			dependencies: ["33F588A34A6E97F7", "2D7FAD2A0993E1E8"]
+			dependencies: ["33F588A34A6E97F7", "1A9AFA1A4EF90F0F"]
 			tasks: [
 				{
 					type: "item"
@@ -1152,20 +1152,20 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "botania:terrasteel_nugget"
 					}
-					count: 1
+					count: 3
 					id: "08DDF224BC5F63D8"
 				}
 			]
 		}
 		{
 			id: "072883DE508E5D28"
-			x: -16.102442770826634d
-			y: 3.0265d
+			x: 7.687353852591041d
+			y: -6.53708689874376d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["33F588A34A6E97F7"]
+			dependencies: ["33F588A34A6E97F7", "11488E27C1FAAC27", "6E97D432B9EF30C7"]
 			tasks: [
 				{
 					type: "item"
@@ -1182,17 +1182,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:iron_sheet"
 					}
-					count: 1
+					count: 2
 					id: "09B9F80D173E7B4D"
 				}
 			]
 		}
 		{
 			id: "0C63D184A4708442"
-			x: -22.21975420672764d
-			y: 5.875500000000001d
+			x: 8.989442660267331d
+			y: -3.770007331374359d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["33F588A34A6E97F7", "6EA312692806736D"]
@@ -1212,7 +1212,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "thaumaturge:ingot_thaumium"
 					}
 					count: 1
 					id: "28F1E4850B074229"
@@ -1221,11 +1221,11 @@
 		}
 		{
 			id: "78BDD5F028F89F95"
-			x: -20.51882150733752d
-			y: 5.875500000000001d
+			x: 9.562479248291371d
+			y: -0.7660443382576252d
 			shape: "rsquare"
 			size: 0.9d
-			dependencies: ["33F588A34A6E97F7"]
+			dependencies: ["33F588A34A6E97F7", "11488E27C1FAAC27"]
 			tasks: [
 				{
 					type: "item"
@@ -1242,17 +1242,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "thaumaturge:salis_mundus"
 					}
-					count: 1
+					count: 2
 					id: "2BE4776B0A67B115"
 				}
 			]
 		}
 		{
 			id: "3A4B841346D3DAC7"
-			x: -12.39294382752409d
-			y: 0.0d
+			x: 5.94606180812284d
+			y: 2.7811529493745275d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["34DD74EC40B5838C"]
@@ -1272,17 +1272,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:redstone"
 					}
-					count: 1
+					count: 4
 					id: "0DDE4BF8A15873EE"
 				}
 			]
 		}
 		{
 			id: "17F061AD1AA616F2"
-			x: -0.9437858181042245d
-			y: 0.0d
+			x: 4.321172346448561d
+			y: 5.736815907738208d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["34DD74EC40B5838C"]
@@ -1302,17 +1302,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "botania:white_petal"
 					}
-					count: 1
+					count: 4
 					id: "2F7AE1743E3170A1"
 				}
 			]
 		}
 		{
 			id: "1B85E42A67432506"
-			x: -13.753442770826634d
-			y: 3.1685d
+			x: 9.37045762035646d
+			y: 2.2860520379458413d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["3A4B841346D3DAC7"]
@@ -1332,20 +1332,20 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "botania:white_petal"
 					}
-					count: 1
+					count: 4
 					id: "74AFB8CD13325A4F"
 				}
 			]
 		}
 		{
 			id: "120541D1E8215EB0"
-			x: -11.72960655067184d
-			y: 3.1685d
+			x: 8.425443201551897d
+			y: 5.194507357093888d
 			shape: "hexagon"
 			size: 1.35d
-			dependencies: ["3A4B841346D3DAC7", "17F061AD1AA616F2", "31D0DA3E9EE51093"]
+			dependencies: ["3A4B841346D3DAC7", "17F061AD1AA616F2", "1A9AFA1A4EF90F0F"]
 			tasks: [
 				{
 					type: "item"
@@ -1362,7 +1362,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "643C1D2BE5981D36"
@@ -1371,11 +1371,11 @@
 		}
 		{
 			id: "216C42E97FB27C70"
-			x: -11.429588092173654d
-			y: 6.266d
+			x: 11.320889769443157d
+			y: 6.55700109010212d
 			shape: "rsquare"
 			size: 0.9d
-			dependencies: ["120541D1E8215EB0", "1B61AD02932585F6"]
+			dependencies: ["120541D1E8215EB0"]
 			tasks: [
 				{
 					type: "item"
@@ -1392,17 +1392,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "botania:terrasteel_nugget"
 					}
-					count: 1
+					count: 3
 					id: "1489B9C7BA6868D5"
 				}
 			]
 		}
 		{
 			id: "5473A082CD473CB5"
-			x: 2.956079503046908d
-			y: 0.0d
+			x: 0.6996741356285598d
+			y: 8.367988372994263d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["34DD74EC40B5838C", "0D5C673247AC09D0"]
@@ -1422,7 +1422,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "thaumaturge:nitor_yellow"
 					}
 					count: 1
 					id: "110295C84C787245"
@@ -1431,11 +1431,11 @@
 		}
 		{
 			id: "126C9E453D01C6F7"
-			x: -8.923785818104228d
-			y: 0.0d
+			x: -3.7414459406122784d
+			y: 8.929032311830301d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["34DD74EC40B5838C"]
+			dependencies: ["34DD74EC40B5838C", "11488E27C1FAAC27"]
 			tasks: [
 				{
 					type: "item"
@@ -1461,11 +1461,11 @@
 		}
 		{
 			id: "6C2A94965854737D"
-			x: 8.725755108969096d
-			y: 0.0d
+			x: -7.9035141091657986d
+			y: 7.281152949374527d
 			shape: "rsquare"
 			size: 0.9d
-			dependencies: ["34DD74EC40B5838C", "0D5C673247AC09D0"]
+			dependencies: ["34DD74EC40B5838C", "5E7DEE4DAF0D8266"]
 			tasks: [
 				{
 					type: "item"
@@ -1482,17 +1482,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:brass_ingot"
 					}
-					count: 1
+					count: 4
 					id: "241EBCE41084D654"
 				}
 			]
 		}
 		{
 			id: "0FBAFF7D56463803"
-			x: 7.900295535618078d
-			y: 2.849d
+			x: -7.1045663812866096d
+			y: 11.343273127836667d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["6C2A94965854737D"]
@@ -1521,8 +1521,8 @@
 		}
 		{
 			id: "28838B0686778233"
-			x: -7.0537858181042274d
-			y: 0.0d
+			x: -10.756890310727716d
+			y: 3.832013624085656d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["34DD74EC40B5838C", "52BF09D7F88224C3"]
@@ -1542,20 +1542,20 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:iron_ingot"
 					}
-					count: 1
+					count: 2
 					id: "4F1AE6A9C38BDEB7"
 				}
 			]
 		}
 		{
 			id: "3CD84213BE19180A"
-			x: -5.233785818104227d
-			y: 0.0d
+			x: -11.454032095091737d
+			y: 1.686431831271529d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["34DD74EC40B5838C"]
+			dependencies: ["34DD74EC40B5838C", "6E97D432B9EF30C7"]
 			tasks: [
 				{
 					type: "item"
@@ -1572,20 +1572,20 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:iron_sheet"
 					}
-					count: 1
+					count: 2
 					id: "1649270781F0A465"
 				}
 			]
 		}
 		{
 			id: "71333B1EBF9742A0"
-			x: -3.363785818104226d
-			y: 0.0d
+			x: -11.595687394387985d
+			y: -0.5651146757638161d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["34DD74EC40B5838C", "2D7FAD2A0993E1E8", "52BF09D7F88224C3"]
+			dependencies: ["34DD74EC40B5838C", "2D7FAD2A0993E1E8"]
 			tasks: [
 				{
 					type: "item"
@@ -1611,17 +1611,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "botania:mana_powder"
 					}
-					count: 1
+					count: 4
 					id: "6134E6C889DC2171"
 				}
 			]
 		}
 		{
 			id: "5E223DE97C3CD8C5"
-			x: 14.021793249740554d
-			y: 2.92d
+			x: -14.216336337334418d
+			y: -3.7700073313743463d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["4562AE9775520EAD", "60FE03ACB91A6C8D"]
@@ -1641,17 +1641,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "botania:terrasteel_nugget"
 					}
-					count: 1
+					count: 3
 					id: "5E8D58D7ED1A2FAC"
 				}
 			]
 		}
 		{
 			id: "53422EFD322ABED0"
-			x: -11.343785818104227d
-			y: 9.115d
+			x: 14.216336337334418d
+			y: 7.919494823110353d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["216C42E97FB27C70"]
@@ -1671,17 +1671,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:experience_bottle"
 					}
-					count: 1
+					count: 8
 					id: "7E240F239F28D97F"
 				}
 			]
 		}
 		{
 			id: "4D2F6582F87F958B"
-			x: 1.8061387516477367d
-			y: 2.849d
+			x: 4.55753323943463d
+			y: 9.87000733137436d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["5473A082CD473CB5"]
@@ -1701,7 +1701,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "thaumaturge:ingot_thaumium"
 					}
 					count: 1
 					id: "627270EA0B458A62"
@@ -1710,8 +1710,8 @@
 		}
 		{
 			id: "5B1E0F9D0BDE4C93"
-			x: 1.4762141818957772d
-			y: 5.769d
+			x: 6.438446046770542d
+			y: 12.45886171337419d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["4D2F6582F87F958B"]
@@ -1731,7 +1731,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "thaumaturge:nitor_yellow"
 					}
 					count: 1
 					id: "751E9FABFAA197AA"
@@ -1740,8 +1740,8 @@
 		}
 		{
 			id: "38C8F098B5C0E7C8"
-			x: 3.629546678556835d
-			y: 2.849d
+			x: 1.8776727042195285d
+			y: 11.343273127836667d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["5473A082CD473CB5"]
@@ -1761,7 +1761,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "thaumaturge:nitor_yellow"
 					}
 					count: 1
 					id: "1867134921BE1171"
@@ -1770,8 +1770,8 @@
 		}
 		{
 			id: "537DD604DD9C5305"
-			x: 5.480295535618076d
-			y: 2.849d
+			x: -1.084381389049029d
+			y: 12.10379935603663d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["5473A082CD473CB5"]
@@ -1800,7 +1800,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "thaumaturge:nitor_yellow"
 					}
 					count: 1
 					id: "36CE85FEB151B861"
@@ -1809,8 +1809,8 @@
 		}
 		{
 			id: "008E622B5E0656F2"
-			x: 9.751044392679319d
-			y: 2.849d
+			x: -9.784426916501712d
+			y: 9.870007331374358d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["6C2A94965854737D"]
@@ -1830,17 +1830,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "aether:zanite_gemstone"
 					}
-					count: 1
+					count: 2
 					id: "69226B45BDD28304"
 				}
 			]
 		}
 		{
 			id: "09DA89C209C3C84D"
-			x: 11.60179324974056d
-			y: 2.849d
+			x: -12.013708400398164d
+			y: 7.77657267493402d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["6C2A94965854737D", "6EA312692806736D"]
@@ -1860,17 +1860,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "tfmg:steel_ingot"
 					}
-					count: 1
+					count: 2
 					id: "6C932664DDE2BE69"
 				}
 			]
 		}
 		{
 			id: "4562AE9775520EAD"
-			x: 14.43452303641606d
-			y: 0.0d
+			x: -10.75689031072772d
+			y: -3.832013624085647d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["34DD74EC40B5838C", "66F9F0A2F95D5645"]
@@ -1890,7 +1890,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "thaumaturge:alumentum"
 					}
 					count: 1
 					id: "052FE83DC87BD22A"
@@ -1899,8 +1899,8 @@
 		}
 		{
 			id: "0F5736A896CEF1D4"
-			x: 22.469998117937905d
-			y: 3.5589999999999997d
+			x: -10.964921530863545d
+			y: -8.893417254541218d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["04CB3FEF409783FB", "4562AE9775520EAD"]
@@ -1920,17 +1920,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:experience_bottle"
 					}
-					count: 1
+					count: 4
 					id: "3F2B701F703F4A1C"
 				}
 			]
 		}
 		{
 			id: "4FD94A5CA4576807"
-			x: 15.872542106801788d
-			y: 2.92d
+			x: -12.914247529658128d
+			y: -6.537086898743752d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["4562AE9775520EAD"]
@@ -1950,17 +1950,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "botania:mana_powder"
 					}
-					count: 1
+					count: 4
 					id: "7D5E3F922A3CCA37"
 				}
 			]
 		}
 		{
 			id: "6F3CE689F018B0AD"
-			x: 24.66375516306652d
-			y: 3.5589999999999997d
+			x: -4.85165582301723d
+			y: -8.717248450157681d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["2B979F2C1FDBF24C"]
@@ -1980,7 +1980,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "3D31DA30DBF0B228"
@@ -1989,8 +1989,8 @@
 		}
 		{
 			id: "2D67E7050AC4919A"
-			x: 0.19525000000000148d
-			y: 12.713000000000001d
+			x: -2.613446838533541d
+			y: 16.05686171337419d
 			shape: "gear"
 			size: 1.9d
 			dependencies: ["4C20AB750E8FA3B5", "120541D1E8215EB0", "0F5736A896CEF1D4", "6C2A94965854737D"]

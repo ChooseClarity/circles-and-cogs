@@ -71,7 +71,7 @@
 		}
 		{
 			id: "22558F88A15C3009"
-			x: -1.357999999999997d
+			x: -1.5d
 			y: -3.8139999999999996d
 			width: 2.698d
 			height: 2.698d
@@ -91,7 +91,7 @@
 		}
 		{
 			id: "5BA75C7346D45A17"
-			x: -1.357999999999997d
+			x: -1.5d
 			y: -3.8139999999999996d
 			width: 3.9899999999999998d
 			height: 3.9899999999999998d
@@ -112,7 +112,7 @@
 		}
 		{
 			id: "15DCA4A55DFA2A66"
-			x: 6.016047473482583d
+			x: 5.009745344065678d
 			y: 0.0d
 			width: 1.562d
 			height: 1.562d
@@ -132,8 +132,8 @@
 		}
 		{
 			id: "54D7A989606C330F"
-			x: 19.726666593434654d
-			y: 3.346d
+			x: 18.005008333647922d
+			y: 3.0975d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -152,10 +152,10 @@
 		}
 		{
 			id: "6CC7E05E82C0A9C3"
-			x: 21.972856006025705d
-			y: 3.346d
-			width: 2.13d
-			height: 2.13d
+			x: 19.967132183614794d
+			y: 3.0975d
+			width: 1.562d
+			height: 1.562d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
@@ -172,7 +172,7 @@
 		}
 		{
 			id: "33169883E5E101CB"
-			x: 9.515096282090592d
+			x: 7.00413747906606d
 			y: 0.0d
 			width: 1.562d
 			height: 1.562d
@@ -192,8 +192,8 @@
 		}
 		{
 			id: "0C2EB3DFE23C05EB"
-			x: -0.8613433942937796d
-			y: 6.692d
+			x: 11.25413720708572d
+			y: 6.195d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -212,8 +212,8 @@
 		}
 		{
 			id: "4D580049DD4E2F64"
-			x: 24.05065660570622d
-			y: 6.692d
+			x: -2.0338627929142774d
+			y: 6.195d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -232,8 +232,8 @@
 		}
 		{
 			id: "25CF3018D92A26ED"
-			x: -10.097765147681049d
-			y: 12.816000000000003d
+			x: 17.06071837560983d
+			y: 12.319000000000003d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -252,8 +252,8 @@
 		}
 		{
 			id: "6F9B1EA25931C724"
-			x: -5.832866251449847d
-			y: 12.816000000000003d
+			x: -3.4752089805136244d
+			y: 12.319000000000003d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -272,8 +272,8 @@
 		}
 		{
 			id: "26C981185B150598"
-			x: 26.895083576209263d
-			y: 12.816000000000003d
+			x: 25.53679101948638d
+			y: 12.319000000000003d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -292,7 +292,7 @@
 		}
 		{
 			id: "148477C6DFFD8E95"
-			x: 16.935703614455402d
+			x: 14.972740190259671d
 			y: 0.0d
 			width: 1.562d
 			height: 1.562d
@@ -312,7 +312,7 @@
 		}
 		{
 			id: "6C2BC0E89F84BF14"
-			x: 14.862821738151961d
+			x: 12.869570130836458d
 			y: 0.0d
 			width: 1.562d
 			height: 1.562d
@@ -332,8 +332,8 @@
 		}
 		{
 			id: "7F4F91F2673E39FD"
-			x: 15.198932986769098d
-			y: 15.878000000000004d
+			x: 0.6620528871755234d
+			y: 15.381000000000004d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -352,8 +352,8 @@
 		}
 		{
 			id: "2F43D95D157E2208"
-			x: 0.29255811160436096d
-			y: 15.878000000000004d
+			x: 9.133517545362281d
+			y: 15.381000000000004d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -372,8 +372,8 @@
 		}
 		{
 			id: "3460730A4E643A3D"
-			x: 8.770204148208133d
-			y: 15.878000000000004d
+			x: 2.6624596892376537d
+			y: 15.381000000000004d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -392,8 +392,8 @@
 		}
 		{
 			id: "00E2663A8F0AC60D"
-			x: 10.449635276398123d
-			y: 3.346d
+			x: 8.457386438738922d
+			y: 3.0975d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -412,8 +412,8 @@
 		}
 		{
 			id: "306EB446F2C7A4B3"
-			x: 1.0672135101885623d
-			y: 18.940000000000005d
+			x: 3.967087952004114d
+			y: 18.443000000000005d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -432,8 +432,8 @@
 		}
 		{
 			id: "792F7A2A48584A4F"
-			x: 3.0634737752518184d
-			y: 18.940000000000005d
+			x: 8.096087742969722d
+			y: 18.443000000000005d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -452,8 +452,8 @@
 		}
 		{
 			id: "7C99918FDFB74A8F"
-			x: 25.695311540790097d
-			y: 22.286000000000005d
+			x: 6.8782365505975065d
+			y: 21.789000000000005d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -472,7 +472,7 @@
 		}
 		{
 			id: "3CC9C26C1BF8C881"
-			x: -27.959347186653797d
+			x: -25.53679101948638d
 			y: 0.0d
 			width: 1.562d
 			height: 1.562d
@@ -492,7 +492,7 @@
 		}
 		{
 			id: "59509D27A38F35E4"
-			x: -25.997347186653798d
+			x: -23.574791019486376d
 			y: 0.0d
 			width: 1.562d
 			height: 1.562d
@@ -512,8 +512,8 @@
 		}
 		{
 			id: "4537FAC8128832B3"
-			x: -1.357999999999997d
-			y: 36.206d
+			x: -1.5d
+			y: 35.709d
 			width: 2.698d
 			height: 2.698d
 			rotation: 0.0d
@@ -532,8 +532,8 @@
 		}
 		{
 			id: "17BC09F69338FE8A"
-			x: -1.357999999999997d
-			y: 36.206d
+			x: -1.5d
+			y: 35.709d
 			width: 3.9899999999999998d
 			height: 3.9899999999999998d
 			rotation: 0.0d
@@ -553,8 +553,8 @@
 		}
 		{
 			id: "795393D070545444"
-			x: 15.334326551709669d
-			y: 3.346d
+			x: 15.970718695220043d
+			y: 3.0975d
 			width: 1.6329999999999998d
 			height: 1.6329999999999998d
 			rotation: 0.0d
@@ -573,8 +573,8 @@
 		}
 		{
 			id: "6EE5B1297B30FF26"
-			x: 20.205558548346442d
-			y: 6.692d
+			x: 18.057865765148804d
+			y: 6.195d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -593,8 +593,8 @@
 		}
 		{
 			id: "210E4686B883F4B9"
-			x: 22.118263522041783d
-			y: 6.692d
+			x: 19.978348449790914d
+			y: 6.195d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -613,8 +613,8 @@
 		}
 		{
 			id: "268AB19DB877E8D5"
-			x: 22.87191838791068d
-			y: 25.632000000000005d
+			x: 22.030084438689016d
+			y: 25.135000000000005d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -633,8 +633,8 @@
 		}
 		{
 			id: "7318EC0B7E7D6480"
-			x: 20.212292064810452d
-			y: 28.978000000000005d
+			x: 21.043807013992478d
+			y: 28.481000000000005d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -653,8 +653,8 @@
 		}
 		{
 			id: "1C09F38CBDE0F345"
-			x: 15.790975811237036d
-			y: 25.632000000000005d
+			x: 11.009567937422226d
+			y: 25.135000000000005d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -673,8 +673,8 @@
 		}
 		{
 			id: "60F61542E343FB82"
-			x: 23.00817418945653d
-			y: 9.754000000000001d
+			x: 12.828121247598332d
+			y: 9.257000000000001d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -693,8 +693,8 @@
 		}
 		{
 			id: "34F14F2D025BD3C9"
-			x: 13.034538837514692d
-			y: 9.754000000000001d
+			x: 21.28221522017025d
+			y: 9.257000000000001d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -713,8 +713,8 @@
 		}
 		{
 			id: "5317F02B9C3BA192"
-			x: 26.820009883803717d
-			y: 9.754000000000001d
+			x: 25.089524140933477d
+			y: 9.257000000000001d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -733,8 +733,8 @@
 		}
 		{
 			id: "43D68238B26BFB4F"
-			x: 6.732974022520242d
-			y: 25.632000000000005d
+			x: 23.957857412882333d
+			y: 25.135000000000005d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -753,8 +753,8 @@
 		}
 		{
 			id: "38A5895124CA24C3"
-			x: 8.088490036572406d
-			y: 28.978000000000005d
+			x: 9.15143730269326d
+			y: 28.481000000000005d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -773,8 +773,8 @@
 		}
 		{
 			id: "508ABBBEAB2A1E88"
-			x: 24.9280839418669d
-			y: 9.754000000000001d
+			x: 23.18003170648406d
+			y: 9.257000000000001d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -793,8 +793,8 @@
 		}
 		{
 			id: "1A7560AE080A0CE6"
-			x: 23.712990878545202d
-			y: 12.816000000000003d
+			x: 21.945641284326534d
+			y: 12.319000000000003d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -813,8 +813,8 @@
 		}
 		{
 			id: "67483A7B3AAD55B1"
-			x: 25.577417226196513d
-			y: 15.878000000000004d
+			x: 24.62850191214718d
+			y: 15.381000000000004d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -833,8 +833,8 @@
 		}
 		{
 			id: "5EE2F576D58F2C27"
-			x: 9.78049408838572d
-			y: 18.940000000000005d
+			x: 18.08125647127715d
+			y: 18.443000000000005d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -853,8 +853,8 @@
 		}
 		{
 			id: "3A9962BDF21E6D8C"
-			x: 24.694877552427098d
-			y: 18.940000000000005d
+			x: 23.9793844951432d
+			y: 18.443000000000005d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -873,8 +873,8 @@
 		}
 		{
 			id: "08A769E64EC1D3B4"
-			x: 15.051714943060237d
-			y: 32.608000000000004d
+			x: 13.948203337089282d
+			y: 32.111000000000004d
 			width: 1.917d
 			height: 1.917d
 			rotation: 0.0d
@@ -893,8 +893,8 @@
 		}
 		{
 			id: "1B9A539B7ECD1D3F"
-			x: 17.72148578161745d
-			y: 25.632000000000005d
+			x: 6.747937805968476d
+			y: 25.135000000000005d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -913,8 +913,8 @@
 		}
 		{
 			id: "782CD352C6ED30AC"
-			x: 14.859883146273855d
-			y: 28.978000000000005d
+			x: 18.29515446704781d
+			y: 28.481000000000005d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -933,8 +933,8 @@
 		}
 		{
 			id: "3BF0EBF95809AAD7"
-			x: 5.826148842070811d
-			y: 28.978000000000005d
+			x: 6.885084586081291d
+			y: 28.481000000000005d
 			width: 2.13d
 			height: 2.13d
 			rotation: 0.0d
@@ -953,8 +953,8 @@
 		}
 		{
 			id: "504A8EC3F4B73968"
-			x: 5.826148842070811d
-			y: 28.978000000000005d
+			x: 6.885084586081291d
+			y: 28.481000000000005d
 			width: 3.1500000000000004d
 			height: 3.1500000000000004d
 			rotation: 0.0d
@@ -974,8 +974,8 @@
 		}
 		{
 			id: "4C7736F702D85704"
-			x: 9.605650101371868d
-			y: 32.608000000000004d
+			x: 9.350104398374413d
+			y: 32.111000000000004d
 			width: 2.13d
 			height: 2.13d
 			rotation: 0.0d
@@ -994,8 +994,8 @@
 		}
 		{
 			id: "191E57AA61A90251"
-			x: 9.605650101371868d
-			y: 32.608000000000004d
+			x: 9.350104398374413d
+			y: 32.111000000000004d
 			width: 3.1500000000000004d
 			height: 3.1500000000000004d
 			rotation: 0.0d
@@ -1015,8 +1015,8 @@
 		}
 		{
 			id: "4277F34A2045C5C1"
-			x: 12.148164474760758d
-			y: 32.608000000000004d
+			x: 16.37199720301686d
+			y: 32.111000000000004d
 			width: 2.13d
 			height: 2.13d
 			rotation: 0.0d
@@ -1035,8 +1035,8 @@
 		}
 		{
 			id: "4DB3AFB929BA341E"
-			x: 12.148164474760758d
-			y: 32.608000000000004d
+			x: 16.37199720301686d
+			y: 32.111000000000004d
 			width: 3.1500000000000004d
 			height: 3.1500000000000004d
 			rotation: 0.0d
@@ -1056,8 +1056,8 @@
 		}
 		{
 			id: "5B40439B0880B816"
-			x: 17.50334207230529d
-			y: 32.608000000000004d
+			x: 18.910966404844885d
+			y: 32.111000000000004d
 			width: 2.13d
 			height: 2.13d
 			rotation: 0.0d
@@ -1076,8 +1076,8 @@
 		}
 		{
 			id: "7D76ECB8EA5C6EE1"
-			x: 17.50334207230529d
-			y: 32.608000000000004d
+			x: 18.910966404844885d
+			y: 32.111000000000004d
 			width: 3.1500000000000004d
 			height: 3.1500000000000004d
 			rotation: 0.0d
@@ -1097,8 +1097,8 @@
 		}
 		{
 			id: "18932CB84777C55D"
-			x: 1.642000000000003d
-			y: 35.922000000000004d
+			x: 1.5d
+			y: 35.425000000000004d
 			width: 2.13d
 			height: 2.13d
 			rotation: 0.0d
@@ -1117,8 +1117,8 @@
 		}
 		{
 			id: "6929EF21C4A53105"
-			x: 1.642000000000003d
-			y: 35.922000000000004d
+			x: 1.5d
+			y: 35.425000000000004d
 			width: 3.1500000000000004d
 			height: 3.1500000000000004d
 			rotation: 0.0d
@@ -1138,8 +1138,8 @@
 		}
 		{
 			id: "5BCB0FCE142AEF90"
-			x: 27.959347186653797d
-			y: 22.286000000000005d
+			x: 24.491629051621786d
+			y: 21.789000000000005d
 			width: 2.13d
 			height: 2.13d
 			rotation: 0.0d
@@ -1158,8 +1158,8 @@
 		}
 		{
 			id: "4C8C62682D2CEF6C"
-			x: 27.959347186653797d
-			y: 22.286000000000005d
+			x: 24.491629051621786d
+			y: 21.789000000000005d
 			width: 3.1500000000000004d
 			height: 3.1500000000000004d
 			rotation: 0.0d
@@ -1179,7 +1179,7 @@
 		}
 		{
 			id: "1F8D143B19898E7B"
-			x: -18.697824078265d
+			x: -16.275267911097586d
 			y: 0.0d
 			width: 1.6329999999999998d
 			height: 1.6329999999999998d
@@ -1199,7 +1199,7 @@
 		}
 		{
 			id: "71D3CDE88AA25F2D"
-			x: -21.43534719115989d
+			x: -19.012791023992477d
 			y: 3.0975d
 			width: 1.562d
 			height: 1.562d
@@ -1219,7 +1219,7 @@
 		}
 		{
 			id: "4F0235FB7D58A81D"
-			x: -23.435347186653793d
+			x: -21.01279101948638d
 			y: 3.0975d
 			width: 1.562d
 			height: 1.562d
@@ -1239,7 +1239,7 @@
 		}
 		{
 			id: "757952814E6F1B5F"
-			x: -15.793542344776254d
+			x: -13.370986177608836d
 			y: 3.0975d
 			width: 1.562d
 			height: 1.562d
@@ -1259,7 +1259,7 @@
 		}
 		{
 			id: "34E450D695573865"
-			x: -17.780201331137793d
+			x: -15.357645163970375d
 			y: 3.0975d
 			width: 1.562d
 			height: 1.562d
@@ -1279,8 +1279,8 @@
 		}
 		{
 			id: "2DA97FECC27DEC60"
-			x: 6.006770539974216d
-			y: 22.286000000000005d
+			x: 4.883426565415796d
+			y: 21.789000000000005d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -1299,8 +1299,8 @@
 		}
 		{
 			id: "125C912E721B05B2"
-			x: 4.0801985414319795d
-			y: 22.286000000000005d
+			x: 13.483869654110507d
+			y: 21.789000000000005d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -1319,7 +1319,7 @@
 		}
 		{
 			id: "6EA21596635DF778"
-			x: -17.53895935229427d
+			x: -15.116403185126853d
 			y: 6.337d
 			width: 1.917d
 			height: 1.917d
@@ -1339,7 +1339,7 @@
 		}
 		{
 			id: "68343DCA2136E615"
-			x: 1.642000000000003d
+			x: 1.5d
 			y: -3.8139999999999996d
 			width: 1.6329999999999998d
 			height: 1.6329999999999998d
@@ -1359,7 +1359,7 @@
 		}
 		{
 			id: "787D07407D938F03"
-			x: -12.209538494873222d
+			x: -9.786982327705804d
 			y: 0.0d
 			width: 1.562d
 			height: 1.562d
@@ -1379,7 +1379,7 @@
 		}
 		{
 			id: "6C55ED16441DF120"
-			x: -12.500707402538524d
+			x: -10.078151235371106d
 			y: 2.9909999999999997d
 			width: 1.42d
 			height: 1.42d
@@ -1399,7 +1399,7 @@
 		}
 		{
 			id: "56DF74EC7D0BFA0B"
-			x: -10.67767683726743d
+			x: -8.255120670100013d
 			y: 2.9909999999999997d
 			width: 1.42d
 			height: 1.42d
@@ -1419,7 +1419,7 @@
 		}
 		{
 			id: "4F559C993B752F68"
-			x: -12.947542344776254d
+			x: -10.524986177608836d
 			y: 6.266d
 			width: 2.13d
 			height: 2.13d
@@ -1439,7 +1439,7 @@
 		}
 		{
 			id: "668543C5BB6C3A1B"
-			x: -12.947542344776254d
+			x: -10.524986177608836d
 			y: 6.266d
 			width: 3.1500000000000004d
 			height: 3.1500000000000004d
@@ -1460,7 +1460,7 @@
 		}
 		{
 			id: "05373D2EB7D9C234"
-			x: -10.659765147681046d
+			x: -8.237208980513628d
 			y: 6.266d
 			width: 1.562d
 			height: 1.562d
@@ -1479,12 +1479,12 @@
 			text_v_align: "middle"
 		}
 	]
-	order_index: 10
+	order_index: 15
 	quest_links: [
 		{
 			id: "60E08D8D1D93CA04"
 			linked_quest: "42B0F8D5EBA5743A"
-			x: 6.016047473482583d
+			x: 5.009745344065678d
 			y: 0.0d
 			shape: "diamond"
 			size: 1.1d
@@ -1492,23 +1492,23 @@
 		{
 			id: "615F75FCB6A4C52F"
 			linked_quest: "19D40E27EB440236"
-			x: 19.726666593434654d
-			y: 3.346d
+			x: 18.005008333647922d
+			y: 3.0975d
 			shape: "diamond"
 			size: 1.1d
 		}
 		{
 			id: "1DDBA7F9BEFA1ED4"
 			linked_quest: "206F2C5330252AD8"
-			x: 21.972856006025705d
-			y: 3.346d
+			x: 19.967132183614794d
+			y: 3.0975d
 			shape: "diamond"
-			size: 1.5d
+			size: 1.1d
 		}
 		{
 			id: "1569D571E0D08129"
 			linked_quest: "464E69D570FFC763"
-			x: 9.515096282090592d
+			x: 7.00413747906606d
 			y: 0.0d
 			shape: "diamond"
 			size: 1.1d
@@ -1516,47 +1516,47 @@
 		{
 			id: "604DF7090D3A9D45"
 			linked_quest: "0DFC7B4780C56E19"
-			x: -0.8613433942937796d
-			y: 6.692d
+			x: 11.25413720708572d
+			y: 6.195d
 			shape: "diamond"
 			size: 1.1d
 		}
 		{
 			id: "4111F2944813509E"
 			linked_quest: "29E1854DCD2F67C7"
-			x: 24.05065660570622d
-			y: 6.692d
+			x: -2.0338627929142774d
+			y: 6.195d
 			shape: "diamond"
 			size: 1.1d
 		}
 		{
 			id: "7C7FC307DDF2749D"
 			linked_quest: "5FE115926EB53A16"
-			x: -10.097765147681049d
-			y: 12.816000000000003d
+			x: 17.06071837560983d
+			y: 12.319000000000003d
 			shape: "diamond"
 			size: 1.1d
 		}
 		{
 			id: "3B8AA3EFF497CC42"
 			linked_quest: "1C0DFB09516BC3EC"
-			x: -5.832866251449847d
-			y: 12.816000000000003d
+			x: -3.4752089805136244d
+			y: 12.319000000000003d
 			shape: "diamond"
 			size: 1.1d
 		}
 		{
 			id: "14D6968174EB620E"
 			linked_quest: "375547BF5858C6A7"
-			x: 26.895083576209263d
-			y: 12.816000000000003d
+			x: 25.53679101948638d
+			y: 12.319000000000003d
 			shape: "diamond"
 			size: 1.1d
 		}
 		{
 			id: "51B45C4A3E303945"
 			linked_quest: "6F70A5AF428ED07E"
-			x: 16.935703614455402d
+			x: 14.972740190259671d
 			y: 0.0d
 			shape: "diamond"
 			size: 1.1d
@@ -1564,7 +1564,7 @@
 		{
 			id: "5F079B6233200C93"
 			linked_quest: "547D07E58709D6B4"
-			x: 14.862821738151961d
+			x: 12.869570130836458d
 			y: 0.0d
 			shape: "diamond"
 			size: 1.1d
@@ -1573,7 +1573,7 @@
 	quests: [
 		{
 			id: "6B2C6FF649C70D95"
-			x: -1.357999999999997d
+			x: -1.5d
 			y: -3.8139999999999996d
 			shape: "gear"
 			size: 1.9d
@@ -1601,8 +1601,8 @@
 		}
 		{
 			id: "62F1F0EC10399787"
-			x: 15.198932986769098d
-			y: 15.878000000000004d
+			x: 0.6620528871755234d
+			y: 15.381000000000004d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["42B0F8D5EBA5743A"]
@@ -1630,8 +1630,8 @@
 		}
 		{
 			id: "1F8BF05475242468"
-			x: 0.29255811160436096d
-			y: 15.878000000000004d
+			x: 9.133517545362281d
+			y: 15.381000000000004d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["42B0F8D5EBA5743A"]
@@ -1647,17 +1647,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:torch"
 					}
-					count: 1
+					count: 16
 					id: "2D7E5F6C875782B1"
 				}
 			]
 		}
 		{
 			id: "678C2EE14A417D11"
-			x: 8.770204148208133d
-			y: 15.878000000000004d
+			x: 2.6624596892376537d
+			y: 15.381000000000004d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["42B0F8D5EBA5743A"]
@@ -1673,17 +1673,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:torch"
 					}
-					count: 1
+					count: 16
 					id: "28733FC434216E58"
 				}
 			]
 		}
 		{
 			id: "384C55962242E794"
-			x: 10.449635276398123d
-			y: 3.346d
+			x: 8.457386438738922d
+			y: 3.0975d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["464E69D570FFC763"]
@@ -1699,17 +1699,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:ender_pearl"
 					}
-					count: 1
+					count: 4
 					id: "6E8A65D147DC3650"
 				}
 			]
 		}
 		{
 			id: "3FE53DDD3079E1E5"
-			x: 1.0672135101885623d
-			y: 18.940000000000005d
+			x: 3.967087952004114d
+			y: 18.443000000000005d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["464E69D570FFC763"]
@@ -1725,17 +1725,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:experience_bottle"
 					}
-					count: 1
+					count: 4
 					id: "53327D899F86AB79"
 				}
 			]
 		}
 		{
 			id: "70E295B68D3266EC"
-			x: 3.0634737752518184d
-			y: 18.940000000000005d
+			x: 8.096087742969722d
+			y: 18.443000000000005d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["464E69D570FFC763"]
@@ -1751,17 +1751,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "aether:zanite_gemstone"
 					}
-					count: 1
+					count: 2
 					id: "7455FC403D2A332E"
 				}
 			]
 		}
 		{
 			id: "1ECF98FAB0C29C06"
-			x: 25.695311540790097d
-			y: 22.286000000000005d
+			x: 6.8782365505975065d
+			y: 21.789000000000005d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["464E69D570FFC763"]
@@ -1777,16 +1777,16 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:ender_pearl"
 					}
-					count: 1
+					count: 4
 					id: "41734957EC74968B"
 				}
 			]
 		}
 		{
 			id: "2906FDFE11A99A35"
-			x: -27.959347186653797d
+			x: -25.53679101948638d
 			y: 0.0d
 			shape: "diamond"
 			size: 1.1d
@@ -1803,16 +1803,16 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:redstone"
 					}
-					count: 1
+					count: 4
 					id: "62C3F435CC7CCE63"
 				}
 			]
 		}
 		{
 			id: "31ED238994A4E57E"
-			x: -25.997347186653798d
+			x: -23.574791019486376d
 			y: 0.0d
 			shape: "diamond"
 			size: 1.1d
@@ -1829,17 +1829,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:iron_nugget"
 					}
-					count: 1
+					count: 9
 					id: "4E1FA7C6B35809B0"
 				}
 			]
 		}
 		{
 			id: "58FA37453ABE2DCC"
-			x: -1.357999999999997d
-			y: 36.206d
+			x: -1.5d
+			y: 35.709d
 			shape: "gear"
 			size: 1.9d
 			dependencies: ["42B0F8D5EBA5743A", "19D40E27EB440236", "206F2C5330252AD8", "464E69D570FFC763", "0DFC7B4780C56E19", "29E1854DCD2F67C7", "5FE115926EB53A16", "1C0DFB09516BC3EC", "375547BF5858C6A7", "6F70A5AF428ED07E", "547D07E58709D6B4", "2906FDFE11A99A35", "31ED238994A4E57E"]
@@ -1874,8 +1874,8 @@
 		}
 		{
 			id: "3F6BD2C2E13FF051"
-			x: 15.334326551709669d
-			y: 3.346d
+			x: 15.970718695220043d
+			y: 3.0975d
 			shape: "rsquare"
 			size: 1.15d
 			dependencies: ["6F70A5AF428ED07E"]
@@ -1896,17 +1896,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:ender_pearl"
 					}
-					count: 1
+					count: 4
 					id: "3BEA37D1940EAA37"
 				}
 			]
 		}
 		{
 			id: "30C0A89773AF56B9"
-			x: 20.205558548346442d
-			y: 6.692d
+			x: 18.057865765148804d
+			y: 6.195d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["3F6BD2C2E13FF051"]
@@ -1928,7 +1928,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "0402B6D6AC65E236"
@@ -1937,8 +1937,8 @@
 		}
 		{
 			id: "56453AF83ECCC975"
-			x: 22.118263522041783d
-			y: 6.692d
+			x: 19.978348449790914d
+			y: 6.195d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["3F6BD2C2E13FF051"]
@@ -1963,7 +1963,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "4B9FF66E2429C1FB"
@@ -1972,8 +1972,8 @@
 		}
 		{
 			id: "4474BBEC96B70742"
-			x: 22.87191838791068d
-			y: 25.632000000000005d
+			x: 22.030084438689016d
+			y: 25.135000000000005d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["3F6BD2C2E13FF051"]
@@ -1998,17 +1998,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:emerald"
 					}
-					count: 1
+					count: 2
 					id: "328FD5E0C593CDF4"
 				}
 			]
 		}
 		{
 			id: "50827D37914AA147"
-			x: 20.212292064810452d
-			y: 28.978000000000005d
+			x: 21.043807013992478d
+			y: 28.481000000000005d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["56453AF83ECCC975"]
@@ -2033,17 +2033,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:experience_bottle"
 					}
-					count: 1
+					count: 8
 					id: "176CB5B4ED57CEA5"
 				}
 			]
 		}
 		{
 			id: "2EE6596B96B8F959"
-			x: 15.790975811237036d
-			y: 25.632000000000005d
+			x: 11.009567937422226d
+			y: 25.135000000000005d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["30C0A89773AF56B9"]
@@ -2064,7 +2064,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "738485E6A38A090F"
@@ -2073,8 +2073,8 @@
 		}
 		{
 			id: "71C05F03A676971B"
-			x: 23.00817418945653d
-			y: 9.754000000000001d
+			x: 12.828121247598332d
+			y: 9.257000000000001d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["30C0A89773AF56B9"]
@@ -2095,17 +2095,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "tfmg:steel_ingot"
 					}
-					count: 1
+					count: 4
 					id: "6423FBC6185A0D25"
 				}
 			]
 		}
 		{
 			id: "6E40B0A506E114B8"
-			x: 13.034538837514692d
-			y: 9.754000000000001d
+			x: 21.28221522017025d
+			y: 9.257000000000001d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["30C0A89773AF56B9"]
@@ -2126,7 +2126,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "7F8481AB72E72D4F"
@@ -2135,8 +2135,8 @@
 		}
 		{
 			id: "77EE7CE8F680FD6E"
-			x: 26.820009883803717d
-			y: 9.754000000000001d
+			x: 25.089524140933477d
+			y: 9.257000000000001d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["30C0A89773AF56B9"]
@@ -2157,17 +2157,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "tfmg:steel_ingot"
 					}
-					count: 1
+					count: 4
 					id: "26545302C1E5A85A"
 				}
 			]
 		}
 		{
 			id: "5144DB3335699FE3"
-			x: 6.732974022520242d
-			y: 25.632000000000005d
+			x: 23.957857412882333d
+			y: 25.135000000000005d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["30C0A89773AF56B9"]
@@ -2188,17 +2188,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "tfmg:steel_ingot"
 					}
-					count: 1
+					count: 4
 					id: "59A2CD22D730422A"
 				}
 			]
 		}
 		{
 			id: "5472C8544EFE97F0"
-			x: 8.088490036572406d
-			y: 28.978000000000005d
+			x: 9.15143730269326d
+			y: 28.481000000000005d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["71C05F03A676971B"]
@@ -2219,7 +2219,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "1038AECD4548E5AC"
@@ -2228,8 +2228,8 @@
 		}
 		{
 			id: "7B114A3875632B0F"
-			x: 24.9280839418669d
-			y: 9.754000000000001d
+			x: 23.18003170648406d
+			y: 9.257000000000001d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["30C0A89773AF56B9"]
@@ -2254,17 +2254,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "tfmg:steel_ingot"
 					}
-					count: 1
+					count: 4
 					id: "22ADF96CDF99971B"
 				}
 			]
 		}
 		{
 			id: "6447E9EC312CFD92"
-			x: 23.712990878545202d
-			y: 12.816000000000003d
+			x: 21.945641284326534d
+			y: 12.319000000000003d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["7B114A3875632B0F"]
@@ -2295,7 +2295,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "39F52C30EA7E4807"
@@ -2304,8 +2304,8 @@
 		}
 		{
 			id: "14AF99C20468C269"
-			x: 25.577417226196513d
-			y: 15.878000000000004d
+			x: 24.62850191214718d
+			y: 15.381000000000004d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["6447E9EC312CFD92"]
@@ -2327,7 +2327,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "4A3B28903792951D"
@@ -2336,8 +2336,8 @@
 		}
 		{
 			id: "1329BF9B1BB06EB4"
-			x: 9.78049408838572d
-			y: 18.940000000000005d
+			x: 18.08125647127715d
+			y: 18.443000000000005d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["14AF99C20468C269"]
@@ -2362,17 +2362,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "tfmg:steel_ingot"
 					}
-					count: 1
+					count: 4
 					id: "2001FC0E3E5CD7FD"
 				}
 			]
 		}
 		{
 			id: "13E050B41E3CC804"
-			x: 24.694877552427098d
-			y: 18.940000000000005d
+			x: 23.9793844951432d
+			y: 18.443000000000005d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["14AF99C20468C269"]
@@ -2394,17 +2394,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "tfmg:steel_ingot"
 					}
-					count: 1
+					count: 4
 					id: "3B43205D721B2E91"
 				}
 			]
 		}
 		{
 			id: "5E4F8DDF4AB6AFD7"
-			x: 15.051714943060237d
-			y: 32.608000000000004d
+			x: 13.948203337089282d
+			y: 32.111000000000004d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["13E050B41E3CC804", "1329BF9B1BB06EB4"]
@@ -2426,7 +2426,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "0778D1104A759397"
@@ -2435,8 +2435,8 @@
 		}
 		{
 			id: "5A6E537C23D56F58"
-			x: 17.72148578161745d
-			y: 25.632000000000005d
+			x: 6.747937805968476d
+			y: 25.135000000000005d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["30C0A89773AF56B9"]
@@ -2461,17 +2461,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:emerald"
 					}
-					count: 1
+					count: 2
 					id: "50948124CD707CC0"
 				}
 			]
 		}
 		{
 			id: "2E2EE391511BFE69"
-			x: 14.859883146273855d
-			y: 28.978000000000005d
+			x: 18.29515446704781d
+			y: 28.481000000000005d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["6E40B0A506E114B8"]
@@ -2496,7 +2496,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "62E4AFDFF47E753B"
@@ -2505,8 +2505,8 @@
 		}
 		{
 			id: "6F9301A88A2F1C28"
-			x: 5.826148842070811d
-			y: 28.978000000000005d
+			x: 6.885084586081291d
+			y: 28.481000000000005d
 			shape: "octagon"
 			size: 1.5d
 			dependencies: ["71C05F03A676971B"]
@@ -2540,8 +2540,8 @@
 		}
 		{
 			id: "102EC2E86B902D77"
-			x: 9.605650101371868d
-			y: 32.608000000000004d
+			x: 9.350104398374413d
+			y: 32.111000000000004d
 			shape: "octagon"
 			size: 1.5d
 			dependencies: ["6E40B0A506E114B8"]
@@ -2575,8 +2575,8 @@
 		}
 		{
 			id: "541FA0E9FF156A75"
-			x: 12.148164474760758d
-			y: 32.608000000000004d
+			x: 16.37199720301686d
+			y: 32.111000000000004d
 			shape: "octagon"
 			size: 1.5d
 			dependencies: ["6E40B0A506E114B8"]
@@ -2610,8 +2610,8 @@
 		}
 		{
 			id: "04E5A5DF0B13F811"
-			x: 17.50334207230529d
-			y: 32.608000000000004d
+			x: 18.910966404844885d
+			y: 32.111000000000004d
 			shape: "octagon"
 			size: 1.5d
 			dependencies: ["77EE7CE8F680FD6E"]
@@ -2645,8 +2645,8 @@
 		}
 		{
 			id: "5A1BA5162D022D2A"
-			x: 1.642000000000003d
-			y: 35.922000000000004d
+			x: 1.5d
+			y: 35.425000000000004d
 			shape: "octagon"
 			size: 1.5d
 			dependencies: ["6F9301A88A2F1C28", "102EC2E86B902D77", "541FA0E9FF156A75", "04E5A5DF0B13F811"]
@@ -2682,8 +2682,8 @@
 		}
 		{
 			id: "3D3C01250FB80443"
-			x: 27.959347186653797d
-			y: 22.286000000000005d
+			x: 24.491629051621786d
+			y: 21.789000000000005d
 			shape: "octagon"
 			size: 1.5d
 			dependencies: ["547D07E58709D6B4"]
@@ -2717,7 +2717,7 @@
 		}
 		{
 			id: "62E29AEC2023EA99"
-			x: -18.697824078265d
+			x: -16.275267911097586d
 			y: 0.0d
 			shape: "rsquare"
 			size: 1.15d
@@ -2739,16 +2739,16 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:torch"
 					}
-					count: 1
+					count: 16
 					id: "44556FEBCB618C05"
 				}
 			]
 		}
 		{
 			id: "13998483E7C8AA31"
-			x: -21.43534719115989d
+			x: -19.012791023992477d
 			y: 3.0975d
 			shape: "diamond"
 			size: 1.1d
@@ -2770,16 +2770,16 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:andesite_alloy"
 					}
-					count: 1
+					count: 4
 					id: "303C23DB62DE1CE6"
 				}
 			]
 		}
 		{
 			id: "5382A7679D6428E1"
-			x: -23.435347186653793d
+			x: -21.01279101948638d
 			y: 3.0975d
 			shape: "diamond"
 			size: 1.1d
@@ -2801,16 +2801,16 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:andesite_alloy"
 					}
-					count: 1
+					count: 4
 					id: "45F48AD4FB69B202"
 				}
 			]
 		}
 		{
 			id: "611F3D5D4C452FE1"
-			x: -15.793542344776254d
+			x: -13.370986177608836d
 			y: 3.0975d
 			shape: "diamond"
 			size: 1.1d
@@ -2832,16 +2832,16 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:iron_nugget"
 					}
-					count: 1
+					count: 9
 					id: "5E4AA3F946C55767"
 				}
 			]
 		}
 		{
 			id: "14E2C4E021BBBD5F"
-			x: -17.780201331137793d
+			x: -15.357645163970375d
 			y: 3.0975d
 			shape: "diamond"
 			size: 1.1d
@@ -2864,17 +2864,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:iron_nugget"
 					}
-					count: 1
+					count: 9
 					id: "4D3932A7ECAACE5C"
 				}
 			]
 		}
 		{
 			id: "712D2C656CEAF928"
-			x: 6.006770539974216d
-			y: 22.286000000000005d
+			x: 4.883426565415796d
+			y: 21.789000000000005d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["384C55962242E794"]
@@ -2896,17 +2896,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:brass_ingot"
 					}
-					count: 1
+					count: 4
 					id: "6586ECDD88A9142D"
 				}
 			]
 		}
 		{
 			id: "5FEC4C28D9C794E0"
-			x: 4.0801985414319795d
-			y: 22.286000000000005d
+			x: 13.483869654110507d
+			y: 21.789000000000005d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["384C55962242E794"]
@@ -2935,7 +2935,7 @@
 		}
 		{
 			id: "3471632700279535"
-			x: -17.53895935229427d
+			x: -15.116403185126853d
 			y: 6.337d
 			shape: "hexagon"
 			size: 1.35d
@@ -2970,7 +2970,7 @@
 		}
 		{
 			id: "7E65B699F17D86A2"
-			x: 1.642000000000003d
+			x: 1.5d
 			y: -3.8139999999999996d
 			shape: "rsquare"
 			size: 1.15d
@@ -2992,16 +2992,16 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:emerald"
 					}
-					count: 1
+					count: 2
 					id: "4D88E088575EF0F5"
 				}
 			]
 		}
 		{
 			id: "64076A0635B732C7"
-			x: -12.209538494873222d
+			x: -9.786982327705804d
 			y: 0.0d
 			shape: "diamond"
 			size: 1.1d
@@ -3024,7 +3024,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "7E8A57439788535D"
@@ -3033,7 +3033,7 @@
 		}
 		{
 			id: "45DBB2DB2086EE3B"
-			x: -12.500707402538524d
+			x: -10.078151235371106d
 			y: 2.9909999999999997d
 			shape: "circle"
 			size: 1.0d
@@ -3059,7 +3059,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "16701ADEFCEFD7AC"
@@ -3068,7 +3068,7 @@
 		}
 		{
 			id: "03F59104E8E3A12F"
-			x: -10.67767683726743d
+			x: -8.255120670100013d
 			y: 2.9909999999999997d
 			shape: "circle"
 			size: 1.0d
@@ -3100,16 +3100,16 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "botania:terrasteel_nugget"
 					}
-					count: 1
+					count: 3
 					id: "02BD5D84B8131B3D"
 				}
 			]
 		}
 		{
 			id: "7B1846C87ED139F0"
-			x: -12.947542344776254d
+			x: -10.524986177608836d
 			y: 6.266d
 			shape: "octagon"
 			size: 1.5d
@@ -3144,7 +3144,7 @@
 		}
 		{
 			id: "22EC31C6C6CC2FA0"
-			x: -10.659765147681046d
+			x: -8.237208980513628d
 			y: 6.266d
 			shape: "diamond"
 			size: 1.1d
@@ -3167,7 +3167,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:diamond"
 					}
 					count: 1
 					id: "509DD6E11613F40F"

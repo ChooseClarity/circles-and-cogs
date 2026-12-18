@@ -10,12 +10,15 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'tfmg:crafting/materials/blast_furnace_output' })
   event.custom({"type": "minecraft:crafting_shaped", "category": "misc", "key": {"B": {"item": "tfmg:fireproof_bricks"}, "C": {"item": "tfmg:cast_iron_pipe"}, "Q": {"tag": "c:storage_blocks/cast_iron"}, "X": {"item": "thaumaturge:plate_thaumium"}}, "pattern": ["BCB", "CQC", "BXB"], "result": {"count": 1, "id": "tfmg:blast_furnace_output"}}).id("tfmg:crafting/materials/blast_furnace_output")
 
-  // Levitite blend needs sky-stuff: an ambrosium shard and an Aer crystal
+  // Levitite blend needs sky-stuff: quicksoil instead of end stone powder, an ambrosium shard and an Aer crystal
   event.remove({ id: 'aeronautics:mixing/levitite_blend' })
-  event.custom({"type": "create:mixing", "heat_requirement": "heated", "ingredients": [{"item": "aeronautics:end_stone_powder"}, {"item": "aeronautics:end_stone_powder"}, {"item": "aeronautics:end_stone_powder"}, {"item": "aeronautics:end_stone_powder"}, {"item": "create:zinc_nugget"}, {"item": "create:zinc_nugget"}, {"item": "aether:ambrosium_shard"}, {"item": "thaumaturge:crystal_aer"}, {"type": "neoforge:tag", "amount": 500, "tag": "c:water"}], "results": [{"amount": 500, "id": "aeronautics:levitite_blend"}]}).id("aeronautics:mixing/levitite_blend")
+  event.custom({"type": "create:mixing", "heat_requirement": "heated", "ingredients": [{"item": "aether:quicksoil"}, {"item": "aether:quicksoil"}, {"item": "aether:quicksoil"}, {"item": "aether:quicksoil"}, {"item": "create:zinc_nugget"}, {"item": "create:zinc_nugget"}, {"item": "aether:ambrosium_shard"}, {"type": "neoforge:components", "items": "thaumaturge:essentia_crystal", "components": {"thaumaturge:crystal_aspect": {"aspect": "thaumaturge:aer"}}}, {"type": "neoforge:tag", "amount": 500, "tag": "c:water"}], "results": [{"amount": 500, "id": "aeronautics:levitite_blend"}]}).id("aeronautics:mixing/levitite_blend")
 
   // Blood altar base needs thaumium OR steel (two roads)
   event.remove({ id: 'neovitae:ara_vitae' })
   event.custom({"type": "minecraft:crafting_shaped", "category": "misc", "key": {"f": {"item": "minecraft:furnace"}, "g": {"tag": "c:ingots/gold"}, "s": {"tag": "neovitae:vitae_stone"}, "T": [{"item": "thaumaturge:ingot_thaumium"}, {"item": "tfmg:steel_ingot"}]}, "pattern": ["s s", "sfs", "gTg"], "result": {"count": 1, "id": "neovitae:ara_vitae"}}).id("neovitae:ara_vitae")
+
+  // End stone powder is milled from end stone (it had no recipe)
+  event.custom({"type": "create:milling", "ingredients": [{"item": "minecraft:end_stone"}], "processing_time": 150, "results": [{"id": "aeronautics:end_stone_powder"}]}).id("circles_cogs:tier3/end_stone_powder_milling")
 
 })

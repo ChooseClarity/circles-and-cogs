@@ -132,7 +132,7 @@ ServerEvents.recipes(event => {
 
   // witchery:broom: infused for flight on a Thaumaturge infusion altar
   event.remove({ id: 'witchery:broom' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"amount": 20, "aspect": "thaumaturge:aer"}, {"amount": 12, "aspect": "thaumaturge:volatus"}, {"amount": 8, "aspect": "thaumaturge:herba"}], "catalyst": {"item": "minecraft:hay_block"}, "components": [{"item": "witchery:alder_log"}, {"item": "witchery:alder_log"}, {"item": "thaumaturge:crystal_aer"}], "instability": 3, "research": {"entry": "circles_cogs:borrowed_infusions"}, "result": {"count": 1, "id": "witchery:broom"}}).id("circles_cogs:crossmod/broom_infusion")
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"amount": 20, "aspect": "thaumaturge:aer"}, {"amount": 12, "aspect": "thaumaturge:volatus"}, {"amount": 8, "aspect": "thaumaturge:herba"}], "catalyst": {"item": "minecraft:hay_block"}, "components": [{"item": "witchery:alder_log"}, {"item": "witchery:alder_log"}, {"type": "neoforge:components", "items": "thaumaturge:essentia_crystal", "components": {"thaumaturge:crystal_aspect": {"aspect": "thaumaturge:aer"}}}], "instability": 3, "research": {"entry": "circles_cogs:borrowed_infusions"}, "result": {"count": 1, "id": "witchery:broom"}}).id("circles_cogs:crossmod/broom_infusion")
 
   // thaumaturge:bellows: built by Create mechanical crafters
   event.remove({ id: 'thaumaturge:arcane_workbench/bellows' })

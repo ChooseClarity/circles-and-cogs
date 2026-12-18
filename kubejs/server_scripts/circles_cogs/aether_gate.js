@@ -7,7 +7,7 @@ ServerEvents.tags('item', event => {
 })
 
 ServerEvents.recipes(event => {
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "minecraft:water_bucket"}, {"item": "botania:rune_air"}, {"item": "thaumaturge:crystal_aer"},
+  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "minecraft:water_bucket"}, {"item": "botania:rune_air"}, {"type": "neoforge:components", "items": "thaumaturge:essentia_crystal", "components": {"thaumaturge:crystal_aspect": {"aspect": "thaumaturge:aer"}}},
     {"item": "kubejs:glyphed_plate"}, {"tag": "c:dusts/glowstone"}, {"tag": "c:dusts/glowstone"}], "mana": 10000,
     "output": {"count": 1, "id": "kubejs:skyborn_water"}}).id('circles_cogs:aether_gate/skyborn_water')
 })

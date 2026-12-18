@@ -2,6 +2,21 @@
 // SPOILERS: recipe changes for this tier. Generated from the pack's own recipe files.
 
 ServerEvents.recipes(event => {
+  // Mincer: a iron ore block gives 2 raw iron, level with melting the block
+  event.remove({ id: 'farm_and_charm:mincer/raw_iron_from_deepslate_iron_ore' })
+  event.remove({ id: 'farm_and_charm:mincer/raw_iron_from_iron_ore' })
+  event.custom({"type": "farm_and_charm:mincer", "recipe_type": "METAL", "ingredient": {"tag": "c:ores/iron"}, "result": {"id": "minecraft:raw_iron", "count": 2}, "experience": 0.2}).id("farm_and_charm:mincer/raw_iron_from_deepslate_iron_ore")
+
+  // Mincer: a gold ore block gives 2 raw gold, level with melting the block
+  event.remove({ id: 'farm_and_charm:mincer/raw_gold_from_deepslate_gold_ore' })
+  event.remove({ id: 'farm_and_charm:mincer/raw_gold_from_gold_ore' })
+  event.custom({"type": "farm_and_charm:mincer", "recipe_type": "METAL", "ingredient": {"tag": "c:ores/gold"}, "result": {"id": "minecraft:raw_gold", "count": 2}, "experience": 0.2}).id("farm_and_charm:mincer/raw_gold_from_deepslate_gold_ore")
+
+  // Mincer: a copper ore block gives 4 raw copper, level with melting the block
+  event.remove({ id: 'farm_and_charm:mincer/raw_copper_from_copper_ore' })
+  event.remove({ id: 'farm_and_charm:mincer/raw_copper_from_deepslate_copper_ore' })
+  event.custom({"type": "farm_and_charm:mincer", "recipe_type": "METAL", "ingredient": {"tag": "c:ores/copper"}, "result": {"id": "minecraft:raw_copper", "count": 4}, "experience": 0.2}).id("farm_and_charm:mincer/raw_copper_from_copper_ore")
+
   // Crucible: dust a Create Basin instead of a cauldron
   event.remove({ id: 'thaumaturge:dust_trigger/cauldron_to_crucible' })
   event.custom({"type": "thaumaturge:dust_trigger_simple", "research": {"entry": "thaumaturge:unlock_alchemy", "stage": 0}, "result": {"count": 1, "id": "thaumaturge:crucible"}, "target": "create:basin"}).id("thaumaturge:dust_trigger/cauldron_to_crucible")

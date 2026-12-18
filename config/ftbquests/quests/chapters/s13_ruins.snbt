@@ -12,7 +12,7 @@
 		{
 			id: "553D608F90DB23BF"
 			x: 0.0d
-			y: -6.574d
+			y: -17.734490574643097d
 			width: 10.200000000000001d
 			height: 1.6150000000000002d
 			rotation: 0.0d
@@ -32,7 +32,7 @@
 		{
 			id: "3E170F398A6C1DE3"
 			x: 0.0d
-			y: -6.574d
+			y: -17.734490574643097d
 			width: 6.800000000000001d
 			height: 0.765d
 			rotation: 0.0d
@@ -52,7 +52,7 @@
 		{
 			id: "3123A590B181AE83"
 			x: 0.0d
-			y: -5.3165d
+			y: -16.476990574643096d
 			width: 15.200000000000001d
 			height: 0.45d
 			rotation: 0.0d
@@ -71,8 +71,8 @@
 		}
 		{
 			id: "7106F71C5DBC467F"
-			x: -0.088750000000001d
-			y: -3.175d
+			x: -1.3479210898236564d
+			y: 0.0d
 			width: 1.6329999999999998d
 			height: 1.6329999999999998d
 			rotation: 0.0d
@@ -91,8 +91,8 @@
 		}
 		{
 			id: "7E70D610DE740208"
-			x: -23.400496095740916d
-			y: 0.0d
+			x: -1.347921089823656d
+			y: -7.384789359463951d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -111,8 +111,8 @@
 		}
 		{
 			id: "03D85C515478D0B0"
-			x: -23.976610288532125d
-			y: 2.92d
+			x: -2.5455753550428772d
+			y: -11.012249111749146d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -131,8 +131,8 @@
 		}
 		{
 			id: "545F65DCC13228E1"
-			x: -24.14188357947297d
-			y: 6.0885d
+			x: -2.8915562139994906d
+			y: -14.193490574643095d
 			width: 1.917d
 			height: 1.917d
 			rotation: 0.0d
@@ -151,8 +151,8 @@
 		}
 		{
 			id: "07730AADA8D79A43"
-			x: -22.143803073401752d
-			y: 2.92d
+			x: -0.15026682460443408d
+			y: -11.012249111749146d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -171,8 +171,8 @@
 		}
 		{
 			id: "4E7C03057A29E87E"
-			x: -13.463301969059332d
-			y: 0.0d
+			x: 5.939584913477819d
+			y: -1.1947259666956926d
 			width: 1.6329999999999998d
 			height: 1.6329999999999998d
 			rotation: 0.0d
@@ -191,8 +191,8 @@
 		}
 		{
 			id: "6878B8D62B402F13"
-			x: -17.675771598342756d
-			y: 3.0975d
+			x: 2.1890407234894647d
+			y: -10.497328582519573d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -211,8 +211,8 @@
 		}
 		{
 			id: "41B4C96045A499EC"
-			x: -19.652803073401753d
-			y: 3.0975d
+			x: 4.3629638682435585d
+			y: -9.491564635714138d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -231,8 +231,8 @@
 		}
 		{
 			id: "59B91E17E1481BBA"
-			x: -7.857310180076272d
-			y: 3.0975d
+			x: 6.269852379551177d
+			y: -8.041985675659124d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -251,8 +251,8 @@
 		}
 		{
 			id: "356183832489E24F"
-			x: -15.060028689184403d
-			y: 6.1595d
+			x: 7.820542269977941d
+			y: -6.216372403435402d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -271,8 +271,8 @@
 		}
 		{
 			id: "7FA284D9DA526B3D"
-			x: -12.257426783143927d
-			y: 6.1595d
+			x: 8.942525003715517d
+			y: -4.100088466628735d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -291,8 +291,8 @@
 		}
 		{
 			id: "7894091230D224F3"
-			x: -8.027227145972628d
-			y: 6.1595d
+			x: 9.583337915128585d
+			y: -1.7920889500435444d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -311,8 +311,8 @@
 		}
 		{
 			id: "1A61FDF76BF3F5C1"
-			x: -6.053706997388279d
-			y: 6.1595d
+			x: 9.713017304691864d
+			y: 0.5997066540818718d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -331,8 +331,8 @@
 		}
 		{
 			id: "74D2CBCF65D8B848"
-			x: -15.509816198107092d
-			y: 3.0975d
+			x: 9.325499508277662d
+			y: 2.963460641588493d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -351,8 +351,8 @@
 		}
 		{
 			id: "6A09E1EBF3754E01"
-			x: -13.87109441676076d
-			y: 9.399000000000001d
+			x: 8.438904427351218d
+			y: 5.188646503144376d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -371,8 +371,8 @@
 		}
 		{
 			id: "7809A815CC31467B"
-			x: -9.546081262478634d
-			y: 9.399000000000001d
+			x: 7.094688262516988d
+			y: 7.1712170209796255d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -391,8 +391,8 @@
 		}
 		{
 			id: "51DC0A376D82F5B3"
-			x: -11.70665520378597d
-			y: 9.399000000000001d
+			x: 12.408859484339175d
+			y: 3.819551324881998d
 			width: 1.917d
 			height: 1.917d
 			rotation: 0.0d
@@ -411,8 +411,8 @@
 		}
 		{
 			id: "37B6478DE98DF298"
-			x: -7.370111822160187d
-			y: 9.399000000000001d
+			x: 5.355705067653663d
+			y: 8.81846940114913d
 			width: 1.917d
 			height: 1.917d
 			rotation: 0.0d
@@ -431,8 +431,8 @@
 		}
 		{
 			id: "159359117DB0D97D"
-			x: 1.1761026109657813d
-			y: 0.0d
+			x: -2.146357266636465d
+			y: 7.341499407832744d
 			width: 1.6329999999999998d
 			height: 1.6329999999999998d
 			rotation: 0.0d
@@ -451,8 +451,8 @@
 		}
 		{
 			id: "19560B8D13C2CD3C"
-			x: -0.9297069973882763d
-			y: 3.0975d
+			x: 3.3032677642120403d
+			y: 10.053379953145695d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -471,8 +471,8 @@
 		}
 		{
 			id: "35057EB12312BD8D"
-			x: 2.5361502502520317d
-			y: 3.0975d
+			x: 1.0333460393808318d
+			y: 10.818205632062456d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -491,8 +491,8 @@
 		}
 		{
 			id: "11426C331AB4919F"
-			x: 4.536150254758134d
-			y: 3.0975d
+			x: -1.3479210898236533d
+			y: 11.077184039195956d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -511,8 +511,8 @@
 		}
 		{
 			id: "0175579BE1B38A24"
-			x: 6.536150253606426d
-			y: 3.0975d
+			x: -3.7291882190281385d
+			y: 10.818205632062458d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -531,8 +531,8 @@
 		}
 		{
 			id: "19E7AD719293C467"
-			x: -0.4703788238075184d
-			y: 6.1595d
+			x: -5.999109943859345d
+			y: 10.053379953145699d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -551,8 +551,8 @@
 		}
 		{
 			id: "18DB3B63B088158E"
-			x: 1.5031215156827038d
-			y: 6.1595d
+			x: -8.051547247300967d
+			y: 8.818469401149136d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -571,8 +571,8 @@
 		}
 		{
 			id: "7B13A0AA67836373"
-			x: 10.433734154071605d
-			y: 0.0d
+			x: -8.208218485516422d
+			y: 2.7333923110858147d
 			width: 1.6329999999999998d
 			height: 1.6329999999999998d
 			rotation: 0.0d
@@ -591,8 +591,8 @@
 		}
 		{
 			id: "208C24C049DD2124"
-			x: 9.098150253606423d
-			y: 3.0975d
+			x: -9.790530442164297d
+			y: 7.171217020979631d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -611,8 +611,8 @@
 		}
 		{
 			id: "1B33850AA5BC8C90"
-			x: 11.098150239337112d
-			y: 3.0975d
+			x: -11.13474660699853d
+			y: 5.188646503144382d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -631,8 +631,8 @@
 		}
 		{
 			id: "095449A1E3E01EBD"
-			x: 13.098150225067801d
-			y: 3.0975d
+			x: -12.021341687924973d
+			y: 2.9634606415884974d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -651,8 +651,8 @@
 		}
 		{
 			id: "434662AA0B4382B5"
-			x: 15.098150210798497d
-			y: 3.0975d
+			x: -12.408859484339175d
+			y: 0.5997066540818751d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -671,8 +671,8 @@
 		}
 		{
 			id: "40C92B6880B0738C"
-			x: 19.604370338530497d
-			y: 0.0d
+			x: -7.4602299963580405d
+			y: -4.144248268956921d
 			width: 1.6329999999999998d
 			height: 1.6329999999999998d
 			rotation: 0.0d
@@ -691,8 +691,8 @@
 		}
 		{
 			id: "3497F4D9D2BB389C"
-			x: 17.660150210798502d
-			y: 3.0975d
+			x: -12.2791800947759d
+			y: -1.7920889500435375d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -711,8 +711,8 @@
 		}
 		{
 			id: "07E70C6BAA2BA671"
-			x: 20.141883573903375d
-			y: 3.0975d
+			x: -11.638367183362831d
+			y: -4.100088466628731d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -731,8 +731,8 @@
 		}
 		{
 			id: "40857EB3B646F5FB"
-			x: 22.141883578409466d
-			y: 3.0975d
+			x: -10.516384449625257d
+			y: -6.216372403435399d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -751,8 +751,8 @@
 		}
 		{
 			id: "789DD18BDC8B1E38"
-			x: 24.14188357947297d
-			y: 3.0975d
+			x: -8.965694559198493d
+			y: -8.041985675659122d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -771,8 +771,8 @@
 		}
 		{
 			id: "68D1A91076928F06"
-			x: 18.252017779638823d
-			y: 6.0885d
+			x: -7.05880604789088d
+			y: -9.491564635714132d
 			width: 1.42d
 			height: 1.42d
 			rotation: 0.0d
@@ -791,8 +791,8 @@
 		}
 		{
 			id: "451AC71242FE3A48"
-			x: -0.088750000000001d
-			y: 12.606500000000002d
+			x: -1.3479210898236564d
+			y: 14.284684039195957d
 			width: 2.698d
 			height: 2.698d
 			rotation: 0.0d
@@ -811,8 +811,8 @@
 		}
 		{
 			id: "65463B962A35366C"
-			x: -0.088750000000001d
-			y: 12.606500000000002d
+			x: -1.3479210898236564d
+			y: 14.284684039195957d
 			width: 3.9899999999999998d
 			height: 3.9899999999999998d
 			rotation: 0.0d
@@ -832,8 +832,8 @@
 		}
 		{
 			id: "78E58C1676F37E7A"
-			x: -3.4917069973882775d
-			y: 0.0d
+			x: -3.7058956320323984d
+			y: -6.998219055013029d
 			width: 1.562d
 			height: 1.562d
 			rotation: 0.0d
@@ -851,13 +851,13 @@
 			text_v_align: "middle"
 		}
 	]
-	order_index: 22
+	order_index: 27
 	quest_links: [ ]
 	quests: [
 		{
 			id: "323B6AA534521235"
-			x: -0.088750000000001d
-			y: -3.175d
+			x: -1.3479210898236564d
+			y: 0.0d
 			shape: "rsquare"
 			size: 1.15d
 			hide_lock_icon: true
@@ -881,8 +881,8 @@
 		}
 		{
 			id: "37A9E30B24F92A64"
-			x: -23.400496095740916d
-			y: 0.0d
+			x: -1.347921089823656d
+			y: -7.384789359463951d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["323B6AA534521235"]
@@ -904,17 +904,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:arrow"
 					}
-					count: 1
+					count: 16
 					id: "5759A7A4D6FAD04A"
 				}
 			]
 		}
 		{
 			id: "19C13C415C03A72B"
-			x: -23.976610288532125d
-			y: 2.92d
+			x: -2.5455753550428772d
+			y: -11.012249111749146d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["37A9E30B24F92A64"]
@@ -943,8 +943,8 @@
 		}
 		{
 			id: "028D6B10728FFD34"
-			x: -24.14188357947297d
-			y: 6.0885d
+			x: -2.8915562139994906d
+			y: -14.193490574643095d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["19C13C415C03A72B"]
@@ -982,8 +982,8 @@
 		}
 		{
 			id: "13302FB2FB1A3F4E"
-			x: -22.143803073401752d
-			y: 2.92d
+			x: -0.15026682460443408d
+			y: -11.012249111749146d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["37A9E30B24F92A64"]
@@ -1005,17 +1005,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:cooked_beef"
 					}
-					count: 1
+					count: 4
 					id: "0AFF950E3F5DFBED"
 				}
 			]
 		}
 		{
 			id: "79097B5C87CF3FCE"
-			x: -13.463301969059332d
-			y: 0.0d
+			x: 5.939584913477819d
+			y: -1.1947259666956926d
 			shape: "rsquare"
 			size: 1.15d
 			dependencies: ["323B6AA534521235"]
@@ -1036,17 +1036,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:bread"
 					}
-					count: 1
+					count: 4
 					id: "1654588F0AC8211C"
 				}
 			]
 		}
 		{
 			id: "42D768B266F51576"
-			x: -17.675771598342756d
-			y: 3.0975d
+			x: 2.1890407234894647d
+			y: -10.497328582519573d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["79097B5C87CF3FCE"]
@@ -1067,17 +1067,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:arrow"
 					}
-					count: 1
+					count: 16
 					id: "4F32DB89D1A2513D"
 				}
 			]
 		}
 		{
 			id: "54518E645346B0E6"
-			x: -19.652803073401753d
-			y: 3.0975d
+			x: 4.3629638682435585d
+			y: -9.491564635714138d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["79097B5C87CF3FCE"]
@@ -1098,17 +1098,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:cooked_beef"
 					}
-					count: 1
+					count: 4
 					id: "445A5E997D72FBA8"
 				}
 			]
 		}
 		{
 			id: "1357E41CE7CD265A"
-			x: -7.857310180076272d
-			y: 3.0975d
+			x: 6.269852379551177d
+			y: -8.041985675659124d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["79097B5C87CF3FCE"]
@@ -1129,17 +1129,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:cooked_beef"
 					}
-					count: 1
+					count: 4
 					id: "6F6B7B8BC27AB55A"
 				}
 			]
 		}
 		{
 			id: "6C4D575CF2EECC80"
-			x: -15.060028689184403d
-			y: 6.1595d
+			x: 7.820542269977941d
+			y: -6.216372403435402d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["79097B5C87CF3FCE"]
@@ -1160,17 +1160,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:cooked_beef"
 					}
-					count: 1
+					count: 4
 					id: "1360EB32C75443FF"
 				}
 			]
 		}
 		{
 			id: "4613E1C24B183D8A"
-			x: -12.257426783143927d
-			y: 6.1595d
+			x: 8.942525003715517d
+			y: -4.100088466628735d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["79097B5C87CF3FCE"]
@@ -1191,17 +1191,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:torch"
 					}
-					count: 1
+					count: 16
 					id: "5AE0238FF76267EA"
 				}
 			]
 		}
 		{
 			id: "65E0CC1D0D07477E"
-			x: -8.027227145972628d
-			y: 6.1595d
+			x: 9.583337915128585d
+			y: -1.7920889500435444d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["79097B5C87CF3FCE"]
@@ -1222,17 +1222,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:arrow"
 					}
-					count: 1
+					count: 16
 					id: "2071426FA2F6A5A3"
 				}
 			]
 		}
 		{
 			id: "65503362203C8C70"
-			x: -6.053706997388279d
-			y: 6.1595d
+			x: 9.713017304691864d
+			y: 0.5997066540818718d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["79097B5C87CF3FCE"]
@@ -1253,17 +1253,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:bread"
 					}
-					count: 1
+					count: 4
 					id: "140888BE93B0CA26"
 				}
 			]
 		}
 		{
 			id: "53C4761A63358C42"
-			x: -15.509816198107092d
-			y: 3.0975d
+			x: 9.325499508277662d
+			y: 2.963460641588493d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["79097B5C87CF3FCE"]
@@ -1284,17 +1284,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:bone_meal"
 					}
-					count: 1
+					count: 8
 					id: "4D4B510098BE4B14"
 				}
 			]
 		}
 		{
 			id: "0685309CBD531447"
-			x: -13.87109441676076d
-			y: 9.399000000000001d
+			x: 8.438904427351218d
+			y: 5.188646503144376d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["79097B5C87CF3FCE"]
@@ -1315,17 +1315,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:redstone"
 					}
-					count: 1
+					count: 4
 					id: "633A9E8EF32D8C42"
 				}
 			]
 		}
 		{
 			id: "651C823919642BB7"
-			x: -9.546081262478634d
-			y: 9.399000000000001d
+			x: 7.094688262516988d
+			y: 7.1712170209796255d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["79097B5C87CF3FCE"]
@@ -1346,17 +1346,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:torch"
 					}
-					count: 1
+					count: 16
 					id: "1B6E5F4D720667CE"
 				}
 			]
 		}
 		{
 			id: "7F8760D41AD1700B"
-			x: -11.70665520378597d
-			y: 9.399000000000001d
+			x: 12.408859484339175d
+			y: 3.819551324881998d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["53C4761A63358C42"]
@@ -1378,17 +1378,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:bone_meal"
 					}
-					count: 1
+					count: 8
 					id: "62FC3B218322E5FD"
 				}
 			]
 		}
 		{
 			id: "4DCEFE2901154055"
-			x: -7.370111822160187d
-			y: 9.399000000000001d
+			x: 5.355705067653663d
+			y: 8.81846940114913d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["79097B5C87CF3FCE"]
@@ -1410,17 +1410,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:bone_meal"
 					}
-					count: 1
+					count: 8
 					id: "2BA8B5AEE4B2C5B2"
 				}
 			]
 		}
 		{
 			id: "6B99281048B455C1"
-			x: 1.1761026109657813d
-			y: 0.0d
+			x: -2.146357266636465d
+			y: 7.341499407832744d
 			shape: "rsquare"
 			size: 1.15d
 			dependencies: ["323B6AA534521235"]
@@ -1441,17 +1441,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:iron_nugget"
 					}
-					count: 1
+					count: 9
 					id: "4CCC1B02E7E54F22"
 				}
 			]
 		}
 		{
 			id: "6DDBDC37434FC3C7"
-			x: -0.9297069973882763d
-			y: 3.0975d
+			x: 3.3032677642120403d
+			y: 10.053379953145695d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["6B99281048B455C1"]
@@ -1472,17 +1472,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:andesite_alloy"
 					}
-					count: 1
+					count: 4
 					id: "55EEE104626246C3"
 				}
 			]
 		}
 		{
 			id: "25BF20B96B255B3F"
-			x: 2.5361502502520317d
-			y: 3.0975d
+			x: 1.0333460393808318d
+			y: 10.818205632062456d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["6B99281048B455C1"]
@@ -1503,17 +1503,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:iron_nugget"
 					}
-					count: 1
+					count: 9
 					id: "6ED66FE1BF3B2EE4"
 				}
 			]
 		}
 		{
 			id: "350DA227534F01B6"
-			x: 4.536150254758134d
-			y: 3.0975d
+			x: -1.3479210898236533d
+			y: 11.077184039195956d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["6B99281048B455C1"]
@@ -1534,17 +1534,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:cooked_beef"
 					}
-					count: 1
+					count: 4
 					id: "50436342A6931340"
 				}
 			]
 		}
 		{
 			id: "620ECE5520F4A201"
-			x: 6.536150253606426d
-			y: 3.0975d
+			x: -3.7291882190281385d
+			y: 10.818205632062458d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["6B99281048B455C1"]
@@ -1565,17 +1565,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:andesite_alloy"
 					}
-					count: 1
+					count: 4
 					id: "58F80027BB03CB08"
 				}
 			]
 		}
 		{
 			id: "1FDB8AB65332DD04"
-			x: -0.4703788238075184d
-			y: 6.1595d
+			x: -5.999109943859345d
+			y: 10.053379953145699d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["6B99281048B455C1"]
@@ -1596,17 +1596,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:torch"
 					}
-					count: 1
+					count: 16
 					id: "56566FA4C9B4019F"
 				}
 			]
 		}
 		{
 			id: "77115B38E7D27AFC"
-			x: 1.5031215156827038d
-			y: 6.1595d
+			x: -8.051547247300967d
+			y: 8.818469401149136d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["6B99281048B455C1"]
@@ -1627,17 +1627,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:andesite_alloy"
 					}
-					count: 1
+					count: 4
 					id: "0FCEE1FCCA2035C5"
 				}
 			]
 		}
 		{
 			id: "2E022A8DDE275BFF"
-			x: 10.433734154071605d
-			y: 0.0d
+			x: -8.208218485516422d
+			y: 2.7333923110858147d
 			shape: "rsquare"
 			size: 1.15d
 			dependencies: ["323B6AA534521235"]
@@ -1658,17 +1658,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:cooked_beef"
 					}
-					count: 1
+					count: 4
 					id: "3F9EB153C85BDEB5"
 				}
 			]
 		}
 		{
 			id: "4F30CF605F7698CE"
-			x: 9.098150253606423d
-			y: 3.0975d
+			x: -9.790530442164297d
+			y: 7.171217020979631d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["2E022A8DDE275BFF"]
@@ -1689,17 +1689,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:cooked_beef"
 					}
-					count: 1
+					count: 4
 					id: "1838544D9898FBEA"
 				}
 			]
 		}
 		{
 			id: "271DED264CE2FC09"
-			x: 11.098150239337112d
-			y: 3.0975d
+			x: -11.13474660699853d
+			y: 5.188646503144382d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["2E022A8DDE275BFF"]
@@ -1720,17 +1720,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:arrow"
 					}
-					count: 1
+					count: 16
 					id: "3E056340A6C76C74"
 				}
 			]
 		}
 		{
 			id: "21356772002B3860"
-			x: 13.098150225067801d
-			y: 3.0975d
+			x: -12.021341687924973d
+			y: 2.9634606415884974d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["2E022A8DDE275BFF"]
@@ -1751,17 +1751,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:cooked_beef"
 					}
-					count: 1
+					count: 4
 					id: "5708F46DADC6D870"
 				}
 			]
 		}
 		{
 			id: "001A47A7EC5DD970"
-			x: 15.098150210798497d
-			y: 3.0975d
+			x: -12.408859484339175d
+			y: 0.5997066540818751d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["2E022A8DDE275BFF"]
@@ -1782,17 +1782,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:cooked_beef"
 					}
-					count: 1
+					count: 4
 					id: "78176D5B35D26B08"
 				}
 			]
 		}
 		{
 			id: "3A4EBB43A3A796CC"
-			x: 19.604370338530497d
-			y: 0.0d
+			x: -7.4602299963580405d
+			y: -4.144248268956921d
 			shape: "rsquare"
 			size: 1.15d
 			dependencies: ["323B6AA534521235"]
@@ -1813,17 +1813,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:torch"
 					}
-					count: 1
+					count: 16
 					id: "3D6BECDA69F821CB"
 				}
 			]
 		}
 		{
 			id: "054FBF7BD67338BF"
-			x: 17.660150210798502d
-			y: 3.0975d
+			x: -12.2791800947759d
+			y: -1.7920889500435375d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["3A4EBB43A3A796CC"]
@@ -1844,17 +1844,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:iron_nugget"
 					}
-					count: 1
+					count: 9
 					id: "035F17FD9C128182"
 				}
 			]
 		}
 		{
 			id: "6BB6348241F8241F"
-			x: 20.141883573903375d
-			y: 3.0975d
+			x: -11.638367183362831d
+			y: -4.100088466628731d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["3A4EBB43A3A796CC"]
@@ -1875,17 +1875,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:cooked_beef"
 					}
-					count: 1
+					count: 4
 					id: "2B529439F1E2C49B"
 				}
 			]
 		}
 		{
 			id: "3E089BE7FF3E48F9"
-			x: 22.141883578409466d
-			y: 3.0975d
+			x: -10.516384449625257d
+			y: -6.216372403435399d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["3A4EBB43A3A796CC"]
@@ -1906,17 +1906,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:bread"
 					}
-					count: 1
+					count: 4
 					id: "23B2DC614269DFA1"
 				}
 			]
 		}
 		{
 			id: "7FC8B744E7FB2F74"
-			x: 24.14188357947297d
-			y: 3.0975d
+			x: -8.965694559198493d
+			y: -8.041985675659122d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["3A4EBB43A3A796CC"]
@@ -1937,17 +1937,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:bone_meal"
 					}
-					count: 1
+					count: 8
 					id: "679FE6B3CFF30FDB"
 				}
 			]
 		}
 		{
 			id: "65BF62A8D5D8F849"
-			x: 18.252017779638823d
-			y: 6.0885d
+			x: -7.05880604789088d
+			y: -9.491564635714132d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["3A4EBB43A3A796CC"]
@@ -1972,17 +1972,17 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:bread"
 					}
-					count: 1
+					count: 4
 					id: "2BA025322663C91E"
 				}
 			]
 		}
 		{
 			id: "2C2E35400A8C1CCD"
-			x: -0.088750000000001d
-			y: 12.606500000000002d
+			x: -1.3479210898236564d
+			y: 14.284684039195957d
 			shape: "gear"
 			size: 1.9d
 			dependencies: ["028D6B10728FFD34", "7F8760D41AD1700B", "4DCEFE2901154055", "350DA227534F01B6", "271DED264CE2FC09", "6BB6348241F8241F"]
@@ -2016,8 +2016,8 @@
 		}
 		{
 			id: "0F622C58F6C10BEF"
-			x: -3.4917069973882775d
-			y: 0.0d
+			x: -3.7058956320323984d
+			y: -6.998219055013029d
 			shape: "diamond"
 			size: 1.1d
 			dependencies: ["323B6AA534521235"]
@@ -2038,9 +2038,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:bone_meal"
 					}
-					count: 1
+					count: 8
 					id: "57138A7D33CF421C"
 				}
 			]

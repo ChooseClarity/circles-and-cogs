@@ -347,9 +347,9 @@ ServerEvents.recipes(event => {
   // fluid:createbigcannons:molten_bronze: copper, zinc and cinder flour mix into molten bronze
   event.remove({ id: 'createbigcannons:mixing/alloy_bronze_tinless' })
   event.custom({"type": "create:mixing", "ingredients": [{"tag": "c:ingots/copper"}, {"tag": "c:ingots/zinc"}, {"item": "create:cinder_flour"}], "results": [{"id": "createbigcannons:molten_bronze", "amount": 180}], "heat_requirement": "heated", "processing_time": 150}).id("circles_cogs:ov/foundry/alloy/alloy_bronze_tinless")
-  // fluid:tfmg:molten_steel: iron and coal mix into molten steel
+  // fluid:tfmg:molten_steel: iron and coal mix into molten steel, but only over a superheated burner (steel waits for the blaze cake)
   event.remove({ id: 'createbigcannons:mixing/alloy_steel' })
-  event.custom({"type": "create:mixing", "ingredients": [{"tag": "c:ingots/iron"}, {"tag": "c:ingots/iron"}, {"tag": "minecraft:coals"}], "results": [{"id": "tfmg:molten_steel", "amount": 180}], "heat_requirement": "heated", "processing_time": 150}).id("circles_cogs:ov/foundry/alloy/alloy_steel")
+  event.custom({"type": "create:mixing", "ingredients": [{"tag": "c:ingots/iron"}, {"tag": "c:ingots/iron"}, {"tag": "minecraft:coals"}], "results": [{"id": "tfmg:molten_steel", "amount": 180}], "heat_requirement": "superheated", "processing_time": 150}).id("circles_cogs:ov/foundry/alloy/alloy_steel")
   // fluid:createbigcannons:molten_nethersteel: nethersteel stays a superheated alloy, now molten
   event.remove({ id: 'createbigcannons:mixing/alloy_nethersteel_steel' })
   event.custom({"type": "create:mixing", "ingredients": [{"item": "minecraft:netherite_scrap"}, {"tag": "c:ingots/steel"}, {"tag": "c:ingots/steel"}, {"tag": "c:ingots/steel"}, {"tag": "c:ingots/steel"}], "results": [{"id": "createbigcannons:molten_nethersteel", "amount": 360}], "heat_requirement": "superheated", "processing_time": 150}).id("circles_cogs:ov/foundry/alloy/alloy_nethersteel_steel")

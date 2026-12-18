@@ -552,7 +552,7 @@
 			text_v_align: "middle"
 		}
 	]
-	order_index: 15
+	order_index: 20
 	quest_links: [
 		{
 			id: "26C6AE84B10EBDA8"
@@ -587,9 +587,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:redstone"
 					}
-					count: 1
+					count: 4
 					id: "78F53A63777DBEA9"
 				}
 			]
@@ -617,9 +617,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:andesite_alloy"
 					}
-					count: 1
+					count: 8
 					id: "3359BC14FDB2F224"
 				}
 			]
@@ -630,7 +630,7 @@
 			y: 0.0d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["6D365C8FD5AA4B33"]
+			dependencies: ["6D365C8FD5AA4B33", "11488E27C1FAAC27"]
 			tasks: [
 				{
 					type: "item"
@@ -647,9 +647,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "thaumaturge:salis_mundus"
 					}
-					count: 1
+					count: 2
 					id: "06E4C6D6E9917EC2"
 				}
 			]
@@ -677,9 +677,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:andesite_alloy"
 					}
-					count: 1
+					count: 8
 					id: "49AFD9A0C3818329"
 				}
 			]
@@ -707,7 +707,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:electron_tube"
 					}
 					count: 1
 					id: "79A42478F2683CE6"
@@ -737,7 +737,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "thaumaturge:alumentum"
 					}
 					count: 1
 					id: "3FF953A1704DCE58"
@@ -767,7 +767,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "thaumaturge:alumentum"
 					}
 					count: 1
 					id: "3040F0E534DBEDE4"
@@ -780,7 +780,7 @@
 			y: 2.92d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["44B52234D9E71896", "31D0DA3E9EE51093"]
+			dependencies: ["44B52234D9E71896", "1A9AFA1A4EF90F0F"]
 			tasks: [
 				{
 					type: "item"
@@ -797,9 +797,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "tfmg:steel_ingot"
 					}
-					count: 1
+					count: 4
 					id: "603644BC0E530C0D"
 				}
 			]
@@ -827,9 +827,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:ender_pearl"
 					}
-					count: 1
+					count: 4
 					id: "5BD7D9A28CB62B8F"
 				}
 			]
@@ -857,9 +857,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:ender_pearl"
 					}
-					count: 1
+					count: 4
 					id: "24D894905D19E7D6"
 				}
 			]
@@ -887,9 +887,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:brass_ingot"
 					}
-					count: 1
+					count: 4
 					id: "6FC42CB1E468A541"
 				}
 			]
@@ -918,9 +918,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:bone_meal"
 					}
-					count: 1
+					count: 8
 					id: "56F83E13B914F511"
 				}
 			]
@@ -968,7 +968,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:gold_ingot"
 					}
 					count: 1
 					id: "1C32E7BCE549E480"
@@ -1003,9 +1003,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:bread"
 					}
-					count: 1
+					count: 4
 					id: "0DF5B3BA219092F9"
 				}
 			]
@@ -1038,9 +1038,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:iron_nugget"
 					}
-					count: 1
+					count: 9
 					id: "60A8A2F8AE634717"
 				}
 			]
@@ -1073,9 +1073,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:brass_ingot"
 					}
-					count: 1
+					count: 4
 					id: "1629AD168FA2EF4B"
 				}
 			]
@@ -1108,9 +1108,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "tfmg:steel_ingot"
 					}
-					count: 1
+					count: 2
 					id: "0A3D094DC5935CB5"
 				}
 			]
@@ -1140,9 +1140,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "create:brass_ingot"
 					}
-					count: 1
+					count: 4
 					id: "49A195BD4EA45AC6"
 				}
 			]
@@ -1245,9 +1245,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:golden_carrot"
 					}
-					count: 1
+					count: 4
 					id: "5F78F68D338FE535"
 				}
 			]

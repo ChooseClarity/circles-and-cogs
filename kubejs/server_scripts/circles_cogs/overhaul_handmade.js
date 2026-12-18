@@ -706,6 +706,8 @@ ServerEvents.recipes(event => {
   // supplementaries:jar: Jar: a deployer corks a glass block with a wooden slab
   event.remove({ id: 'supplementaries:jar' })
   event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:glass"}, {"tag": "minecraft:wooden_slabs"}], "results": [{"id": "supplementaries:jar"}]}).id("circles_cogs:ov/handmade/handmade_jar")
+  // create:sail_frame: Windmill Sail Frame: cut from a log at the woodcutter, two at a time (it had no recipe of its own)
+  event.custom({"type": "sawmill:woodcutting", "group": "logs", "ingredient": {"tag": "minecraft:logs"}, "result": {"id": "create:sail_frame", "count": 2}}).id("circles_cogs:ov/handmade/handmade_sail_frame")
   // thaumaturge:plate_thaumium: Thaumium Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)
   event.remove({ id: 'thaumaturge:plate_thaumium' })
   // thaumaturge:plate_void: Void Metal Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)

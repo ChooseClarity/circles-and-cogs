@@ -292,9 +292,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:iron_nugget"
 					}
-					count: 1
+					count: 9
 					id: "2529E2908C5D0036"
 				}
 			]
@@ -404,9 +404,9 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "supplementaries:confetti_popper"
+						id: "minecraft:torch"
 					}
-					count: 1
+					count: 16
 					id: "3BBBDF5100FD039D"
 				}
 			]
