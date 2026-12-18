@@ -497,10 +497,6 @@ file = "kubejs/config/web_server.json"
 hash = "3c7e5f7d6588c28338439b83d8b639eae0c114fc4288edcdacca9033d7d76363"
 
 [[files]]
-file = "kubejs/data/circles_cogs/pe_custom_conversions/circles_cogs_emc.json"
-hash = "21bfbb9899e81dd457f4700e37bce89d6f51856a4a789ddd677eab07630629c8"
-
-[[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_category/circles_cogs.json"
 hash = "939e8fb1f299fd7e7f67ceb4fbdc8cd8714dc803963070f246731ceb2314af9e"
 
