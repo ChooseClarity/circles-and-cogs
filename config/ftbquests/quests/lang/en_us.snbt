@@ -312,7 +312,7 @@
 	quest.1FC5BBE50ECEF544.quest_desc: ["A pair of crushing wheels comes off the mechanical crafters. Place them side by side, spin them toward each other, and drop raw ore in between.", "Raw ore comes out as crushed ore. Crushed ore melts into &e135 mB&r, a little more than raw ore, and washing it with a fan gives nine nuggets. Ore blocks crushed this way give even more.", "Big wheels need a lot of stress. Plan for more power before you switch them on.", "", "&8Compass path"]
 	quest.6089D4B5A59FA51D.title: "&6Item Vaults"
 	quest.6089D4B5A59FA51D.quest_subtitle: "Storage that scales"
-	quest.6089D4B5A59FA51D.quest_desc: ["A barrel between two iron sheets on the mechanical crafters makes an item vault. Vaults placed together join into one large store, and funnels work on any side.", "", "&8Hammer path"]
+	quest.6089D4B5A59FA51D.quest_desc: ["Send a barrel down a deployer belt to make an item vault. The deployers band it with an iron ingot and clad it in an iron sheet. Vaults placed together join into one large store, and funnels work on any side.", "", "&8Hammer path"]
 	quest.1BFD06EBB0681AC7.title: "&6Clutches and Gearshifts"
 	quest.1BFD06EBB0681AC7.quest_subtitle: "Control the rotation"
 	quest.1BFD06EBB0681AC7.quest_desc: ["A clutch disconnects a shaft while it has a redstone signal, and a gearshift reverses it. Both are built on an assembly line from andesite casing.", "Put a clutch between your power and anything you want to switch off, like the saws at the gate.", "", "&8Hammer path"]
@@ -492,7 +492,7 @@
 	quest.3B7814AEAABA13A5.quest_desc: ["A precision mechanism, hexwrought plates, a chemical sprayer, a cog, and copper casing make the chemical turret. It sprays whatever you pipe into it, so choose the fluid carefully.", "", "&8Shield path"]
 	quest.2AA0868F43AD996D.title: "&6&lSteam Power"
 	quest.2AA0868F43AD996D.quest_subtitle: "Boil it"
-	quest.2AA0868F43AD996D.quest_desc: ["A gold sheet, andesite alloy, and a block of copper make a steam engine on the mechanical crafters. Put fluid tanks together into a boiler, heat it from below with blaze burners, and pump water into it.", "Engines attached to the boiler turn a shaft with far more force than any wheel. Bigger boilers and more burners drive more engines.", "", "&8Hammer path"]
+	quest.2AA0868F43AD996D.quest_desc: ["Send a block of copper down a deployer belt to make a steam engine. The deployers fit a gold sheet and then andesite alloy. Put fluid tanks together into a boiler, heat it from below with blaze burners, and pump water into it.", "Engines attached to the boiler turn a shaft with far more force than any wheel. Bigger boilers and more burners drive more engines.", "", "&8Hammer path"]
 	quest.16DF154B9DF274AF.quest_subtitle: "Rotation into current"
 	quest.16DF154B9DF274AF.quest_desc: ["Copper ingots, manasteel, and a block of andesite alloy make a generator coil. Spin it and it turns the rotation of your machines into electricity.", "", "&8Hammer path"]
 	quest.74F91B92A085641B.quest_subtitle: "Current into rotation"
@@ -1530,13 +1530,13 @@
 	quest.30E1A8F4F2ABD50A.quest_desc: ["A chain applied to a large cogwheel by hand makes the chain conveyor. Connect two with chain, and packages ride the line between them.", "Chain conveyors cross gaps, climb walls, and branch at every wheel. A whole base can be laced together with them.", "", "&8Hammer path"]
 	quest.3D2850D472815AD1.title: "&6Package Frogports"
 	quest.3D2850D472815AD1.quest_subtitle: "A frog that catches parcels"
-	quest.3D2850D472815AD1.quest_desc: ["Slime, an item vault, and andesite alloy make the frogport on mechanical crafters. Place it next to a chain conveyor and give it an address.", "The frog snatches packages for its address off the passing chain, and throws outgoing packages onto it.", "", "&8Hammer path"]
+	quest.3D2850D472815AD1.quest_desc: ["Send an item vault down a deployer belt to make the frogport. The deployers fit andesite alloy and then a slimeball. Place it next to a chain conveyor and give it an address.", "The frog snatches packages for its address off the passing chain, and throws outgoing packages onto it.", "", "&8Hammer path"]
 	quest.4483EA103D3453C7.title: "&6Package Filters"
 	quest.4483EA103D3453C7.quest_subtitle: "Read the label"
 	quest.4483EA103D3453C7.quest_desc: ["A zinc nugget deployed onto paper makes the package filter. Write an address on it, and funnels and tunnels use it to sort packages by where they are going.", "With package filters, a single belt can carry deliveries for a dozen destinations.", "", "&8Hammer path"]
 	quest.5EA53E558C655CEF.title: "&6Stock Links"
 	quest.5EA53E558C655CEF.quest_subtitle: "A network of stores"
-	quest.5EA53E558C655CEF.quest_desc: ["A transmitter and an item vault make the stock link on mechanical crafters. Every packager with a stock link on it joins one logistics network.", "Once a network exists, its contents can be counted and requested from anywhere it reaches.", "", "&8Hammer path"]
+	quest.5EA53E558C655CEF.quest_desc: ["A deployer fits a transmitter onto an item vault to make the stock link. Every packager with a stock link on it joins one logistics network.", "Once a network exists, its contents can be counted and requested from anywhere it reaches.", "", "&8Hammer path"]
 	quest.59DB973A4BD2A54F.title: "&6&lStock Ticker"
 	quest.59DB973A4BD2A54F.quest_subtitle: "Order from the counter"
 	quest.59DB973A4BD2A54F.quest_desc: ["Research &dSympathetic Links&r. Glass, a stock link, and gold make the stock ticker at the arcane workbench.", "Linked to a network, the ticker lists everything in it. Order what you want, and the packagers box it up and send it to the address you give.", "", "&8Hammer path"]
@@ -1545,7 +1545,7 @@
 	quest.0B02E56816747585.quest_desc: ["Redstone, a stock link, and iron make the redstone requester at the arcane workbench. Set an order and an address on it.", "A redstone pulse places the order. A button by the furnace that fetches a stack of coal is a good first one.", "", "&8Hammer path"]
 	quest.631A5502FD4A8270.title: "&6&lFactory Gauges"
 	quest.631A5502FD4A8270.quest_subtitle: "A factory that orders its own parts"
-	quest.631A5502FD4A8270.quest_desc: ["A stock link and a precision mechanism make the factory gauge on mechanical crafters. Place it on a packager and set the item it should keep in stock.", "Connect gauges to each other and the factory orders ingredients from the network whenever it runs low. A wall of gauges is a factory that runs itself.", "", "&8Hammer path"]
+	quest.631A5502FD4A8270.quest_desc: ["A deployer fits a precision mechanism onto a stock link to make two factory gauges. Place it on a packager and set the item it should keep in stock.", "Connect gauges to each other and the factory orders ingredients from the network whenever it runs low. A wall of gauges is a factory that runs itself.", "", "&8Hammer path"]
 	quest.3B3012B811B95D6E.quest_subtitle: "Bundles for recipes"
 	quest.3B3012B811B95D6E.quest_desc: ["Research &dClockwork Benchwork&r. The re-packager is drawn up at the arcane workbench from a packager.", "It opens incoming packages and repacks them into one bundle per recipe. Mechanical crafters fed from a re-packager always get a full set of ingredients.", "", "&8Hammer path"]
 	quest.34B4E54905071785.title: "&6&lSignals and Readouts"
@@ -1620,7 +1620,7 @@
 	quest.3CC822BC84B43A33.quest_desc: ["Create New Age adds electricity. Generator coils turn rotation into current, wire carries it anywhere, and motors turn it back into rotation.", "The main line covers the coil, the motor, and the energiser. This road covers what comes after: charged metals, magnets, wire, heat, and the reactor.", "", "&8Hammer path"]
 	quest.1DCD51AF6319B9AC.title: "&6Wire and Connectors"
 	quest.1DCD51AF6319B9AC.quest_subtitle: "Run a line"
-	quest.1DCD51AF6319B9AC.quest_desc: ["A copper nugget deployed onto andesite alloy makes the electrical connector. Copper wire comes off a wire block on the mechanical crafters.", "Right click two connectors with wire to string a line between them. Lamp posts and street lights hang off the same network.", "", "&8Hammer path"]
+	quest.1DCD51AF6319B9AC.quest_desc: ["A copper nugget deployed onto andesite alloy makes the electrical connector. A mechanical saw cuts a wire block into four copper wires.", "Right click two connectors with wire to string a line between them. Lamp posts and street lights hang off the same network.", "", "&8Hammer path"]
 	quest.622088A70DF54052.title: "&6Overcharged Metals"
 	quest.622088A70DF54052.quest_subtitle: "More than they were"
 	quest.622088A70DF54052.quest_desc: ["An energiser charges iron, gold, and diamonds into overcharged versions. Sheets charge too.", "Overcharged metal is the stuff of layered magnets, better motors, the heater, and fine wire. Keep an energiser running on a belt, because you will need a lot of it.", "", "&8Hammer path"]

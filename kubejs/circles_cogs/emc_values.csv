@@ -39,7 +39,7 @@ aeronautics:purple_envelope_encased_shaft,Purple Envelope Encased Shaft,21,recip
 aeronautics:red_envelope,Red Hot Air Envelope,17,recipe: aeronautics:deploying/deploying_envelope_red
 aeronautics:red_envelope_encased_shaft,Red Envelope Encased Shaft,21,recipe: pack:pseudo/aeronautics:red_envelope_encased_shaft
 aeronautics:smart_propeller,Smart Propeller,1438,recipe: aeronautics:smart_propeller
-aeronautics:steam_vent,Steam Vent,3200,recipe: circles_cogs:ov/create/clockwork/aeronautics_steam_vent
+aeronautics:steam_vent,Steam Vent,2336,recipe: circles_cogs:ov/handmade/handmade_steam_vent
 aeronautics:white_envelope,Hot Air Envelope,17,recipe: aeronautics:deploying/deploying_envelope_white
 aeronautics:white_envelope_encased_shaft,White Envelope Encased Shaft,21,recipe: pack:pseudo/aeronautics:white_envelope_encased_shaft
 aeronautics:wooden_propeller,Wooden Propeller,1056,recipe: circles_cogs:ov/create/clockwork/aeronautics_wooden_propeller
@@ -528,11 +528,11 @@ bellsandwhistles:copper_bogie_steps,Copper Steps,42,recipe: bellsandwhistles:bog
 bellsandwhistles:copper_door_step,Copper Door Step,21,recipe: bellsandwhistles:door_steps/copper_grab_rails_stonecutting
 bellsandwhistles:copper_grab_rails,Copper Grab Bars,32,recipe: bellsandwhistles:grab_rails/copper_grab_rails_stonecutting
 bellsandwhistles:copper_pilot,Copper Pilot,312,recipe: bellsandwhistles:pilots/copper_pilot
-bellsandwhistles:corrugated_metro_casing,Corrugated Metro Casing,64,recipe: circles_cogs:ov/create/clockwork/bellsandwhistles_corrugated_metro_casing
+bellsandwhistles:corrugated_metro_casing,Corrugated Metro Casing,64,recipe: circles_cogs:ov/handmade/handmade_corrugated_metro_casing
 bellsandwhistles:corrugated_metro_panel,Corrugated Metro Panel,12,recipe: bellsandwhistles:metro/corrugated_metro_panel_from_panel
 bellsandwhistles:headlight,Headlight,91,recipe: circles_cogs:ov/handmade/handmade_headlight
 bellsandwhistles:metal_pilot,Metal Pilot,625,recipe: bellsandwhistles:pilots/metal_pilot
-bellsandwhistles:metro_casing,Metro Casing,64,recipe: circles_cogs:ov/create/clockwork/bellsandwhistles_metro_casing
+bellsandwhistles:metro_casing,Metro Casing,64,recipe: circles_cogs:ov/handmade/handmade_metro_casing
 bellsandwhistles:metro_panel,Metro Panel,12,recipe: bellsandwhistles:metro/metro_panel
 bellsandwhistles:metro_trapdoor,Metro Trapdoor,21,recipe: bellsandwhistles:metro/metro_trapdoor
 bellsandwhistles:metro_window,Metro Window,16,judgement (loop with no entry)
@@ -9654,7 +9654,7 @@ create:clockwork_bearing,Clockwork Bearing,554,recipe: circles_cogs:wrapped/cloc
 create:clutch,Clutch,111,recipe: circles_cogs:ov/create/clockwork/create_clutch
 create:cogwheel,Cogwheel,12,recipe: create:crafting/kinetics/cogwheel
 create:content_observer,Smart Observer,1148,recipe: circles_cogs:crossmod/content_observer_arcane
-create:contraption_controls,Contraption Controls,480,recipe: circles_cogs:ov/create/clockwork/create_contraption_controls
+create:contraption_controls,Contraption Controls,480,recipe: circles_cogs:ov/handmade/handmade_contraption_controls
 create:controller_rail,Controller Rail,756,recipe: circles_cogs:ov/create/clockwork/create_controller_rail
 create:controls,Train Controls,213,recipe: circles_cogs:wrapped/controls_deploying
 create:copper_backtank,Copper Backtank,1467,recipe: circles_cogs:ov/create/clockwork/create_copper_backtank
@@ -9843,7 +9843,7 @@ create:exposed_copper_tile_slab,Exposed Copper Tile Slab,32,recipe: create:expos
 create:exposed_copper_tile_stairs,Exposed Copper Tile Stairs,64,recipe: create:exposed_copper_tile_stairs_from_exposed_copper_tiles_stonecutting
 create:exposed_copper_tiles,Exposed Copper Tiles,64,recipe: pack:pseudo/create:exposed_copper_tiles
 create:extendo_grip,Extendo Grip,3347,recipe: create:mechanical_crafting/extendo_grip
-create:factory_gauge,Factory Gauge,1907,recipe: circles_cogs:ov/create/clockwork/create_factory_gauge
+create:factory_gauge,Factory Gauge,1907,recipe: circles_cogs:ov/handmade/handmade_factory_gauge
 create:filter,List Filter,76,recipe: circles_cogs:ov/create/clockwork/create_filter
 create:fluid_pipe,Fluid Pipe,96,recipe: circles_cogs:ov/create/clockwork/create_fluid_pipe
 create:fluid_tank,Fluid Tank,136,recipe: circles_cogs:ov/handmade/handmade_fluid_tank
@@ -9883,7 +9883,7 @@ create:industrial_iron_window_pane,Industrial Iron Window Pane,72,recipe: create
 create:iron_sheet,Iron Sheet,256,recipe: thaumaturge:plate_iron
 create:item_drain,Item Drain,229,recipe: circles_cogs:ov/create/clockwork/create_item_drain
 create:item_hatch,Item Hatch,411,recipe: circles_cogs:ov/create/clockwork/create_item_hatch
-create:item_vault,Item Vault,520,recipe: circles_cogs:ov/create/clockwork/create_item_vault
+create:item_vault,Item Vault,520,recipe: circles_cogs:ov/handmade/handmade_item_vault
 create:jungle_window,Jungle Window,12,recipe: create:jungle_window
 create:jungle_window_pane,Jungle Window Pane,4,recipe: create:jungle_window_pane
 create:large_cogwheel,Large Cogwheel,8,recipe: create:crafting/kinetics/large_cogwheel_from_little
@@ -9970,7 +9970,7 @@ create:oxidized_copper_tile_slab,Oxidized Copper Tile Slab,32,recipe: create:oxi
 create:oxidized_copper_tile_stairs,Oxidized Copper Tile Stairs,64,recipe: create:oxidized_copper_tile_stairs_from_oxidized_copper_tiles_stonecutting
 create:oxidized_copper_tiles,Oxidized Copper Tiles,64,recipe: pack:pseudo/create:oxidized_copper_tiles
 create:package_filter,Package Filter,29,recipe: circles_cogs:ov/create/clockwork/create_package_filter
-create:package_frogport,Package Frogport,579,recipe: circles_cogs:ov/create/clockwork/create_package_frogport
+create:package_frogport,Package Frogport,579,recipe: circles_cogs:ov/handmade/handmade_package_frogport
 create:packager,Packager,1168,recipe: circles_cogs:ov/create/clockwork/create_packager
 create:peculiar_bell,Peculiar Bell,848,recipe: circles_cogs:ov/create/clockwork/create_peculiar_bell
 create:pink_postbox,Pink Postbox,35,recipe: create:crafting/logistics/pink_postbox
@@ -10161,16 +10161,16 @@ create:small_veridium_brick_stairs,Small Veridium Brick Stairs,81,recipe: create
 create:small_veridium_brick_wall,Small Veridium Brick Wall,81,recipe: create:small_veridium_brick_wall_from_stone_types_veridium_stonecutting
 create:small_veridium_bricks,Small Veridium Bricks,81,recipe: create:small_veridium_bricks_from_stone_types_veridium_stonecutting
 create:smart_chute,Smart Chute,670,recipe: circles_cogs:ov/create/clockwork/create_smart_chute
-create:smart_fluid_pipe,Smart Fluid Pipe,596,recipe: circles_cogs:ov/create/clockwork/create_smart_fluid_pipe
+create:smart_fluid_pipe,Smart Fluid Pipe,596,recipe: circles_cogs:ov/handmade/handmade_smart_fluid_pipe
 create:speedometer,Speedometer,1289,recipe: circles_cogs:ov/create/clockwork/create_speedometer
 create:spout,Spout,159,recipe: circles_cogs:crossmod/spout_mana
 create:spruce_window,Spruce Window,12,recipe: create:spruce_window
 create:spruce_window_pane,Spruce Window Pane,4,recipe: create:spruce_window_pane
-create:steam_engine,Steam Engine,3227,recipe: circles_cogs:ov/create/clockwork/create_steam_engine
+create:steam_engine,Steam Engine,3227,recipe: circles_cogs:ov/handmade/handmade_steam_engine
 create:steam_whistle,Steam Whistle,2144,recipe: circles_cogs:ov/handmade/handmade_steam_whistle
 create:sticker,Sticker,75,recipe: circles_cogs:ov/handmade/handmade_sticker
 create:sticky_mechanical_piston,Sticky Mechanical Piston,92,recipe: circles_cogs:ov/handmade/handmade_sticky_mechanical_piston
-create:stock_link,Stock Link,840,recipe: circles_cogs:ov/create/clockwork/create_stock_link
+create:stock_link,Stock Link,840,recipe: circles_cogs:ov/handmade/handmade_stock_link
 create:stock_ticker,Stock Ticker,3057,recipe: circles_cogs:crossmod/stock_ticker_arcane
 create:stockpile_switch,Threshold Switch,1221,recipe: circles_cogs:crossmod/stockpile_switch_arcane
 create:stressometer,Stressometer,1353,recipe: circles_cogs:ov/create/clockwork/create_stressometer
@@ -10297,22 +10297,22 @@ create_connected:fan_soul_stripping_catalyst,Fan Soul Stripping Catalyst,16,judg
 create_connected:fan_splashing_catalyst,Fan Washing Catalyst,213,recipe: create_connected:filling/fan_splashing_catalyst
 create_connected:fan_transmutation_catalyst,Fan Transmutation Catalyst,16,judgement (rarity fallback)
 create_connected:fan_withering_catalyst,Fan Withering Catalyst,16,judgement (rarity fallback)
-create_connected:fluid_vessel,Fluid Vessel,264,recipe: circles_cogs:ov/create/clockwork/create_connected_fluid_vessel
+create_connected:fluid_vessel,Fluid Vessel,264,recipe: circles_cogs:ov/handmade/handmade_fluid_vessel
 create_connected:freewheel_clutch,Freewheel Clutch,367,recipe: circles_cogs:ov/handmade/handmade_freewheel_clutch
 create_connected:gray_fan_dyeing_catalyst,Gray Fan Dyeing Catalyst,215,recipe: create_connected:filling/gray_fan_dyeing_catalyst_dragons_plus
 create_connected:green_fan_dyeing_catalyst,Green Fan Dyeing Catalyst,215,recipe: create_connected:filling/green_fan_dyeing_catalyst_dragons_plus
-create_connected:inventory_access_port,Inventory Access Port,343,recipe: circles_cogs:ov/create/clockwork/create_connected_inventory_access_port
+create_connected:inventory_access_port,Inventory Access Port,343,recipe: circles_cogs:ov/handmade/handmade_inventory_access_port
 create_connected:inventory_bridge,Inventory Bridge,686,recipe: circles_cogs:ov/handmade/handmade_inventory_bridge
 create_connected:inverted_clutch,Inverted Clutch,179,recipe: circles_cogs:ov/create/clockwork/create_connected_inverted_clutch
 create_connected:inverted_gearshift,Inverted Gearshift,187,recipe: circles_cogs:ov/create/clockwork/create_connected_inverted_gearshift
-create_connected:item_silo,Item Silo,520,recipe: circles_cogs:ov/create/clockwork/create_connected_item_silo
+create_connected:item_silo,Item Silo,690,recipe: circles_cogs:ov/handmade/handmade_item_silo
 create_connected:kinetic_battery,Kinetic Battery,453,recipe: circles_cogs:ov/handmade/handmade_kinetic_battery
 create_connected:kinetic_bridge,Kinetic Bridge,280,recipe: circles_cogs:ov/create/clockwork/create_connected_kinetic_bridge
 create_connected:large_crank_wheel,Large Crank Wheel,71,recipe: circles_cogs:ov/create/clockwork/create_connected_large_crank_wheel
 create_connected:light_blue_fan_dyeing_catalyst,Light Blue Fan Dyeing Catalyst,215,recipe: pack:pseudo/colour/create_connected:light_blue_fan_dyeing_catalyst
 create_connected:light_gray_fan_dyeing_catalyst,Light Gray Fan Dyeing Catalyst,215,recipe: pack:pseudo/colour/create_connected:light_gray_fan_dyeing_catalyst
 create_connected:lime_fan_dyeing_catalyst,Lime Fan Dyeing Catalyst,215,recipe: create_connected:filling/lime_fan_dyeing_catalyst_dragons_plus
-create_connected:linked_transmitter,Linked Transmitter,223,recipe: circles_cogs:ov/create/clockwork/create_connected_linked_transmitter
+create_connected:linked_transmitter,Linked Transmitter,6384,recipe: circles_cogs:ov/handmade/handmade_linked_transmitter
 create_connected:magenta_fan_dyeing_catalyst,Magenta Fan Dyeing Catalyst,215,recipe: pack:pseudo/colour/create_connected:magenta_fan_dyeing_catalyst
 create_connected:music_disc_elevator,Music Disc,2048,ProjectE default
 create_connected:music_disc_interlude,Music Disc,2048,ProjectE default
@@ -10322,7 +10322,7 @@ create_connected:parallel_gearbox,Parallel Gearbox,114,recipe: circles_cogs:ov/c
 create_connected:pink_fan_dyeing_catalyst,Pink Fan Dyeing Catalyst,215,recipe: create_connected:filling/pink_fan_dyeing_catalyst_dragons_plus
 create_connected:purple_fan_dyeing_catalyst,Purple Fan Dyeing Catalyst,215,recipe: create_connected:filling/purple_fan_dyeing_catalyst_dragons_plus
 create_connected:red_fan_dyeing_catalyst,Red Fan Dyeing Catalyst,215,recipe: pack:pseudo/colour/create_connected:red_fan_dyeing_catalyst
-create_connected:redstone_link_wildcard,Redstone Link Wildcard,341,recipe: circles_cogs:ov/create/clockwork/create_connected_redstone_link_wildcard
+create_connected:redstone_link_wildcard,Redstone Link Wildcard,341,recipe: circles_cogs:ov/handmade/handmade_redstone_link_wildcard
 create_connected:sequenced_pulse_generator,Sequenced Pulse Generator,5650,recipe: circles_cogs:ov/create/clockwork/create_connected_sequenced_pulse_generator
 create_connected:shear_pin,Shear Pin,4,recipe: create:cutting/shaft
 create_connected:six_way_gearbox,6-way Gearbox,114,recipe: circles_cogs:ov/handmade/handmade_six_way_gearbox
@@ -10438,7 +10438,7 @@ create_new_age:reinforced_energiser,Reinforced Energiser,20901,recipe: circles_c
 create_new_age:reinforced_motor,Reinforced Motor,29862,recipe: create_new_age:mechanical_crafting/reinforced_motor
 create_new_age:solid_corium,Solid Corium,16,judgement (rarity fallback)
 create_new_age:stirling_engine,Stirling Engine,1342,recipe: circles_cogs:wrapped/stirling_engine_assembly
-create_new_age:street_light,Street Light,277,recipe: circles_cogs:ov/create/clockwork/create_new_age_street_light
+create_new_age:street_light,Street Light,277,recipe: circles_cogs:ov/handmade/handmade_street_light
 create_new_age:thorium,Thorium,64,judgement (rarity fallback)
 create_pattern_schematics:empty_pattern_schematic,Empty Pattern Schematic,9,recipe: circles_cogs:ov/handmade/handmade_empty_pattern_schematic
 create_pattern_schematics:pattern_schematic,Pattern Schematic,1024,judgement (rarity fallback)
@@ -10517,9 +10517,9 @@ create_sa:grapplin_whisk,§eGrapplin Whisk,898,recipe: create_sa:grapplin_whisk_
 create_sa:heap_of_experience,§eHeap of Experience,3640,recipe: create_sa:heap_of_experience_recipe
 create_sa:heat_engine,Heat Engine,256,recipe: create_sa:heat_engine_recipe
 create_sa:hydraulic_engine,Hydraulic Engine,140,recipe: create_sa:hydraulic_engine_recipe
-create_sa:large_filling_tank,Large Filling Tank,5404,recipe: circles_cogs:ov/create/clockwork/create_sa_large_filling_tank
+create_sa:large_filling_tank,Large Filling Tank,11564,recipe: circles_cogs:ov/create/clockwork/create_sa_large_filling_tank
 create_sa:large_fueling_tank,Large Fueling Tank,5532,recipe: circles_cogs:ov/create/clockwork/create_sa_large_fueling_tank
-create_sa:medium_filling_tank,Medium Filling Tank,3623,recipe: circles_cogs:ov/create/clockwork/create_sa_medium_filling_tank
+create_sa:medium_filling_tank,Medium Filling Tank,9784,recipe: circles_cogs:ov/create/clockwork/create_sa_medium_filling_tank
 create_sa:medium_fueling_tank,Medium Fueling Tank,3879,recipe: circles_cogs:ov/create/clockwork/create_sa_medium_fueling_tank
 create_sa:netherite_exoskeleton_chestplate,Netherite Exoskeleton,34889,recipe: create_sa:netherite_exoskeleton_recipe
 create_sa:netherite_jetpack_chestplate,Netherite Jetpack,35201,recipe: create_sa:netherite_jetpack_recipe
@@ -10530,10 +10530,10 @@ create_sa:rose_quartz_shovel,Gilded Quartz Shovel,3220,recipe: create_sa:rose_qu
 create_sa:rose_quartz_sword,Gilded Quartz Sword,3304,recipe: create_sa:rose_quartz_sword_recipe
 create_sa:slime_boots,Slime Boots,118,recipe: create_sa:slime_boots_recipe
 create_sa:slime_helmet,Slime Helmet,150,recipe: create_sa:slime_helmet_recipe
-create_sa:small_filling_tank,Small Filling Tank,136,recipe: circles_cogs:ov/create/clockwork/create_sa_small_filling_tank
+create_sa:small_filling_tank,Small Filling Tank,6296,recipe: circles_cogs:ov/handmade/handmade_small_filling_tank
 create_sa:small_fueling_tank,Small Fueling Tank,520,recipe: circles_cogs:ov/create/clockwork/create_sa_small_fueling_tank
 create_sa:steam_engine,Steam Engine,3738,recipe: create_sa:steam_engine_recipe
-create_sa:vault_component,Vault Component,520,recipe: circles_cogs:ov/create/clockwork/create_sa_vault_component
+create_sa:vault_component,Vault Component,6680,recipe: circles_cogs:ov/handmade/handmade_vault_component
 create_sa:zinc_axe,Zinc Axe,584,recipe: create_sa:zinc_axe_recipe
 create_sa:zinc_boots,Zinc Boots,768,recipe: create_sa:zinc_boots_recipe
 create_sa:zinc_chestplate,Zinc Chestplate,1536,recipe: create_sa:zinc_chestplate_recipe
@@ -10863,7 +10863,7 @@ createbigcannons:cannon_carriage,Cannon Carriage,1300,recipe: circles_cogs:ov/cr
 createbigcannons:cannon_crafting_wand,Cannon Crafting Wand,131072,judgement (rarity fallback)
 createbigcannons:cannon_drill,Cannon Drill,508,recipe: circles_cogs:ov/create/clockwork/createbigcannons_cannon_drill
 createbigcannons:cannon_end_cast_mould,Cannon End Cast Mould,32,recipe: circles_cogs:saw/cannon_end_cast_mould
-createbigcannons:cannon_loader,Cannon Loader,156,recipe: circles_cogs:ov/create/clockwork/createbigcannons_cannon_loader
+createbigcannons:cannon_loader,Cannon Loader,156,recipe: circles_cogs:ov/handmade/handmade_cannon_loader
 createbigcannons:cannon_mount,Cannon Mount,913,recipe: createbigcannons:cannon_mount
 createbigcannons:cannon_mount_extension,Cannon Mount Extension,244,recipe: circles_cogs:ov/create/clockwork/createbigcannons_cannon_mount_extension
 createbigcannons:cannon_welder,Cannon Welder,496,recipe: circles_cogs:wrapped/cannon_welder_hellfire
@@ -10882,7 +10882,7 @@ createbigcannons:cast_iron_sliding_breech,Cast Iron Sliding Breech,960,recipe: p
 createbigcannons:cast_iron_sliding_breechblock,Cast Iron Sliding Breechblock,960,recipe: pack:pseudo/createbigcannons:cast_iron_sliding_breechblock
 createbigcannons:casting_sand,Casting Sand,2,recipe: circles_cogs:ov/handmade/handmade_casting_sand
 createbigcannons:congealed_nitro,Congealed Nitro,240,recipe: createbigcannons:mixing/congealed_nitro
-createbigcannons:delayed_impact_fuze,Delayed Impact Fuze,2160,recipe: circles_cogs:ov/create/clockwork/createbigcannons_delayed_impact_fuze
+createbigcannons:delayed_impact_fuze,Delayed Impact Fuze,2160,recipe: circles_cogs:ov/handmade/handmade_delayed_impact_fuze
 createbigcannons:delayed_inertia_fuze,Delayed Inertia Fuze,2395,recipe: circles_cogs:ov/create/clockwork/createbigcannons_delayed_inertia_fuze
 createbigcannons:drop_mortar_shell,Drop Mortar Shell,1380,recipe: circles_cogs:ov/create/clockwork/createbigcannons_drop_mortar_shell
 createbigcannons:empty_autocannon_cartridge,Empty Autocannon Cartridge,10,recipe: createbigcannons:sequenced_assembly/pressing_autocannon_cartridge
@@ -10898,7 +10898,7 @@ createbigcannons:gunpowder_pinch,Pinch of Gunpowder,10,recipe: createbigcannons:
 createbigcannons:hardened_nitro,Hardened Nitro,240,recipe: createbigcannons:hardened_nitro
 createbigcannons:he_shell,High Explosive (HE) Shell,2289,recipe: createbigcannons:he_shell
 createbigcannons:impact_fuze,Impact Fuze,16,recipe: circles_cogs:ov/create/clockwork/createbigcannons_impact_fuze
-createbigcannons:inertia_fuze,Inertia Fuze,43,recipe: circles_cogs:ov/create/clockwork/createbigcannons_inertia_fuze
+createbigcannons:inertia_fuze,Inertia Fuze,43,recipe: circles_cogs:ov/handmade/handmade_inertia_fuze
 createbigcannons:large_cast_mould,Large Cast Mould,32,recipe: circles_cogs:saw/large_cast_mould
 createbigcannons:large_nethersteel_cannon_layer,Large Nethersteel Cannon Layer,13056,recipe: pack:pseudo/createbigcannons:large_nethersteel_cannon_layer
 createbigcannons:large_steel_cannon_layer,Large Steel Cannon Layer,768,recipe: pack:pseudo/createbigcannons:large_steel_cannon_layer
@@ -10936,7 +10936,7 @@ createbigcannons:partially_formed_big_cartridge,Partially Formed Big Cartridge,1
 createbigcannons:powder_charge,Powder Charge,360,recipe: circles_cogs:ov/handmade/handmade_powder_charge
 createbigcannons:proximity_fuze,Proximity Fuze,233,recipe: circles_cogs:ov/create/clockwork/createbigcannons_proximity_fuze
 createbigcannons:quickfiring_mechanism,Quick-Firing Mechanism,127,recipe: circles_cogs:wrapped/quickfiring_hellfire
-createbigcannons:ram_head,Ram Head,25,recipe: circles_cogs:ov/create/clockwork/createbigcannons_ram_head
+createbigcannons:ram_head,Ram Head,25,recipe: circles_cogs:ov/handmade/handmade_ram_head
 createbigcannons:ram_rod,Ram Rod,29,recipe: circles_cogs:ov/handmade/handmade_ram_rod
 createbigcannons:recoil_spring,Recoil Spring,21,recipe: createbigcannons:sequenced_assembly/recoil_spring
 createbigcannons:screw_breech_cast_mould,Screw Breech Cast Mould,32,recipe: circles_cogs:saw/screw_breech_cast_mould
@@ -11068,9 +11068,9 @@ createcasing:andesite_large_cogwheel,Andesite Large Cogwheel,35,recipe: createca
 createcasing:andesite_mechanical_pump,Andesite Mechanical Pump,135,recipe: createcasing:crafting/mechanical_pumps/andesite_manual_only
 createcasing:andesite_portable_fluid_interface,Andesite Portable Fluid Interface,341,recipe: createcasing:crafting/portable_fluid_interfaces/andesite_manual_only
 createcasing:andesite_sheet,Andesite Alloy Sheet,27,recipe: createcasing:pressing/andesite_alloy
-createcasing:andesite_smart_fluid_pipe,Andesite Smart Fluid Pipe,623,recipe: createcasing:deploying/smart_fluid_pipes/andesite
+createcasing:andesite_smart_fluid_pipe,Andesite Smart Fluid Pipe,623,recipe: createcasing:crafting/smart_fluid_pipes/andesite_manual_only
 createcasing:andesite_spout,Andesite Spout,186,recipe: createcasing:crafting/spouts/andesite_manual_only
-createcasing:andesite_steam_engine,Andesite Steam Engine,3254,recipe: createcasing:crafting/steam_engines/andesite_manual_only
+createcasing:andesite_steam_engine,Andesite Steam Engine,3254,recipe: createcasing:deploying/steam_engines/andesite
 createcasing:andesite_steam_whistle,Andesite Steam Whistle,2171,recipe: createcasing:deploying/steam_whistles/andesite
 createcasing:andesite_valve_handle,Andesite Valve Handle,16,judgement (rarity fallback)
 createcasing:bamboo_cogwheel,Bamboo Cogwheel,16,judgement (rarity fallback)
@@ -11682,9 +11682,9 @@ createcasing:zinc_press,Zinc Press,2543,recipe: createcasing:deploying/presses/z
 createcasing:zinc_shaft,Zinc Shaft,32,recipe: circles_cogs:saw/zinc_shaft
 createcasing:zinc_sheet,Zinc Sheet,192,recipe: circles_cogs:ov/foundry/cast/sturdy_sheet_zinc
 createcasing:zinc_slicer,Zinc Slicer,16,judgement (rarity fallback)
-createcasing:zinc_smart_fluid_pipe,Zinc Smart Fluid Pipe,788,recipe: createcasing:crafting/smart_fluid_pipes/zinc_manual_only
+createcasing:zinc_smart_fluid_pipe,Zinc Smart Fluid Pipe,788,recipe: createcasing:deploying/smart_fluid_pipes/zinc
 createcasing:zinc_spout,Zinc Spout,351,recipe: createcasing:crafting/spouts/zinc_manual_only
-createcasing:zinc_steam_engine,Zinc Steam Engine,3419,recipe: createcasing:deploying/steam_engines/zinc
+createcasing:zinc_steam_engine,Zinc Steam Engine,3419,recipe: createcasing:crafting/steam_engines/zinc_manual_only
 createcasing:zinc_steam_whistle,Zinc Steam Whistle,2336,recipe: createcasing:crafting/steam_whistles/zinc_manual_only
 createcasing:zinc_valve_handle,Zinc Valve Handle,16,judgement (rarity fallback)
 createdeco:andesite_bars,Andesite Bars,6,recipe: minecraft:andesite_bars_from_stonecutting
@@ -12635,8 +12635,8 @@ createpropulsion:oxidizer_bucket,Oxidizer Bucket,393,recipe: pack:pseudo/createp
 createpropulsion:pine_resin,Pine Resin,64,judgement (loop with no entry)
 createpropulsion:platinum_block,Block of Platinum,36864,recipe: circles_cogs:ov/foundry/pack/createpropulsion_platinum_block
 createpropulsion:platinum_casing,Platinum Casing,4224,recipe: createpropulsion:item_application/platinum_casing
-createpropulsion:platinum_fluid_tank,Platinum Fluid Tank,8328,recipe: circles_cogs:ov/create/clockwork/createpropulsion_platinum_fluid_tank
-createpropulsion:platinum_fluid_vessel,Platinum Fluid Vessel,8328,recipe: circles_cogs:ov/create/clockwork/createpropulsion_platinum_fluid_vessel
+createpropulsion:platinum_fluid_tank,Platinum Fluid Tank,8328,recipe: circles_cogs:ov/handmade/handmade_platinum_fluid_tank
+createpropulsion:platinum_fluid_vessel,Platinum Fluid Vessel,14488,recipe: circles_cogs:ov/handmade/handmade_platinum_fluid_vessel
 createpropulsion:platinum_ingot,Platinum Ingot,4096,ProjectE default
 createpropulsion:platinum_nugget,Platinum Nugget,455,ProjectE default
 createpropulsion:platinum_pipe,Platinum Pipe,3072,recipe: circles_cogs:ov/create/clockwork/createpropulsion_platinum_pipe
@@ -12673,7 +12673,7 @@ createrailwaysnavigator:advanced_display_slab,Advanced Display Slab,131,recipe: 
 createrailwaysnavigator:advanced_display_sloped,Sloped Advanced Display,86,recipe: createrailwaysnavigator:advanced_display_sloped
 createrailwaysnavigator:advanced_display_small,Small Advanced Display,86,recipe: createrailwaysnavigator:advanced_display_small
 createrailwaysnavigator:navigator,Navigator,4493,recipe: createrailwaysnavigator:navigator
-createrailwaysnavigator:penalty_anchor,Penalty Anchor,600,recipe: circles_cogs:ov/create/clockwork/createrailwaysnavigator_penalty_anchor
+createrailwaysnavigator:penalty_anchor,Penalty Anchor,600,recipe: circles_cogs:ov/handmade/handmade_penalty_anchor
 createrailwaysnavigator:train_station_clock,Train Station Clock,11999,recipe: circles_cogs:ov/create/clockwork/createrailwaysnavigator_train_station_clock
 custommachinery:box_creator,,1024,judgement (rarity fallback)
 custommachinery:configuration_card,,76,recipe: custommachinery:configuration_card
@@ -13496,7 +13496,7 @@ dndesires:magenta_asphalt,Magenta Asphalt,19,recipe: pack:pseudo/colour/dndesire
 dndesires:magenta_bore_block,Magenta Bore Block,344,recipe: pack:pseudo/colour/dndesires:magenta_bore_block
 dndesires:multimeter,Multimeter,1321,recipe: dndesires:crafting/multimeter
 dndesires:omni_gearbox,Omni Gearbox,226,recipe: circles_cogs:ov/create/clockwork/dndesires_omni_gearbox
-dndesires:omni_speed_controller,Omni Speed Controller,3172,recipe: circles_cogs:ov/create/clockwork/dndesires_omni_speed_controller
+dndesires:omni_speed_controller,Omni Speed Controller,3172,recipe: circles_cogs:ov/handmade/handmade_omni_speed_controller
 dndesires:orange_asphalt,Orange Asphalt,19,recipe: pack:pseudo/colour/dndesires:orange_asphalt
 dndesires:orange_bore_block,Orange Bore Block,344,recipe: pack:pseudo/colour/dndesires:orange_bore_block
 dndesires:overburden_casing,Overburden Casing,299,recipe: dndesires:item_application/overburden_casing
@@ -15091,7 +15091,7 @@ mechanical_botany:compost,,32,recipe: mechanical_botany:composting/integration/f
 mechanical_botany:compost_block,,288,recipe: mechanical_botany:compost_block
 mechanical_botany:compost_bucket,,682,recipe: pack:pseudo/mechanical_botany:compost_bucket
 mechanical_botany:mechanical_composter,,19,recipe: circles_cogs:ov/handmade/handmade_mechanical_composter
-mechanical_botany:mechanical_insolator,,253,recipe: circles_cogs:ov/create/clockwork/mechanical_botany_mechanical_insolator
+mechanical_botany:mechanical_insolator,,253,recipe: circles_cogs:ov/handmade/handmade_mechanical_insolator
 mechanical_botany:molten_compost_bucket,,701,recipe: pack:pseudo/mechanical_botany:molten_compost_bucket
 mechanical_botany:void_compost_bucket,,2382,recipe: pack:pseudo/mechanical_botany:void_compost_bucket
 minecraft:acacia_boat,Acacia Boat,32,recipe: sawmill:minecraft_acacia_boat_0
@@ -22313,7 +22313,7 @@ regions_unexplored:yellow_snowbelle,Yellow Snowbelle,16,ProjectE default
 sawmill:sawmill,Saw,276,recipe: sawmill:sawmill
 simulated:altitude_sensor,Altitude Sensor,455,recipe: circles_cogs:crossmod/altitude_sensor_arcane
 simulated:analog_transmission,Analog Transmission,741,recipe: circles_cogs:ov/create/clockwork/simulated_analog_transmission
-simulated:auger_cog,Auger Cogwheel,319,recipe: circles_cogs:ov/create/clockwork/simulated_auger_cog
+simulated:auger_cog,Auger Cogwheel,6480,recipe: circles_cogs:ov/handmade/handmade_auger_cog
 simulated:auger_shaft,Auger Shaft,319,recipe: circles_cogs:ov/create/clockwork/simulated_auger_shaft
 simulated:black_handle,Black Handle,32,recipe: simulated:black_handle
 simulated:black_nameplate,Black Nameplate,9,recipe: pack:pseudo/colour/simulated:black_nameplate
@@ -22330,7 +22330,7 @@ simulated:cyan_handle,Cyan Handle,32,recipe: simulated:cyan_handle
 simulated:cyan_nameplate,Cyan Nameplate,9,recipe: pack:pseudo/colour/simulated:cyan_nameplate
 simulated:cyan_portable_engine,Cyan Portable Engine,2267,recipe: pack:pseudo/colour/simulated:cyan_portable_engine
 simulated:directional_gearshift,Directional Gearshift,128,recipe: circles_cogs:ov/create/clockwork/simulated_directional_gearshift
-simulated:directional_linked_receiver,Directional Linked Receiver,656,recipe: circles_cogs:ov/create/clockwork/simulated_directional_linked_receiver
+simulated:directional_linked_receiver,Directional Linked Receiver,656,recipe: circles_cogs:ov/handmade/handmade_directional_linked_receiver
 simulated:docking_connector,Docking Connector,1077,recipe: simulated:mechanical_crafting/docking_connector
 simulated:engine_assembly,Engine Assembly,512,recipe: simulated:sequenced_assembly/engine_assembly
 simulated:gimbal_sensor,Gimbal Sensor,2991,recipe: circles_cogs:wrapped/gimbal_sensor_altar
@@ -22343,7 +22343,7 @@ simulated:green_portable_engine,Green Portable Engine,2267,recipe: pack:pseudo/c
 simulated:gyroscopic_mechanism,Gyroscopic Mechanism,418,recipe: simulated:sequenced_assembly/gyroscopic_mechanism
 simulated:honey_glue,Honey Glue,352,recipe: simulated:filling/honey_glue
 simulated:iron_handle,Iron Handle,32,recipe: circles_cogs:ov/create/clockwork/simulated_iron_handle
-simulated:laser_pointer,Laser Pointer,143,recipe: circles_cogs:ov/create/clockwork/simulated_laser_pointer
+simulated:laser_pointer,Laser Pointer,143,recipe: circles_cogs:ov/handmade/handmade_laser_pointer
 simulated:laser_sensor,Laser Sensor,347,recipe: circles_cogs:ov/create/clockwork/simulated_laser_sensor
 simulated:light_blue_handle,Light Blue Handle,32,recipe: simulated:light_blue_handle
 simulated:light_blue_nameplate,Light Blue Nameplate,9,recipe: pack:pseudo/colour/simulated:light_blue_nameplate
@@ -22358,7 +22358,7 @@ simulated:linked_typewriter,Linked Typewriter,7400,recipe: simulated:mechanical_
 simulated:magenta_handle,Magenta Handle,32,recipe: simulated:magenta_handle
 simulated:magenta_nameplate,Magenta Nameplate,9,recipe: pack:pseudo/colour/simulated:magenta_nameplate
 simulated:magenta_portable_engine,Magenta Portable Engine,2267,recipe: pack:pseudo/colour/simulated:magenta_portable_engine
-simulated:modulating_linked_receiver,Modulating Linked Receiver,2448,recipe: circles_cogs:ov/create/clockwork/simulated_modulating_linked_receiver
+simulated:modulating_linked_receiver,Modulating Linked Receiver,2448,recipe: circles_cogs:ov/handmade/handmade_modulating_linked_receiver
 simulated:navigation_table,Navigation Table,3120,recipe: simulated:navigation_table
 simulated:optical_sensor,Optical Sensor,112,recipe: circles_cogs:ov/handmade/handmade_optical_sensor
 simulated:orange_handle,Orange Handle,32,recipe: simulated:orange_handle
@@ -22380,13 +22380,13 @@ simulated:redstone_inductor,Redstone Inductor,327,recipe: circles_cogs:ov/create
 simulated:redstone_magnet,Redstone Magnet,3295,recipe: circles_cogs:ov/create/clockwork/simulated_redstone_magnet
 simulated:rope_connector,Rope Connector,384,recipe: circles_cogs:ov/create/clockwork/simulated_rope_connector
 simulated:rope_coupling,Rope Coupling,92,recipe: circles_cogs:ov/handmade/handmade_rope_coupling
-simulated:rope_winch,Rope Winch,388,recipe: circles_cogs:ov/create/clockwork/simulated_rope_winch
+simulated:rope_winch,Rope Winch,388,recipe: circles_cogs:ov/handmade/handmade_rope_winch
 simulated:spring,Spring,128,recipe: circles_cogs:ov/handmade/handmade_spring
 simulated:steering_wheel,Steering Wheel,101,recipe: simulated:steering_wheel
-simulated:swivel_bearing,Swivel Bearing,141,recipe: circles_cogs:ov/create/clockwork/simulated_swivel_bearing
+simulated:swivel_bearing,Swivel Bearing,141,recipe: circles_cogs:ov/handmade/handmade_swivel_bearing
 simulated:throttle_lever,Throttle Lever,117,recipe: simulated:throttle_lever
 simulated:torsion_spring,Torsion Spring,171,recipe: circles_cogs:ov/handmade/handmade_torsion_spring
-simulated:velocity_sensor,Velocity Sensor,1102,recipe: circles_cogs:ov/create/clockwork/simulated_velocity_sensor
+simulated:velocity_sensor,Velocity Sensor,1102,recipe: circles_cogs:ov/handmade/handmade_velocity_sensor
 simulated:white_handle,White Handle,32,recipe: simulated:white_handle
 simulated:white_nameplate,White Nameplate,9,recipe: simulated:white_nameplate
 simulated:white_portable_engine,White Portable Engine,2267,recipe: pack:pseudo/colour/simulated:white_portable_engine
@@ -23146,14 +23146,14 @@ tfmg:aluminum_cable_hub,Aluminum Cable Hub,1991,recipe: circles_cogs:ov/create/c
 tfmg:aluminum_cogwheel,Aluminum Cogwheel,777,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_cogwheel
 tfmg:aluminum_door,Aluminum Door,256,recipe: tfmg:crafting/materials/aluminum_door
 tfmg:aluminum_fluid_tank,Aluminum Fluid Tank,3239,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_fluid_tank
-tfmg:aluminum_fluid_valve,Aluminum Fluid Valve,4071,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_fluid_valve
+tfmg:aluminum_fluid_valve,Aluminum Fluid Valve,4071,recipe: circles_cogs:ov/handmade/handmade_aluminum_fluid_valve
 tfmg:aluminum_flywheel,Aluminum Flywheel,4004,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_flywheel
 tfmg:aluminum_frame,Aluminum Frame,28,recipe: tfmg:crafting/materials/aluminum_frame
 tfmg:aluminum_hoe,Aluminum Hoe,3239,recipe: circles_cogs:ov/create/warfare/tfmg_aluminum_hoe
 tfmg:aluminum_ingot,Aluminum Ingot,128,ProjectE default
 tfmg:aluminum_ladder,Aluminum Ladder,64,recipe: tfmg:aluminum_ladder_from_ingots_aluminum_stonecutting
 tfmg:aluminum_lamp,Aluminum Lamp,1800,recipe: tfmg:crafting/materials/aluminum_lamp
-tfmg:aluminum_mechanical_pump,Aluminum Mechanical Pump,3828,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_mechanical_pump
+tfmg:aluminum_mechanical_pump,Aluminum Mechanical Pump,3828,recipe: circles_cogs:ov/handmade/handmade_aluminum_mechanical_pump
 tfmg:aluminum_nugget,Aluminum Nugget,14,ProjectE default
 tfmg:aluminum_pickaxe,Aluminum Pickaxe,3367,recipe: circles_cogs:ov/create/warfare/tfmg_aluminum_pickaxe
 tfmg:aluminum_pipe,Aluminum Pipe,839,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_pipe
@@ -23170,7 +23170,7 @@ tfmg:asphalt_mixture,Asphalt Mixture,2,recipe: tfmg:mixing/asphalt_mixture_from_
 tfmg:asphalt_slab,Asphalt Slab,8,recipe: tfmg:asphalt_slab_from_asphalt_stonecutting
 tfmg:asphalt_stairs,Asphalt Stairs,16,recipe: tfmg:asphalt_stairs_from_asphalt_stonecutting
 tfmg:asphalt_wall,Asphalt Wall,16,recipe: tfmg:asphalt_wall_from_asphalt_stonecutting
-tfmg:autogas_engine_cylinder,Autogas Engine Cylinder,9619,recipe: circles_cogs:ov/create/clockwork/tfmg_autogas_engine_cylinder
+tfmg:autogas_engine_cylinder,Autogas Engine Cylinder,9619,recipe: circles_cogs:ov/handmade/handmade_autogas_engine_cylinder
 tfmg:bauxite,Bauxite,16,recipe: tfmg:bauxite_from_stone_types_bauxite_stonecutting
 tfmg:bauxite_pillar,Bauxite Pillar,16,recipe: tfmg:bauxite_pillar_from_stone_types_bauxite_stonecutting
 tfmg:bauxite_powder,Bauxite Powder,32,judgement (loop with no entry)
@@ -23200,11 +23200,11 @@ tfmg:blue_rebar_concrete_slab,Blue Rebar Concrete Slab,8,recipe: pack:pseudo/col
 tfmg:blue_rebar_concrete_stairs,Blue Rebar Concrete Stairs,16,recipe: pack:pseudo/colour/tfmg:blue_rebar_concrete_stairs
 tfmg:blue_rebar_concrete_wall,Blue Rebar Concrete Wall,16,recipe: pack:pseudo/colour/tfmg:blue_rebar_concrete_wall
 tfmg:brass_cable_hub,Brass Cable Hub,1775,recipe: circles_cogs:ov/create/clockwork/tfmg_brass_cable_hub
-tfmg:brass_fluid_valve,Brass Fluid Valve,304,recipe: circles_cogs:ov/create/clockwork/tfmg_brass_fluid_valve
+tfmg:brass_fluid_valve,Brass Fluid Valve,304,recipe: circles_cogs:ov/handmade/handmade_brass_fluid_valve
 tfmg:brass_frame,Brass Frame,14,recipe: tfmg:crafting/materials/brass_frame
-tfmg:brass_mechanical_pump,Brass Mechanical Pump,60,recipe: circles_cogs:ov/create/clockwork/tfmg_brass_mechanical_pump
+tfmg:brass_mechanical_pump,Brass Mechanical Pump,60,recipe: circles_cogs:ov/handmade/handmade_brass_mechanical_pump
 tfmg:brass_pipe,Brass Pipe,48,recipe: circles_cogs:ov/create/clockwork/tfmg_brass_pipe
-tfmg:brass_smart_fluid_pipe,Brass Smart Fluid Pipe,612,recipe: circles_cogs:ov/create/clockwork/tfmg_brass_smart_fluid_pipe
+tfmg:brass_smart_fluid_pipe,Brass Smart Fluid Pipe,612,recipe: circles_cogs:ov/handmade/handmade_brass_smart_fluid_pipe
 tfmg:brass_truss,Brass Truss,12,recipe: circles_cogs:ov/create/clockwork/tfmg_brass_truss
 tfmg:brick_smokestack,Brick Smokestack,54,recipe: tfmg:crafting/materials/brick_smokestack
 tfmg:brown_caution_block,Brown Caution Block,64,recipe: tfmg:brown_caution_block_from_ingots_aluminum_stonecutting
@@ -23225,17 +23225,17 @@ tfmg:carbon_dioxide_bucket,Carbon Dioxide Tank,1024,judgement (loop with no entr
 tfmg:cast_iron_bars,Cast Iron Bars,16,recipe: tfmg:cast_iron_bars_from_ingots_cast_iron_stonecutting
 tfmg:cast_iron_block,Block of Cast Iron,576,recipe: pack:unify/c:storage_blocks/cast_iron/tfmg:cast_iron_block
 tfmg:cast_iron_chemical_vat,Cast Iron Chemical Vat,1752,recipe: circles_cogs:ov/create/clockwork/tfmg_cast_iron_chemical_vat
-tfmg:cast_iron_fluid_tank,Cast Iron Fluid Tank,136,recipe: circles_cogs:ov/create/clockwork/tfmg_cast_iron_fluid_tank
-tfmg:cast_iron_fluid_valve,Cast Iron Fluid Valve,304,recipe: circles_cogs:ov/create/clockwork/tfmg_cast_iron_fluid_valve
+tfmg:cast_iron_fluid_tank,Cast Iron Fluid Tank,136,recipe: circles_cogs:ov/handmade/handmade_cast_iron_fluid_tank
+tfmg:cast_iron_fluid_valve,Cast Iron Fluid Valve,304,recipe: circles_cogs:ov/handmade/handmade_cast_iron_fluid_valve
 tfmg:cast_iron_flywheel,Cast Iron Flywheel,580,recipe: circles_cogs:ov/handmade/handmade_cast_iron_flywheel
 tfmg:cast_iron_frame,Cast Iron Frame,14,recipe: tfmg:crafting/materials/cast_iron_frame
 tfmg:cast_iron_ingot,Cast Iron Ingot,64,recipe: pack:unify/c:ingots/cast_iron/tfmg:cast_iron_ingot
 tfmg:cast_iron_ladder,Cast Iron Ladder,32,recipe: tfmg:cast_iron_ladder_from_ingots_cast_iron_stonecutting
-tfmg:cast_iron_mechanical_pump,Cast Iron Mechanical Pump,60,recipe: circles_cogs:ov/create/clockwork/tfmg_cast_iron_mechanical_pump
+tfmg:cast_iron_mechanical_pump,Cast Iron Mechanical Pump,60,recipe: circles_cogs:ov/handmade/handmade_cast_iron_mechanical_pump
 tfmg:cast_iron_nugget,Cast Iron Nugget,7,recipe: pack:unify/c:nuggets/cast_iron/tfmg:cast_iron_nugget
 tfmg:cast_iron_pipe,Cast Iron Pipe,48,recipe: circles_cogs:ov/create/clockwork/tfmg_cast_iron_pipe
 tfmg:cast_iron_sheet,Cast Iron Sheet,64,recipe: tfmg:pressing/cast_iron_ingot
-tfmg:cast_iron_smart_fluid_pipe,Cast Iron Smart Fluid Pipe,548,recipe: circles_cogs:ov/create/clockwork/tfmg_cast_iron_smart_fluid_pipe
+tfmg:cast_iron_smart_fluid_pipe,Cast Iron Smart Fluid Pipe,548,recipe: circles_cogs:ov/handmade/handmade_cast_iron_smart_fluid_pipe
 tfmg:cast_iron_truss,Cast Iron Truss,12,recipe: circles_cogs:ov/create/clockwork/tfmg_cast_iron_truss
 tfmg:casting_basin,Casting Basin,538,recipe: circles_cogs:ov/handmade/handmade_casting_basin
 tfmg:cement,Cement,6,recipe: tfmg:mixing/cement
@@ -23320,7 +23320,7 @@ tfmg:electrode_holder,Electrode Holder,4527,recipe: circles_cogs:ov/create/clock
 tfmg:electromagnetic_coil,Electromagnetic Coil,1024,judgement (loop with no entry)
 tfmg:empty_circuit_board,Empty Circuit Board,3168,recipe: circles_cogs:ov/create/clockwork/tfmg_empty_circuit_board
 tfmg:empty_spool,Empty Spool,16,recipe: tfmg:empty_spool_from_hardened_planks_stonecutting
-tfmg:engine_cylinder,Engine Cylinder,6595,recipe: circles_cogs:ov/create/clockwork/tfmg_engine_cylinder
+tfmg:engine_cylinder,Engine Cylinder,6595,recipe: circles_cogs:ov/handmade/handmade_engine_cylinder
 tfmg:engine_gearbox,Engine Gearbox,11793,recipe: circles_cogs:ov/create/clockwork/tfmg_engine_gearbox
 tfmg:etched_circuit_board,Etched Circuit Board,5233,recipe: tfmg:vat/etched_circuit_board
 tfmg:ethylene_bucket,Ethylene Tank,1024,judgement (loop with no entry)
@@ -23481,7 +23481,7 @@ tfmg:lithium_nugget,Lithium Nugget,42,ProjectE default
 tfmg:lithium_torch,Lithium Torch,128,recipe: circles_cogs:ov/create/clockwork/tfmg_lithium_torch
 tfmg:lpg_bucket,Lpg Tank,1024,judgement (loop with no entry)
 tfmg:lubrication_oil_bucket,Lubrication Oil Bucket,1024,judgement (loop with no entry)
-tfmg:machine_input,Machine Input,8808,recipe: circles_cogs:ov/create/clockwork/tfmg_machine_input
+tfmg:machine_input,Machine Input,8808,recipe: circles_cogs:ov/handmade/handmade_machine_input
 tfmg:magenta_caution_block,Magenta Caution Block,64,recipe: tfmg:magenta_caution_block_from_ingots_aluminum_stonecutting
 tfmg:magenta_concrete,Magenta Concrete,4,recipe: pack:pseudo/colour/tfmg:magenta_concrete
 tfmg:magenta_concrete_slab,Magenta Concrete Slab,2,recipe: pack:pseudo/colour/tfmg:magenta_concrete_slab
@@ -23545,8 +23545,8 @@ tfmg:pink_rebar_concrete_stairs,Pink Rebar Concrete Stairs,16,recipe: pack:pseud
 tfmg:pink_rebar_concrete_wall,Pink Rebar Concrete Wall,16,recipe: pack:pseudo/colour/tfmg:pink_rebar_concrete_wall
 tfmg:pipe_bomb,Pipe Bomb,2125,recipe: circles_cogs:ov/create/warfare/tfmg_pipe_bomb
 tfmg:plastic_block,Block of Plastic,576,recipe: circles_cogs:ov/foundry/pack/tfmg_plastic_block
-tfmg:plastic_fluid_valve,Plastic Fluid Valve,3975,recipe: circles_cogs:ov/create/clockwork/tfmg_plastic_fluid_valve
-tfmg:plastic_mechanical_pump,Plastic Mechanical Pump,3732,recipe: circles_cogs:ov/create/clockwork/tfmg_plastic_mechanical_pump
+tfmg:plastic_fluid_valve,Plastic Fluid Valve,3975,recipe: circles_cogs:ov/handmade/handmade_plastic_fluid_valve
+tfmg:plastic_mechanical_pump,Plastic Mechanical Pump,3732,recipe: circles_cogs:ov/handmade/handmade_plastic_mechanical_pump
 tfmg:plastic_pipe,Plastic Pipe,743,recipe: circles_cogs:ov/create/clockwork/tfmg_plastic_pipe
 tfmg:plastic_sheet,Plastic Sheet,64,judgement (loop with no entry)
 tfmg:plastic_smart_fluid_pipe,Plastic Smart Fluid Pipe,4219,recipe: circles_cogs:ov/create/clockwork/tfmg_plastic_smart_fluid_pipe
@@ -23650,14 +23650,14 @@ tfmg:steel_encased_large_steel_cogwheel,Steel Encased Large Steel Cogwheel,1634,
 tfmg:steel_encased_shaft,Steel Encased Shaft,84,recipe: pack:pseudo/tfmg:steel_encased_shaft
 tfmg:steel_encased_steel_cogwheel,Steel Encased Steel Cogwheel,841,recipe: pack:pseudo/tfmg:steel_encased_steel_cogwheel
 tfmg:steel_fluid_tank,Steel Fluid Tank,1555,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_fluid_tank
-tfmg:steel_fluid_valve,Steel Fluid Valve,4023,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_fluid_valve
+tfmg:steel_fluid_valve,Steel Fluid Valve,4023,recipe: circles_cogs:ov/handmade/handmade_steel_fluid_valve
 tfmg:steel_flywheel,Steel Flywheel,3492,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_flywheel
 tfmg:steel_frame,Steel Frame,14,recipe: tfmg:crafting/materials/steel_frame
 tfmg:steel_gearbox,Steel Gearbox,3188,recipe: tfmg:crafting/materials/steel_gearbox
 tfmg:steel_hoe,Steel Hoe,3111,recipe: circles_cogs:ov/create/warfare/tfmg_steel_hoe
 tfmg:steel_ingot,Steel Ingot,64,recipe: pack:unify/c:ingots/steel/tfmg:steel_ingot
 tfmg:steel_ladder,Steel Ladder,32,recipe: tfmg:steel_ladder_from_ingots_steel_stonecutting
-tfmg:steel_mechanical_pump,Steel Mechanical Pump,3780,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_mechanical_pump
+tfmg:steel_mechanical_pump,Steel Mechanical Pump,3780,recipe: circles_cogs:ov/handmade/handmade_steel_mechanical_pump
 tfmg:steel_mechanism,Steel Mechanism,8659,recipe: tfmg:sequenced_assembly/steel_mechanism
 tfmg:steel_nugget,Steel Nugget,7,recipe: pack:unify/c:nuggets/steel/tfmg:steel_nugget
 tfmg:steel_pickaxe,Steel Pickaxe,3175,recipe: circles_cogs:ov/create/warfare/tfmg_steel_pickaxe
