@@ -86,11 +86,11 @@ hash = "d629727881284b8d69aeccf96bb6f619a4e86efb540318eeaa1f1b62ea27ea18"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s19_arcane_eng.snbt"
-hash = "5864e7f15a684d3b7503866da275fe75bff06676d50494cd0a01e9c109093055"
+hash = "e6fa8117a6ec5232a6cf7108e55499491121031ede68b13ed1b6d025ffbe34d1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s1_hearth.snbt"
-hash = "8246326ba8179285df818e1cb22fc29d60af5c2c51b6ff9b4a5ea52f4396e083"
+hash = "976a02db339d55884e59e31b14c9501d6973a0590009bcb13f140092003237e7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s20_mining.snbt"
@@ -178,7 +178,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "39add3fe900fd9f4c98bd8ba227ae45b35cee272c792816806aecef5fc062a13"
+hash = "4017521b0c32fabc0bd7556f644ddf8fe58acc7c222c86015de4304ce4ca654d"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"

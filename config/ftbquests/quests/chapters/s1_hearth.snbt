@@ -2444,7 +2444,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "farm_and_charm:farmers_breakfast_block"
+						id: "farm_and_charm:farmers_breakfast"
 					}
 					count: 1L
 					id: "1A20BA253C43DAE3"

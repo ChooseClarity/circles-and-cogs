@@ -3177,10 +3177,7 @@
 	quest.124982C34965E0D2.quest_desc: ["A dense tube, a cogwheel, and an essentia filter make the essentia pump. It pulls as hard as it turns: sixty four RPM is a pull of sixty four.", "Nothing in Thaumaturge pulls harder. Put one at the head of any long line.", "", "&8Candle path"]
 	quest.0A9AD0AB6E9A5276.title: "&dDense Buffer and Valves"
 	quest.0A9AD0AB6E9A5276.quest_subtitle: "Hold and choose"
-	quest.0A9AD0AB6E9A5276.quest_desc: ["The dense buffer holds a hundred points of mixed aspects and moves them ten at a time. The dense valve shuts a line on a signal.", "The essentia gauge shows what a line carries, and feeds a display link.", "", "&8Candle path"]
-	quest.756396C0F139A50B.title: "&6&lEssentia by Package"
-	quest.756396C0F139A50B.quest_subtitle: "Aspects in a box"
-	quest.756396C0F139A50B.quest_desc: ["The essentia packager sits on a warded tank or on top of a jar. A redstone signal packs up to two hundred and fifty points of one aspect into a warded package.", "Frogports, belts, and chain conveyors carry the package like any other, and a packager on the far end empties it into a jar. Stock tickers can order essentia by name.", "", "&8Hammer path"]
+	quest.0A9AD0AB6E9A5276.quest_desc: ["The dense buffer holds a hundred points of mixed aspects and moves them ten at a time. The dense valve shuts a line on a signal.", "Like the Thaumaturge buffer, it pulls with 1, or with 32 for each bellows blowing at it.", "", "&8Candle path"]
 	quest.1935E715812ADF27.title: "&6&lPower from Magic"
 	quest.1935E715812ADF27.quest_subtitle: "Turbines, burners, and dynamos"
 	quest.1935E715812ADF27.quest_desc: ["The engineers turned aspects into rotation and heat. Each of these machines takes essentia or vis and gives something Create understands.", "Most of them need no other fuel at all.", "", "&8Hammer path"]
@@ -3209,7 +3206,7 @@
 	quest.790C32AAC4AC1AF6.quest_subtitle: "Pipes without pipes"
 	quest.790C32AAC4AC1AF6.quest_desc: ["Mirrored glass, copper sheets, a fluid pipe, and an ender pearl are infused with motus, aqua, and permutatio into the fluid mirror. They work in pairs.", "Place one, then click it with a second. Fluid pumped into one comes out of the other.", "", "&8Hammer path"]
 	quest.721D2AFCAB6A8B83.quest_subtitle: "Packages through the glass"
-	quest.721D2AFCAB6A8B83.quest_desc: ["The mirror frogport sends packages through a mirror, so a package network can span two bases without a single chain.", "The infusion frogport sends the ingredients of an infusion to the altar the same way.", "", "&8Hammer path"]
+	quest.721D2AFCAB6A8B83.quest_desc: ["The mirror frogport sends packages through a mirror, so a package network can span two bases without a single chain.", "The infusion frogport stands on a chest and holds an arcane formula. It lays that infusion out on an altar within eight blocks, wakes it, and brings the result back.", "", "&8Hammer path"]
 	quest.6ACEC5BDBDA744E9.title: "&b&lMirror Gate"
 	quest.6ACEC5BDBDA744E9.quest_subtitle: "Trains through mirrors"
 	quest.6ACEC5BDBDA744E9.quest_desc: ["Void metal plates, brass plates, a railway casing, and an ender pearl are infused into the mirror gate. It stands seven blocks wide and high across a track.", "A train that runs into one comes out of its partner. The carriage ward keeps passengers safe on the way through.", "", "&8Compass path"]
@@ -3253,7 +3250,7 @@
 	quest.0272769C4A7D9F6A.quest_desc: ["The wrench focus, made from a blank focus, a Create wrench, brass, and thaumium, works as a wrench at sixteen blocks.", "The thaumium drill breaks blocks half again as fast as a mechanical drill and takes enchantments at the altar.", "", "&8Compass path"]
 	quest.76B24D8202AACDC2.title: "&6&lInfernal Crushers"
 	quest.76B24D8202AACDC2.quest_subtitle: "Crushing wheels, hotter"
-	quest.76B24D8202AACDC2.quest_desc: ["Infernal crushers work in pairs like crushing wheels, with an infernal mechanism at their heart.", "They crush what ordinary wheels cannot, and they give more back.", "", "&8Hammer path"]
+	quest.76B24D8202AACDC2.quest_desc: ["Infernal crushers work in pairs like crushing wheels: two wheels a block apart, turning into each other. What goes between them is crushed exactly as crushing wheels would crush it.", "Near a vis relay linked to an energised node, they draw ignis and smelt what they crush, at a tenth of a vis per item. Take the relay away when you want crushed ore for washing instead.", "", "&8Hammer path"]
 	quest.0AE4F4218DA620E6.quest_subtitle: "A wand on a block"
 	quest.0AE4F4218DA620E6.quest_desc: ["The arcane projector holds a focus and casts it from its lens on a redstone signal. Funnels and arms can load and unload foci.", "A projector with a break focus is a mining machine, and one with a ward focus is a gate.", "", "&8Candle path"]
 	quest.24FDA5F37B4ED3F0.quest_subtitle: "Research by machine"
