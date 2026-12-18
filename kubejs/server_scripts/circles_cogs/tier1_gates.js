@@ -17,6 +17,13 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'farm_and_charm:mincer/raw_copper_from_deepslate_copper_ore' })
   event.custom({"type": "farm_and_charm:mincer", "recipe_type": "METAL", "ingredient": {"tag": "c:ores/copper"}, "result": {"id": "minecraft:raw_copper", "count": 4}, "experience": 0.2}).id("farm_and_charm:mincer/raw_copper_from_copper_ore")
 
+  // Jabuticaba planks no longer cut back into branches (planks -> branch -> 3 planks was a free loop)
+  event.remove({ id: 'sawmill:netherexotics_jabuticaba_branch_empty_1' })
+
+  // Mincer: stone gives one cobblestone, so smelting it back is not a gain
+  event.remove({ id: 'farm_and_charm:mincer/cobblestone' })
+  event.custom({"type": "farm_and_charm:mincer", "recipe_type": "STONE", "ingredient": {"item": "minecraft:stone"}, "result": {"id": "minecraft:cobblestone", "count": 1}, "experience": 0.2}).id("farm_and_charm:mincer/cobblestone")
+
   // Crucible: dust a Create Basin instead of a cauldron
   event.remove({ id: 'thaumaturge:dust_trigger/cauldron_to_crucible' })
   event.custom({"type": "thaumaturge:dust_trigger_simple", "research": {"entry": "thaumaturge:unlock_alchemy", "stage": 0}, "result": {"count": 1, "id": "thaumaturge:crucible"}, "target": "create:basin"}).id("thaumaturge:dust_trigger/cauldron_to_crucible")

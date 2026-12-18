@@ -571,3 +571,16 @@ Generated, do not hand-edit. Every item with a price is listed as a fixed Projec
   first real hub for layout only. Collector finales sit centred below everything with their lines hidden.
 - Halos: HALO(s) rounds the ring to half grid units so it lands on FTB's 4 px zoom steps and stays centred.
 - Mechanics claims in quest text are checked against the mods' own lang/research pages where possible.
+
+## EMC pass, 1.0.25 (emc/run.py, emc/capfix.py, emc/export.py)
+- The EMC file now lives at data/projecte/pe_custom_conversions/zz_circles_cogs_emc.json and sets every value both
+  'before' and 'after', so ProjectE's own defaults (trident, name tag, saddles, chest boats) cannot override it.
+- Conversion floors: anything that smelts, blasts, or runs through a Neo Vitae machine into a fixed-price item is worth
+  at least that item (Neo Vitae dusts were 58 EMC and smelted into diamonds, emeralds, and netherite scrap).
+- capfix.py: no output of an ordinary crafting recipe may be worth more than the recipe costs. Outputs that cannot drop
+  (they melt or convert into more) raise their lone ingredient instead (raw ore blocks are now nine raw ores' worth).
+- Melt plan: a tag of mixed metals (an iron or gold ring) no longer counts as metal, so Aether ice rings and pendants
+  stop melting into gold.
+- Loops removed in game: jabuticaba planks no longer cut back into branches, and the mincer gives one cobblestone per stone.
+- Verified on the test server: 26874 of 26886 values match the live ProjectE map exactly. The other 12 are raw ores,
+  which ProjectE itself keeps at 0.
