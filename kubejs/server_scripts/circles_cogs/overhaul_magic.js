@@ -462,9 +462,6 @@ ServerEvents.recipes(event => {
   // infinity:cosmic_altar: Cosmic Altar: infused on the infusion altar around a void-laced core
   event.remove({ id: 'infinity:cosmic_altar' })
   event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 48}, {"aspect": "thaumaturge:alienis", "amount": 24}, {"aspect": "thaumaturge:tenebrae", "amount": 24}], "catalyst": {"item": "infinity:iridescent_star"}, "components": [{"item": "minecraft:lodestone"}, {"item": "minecraft:lodestone"}, {"item": "minecraft:lodestone"}, {"item": "minecraft:lodestone"}, {"item": "infinity:altar"}, {"item": "infinity:altar"}, {"item": "infinity:altar"}, {"item": "kubejs:void_core"}], "instability": 7, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "infinity:cosmic_altar", "count": 1}}).id("circles_cogs:ov/magic/void/infinity_cosmic_altar")
-  // botania:lens_normal: Mana Lens: grown in a petal apothecary
-  event.remove({ id: 'botania:lens_normal' })
-  event.custom({"type": "botania:petal_apothecary", "ingredients": [{"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, [{"tag": "c:glass_blocks/colorless"}, {"tag": "c:glass_panes/colorless"}]], "output": {"id": "botania:lens_normal", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_lens_normal")
   // botania:mana_detector: Mana Detector: made at the arcane workbench
   event.remove({ id: 'botania:mana_detector' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:terra", "amount": 2}, {"aspect": "thaumaturge:aqua", "amount": 1}], "key": {"R": {"item": "minecraft:redstone"}, "S": {"item": "botania:livingrock"}, "T": {"item": "minecraft:target"}}, "pattern": ["RSR", "STS", "RSR"], "research": {"entry": "circles_cogs:ov_botany"}, "result": {"id": "botania:mana_detector", "count": 1}, "vis": 15}).id("circles_cogs:ov/magic/botany/botania_mana_detector")
@@ -480,9 +477,6 @@ ServerEvents.recipes(event => {
   // botania:drum_canopy: Drum of the Canopy: made at the arcane workbench
   event.remove({ id: 'botania:drum_canopy' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:terra", "amount": 2}, {"aspect": "thaumaturge:aqua", "amount": 1}], "key": {"H": {"item": "botania:horn_leaves"}, "L": {"item": "minecraft:leather"}, "W": {"tag": "botania:livingwood_logs"}}, "pattern": ["WLW", "WHW", "WLW"], "research": {"entry": "circles_cogs:ov_botany"}, "result": {"id": "botania:drum_canopy", "count": 1}, "vis": 15}).id("circles_cogs:ov/magic/botany/botania_drum_canopy")
-  // botania:incense_plate: Incense Plate: grown in a petal apothecary
-  event.remove({ id: 'botania:incense_plate' })
-  event.custom({"type": "botania:petal_apothecary", "ingredients": [{"item": "botania:livingwood_slab"}, {"item": "botania:livingwood_slab"}, {"tag": "botania:livingwood_logs"}], "output": {"id": "botania:incense_plate", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_incense_plate")
   // botania:abstruse_platform: Abstruse Platform: grown in a petal apothecary
   event.remove({ id: 'botania:abstruse_platform' })
   event.custom({"type": "botania:petal_apothecary", "ingredients": [{"item": "botania:framed_livingwood"}, {"item": "botania:framed_livingwood"}, {"item": "botania:pattern_framed_livingwood"}, {"tag": "botania:livingwood_logs"}, {"tag": "botania:livingwood_logs"}, {"item": "botania:mana_pearl"}], "output": {"id": "botania:abstruse_platform", "count": 2}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_abstruse_platform")
@@ -492,21 +486,12 @@ ServerEvents.recipes(event => {
   // botania:horn_grass: Horn of the Wild: grown in a petal apothecary
   event.remove({ id: 'botania:horn_grass' })
   event.custom({"type": "botania:petal_apothecary", "ingredients": [{"tag": "botania:livingwood_logs"}, {"tag": "botania:livingwood_logs"}, {"tag": "botania:livingwood_logs"}, {"tag": "botania:livingwood_logs"}, {"tag": "botania:livingwood_logs"}, {"item": "botania:grass_seeds"}], "output": {"id": "botania:horn_grass", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_horn_grass")
-  // botania:horn_leaves: Horn of the Canopy: grown in a petal apothecary
-  event.remove({ id: 'botania:horn_leaves' })
-  event.custom({"type": "botania:petal_apothecary", "ingredients": [{"item": "botania:horn_grass"}, {"tag": "minecraft:leaves"}], "output": {"id": "botania:horn_leaves", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_horn_leaves")
-  // botania:horn_snow: Horn of the Covering: grown in a petal apothecary
-  event.remove({ id: 'botania:horn_snow' })
-  event.custom({"type": "botania:petal_apothecary", "ingredients": [{"item": "botania:horn_grass"}, {"item": "minecraft:snowball"}], "output": {"id": "botania:horn_snow", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_horn_snow")
   // botania:monocle: Manaseer Monocle: grown in a petal apothecary
   event.remove({ id: 'botania:monocle' })
   event.custom({"type": "botania:petal_apothecary", "ingredients": [{"item": "botania:mana_glass"}, {"item": "minecraft:gold_nugget"}, {"item": "minecraft:gold_nugget"}, {"item": "minecraft:gold_nugget"}, {"tag": "botania:manasteel_ingots"}], "output": {"id": "botania:monocle", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_monocle")
   // botania:astrolabe: Worldshaper's Astrolabe: grown in a petal apothecary
   event.remove({ id: 'botania:astrolabe' })
   event.custom({"type": "botania:petal_apothecary", "ingredients": [{"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"item": "botania:life_essence"}, {"item": "botania:life_essence"}, {"tag": "botania:dreamwood_logs"}], "output": {"id": "botania:astrolabe", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_astrolabe")
-  // botania:clip: Lens Clip: grown in a petal apothecary
-  event.remove({ id: 'botania:clip' })
-  event.custom({"type": "botania:petal_apothecary", "ingredients": [{"tag": "botania:dreamwood_logs"}, {"tag": "botania:dreamwood_logs"}, {"tag": "botania:dreamwood_logs"}, {"tag": "botania:dreamwood_logs"}, {"tag": "botania:dreamwood_logs"}], "output": {"id": "botania:clip", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_clip")
   // botania:flask: Alfglass Flask: grown in a petal apothecary
   event.remove({ id: 'botania:flask' })
   event.custom({"type": "botania:petal_apothecary", "ingredients": [{"item": "botania:elf_glass"}, {"item": "botania:elf_glass"}, {"item": "botania:elf_glass"}], "output": {"id": "botania:flask", "count": 3}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_flask")
@@ -516,15 +501,9 @@ ServerEvents.recipes(event => {
   // botania:itemfinder: The Spectator: grown in a petal apothecary
   event.remove({ id: 'botania:itemfinder' })
   event.custom({"type": "botania:petal_apothecary", "ingredients": [{"item": "minecraft:iron_ingot"}, {"item": "minecraft:iron_ingot"}, {"item": "minecraft:iron_ingot"}, {"item": "minecraft:iron_ingot"}, {"item": "minecraft:iron_ingot"}, {"item": "minecraft:ender_eye"}, {"item": "minecraft:emerald"}], "output": {"id": "botania:itemfinder", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_itemfinder")
-  // botania:cacophonium: Cacophonium: grown in a petal apothecary
-  event.remove({ id: 'botania:cacophonium' })
-  event.custom({"type": "botania:petal_apothecary", "ingredients": [{"item": "minecraft:copper_ingot"}, {"item": "minecraft:copper_ingot"}, {"item": "minecraft:copper_ingot"}, {"item": "minecraft:copper_ingot"}, {"item": "minecraft:copper_ingot"}, {"item": "minecraft:note_block"}], "output": {"id": "botania:cacophonium", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_cacophonium")
   // botania:bellows: Manatide Bellows: grown in a petal apothecary
   event.remove({ id: 'botania:bellows' })
   event.custom({"type": "botania:petal_apothecary", "ingredients": [{"item": "botania:livingwood_slab"}, {"item": "botania:livingwood_slab"}, {"item": "botania:livingwood_slab"}, {"item": "botania:livingwood_slab"}, {"item": "botania:livingwood_slab"}, {"item": "botania:livingwood_slab"}, {"item": "botania:rune_air"}, {"item": "minecraft:leather"}], "output": {"id": "botania:bellows", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_bellows")
-  // botania:open_bucket: Extrapolated Bucket: grown in a petal apothecary
-  event.remove({ id: 'botania:open_bucket' })
-  event.custom({"type": "botania:petal_apothecary", "ingredients": [{"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}], "output": {"id": "botania:open_bucket", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_open_bucket")
   // botania:obedience_stick: Floral Obedience Stick: grown in a petal apothecary
   event.remove({ id: 'botania:obedience_stick' })
   event.custom({"type": "botania:petal_apothecary", "ingredients": [{"tag": "botania:manasteel_ingots"}, {"item": "botania:livingwood_twig"}, {"item": "botania:livingwood_twig"}], "output": {"id": "botania:obedience_stick", "count": 1}, "reagent": {"tag": "botania:seed_apothecary_reagent"}}).id("circles_cogs:ov/magic/botany/botania_obedience_stick")
@@ -733,36 +712,6 @@ ServerEvents.recipes(event => {
   // botania:skydirt_rod: Rod of the Highlands: bound on the runic altar
   event.remove({ id: 'botania:skydirt_rod' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:dirt_rod"}, {"item": "botania:pixie_dust"}, {"item": "botania:rune_air"}], "mana": 25000, "output": {"id": "botania:skydirt_rod", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_skydirt_rod")
-  // botania:elementium_pickaxe: Elementium Pickaxe: traded through the elven gateway
-  event.remove({ id: 'botania:elementium_pickaxe' })
-  event.custom({"type": "botania:elven_trade", "ingredients": [{"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"item": "botania:dreamwood_twig"}, {"item": "botania:dreamwood_twig"}], "output": [{"id": "botania:elementium_pickaxe", "count": 1}]}).id("circles_cogs:ov/magic/botany/botania_elementium_pickaxe")
-  // botania:elementium_axe: Elementium Axe: made at the arcane workbench
-  event.remove({ id: 'botania:elementium_axe' })
-  event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:terra", "amount": 6}, {"aspect": "thaumaturge:aqua", "amount": 3}], "key": {"S": {"tag": "botania:elementium_ingots"}, "T": {"item": "botania:dreamwood_twig"}}, "pattern": ["SS", "ST", " T"], "research": {"entry": "circles_cogs:ov_botany"}, "result": {"id": "botania:elementium_axe", "count": 1}, "vis": 100}).id("circles_cogs:ov/magic/botany/botania_elementium_axe")
-  // botania:elementium_shovel: Elementium Shovel: traded through the elven gateway
-  event.remove({ id: 'botania:elementium_shovel' })
-  event.custom({"type": "botania:elven_trade", "ingredients": [{"tag": "botania:elementium_ingots"}, {"item": "botania:dreamwood_twig"}, {"item": "botania:dreamwood_twig"}], "output": [{"id": "botania:elementium_shovel", "count": 1}]}).id("circles_cogs:ov/magic/botany/botania_elementium_shovel")
-  // botania:elementium_hoe: Elementium Hoe: traded through the elven gateway
-  event.remove({ id: 'botania:elementium_hoe' })
-  event.custom({"type": "botania:elven_trade", "ingredients": [{"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"item": "botania:dreamwood_twig"}, {"item": "botania:dreamwood_twig"}], "output": [{"id": "botania:elementium_hoe", "count": 1}]}).id("circles_cogs:ov/magic/botany/botania_elementium_hoe")
-  // botania:elementium_sword: Elementium Sword: traded through the elven gateway
-  event.remove({ id: 'botania:elementium_sword' })
-  event.custom({"type": "botania:elven_trade", "ingredients": [{"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"item": "botania:dreamwood_twig"}], "output": [{"id": "botania:elementium_sword", "count": 1}]}).id("circles_cogs:ov/magic/botany/botania_elementium_sword")
-  // botania:elementium_shears: Elementium Shears: traded through the elven gateway
-  event.remove({ id: 'botania:elementium_shears' })
-  event.custom({"type": "botania:elven_trade", "ingredients": [{"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}], "output": [{"id": "botania:elementium_shears", "count": 1}]}).id("circles_cogs:ov/magic/botany/botania_elementium_shears")
-  // botania:elementium_helmet: Elementium Helmet: traded through the elven gateway
-  event.remove({ id: 'botania:elementium_helmet' })
-  event.custom({"type": "botania:elven_trade", "ingredients": [{"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}], "output": [{"id": "botania:elementium_helmet", "count": 1}]}).id("circles_cogs:ov/magic/botany/botania_elementium_helmet")
-  // botania:elementium_chestplate: Elementium Chestplate: fused on the terrestrial agglomeration plate
-  event.remove({ id: 'botania:elementium_chestplate' })
-  event.custom({"type": "botania:terra_plate", "ingredients": [{"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}], "mana": 150000, "result": {"id": "botania:elementium_chestplate", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_elementium_chestplate")
-  // botania:elementium_leggings: Elementium Leggings: fused on the terrestrial agglomeration plate
-  event.remove({ id: 'botania:elementium_leggings' })
-  event.custom({"type": "botania:terra_plate", "ingredients": [{"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}], "mana": 150000, "result": {"id": "botania:elementium_leggings", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_elementium_leggings")
-  // botania:elementium_boots: Elementium Boots: traded through the elven gateway
-  event.remove({ id: 'botania:elementium_boots' })
-  event.custom({"type": "botania:elven_trade", "ingredients": [{"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}], "output": [{"id": "botania:elementium_boots", "count": 1}]}).id("circles_cogs:ov/magic/botany/botania_elementium_boots")
   // botania:elementium_spreader: Elementium Spreader: traded through the elven gateway
   event.remove({ id: 'botania:elementium_spreader' })
   event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "botania:elven_spreader"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"item": "botania:pixie_dust"}], "output": [{"id": "botania:elementium_spreader", "count": 1}]}).id("circles_cogs:ov/magic/botany/botania_elementium_spreader")

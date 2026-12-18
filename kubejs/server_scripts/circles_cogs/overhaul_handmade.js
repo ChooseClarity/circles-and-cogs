@@ -603,6 +603,57 @@ ServerEvents.recipes(event => {
   // create_new_age:electrical_connector: Electrical Connector: a deployer sets copper contacts into andesite alloy
   event.remove({ id: 'create_new_age:shaped/electrical_connector' })
   event.custom({"type": "create:deploying", "ingredients": [{"item": "create:andesite_alloy"}, {"tag": "c:nuggets/copper"}], "results": [{"id": "create_new_age:electrical_connector", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_electrical_connector")
+  // botania:elementium_pickaxe: Elementium Pickaxe: hand the elves a manasteel pick and elementium, and they hand back the elementium one
+  event.remove({ id: 'botania:elementium_pickaxe' })
+  event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "botania:manasteel_pick"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}], "output": [{"id": "botania:elementium_pickaxe", "count": 1}]}).id("circles_cogs:ov/handmade/handmade_elementium_pickaxe")
+  // botania:elementium_axe: Elementium Axe: hand the elves a manasteel axe and elementium, and they hand back the elementium one
+  event.remove({ id: 'botania:elementium_axe' })
+  event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "botania:manasteel_axe"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}], "output": [{"id": "botania:elementium_axe", "count": 1}]}).id("circles_cogs:ov/handmade/handmade_elementium_axe")
+  // botania:elementium_shovel: Elementium Shovel: hand the elves a manasteel shovel and elementium, and they hand back the elementium one
+  event.remove({ id: 'botania:elementium_shovel' })
+  event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "botania:manasteel_shovel"}, {"tag": "c:ingots/elementium"}], "output": [{"id": "botania:elementium_shovel", "count": 1}]}).id("circles_cogs:ov/handmade/handmade_elementium_shovel")
+  // botania:elementium_hoe: Elementium Hoe: hand the elves a manasteel hoe and elementium, and they hand back the elementium one
+  event.remove({ id: 'botania:elementium_hoe' })
+  event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "botania:manasteel_hoe"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}], "output": [{"id": "botania:elementium_hoe", "count": 1}]}).id("circles_cogs:ov/handmade/handmade_elementium_hoe")
+  // botania:elementium_sword: Elementium Sword: hand the elves a manasteel sword and elementium, and they hand back the elementium one
+  event.remove({ id: 'botania:elementium_sword' })
+  event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "botania:manasteel_sword"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}], "output": [{"id": "botania:elementium_sword", "count": 1}]}).id("circles_cogs:ov/handmade/handmade_elementium_sword")
+  // botania:elementium_shears: Elementium Shears: hand the elves a manasteel shears and elementium, and they hand back the elementium one
+  event.remove({ id: 'botania:elementium_shears' })
+  event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "botania:manasteel_shears"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}], "output": [{"id": "botania:elementium_shears", "count": 1}]}).id("circles_cogs:ov/handmade/handmade_elementium_shears")
+  // botania:elementium_helmet: Elementium Helmet: hand the elves a manasteel helmet and elementium, and they hand back the elementium one
+  event.remove({ id: 'botania:elementium_helmet' })
+  event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "botania:manasteel_helmet"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}], "output": [{"id": "botania:elementium_helmet", "count": 1}]}).id("circles_cogs:ov/handmade/handmade_elementium_helmet")
+  // botania:elementium_chestplate: Elementium Chestplate: hand the elves a manasteel chestplate and elementium, and they hand back the elementium one
+  event.remove({ id: 'botania:elementium_chestplate' })
+  event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "botania:manasteel_chestplate"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}], "output": [{"id": "botania:elementium_chestplate", "count": 1}]}).id("circles_cogs:ov/handmade/handmade_elementium_chestplate")
+  // botania:elementium_leggings: Elementium Leggings: hand the elves a manasteel leggings and elementium, and they hand back the elementium one
+  event.remove({ id: 'botania:elementium_leggings' })
+  event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "botania:manasteel_leggings"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}], "output": [{"id": "botania:elementium_leggings", "count": 1}]}).id("circles_cogs:ov/handmade/handmade_elementium_leggings")
+  // botania:elementium_boots: Elementium Boots: hand the elves a manasteel boots and elementium, and they hand back the elementium one
+  event.remove({ id: 'botania:elementium_boots' })
+  event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "botania:manasteel_boots"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}, {"tag": "c:ingots/elementium"}], "output": [{"id": "botania:elementium_boots", "count": 1}]}).id("circles_cogs:ov/handmade/handmade_elementium_boots")
+  // botania:lens_normal: Mana Lens: a deployer rims a glass pane with manasteel
+  event.remove({ id: 'botania:lens_normal' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:glass_pane"}, {"tag": "c:ingots/manasteel"}], "results": [{"id": "botania:lens_normal"}]}).id("circles_cogs:ov/handmade/handmade_lens_normal")
+  // botania:open_bucket: Extrapolated Bucket: elementium pressed in a bowl mold, the way iron buckets are
+  event.remove({ id: 'botania:open_bucket' })
+  event.custom({"type": "createdieselgenerators:compression_molding", "ingredients": [{"tag": "c:ingots/elementium"}], "results": [{"id": "botania:open_bucket"}], "mold": "createdieselgenerators:bowl"}).id("circles_cogs:ov/handmade/handmade_open_bucket")
+  // botania:clip: Lens Clip: cut from dreamwood at the woodcutter
+  event.remove({ id: 'botania:clip' })
+  event.custom({"type": "sawmill:woodcutting", "group": "logs", "ingredient": {"tag": "botania:dreamwood_logs"}, "result": {"id": "botania:clip", "count": 1}}).id("circles_cogs:ov/handmade/handmade_clip")
+  // botania:incense_plate: Incense Plate: cut from livingwood at the woodcutter
+  event.remove({ id: 'botania:incense_plate' })
+  event.custom({"type": "sawmill:woodcutting", "group": "logs", "ingredient": {"tag": "botania:livingwood_logs"}, "result": {"id": "botania:incense_plate", "count": 1}}).id("circles_cogs:ov/handmade/handmade_incense_plate")
+  // botania:cacophonium: Cacophonium: a deployer fits copper horns onto a note block
+  event.remove({ id: 'botania:cacophonium' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:note_block"}, {"tag": "c:ingots/copper"}], "results": [{"id": "botania:cacophonium"}]}).id("circles_cogs:ov/handmade/handmade_cacophonium")
+  // botania:horn_leaves: Horn of the Canopy: a deployer winds leaves round a horn of the wild
+  event.remove({ id: 'botania:horn_leaves' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "botania:horn_grass"}, {"tag": "minecraft:leaves"}], "results": [{"id": "botania:horn_leaves"}]}).id("circles_cogs:ov/handmade/handmade_horn_leaves")
+  // botania:horn_snow: Horn of the Covering: a deployer packs snow into a horn of the wild
+  event.remove({ id: 'botania:horn_snow' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "botania:horn_grass"}, {"item": "minecraft:snowball"}], "results": [{"id": "botania:horn_snow"}]}).id("circles_cogs:ov/handmade/handmade_horn_snow")
   // thaumaturge:plate_thaumium: Thaumium Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)
   event.remove({ id: 'thaumaturge:plate_thaumium' })
   // thaumaturge:plate_void: Void Metal Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)

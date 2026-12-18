@@ -477,6 +477,8 @@ Replaced only where there is a better idea; Deep Void gear stays infused, Aether
 arcane workbench, vanilla redstone stays at the arcane workbench (the braid). New: every void metal tool and armour
 piece is infused from its thaumium counterpart around a void-laced core, and every gravitite piece from its zanite
 counterpart (frame for the big armour pieces), the same way the void sword and gravitite chestplate already were.
+Elementium tools and armour are traded to the elves as their manasteel counterpart plus elementium (HAND8); the
+mana lens is a glass pane rimmed with manasteel; the open bucket is pressed from elementium in a bowl mold.
 Manaweave cloth and red string are spun; light relay variants take their redstone part by hand; the pool minecart,
 ghost rail and manasteel shield are deployed; red string blocks are cased in livingrock on an assembly line. Create
 addon parts (portable interfaces, torsion spring, optical sensor, data link) are fitted into casings by hand.
