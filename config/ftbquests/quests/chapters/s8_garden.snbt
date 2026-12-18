@@ -780,7 +780,7 @@
 			y: 2.92d
 			shape: "circle"
 			size: 1.0d
-			dependencies: ["44B52234D9E71896"]
+			dependencies: ["44B52234D9E71896", "31D0DA3E9EE51093"]
 			tasks: [
 				{
 					type: "item"

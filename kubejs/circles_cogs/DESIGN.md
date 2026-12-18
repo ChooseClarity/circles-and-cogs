@@ -490,6 +490,10 @@ are infused). Rose quartz is a quartz BLOCK in a mana pool (4 out): single quart
                            deployer don't cycle, so --conflicts also counts an assembly line's first step as a recipe there.
 Early iron parts each have their own input: bars = ingot on the saw (3), rails = a bar in the press, chain = a bar on
 the saw, trapdoors = an iron door in the press (2), chute = an iron sheet deployed onto bars.
+Every recipe type in the pack is mapped to its machine (or to the crafting grid, or to nothing for in-world
+conversions); a station naming an item that doesn't exist is reported instead of silently blocking. Special cases
+outside the recipe list: salis mundus (a special crafting recipe) and TFMG's first magnet (lightning striking a
+dropped magnetic alloy ingot; the generator quest says so).
 Natural items: nothing makes them, NATURAL list/tags, stone families, other mods' crate pairs, weathered copper.
 
 ## EMC values (kubejs/data/circles_cogs/pe_custom_conversions/circles_cogs_emc.json)

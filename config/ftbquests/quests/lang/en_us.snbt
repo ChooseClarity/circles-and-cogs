@@ -1696,7 +1696,7 @@
 	quest.41901F6C442C8B15.quest_subtitle: "Fast and hungry"
 	quest.41901F6C442C8B15.quest_desc: ["The turbine engine is the fastest of the engines, and also the hungriest.", "", "&8Hammer path"]
 	quest.080491AFA643294A.quest_subtitle: "Rotation in, electricity out"
-	quest.080491AFA643294A.quest_desc: ["The generator turns rotation into electricity. It sets the voltage, and every device connected to it shares that voltage.", "", "&8Hammer path"]
+	quest.080491AFA643294A.quest_desc: ["The generator turns rotation into electricity. It sets the voltage, and every device connected to it shares that voltage.", "Generators and motors are built around magnets. The first magnet is made by lightning. Drop magnetic alloy ingots on the ground beside a lightning rod during a thunderstorm, and the bolt turns some of them into magnets. After that, the polarizer makes them on demand.", "", "&8Hammer path"]
 	quest.05F4FBDBC8FA95BF.title: "&6Cables"
 	quest.05F4FBDBC8FA95BF.quest_subtitle: "String it up"
 	quest.05F4FBDBC8FA95BF.quest_desc: ["Right click two cable insulators with a spool to string a line between them.", "", "&8Hammer path"]
