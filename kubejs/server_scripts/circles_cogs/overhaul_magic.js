@@ -20,6 +20,51 @@ ServerEvents.recipes(event => {
   // thaumaturge:stone_arcane: Arcane Stone: plain stone steeped in the crucible with terra and praecantatio (2 per stone)
   event.remove({ id: 'thaumaturge:stone_arcane' })
   event.custom({"type": "thaumaturge:crucible", "aspects": [{"aspect": "thaumaturge:terra", "amount": 2}, {"aspect": "thaumaturge:praecantatio", "amount": 2}], "catalyst": {"item": "minecraft:stone"}, "research": {"entry": "circles_cogs:ov_arcana"}, "result": {"id": "thaumaturge:stone_arcane", "count": 2}}).id("circles_cogs:ov/magic/arcana/handmade_stone_arcane")
+  // thaumaturge:void_pickaxe: Void Pickaxe: a thaumium pickaxe infused with void metal around a void-laced core
+  event.remove({ id: 'thaumaturge:void_pickaxe' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 48}, {"aspect": "thaumaturge:instrumentum", "amount": 24}, {"aspect": "thaumaturge:alienis", "amount": 24}], "catalyst": {"item": "thaumaturge:thaumium_pickaxe"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"item": "kubejs:void_core"}], "instability": 7, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_pickaxe", "count": 1}}).id("circles_cogs:ov/magic/void/handmade_void_pickaxe")
+  // thaumaturge:void_axe: Void Axe: a thaumium axe infused with void metal around a void-laced core
+  event.remove({ id: 'thaumaturge:void_axe' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 48}, {"aspect": "thaumaturge:instrumentum", "amount": 24}, {"aspect": "thaumaturge:alienis", "amount": 24}], "catalyst": {"item": "thaumaturge:thaumium_axe"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"item": "kubejs:void_core"}], "instability": 7, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_axe", "count": 1}}).id("circles_cogs:ov/magic/void/handmade_void_axe")
+  // thaumaturge:void_shovel: Void Shovel: a thaumium shovel infused with void metal around a void-laced core
+  event.remove({ id: 'thaumaturge:void_shovel' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 48}, {"aspect": "thaumaturge:instrumentum", "amount": 24}, {"aspect": "thaumaturge:alienis", "amount": 24}], "catalyst": {"item": "thaumaturge:thaumium_shovel"}, "components": [{"tag": "c:ingots/void_metal"}, {"item": "kubejs:void_core"}], "instability": 7, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_shovel", "count": 1}}).id("circles_cogs:ov/magic/void/handmade_void_shovel")
+  // thaumaturge:void_hoe: Void Hoe: a thaumium hoe infused with void metal around a void-laced core
+  event.remove({ id: 'thaumaturge:void_hoe' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 48}, {"aspect": "thaumaturge:instrumentum", "amount": 24}, {"aspect": "thaumaturge:alienis", "amount": 24}], "catalyst": {"item": "thaumaturge:thaumium_hoe"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"item": "kubejs:void_core"}], "instability": 7, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_hoe", "count": 1}}).id("circles_cogs:ov/magic/void/handmade_void_hoe")
+  // thaumaturge:void_helm: Void Helm: a thaumium helm infused with void metal around a void-laced core
+  event.remove({ id: 'thaumaturge:void_helm' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 48}, {"aspect": "thaumaturge:praemunio", "amount": 24}, {"aspect": "thaumaturge:alienis", "amount": 24}], "catalyst": {"item": "thaumaturge:thaumium_helm"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"item": "kubejs:void_core"}], "instability": 7, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_helm", "count": 1}}).id("circles_cogs:ov/magic/void/handmade_void_helm")
+  // thaumaturge:void_legs: Void Greaves: a thaumium legs infused with void metal around a void-laced core
+  event.remove({ id: 'thaumaturge:void_legs' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 48}, {"aspect": "thaumaturge:praemunio", "amount": 24}, {"aspect": "thaumaturge:alienis", "amount": 24}], "catalyst": {"item": "thaumaturge:thaumium_legs"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"item": "kubejs:void_core"}], "instability": 7, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_legs", "count": 1}}).id("circles_cogs:ov/magic/void/handmade_void_legs")
+  // thaumaturge:void_boots: Void Boots: a thaumium boots infused with void metal around a void-laced core
+  event.remove({ id: 'thaumaturge:void_boots' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 48}, {"aspect": "thaumaturge:praemunio", "amount": 24}, {"aspect": "thaumaturge:alienis", "amount": 24}], "catalyst": {"item": "thaumaturge:thaumium_boots"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"item": "kubejs:void_core"}], "instability": 7, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_boots", "count": 1}}).id("circles_cogs:ov/magic/void/handmade_void_boots")
+  // aether:gravitite_pickaxe: Gravitite Pickaxe: a zanite pickaxe infused with enchanted gravitite
+  event.remove({ id: 'aether:gravitite_pickaxe' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:volatus", "amount": 24}, {"aspect": "thaumaturge:aer", "amount": 12}, {"aspect": "thaumaturge:instrumentum", "amount": 12}], "catalyst": {"item": "aether:zanite_pickaxe"}, "components": [{"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_pickaxe", "count": 1}}).id("circles_cogs:ov/magic/sky/handmade_gravitite_pickaxe")
+  // aether:gravitite_axe: Gravitite Axe: a zanite axe infused with enchanted gravitite
+  event.remove({ id: 'aether:gravitite_axe' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:volatus", "amount": 24}, {"aspect": "thaumaturge:aer", "amount": 12}, {"aspect": "thaumaturge:instrumentum", "amount": 12}], "catalyst": {"item": "aether:zanite_axe"}, "components": [{"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_axe", "count": 1}}).id("circles_cogs:ov/magic/sky/handmade_gravitite_axe")
+  // aether:gravitite_shovel: Gravitite Shovel: a zanite shovel infused with enchanted gravitite
+  event.remove({ id: 'aether:gravitite_shovel' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:volatus", "amount": 24}, {"aspect": "thaumaturge:aer", "amount": 12}, {"aspect": "thaumaturge:instrumentum", "amount": 12}], "catalyst": {"item": "aether:zanite_shovel"}, "components": [{"item": "aether:enchanted_gravitite"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_shovel", "count": 1}}).id("circles_cogs:ov/magic/sky/handmade_gravitite_shovel")
+  // aether:gravitite_hoe: Gravitite Hoe: a zanite hoe infused with enchanted gravitite
+  event.remove({ id: 'aether:gravitite_hoe' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:volatus", "amount": 24}, {"aspect": "thaumaturge:aer", "amount": 12}, {"aspect": "thaumaturge:instrumentum", "amount": 12}], "catalyst": {"item": "aether:zanite_hoe"}, "components": [{"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_hoe", "count": 1}}).id("circles_cogs:ov/magic/sky/handmade_gravitite_hoe")
+  // aether:gravitite_helmet: Gravitite Helmet: a zanite helmet infused with enchanted gravitite
+  event.remove({ id: 'aether:gravitite_helmet' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:volatus", "amount": 24}, {"aspect": "thaumaturge:aer", "amount": 12}, {"aspect": "thaumaturge:praemunio", "amount": 12}], "catalyst": {"item": "aether:zanite_helmet"}, "components": [{"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "kubejs:skyforged_frame"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_helmet", "count": 1}}).id("circles_cogs:ov/magic/sky/handmade_gravitite_helmet")
+  // aether:gravitite_leggings: Gravitite Leggings: a zanite leggings infused with enchanted gravitite
+  event.remove({ id: 'aether:gravitite_leggings' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:volatus", "amount": 24}, {"aspect": "thaumaturge:aer", "amount": 12}, {"aspect": "thaumaturge:praemunio", "amount": 12}], "catalyst": {"item": "aether:zanite_leggings"}, "components": [{"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "kubejs:skyforged_frame"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_leggings", "count": 1}}).id("circles_cogs:ov/magic/sky/handmade_gravitite_leggings")
+  // aether:gravitite_boots: Gravitite Boots: a zanite boots infused with enchanted gravitite
+  event.remove({ id: 'aether:gravitite_boots' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:volatus", "amount": 24}, {"aspect": "thaumaturge:aer", "amount": 12}, {"aspect": "thaumaturge:praemunio", "amount": 12}], "catalyst": {"item": "aether:zanite_boots"}, "components": [{"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}, {"item": "kubejs:skyforged_frame"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_boots", "count": 1}}).id("circles_cogs:ov/magic/sky/handmade_gravitite_boots")
+  // aether:gravitite_gloves: Gravitite Gloves: a zanite gloves infused with enchanted gravitite
+  event.remove({ id: 'aether:gravitite_gloves' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:volatus", "amount": 24}, {"aspect": "thaumaturge:aer", "amount": 12}, {"aspect": "thaumaturge:praemunio", "amount": 12}], "catalyst": {"item": "aether:zanite_gloves"}, "components": [{"item": "aether:enchanted_gravitite"}, {"item": "aether:enchanted_gravitite"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_gloves", "count": 1}}).id("circles_cogs:ov/magic/sky/handmade_gravitite_gloves")
   // witchery:copper_witches_oven: Copper Witches Oven: made at the arcane workbench
   event.remove({ id: 'witchery:copper_witches_oven' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:perditio", "amount": 2}, {"aspect": "thaumaturge:aqua", "amount": 1}], "key": {"C": {"item": "minecraft:copper_ingot"}, "T": {"item": "minecraft:copper_trapdoor"}}, "pattern": [" T ", "CCC", "CTC"], "research": {"entry": "circles_cogs:ov_witch"}, "result": {"id": "witchery:copper_witches_oven", "count": 1}, "vis": 15}).id("circles_cogs:ov/magic/witchcraft/witchery_copper_witches_oven")
@@ -225,27 +270,6 @@ ServerEvents.recipes(event => {
   // thaumaturge:thaumium_boots: Thaumium Boots: made at the arcane workbench
   event.remove({ id: 'thaumaturge:thaumium_boots' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 3}, {"aspect": "thaumaturge:ignis", "amount": 3}, {"aspect": "thaumaturge:aer", "amount": 3}], "key": {"I": {"tag": "c:ingots/thaumium"}}, "pattern": ["I I", "I I"], "research": {"entry": "circles_cogs:ov_arcana"}, "result": {"id": "thaumaturge:thaumium_boots", "count": 1}, "vis": 40}).id("circles_cogs:ov/magic/arcana/thaumaturge_thaumium_boots")
-  // thaumaturge:void_pickaxe: Void Pickaxe: infused on the infusion altar
-  event.remove({ id: 'thaumaturge:void_pickaxe' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 32}, {"aspect": "thaumaturge:alienis", "amount": 16}, {"aspect": "thaumaturge:tenebrae", "amount": 16}], "catalyst": {"tag": "c:rods/wooden"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:rods/wooden"}], "instability": 6, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_pickaxe", "count": 1}}).id("circles_cogs:ov/magic/void/thaumaturge_void_pickaxe")
-  // thaumaturge:void_axe: Void Axe: made at the arcane workbench
-  event.remove({ id: 'thaumaturge:void_axe' })
-  event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:perditio", "amount": 9}, {"aspect": "thaumaturge:ordo", "amount": 3}], "key": {"I": {"tag": "c:ingots/void_metal"}, "S": {"tag": "c:rods/wooden"}}, "pattern": ["II", "IS", " S"], "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_axe", "count": 1}, "vis": 100}).id("circles_cogs:ov/magic/void/thaumaturge_void_axe")
-  // thaumaturge:void_shovel: Void Shovel: infused on the infusion altar
-  event.remove({ id: 'thaumaturge:void_shovel' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 32}, {"aspect": "thaumaturge:alienis", "amount": 16}, {"aspect": "thaumaturge:tenebrae", "amount": 16}], "catalyst": {"tag": "c:rods/wooden"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:rods/wooden"}], "instability": 6, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_shovel", "count": 1}}).id("circles_cogs:ov/magic/void/thaumaturge_void_shovel")
-  // thaumaturge:void_hoe: Void Hoe: infused on the infusion altar
-  event.remove({ id: 'thaumaturge:void_hoe' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 32}, {"aspect": "thaumaturge:alienis", "amount": 16}, {"aspect": "thaumaturge:tenebrae", "amount": 16}], "catalyst": {"tag": "c:rods/wooden"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:rods/wooden"}], "instability": 6, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_hoe", "count": 1}}).id("circles_cogs:ov/magic/void/thaumaturge_void_hoe")
-  // thaumaturge:void_helm: Void Helm: infused on the infusion altar
-  event.remove({ id: 'thaumaturge:void_helm' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 32}, {"aspect": "thaumaturge:alienis", "amount": 16}, {"aspect": "thaumaturge:tenebrae", "amount": 16}], "catalyst": {"tag": "c:ingots/void_metal"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}], "instability": 6, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_helm", "count": 1}}).id("circles_cogs:ov/magic/void/thaumaturge_void_helm")
-  // thaumaturge:void_legs: Void Greaves: infused on the infusion altar
-  event.remove({ id: 'thaumaturge:void_legs' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 32}, {"aspect": "thaumaturge:alienis", "amount": 16}, {"aspect": "thaumaturge:tenebrae", "amount": 16}], "catalyst": {"tag": "c:ingots/void_metal"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}], "instability": 6, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_legs", "count": 1}}).id("circles_cogs:ov/magic/void/thaumaturge_void_legs")
-  // thaumaturge:void_boots: Void Boots: infused on the infusion altar
-  event.remove({ id: 'thaumaturge:void_boots' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 32}, {"aspect": "thaumaturge:alienis", "amount": 16}, {"aspect": "thaumaturge:tenebrae", "amount": 16}], "catalyst": {"tag": "c:ingots/void_metal"}, "components": [{"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}, {"tag": "c:ingots/void_metal"}], "instability": 6, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "thaumaturge:void_boots", "count": 1}}).id("circles_cogs:ov/magic/void/thaumaturge_void_boots")
   // neovitae:rune_blank: Blank Rune: forged in hellfire (one of each part, fed with demonic will)
   event.remove({ id: 'neovitae:rune_blank' })
   event.custom({"type": "neovitae:hellfire_forge", "drain": 8.0, "inputs": [{"tag": "neovitae:vitae_stone"}, {"item": "neovitae:tabula_rasa"}, {"type": "neovitae:orb_tier", "tier": 0}], "minDrain": 64.0, "output": {"id": "neovitae:rune_blank", "count": 1}}).id("circles_cogs:ov/magic/bloodcraft/neovitae_rune_blank")
@@ -435,30 +459,6 @@ ServerEvents.recipes(event => {
   // aether:poison_dart_shooter: Poison Dart Shooter: made at the arcane workbench
   event.remove({ id: 'aether:poison_dart_shooter' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:aer", "amount": 9}], "key": {"A": {"item": "aether:golden_dart_shooter"}, "B": {"item": "aether:aechor_petal"}}, "pattern": ["AB"], "research": {"entry": "circles_cogs:ov_sky"}, "result": {"id": "aether:poison_dart_shooter", "count": 1}, "vis": 40}).id("circles_cogs:ov/magic/sky/aether_poison_dart_shooter")
-  // aether:gravitite_gloves: Gravitite Gloves: infused on the infusion altar
-  event.remove({ id: 'aether:gravitite_gloves' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:aer", "amount": 20}, {"aspect": "thaumaturge:volatus", "amount": 10}, {"aspect": "thaumaturge:motus", "amount": 10}], "catalyst": {"tag": "aether:processed/gravitite"}, "components": [{"tag": "aether:processed/gravitite"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_gloves", "count": 1}}).id("circles_cogs:ov/magic/sky/aether_gravitite_gloves")
-  // aether:gravitite_pickaxe: Gravitite Pickaxe: infused on the infusion altar
-  event.remove({ id: 'aether:gravitite_pickaxe' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:aer", "amount": 20}, {"aspect": "thaumaturge:volatus", "amount": 10}, {"aspect": "thaumaturge:motus", "amount": 10}], "catalyst": {"tag": "aether:skyroot_stick"}, "components": [{"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}, {"tag": "aether:skyroot_stick"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_pickaxe", "count": 1}}).id("circles_cogs:ov/magic/sky/aether_gravitite_pickaxe")
-  // aether:gravitite_axe: Gravitite Axe: made at the arcane workbench
-  event.remove({ id: 'aether:gravitite_axe' })
-  event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:aer", "amount": 9}], "key": {"#": {"tag": "aether:processed/gravitite"}, "/": {"tag": "aether:skyroot_stick"}}, "pattern": ["##", "#/", " /"], "research": {"entry": "circles_cogs:ov_sky"}, "result": {"id": "aether:gravitite_axe", "count": 1}, "vis": 75}).id("circles_cogs:ov/magic/sky/aether_gravitite_axe")
-  // aether:gravitite_shovel: Gravitite Shovel: infused on the infusion altar
-  event.remove({ id: 'aether:gravitite_shovel' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:aer", "amount": 20}, {"aspect": "thaumaturge:volatus", "amount": 10}, {"aspect": "thaumaturge:motus", "amount": 10}], "catalyst": {"tag": "aether:skyroot_stick"}, "components": [{"tag": "aether:processed/gravitite"}, {"tag": "aether:skyroot_stick"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_shovel", "count": 1}}).id("circles_cogs:ov/magic/sky/aether_gravitite_shovel")
-  // aether:gravitite_hoe: Gravitite Hoe: infused on the infusion altar
-  event.remove({ id: 'aether:gravitite_hoe' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:aer", "amount": 20}, {"aspect": "thaumaturge:volatus", "amount": 10}, {"aspect": "thaumaturge:motus", "amount": 10}], "catalyst": {"tag": "aether:skyroot_stick"}, "components": [{"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}, {"tag": "aether:skyroot_stick"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_hoe", "count": 1}}).id("circles_cogs:ov/magic/sky/aether_gravitite_hoe")
-  // aether:gravitite_helmet: Gravitite Helmet: infused on the infusion altar
-  event.remove({ id: 'aether:gravitite_helmet' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:aer", "amount": 20}, {"aspect": "thaumaturge:volatus", "amount": 10}, {"aspect": "thaumaturge:motus", "amount": 10}], "catalyst": {"tag": "aether:processed/gravitite"}, "components": [{"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_helmet", "count": 1}}).id("circles_cogs:ov/magic/sky/aether_gravitite_helmet")
-  // aether:gravitite_leggings: Gravitite Leggings: infused on the infusion altar
-  event.remove({ id: 'aether:gravitite_leggings' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:aer", "amount": 20}, {"aspect": "thaumaturge:volatus", "amount": 10}, {"aspect": "thaumaturge:motus", "amount": 10}], "catalyst": {"tag": "aether:processed/gravitite"}, "components": [{"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_leggings", "count": 1}}).id("circles_cogs:ov/magic/sky/aether_gravitite_leggings")
-  // aether:gravitite_boots: Gravitite Boots: infused on the infusion altar
-  event.remove({ id: 'aether:gravitite_boots' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:aer", "amount": 20}, {"aspect": "thaumaturge:volatus", "amount": 10}, {"aspect": "thaumaturge:motus", "amount": 10}], "catalyst": {"tag": "aether:processed/gravitite"}, "components": [{"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}, {"tag": "aether:processed/gravitite"}], "instability": 5, "research": {"entry": "circles_cogs:ov_sky_inf"}, "result": {"id": "aether:gravitite_boots", "count": 1}}).id("circles_cogs:ov/magic/sky/aether_gravitite_boots")
   // infinity:cosmic_altar: Cosmic Altar: infused on the infusion altar around a void-laced core
   event.remove({ id: 'infinity:cosmic_altar' })
   event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:vacuos", "amount": 48}, {"aspect": "thaumaturge:alienis", "amount": 24}, {"aspect": "thaumaturge:tenebrae", "amount": 24}], "catalyst": {"item": "infinity:iridescent_star"}, "components": [{"item": "minecraft:lodestone"}, {"item": "minecraft:lodestone"}, {"item": "minecraft:lodestone"}, {"item": "minecraft:lodestone"}, {"item": "infinity:altar"}, {"item": "infinity:altar"}, {"item": "infinity:altar"}, {"item": "kubejs:void_core"}], "instability": 7, "research": {"entry": "circles_cogs:ov_void_inf"}, "result": {"id": "infinity:cosmic_altar", "count": 1}}).id("circles_cogs:ov/magic/void/infinity_cosmic_altar")
@@ -660,9 +660,6 @@ ServerEvents.recipes(event => {
   // botania:light_launcher: Luminizer Launcher: bound on the runic altar
   event.remove({ id: 'botania:light_launcher' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"tag": "botania:dreamwood_logs"}, {"tag": "botania:dreamwood_logs"}, {"tag": "botania:dreamwood_logs"}, {"tag": "botania:dreamwood_logs"}, {"tag": "botania:dreamwood_logs"}, {"item": "botania:light_relay"}], "mana": 8000, "output": {"id": "botania:light_launcher", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_light_launcher")
-  // botania:pool_minecart: Minecart with Mana Pool: bound on the runic altar
-  event.remove({ id: 'botania:pool_minecart' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "minecraft:minecart"}, {"item": "botania:mana_pool"}], "mana": 8000, "output": {"id": "botania:pool_minecart", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_pool_minecart")
   // botania:bauble_box: Trinket Case: bound on the runic altar
   event.remove({ id: 'botania:bauble_box' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"tag": "c:chests/wooden"}, {"item": "minecraft:gold_ingot"}], "mana": 8000, "output": {"id": "botania:bauble_box", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_bauble_box")
@@ -678,32 +675,13 @@ ServerEvents.recipes(event => {
   // botania:light_relay: Luminizer: bound on the runic altar
   event.remove({ id: 'botania:light_relay' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:red_string"}, {"tag": "botania:dragonstone_gems"}, {"item": "minecraft:glowstone_dust"}, {"item": "minecraft:glowstone_dust"}], "mana": 8000, "output": {"id": "botania:light_relay", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_light_relay")
-  // botania:detector_light_relay: Detector Luminizer: bound on the runic altar
-  event.remove({ id: 'botania:detector_light_relay' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:light_relay"}, {"item": "minecraft:redstone"}], "mana": 8000, "output": {"id": "botania:detector_light_relay", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_detector_light_relay")
-  // botania:fork_light_relay: Fork Luminizer: bound on the runic altar
-  event.remove({ id: 'botania:fork_light_relay' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:light_relay"}, {"item": "minecraft:redstone_torch"}], "mana": 8000, "output": {"id": "botania:fork_light_relay", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_fork_light_relay")
-  // botania:toggle_light_relay: Toggle Luminizer: bound on the runic altar
-  event.remove({ id: 'botania:toggle_light_relay' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:light_relay"}, {"item": "minecraft:lever"}], "mana": 8000, "output": {"id": "botania:toggle_light_relay", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_toggle_light_relay")
   // botania:mana_tablet: Mana Tablet: bound on the runic altar
   event.remove({ id: 'botania:mana_tablet' })
   event.remove({ id: 'botania:mana_tablet_alt' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:mana_pearl"}], "mana": 8000, "output": {"id": "botania:mana_tablet", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_mana_tablet")
-  // botania:manaweave_cloth: Manaweave Cloth: bound on the runic altar
-  event.remove({ id: 'botania:manaweave_cloth' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:mana_string"}, {"item": "botania:mana_string"}, {"item": "botania:mana_string"}, {"item": "botania:mana_string"}], "mana": 8000, "output": {"id": "botania:manaweave_cloth", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_manaweave_cloth")
-  // botania:manasteel_item_platform: Manasteel Item Platform: bound on the runic altar
-  event.remove({ id: 'botania:botania_extras/manasteel_item_platform' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"tag": "botania:manasteel_nuggets"}, {"item": "botania:livingwood_slab"}], "mana": 8000, "output": {"id": "botania:manasteel_item_platform", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_manasteel_item_platform")
   // botania:mana_motor: Mana Motor: bound on the runic altar
   event.remove({ id: 'botania:mana_motor' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:manasteel_ingot"}, {"item": "botania:manasteel_ingot"}, {"item": "botania:manasteel_ingot"}, {"item": "botania:mana_diamond"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:mana_pool"}], "mana": 8000, "output": {"id": "botania:mana_motor", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_mana_motor")
-  // botania:red_string: Red String: bound on the runic altar
-  event.remove({ id: 'botania:red_string' })
-  event.remove({ id: 'botania:red_string_alt' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "minecraft:string"}, {"item": "minecraft:redstone_block"}, {"item": "botania:pixie_dust"}, {"tag": "botania:ender_essence_or_air"}], "mana": 8000, "output": {"id": "botania:red_string", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_red_string")
   // botania:manaweave_helmet: Manaweave Cowl: bound on the runic altar
   event.remove({ id: 'botania:manaweave_helmet' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:manaweave_cloth"}, {"item": "botania:manaweave_cloth"}, {"item": "botania:manaweave_cloth"}, {"item": "botania:manaweave_cloth"}, {"item": "botania:manaweave_cloth"}], "mana": 25000, "output": {"id": "botania:manaweave_helmet", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_manaweave_helmet")
@@ -728,33 +706,12 @@ ServerEvents.recipes(event => {
   // botania:mana_gun: Mana Blaster: bound on the runic altar
   event.remove({ id: 'botania:mana_gun' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:redstone_spreader"}, {"item": "botania:rune_mana"}, {"tag": "botania:mana_diamond_gems"}, {"tag": "botania:livingwood_logs"}, {"tag": "botania:livingwood_logs"}, {"item": "minecraft:tnt"}], "mana": 25000, "output": {"id": "botania:mana_gun", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_mana_gun")
-  // botania:red_string_container: Red Stringed Container: bound on the runic altar
-  event.remove({ id: 'botania:red_string_container' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"tag": "c:chests/wooden"}, {"item": "botania:red_string"}], "mana": 25000, "output": {"id": "botania:red_string_container", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_red_string_container")
-  // botania:red_string_dispenser: Red Stringed Dispenser: bound on the runic altar
-  event.remove({ id: 'botania:red_string_dispenser' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "minecraft:dispenser"}, {"item": "botania:red_string"}], "mana": 25000, "output": {"id": "botania:red_string_dispenser", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_red_string_dispenser")
-  // botania:red_string_comparator: Red Stringed Comparator: bound on the runic altar
-  event.remove({ id: 'botania:red_string_comparator' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "minecraft:comparator"}, {"item": "botania:red_string"}], "mana": 25000, "output": {"id": "botania:red_string_comparator", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_red_string_comparator")
-  // botania:red_string_fertilizer: Red Stringed Nutrifier: bound on the runic altar
-  event.remove({ id: 'botania:red_string_fertilizer' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:fertilizer"}, {"item": "botania:red_string"}], "mana": 25000, "output": {"id": "botania:red_string_fertilizer", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_red_string_fertilizer")
-  // botania:red_string_interceptor: Red Stringed Interceptor: bound on the runic altar
-  event.remove({ id: 'botania:red_string_interceptor' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "minecraft:stone_button"}, {"item": "botania:red_string"}], "mana": 25000, "output": {"id": "botania:red_string_interceptor", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_red_string_interceptor")
-  // botania:red_string_relay: Red Stringed Spoofer: bound on the runic altar
-  event.remove({ id: 'botania:red_string_relay' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:mana_spreader"}, {"item": "botania:red_string"}], "mana": 25000, "output": {"id": "botania:red_string_relay", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_red_string_relay")
   // botania:corporea_spark: Corporea Spark: bound on the runic altar
   event.remove({ id: 'botania:corporea_spark' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:spark"}, {"item": "botania:pixie_dust"}, {"tag": "botania:ender_essence_or_air"}], "mana": 25000, "output": {"id": "botania:corporea_spark", "count": 4}}).id("circles_cogs:ov/magic/botany/botania_corporea_spark")
   // botania:corporea_spark_master: Master Corporea Spark: bound on the runic altar
   event.remove({ id: 'botania:corporea_spark_master' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:corporea_spark"}, {"tag": "botania:dragonstone_gems"}], "mana": 25000, "output": {"id": "botania:corporea_spark_master", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_corporea_spark_master")
-  // botania:ghost_rail: Spectral Rail: bound on the runic altar
-  event.remove({ id: 'botania:ghost_rail' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "minecraft:rail"}, {"item": "botania:spectral_platform"}], "mana": 25000, "output": {"id": "botania:ghost_rail", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_ghost_rail")
   // botania:diva_charm: Charm of the Diva: bound on the runic altar
   event.remove({ id: 'botania:diva_charm' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:life_essence"}, {"item": "botania:life_essence"}, {"item": "minecraft:gold_ingot"}, {"item": "minecraft:gold_ingot"}, {"item": "minecraft:gold_ingot"}, {"item": "botania:tiny_planet"}, {"item": "botania:rune_pride"}], "mana": 25000, "output": {"id": "botania:diva_charm", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_diva_charm")
@@ -871,9 +828,6 @@ ServerEvents.recipes(event => {
   // extrabotany:manasteel_hammer: Manasteel Hammer: bound on the runic altar
   event.remove({ id: 'extrabotany:manasteel_hammer' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"item": "botania:livingwood_twig"}], "mana": 8000, "output": {"id": "extrabotany:manasteel_hammer", "count": 1}}).id("circles_cogs:ov/magic/botany/extrabotany_manasteel_hammer")
-  // extrabotany:manasteel_shield: Manasteel Shield: bound on the runic altar
-  event.remove({ id: 'extrabotany:manasteel_shield' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"tag": "botania:manasteel_ingots"}, {"item": "minecraft:shield"}], "mana": 8000, "output": {"id": "extrabotany:manasteel_shield", "count": 1}}).id("circles_cogs:ov/magic/botany/extrabotany_manasteel_shield")
   // extrabotany:mana_reader: Mana Reader: bound on the runic altar
   event.remove({ id: 'extrabotany:mana_reader' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"tag": "botania:mana_dusts"}, {"tag": "botania:mana_dusts"}, {"tag": "botania:mana_diamond_gems"}, {"item": "botania:livingwood_twig"}, {"item": "botania:livingwood_twig"}], "mana": 8000, "output": {"id": "extrabotany:mana_reader", "count": 1}}).id("circles_cogs:ov/magic/botany/extrabotany_mana_reader")
@@ -886,9 +840,6 @@ ServerEvents.recipes(event => {
   // extrabotany:binder: Position Reader: bound on the runic altar
   event.remove({ id: 'extrabotany:binder' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"tag": "c:dusts/mana"}, {"tag": "c:dusts/mana"}, {"tag": "c:gems/dragonstone"}, {"item": "botania:livingwood_twig"}, {"item": "botania:livingwood_twig"}], "mana": 8000, "output": {"id": "extrabotany:binder", "count": 1}}).id("circles_cogs:ov/magic/botany/extrabotany_binder")
-  // extrabotany:pedestal_calcite: Calcite Pedestal: bound on the runic altar
-  event.remove({ id: 'extrabotany:pedestal_calcite' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "minecraft:calcite"}, {"item": "minecraft:calcite"}, {"item": "minecraft:calcite"}, {"item": "minecraft:calcite"}, {"item": "minecraft:calcite"}, {"item": "minecraft:calcite"}, {"item": "minecraft:gold_nugget"}], "mana": 8000, "output": {"id": "extrabotany:pedestal_calcite", "count": 1}}).id("circles_cogs:ov/magic/botany/extrabotany_pedestal_calcite")
   // extrabotany:elfjar: Livingrock Barrel: bound on the runic altar
   event.remove({ id: 'extrabotany:elfjar' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}], "mana": 8000, "output": {"id": "extrabotany:elfjar", "count": 1}}).id("circles_cogs:ov/magic/botany/extrabotany_elfjar")

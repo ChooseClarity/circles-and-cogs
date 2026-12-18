@@ -472,6 +472,26 @@ themselves). Found so far: the jetpack wanted an elytra (now a rune of air in it
 research asked for a nether star, which locked the athanor and hellforged metal behind the Wither (now a ghast tear).
 Quest text was also audited against the live recipes (audit/questtext.py, audit/changed_quests.py).
 
+## Hand-made recipes, batch 5 (HAND7): the generic magic routes
+Replaced only where there is a better idea; Deep Void gear stays infused, Aether and Thaumaturge trinkets stay at the
+arcane workbench, vanilla redstone stays at the arcane workbench (the braid). New: every void metal tool and armour
+piece is infused from its thaumium counterpart around a void-laced core, and every gravitite piece from its zanite
+counterpart (frame for the big armour pieces), the same way the void sword and gravitite chestplate already were.
+Manaweave cloth and red string are spun; light relay variants take their redstone part by hand; the pool minecart,
+ghost rail and manasteel shield are deployed; red string blocks are cased in livingrock on an assembly line. Create
+addon parts (portable interfaces, torsion spring, optical sensor, data link) are fitted into casings by hand.
+
+## Every crafter (gen/ov_crafters.py)
+Helpers for the 54 machines ov_core didn't cover, each copied from a real recipe of its type: the Create addons
+(fan washes, sanding/seething/freezing sails, hydraulic press, pressure crucible, grindstone, cannon foundry, TFMG
+blasting/casting/coking/polarizer/winding/distillation, Diesel Generators fermenting/molding/casting/distilling,
+slicer, insolator), the farm and kitchen mods (mincer, drying silo, cutting board, crafting bowl, stove, cooking
+pot, roaster, Meadow cook pot/cheese form/felting/woodcutter, pottery, Vinery wine and cider, Brewery, tea kettle,
+brewing cauldron) and magic (shapeless arcane workbench, pure daisy, decomposer, bio-lab, athanor, hellfire
+transforms, witch's oven, distillery, witch's cauldron brews). `python3 ov_crafters.py` writes one sample of each
+into the test server (zz_smoketest.js, never shipped); all 54 load. Quirks: tea always carries an effect, the
+athanor always needs a chance output.
+
 ## Dependency checker (gen/depcheck.py)
 Works forward from what the world gives you over the live recipe dump: an item counts as reachable once one of its
 recipes has every ingredient, its machine, its heat source and its Thaumonomicon research reachable. Research entries

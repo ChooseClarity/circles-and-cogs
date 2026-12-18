@@ -522,6 +522,87 @@ ServerEvents.recipes(event => {
   // create_jetpack:jetpack: Jetpack: the original layout with a rune of air where the elytra was (an elytra is a Chapter IV find; the jetpack is Chapter II)
   event.remove({ id: 'create_jetpack:jetpack' })
   event.custom({"key": {"E": {"item": "botania:rune_air"}, "C": {"item": "create:chute"}, "X": {"item": "create:copper_backtank"}, "S": {"item": "create:shaft"}, "Y": {"item": "create:precision_mechanism"}, "P": {"tag": "c:plates/brass"}}, "pattern": [" PSP ", "PYXYP", "PCECP", " C C "], "result": {"id": "create_jetpack:jetpack", "count": 1}, "accept_mirrored": true, "type": "create_jetpack:copy_components_mechanical_crafting"}).id("circles_cogs:ov/handmade/handmade_jetpack")
+  // botania:manaweave_cloth: Manaweave Cloth: mana string woven on the spinning wheel
+  event.remove({ id: 'botania:manaweave_cloth' })
+  event.custom({"type": "witchery:spinning_wheel", "altar_power": 5, "cooking_time": 100, "input_items": [{"count": 4, "id": "botania:mana_string"}], "output_item": {"count": 1, "id": "botania:manaweave_cloth"}}).id("circles_cogs:ov/handmade/handmade_manaweave_cloth")
+  // botania:red_string: Red String: string spun with a redstone block, pixie dust and ender air on the spinning wheel
+  event.remove({ id: 'botania:red_string' })
+  event.remove({ id: 'botania:red_string_alt' })
+  event.custom({"type": "witchery:spinning_wheel", "altar_power": 5, "cooking_time": 100, "input_items": [{"count": 1, "id": "minecraft:string"}, {"count": 1, "id": "minecraft:redstone_block"}, {"count": 1, "id": "botania:pixie_dust"}, {"count": 1, "id": "botania:ender_air_bottle"}], "output_item": {"count": 1, "id": "botania:red_string"}}).id("circles_cogs:ov/handmade/handmade_red_string")
+  // botania:pool_minecart: Minecart with Mana Pool: a deployer sets a mana pool into a minecart
+  event.remove({ id: 'botania:pool_minecart' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:minecart"}, {"item": "botania:mana_pool"}], "results": [{"id": "botania:pool_minecart"}]}).id("circles_cogs:ov/handmade/handmade_pool_minecart")
+  // botania:ghost_rail: Spectral Rail: a deployer lays a spectral platform under a rail
+  event.remove({ id: 'botania:ghost_rail' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:rail"}, {"item": "botania:spectral_platform"}], "results": [{"id": "botania:ghost_rail"}]}).id("circles_cogs:ov/handmade/handmade_ghost_rail")
+  // botania:detector_light_relay: Detector Luminizer: redstone fitted onto a placed light relay by hand
+  event.remove({ id: 'botania:detector_light_relay' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "botania:light_relay"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "botania:detector_light_relay"}]}).id("circles_cogs:ov/handmade/handmade_detector_light_relay")
+  // botania:fork_light_relay: Fork Luminizer: a redstone torch fitted onto a placed light relay by hand
+  event.remove({ id: 'botania:fork_light_relay' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "botania:light_relay"}, {"item": "minecraft:redstone_torch"}], "results": [{"id": "botania:fork_light_relay"}]}).id("circles_cogs:ov/handmade/handmade_fork_light_relay")
+  // botania:toggle_light_relay: Toggle Luminizer: a lever fitted onto a placed light relay by hand
+  event.remove({ id: 'botania:toggle_light_relay' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "botania:light_relay"}, {"item": "minecraft:lever"}], "results": [{"id": "botania:toggle_light_relay"}]}).id("circles_cogs:ov/handmade/handmade_toggle_light_relay")
+  // botania:manasteel_item_platform: Manasteel Item Platform: a deployer pins a manasteel nugget into a livingwood slab
+  event.remove({ id: 'botania:botania_extras/manasteel_item_platform' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "botania:livingwood_slab"}, {"tag": "c:nuggets/manasteel"}], "results": [{"id": "botania:manasteel_item_platform"}]}).id("circles_cogs:ov/handmade/handmade_manasteel_item_platform")
+  // extrabotany:manasteel_shield: Manasteel Shield: a deployer faces a shield with manasteel
+  event.remove({ id: 'extrabotany:manasteel_shield' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:shield"}, {"tag": "c:ingots/manasteel"}], "results": [{"id": "extrabotany:manasteel_shield"}]}).id("circles_cogs:ov/handmade/handmade_manasteel_shield")
+  // extrabotany:pedestal_calcite: Calcite Pedestal: cut from calcite at the stonecutter
+  event.remove({ id: 'extrabotany:pedestal_calcite' })
+  event.custom({"type": "minecraft:stonecutting", "ingredient": {"item": "minecraft:calcite"}, "result": {"id": "extrabotany:pedestal_calcite", "count": 1}}).id("circles_cogs:ov/handmade/handmade_pedestal_calcite")
+  // botania:red_string_container: Red Stringed Container: a chest on the belt; deployers case it in livingrock and tie on red string
+  event.remove({ id: 'botania:red_string_container' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:chest"}, "loops": 1, "results": [{"id": "botania:red_string_container"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:chest"}, {"item": "botania:livingrock"}], "results": [{"id": "minecraft:chest"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:chest"}, {"item": "botania:livingrock"}], "results": [{"id": "minecraft:chest"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:chest"}, {"item": "botania:red_string"}], "results": [{"id": "minecraft:chest"}]}], "transitional_item": {"id": "minecraft:chest"}}).id("circles_cogs:ov/handmade/handmade_red_string_container")
+  // botania:red_string_dispenser: Red Stringed Dispenser: a dispenser on the belt; deployers case it in livingrock and tie on red string
+  event.remove({ id: 'botania:red_string_dispenser' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:dispenser"}, "loops": 1, "results": [{"id": "botania:red_string_dispenser"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:dispenser"}, {"item": "botania:livingrock"}], "results": [{"id": "minecraft:dispenser"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:dispenser"}, {"item": "botania:livingrock"}], "results": [{"id": "minecraft:dispenser"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:dispenser"}, {"item": "botania:red_string"}], "results": [{"id": "minecraft:dispenser"}]}], "transitional_item": {"id": "minecraft:dispenser"}}).id("circles_cogs:ov/handmade/handmade_red_string_dispenser")
+  // botania:red_string_comparator: Red Stringed Comparator: a comparator on the belt; deployers case it in livingrock and tie on red string
+  event.remove({ id: 'botania:red_string_comparator' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:comparator"}, "loops": 1, "results": [{"id": "botania:red_string_comparator"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:comparator"}, {"item": "botania:livingrock"}], "results": [{"id": "minecraft:comparator"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:comparator"}, {"item": "botania:livingrock"}], "results": [{"id": "minecraft:comparator"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:comparator"}, {"item": "botania:red_string"}], "results": [{"id": "minecraft:comparator"}]}], "transitional_item": {"id": "minecraft:comparator"}}).id("circles_cogs:ov/handmade/handmade_red_string_comparator")
+  // botania:red_string_fertilizer: Red Stringed Nutrifier: a floral fertiliser on the belt; deployers case it in livingrock and tie on red string
+  event.remove({ id: 'botania:red_string_fertilizer' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "botania:fertilizer"}, "loops": 1, "results": [{"id": "botania:red_string_fertilizer"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "botania:fertilizer"}, {"item": "botania:livingrock"}], "results": [{"id": "botania:fertilizer"}]}, {"type": "create:deploying", "ingredients": [{"item": "botania:fertilizer"}, {"item": "botania:livingrock"}], "results": [{"id": "botania:fertilizer"}]}, {"type": "create:deploying", "ingredients": [{"item": "botania:fertilizer"}, {"item": "botania:red_string"}], "results": [{"id": "botania:fertilizer"}]}], "transitional_item": {"id": "botania:fertilizer"}}).id("circles_cogs:ov/handmade/handmade_red_string_fertilizer")
+  // botania:red_string_interceptor: Red Stringed Interceptor: a stone button on the belt; deployers case it in livingrock and tie on red string
+  event.remove({ id: 'botania:red_string_interceptor' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:stone_button"}, "loops": 1, "results": [{"id": "botania:red_string_interceptor"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:stone_button"}, {"item": "botania:livingrock"}], "results": [{"id": "minecraft:stone_button"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:stone_button"}, {"item": "botania:livingrock"}], "results": [{"id": "minecraft:stone_button"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:stone_button"}, {"item": "botania:red_string"}], "results": [{"id": "minecraft:stone_button"}]}], "transitional_item": {"id": "minecraft:stone_button"}}).id("circles_cogs:ov/handmade/handmade_red_string_interceptor")
+  // botania:red_string_relay: Red Stringed Spoofer: a mana spreader on the belt; deployers case it in livingrock and tie on red string
+  event.remove({ id: 'botania:red_string_relay' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "botania:mana_spreader"}, "loops": 1, "results": [{"id": "botania:red_string_relay"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "botania:mana_spreader"}, {"item": "botania:livingrock"}], "results": [{"id": "botania:mana_spreader"}]}, {"type": "create:deploying", "ingredients": [{"item": "botania:mana_spreader"}, {"item": "botania:livingrock"}], "results": [{"id": "botania:mana_spreader"}]}, {"type": "create:deploying", "ingredients": [{"item": "botania:mana_spreader"}, {"item": "botania:red_string"}], "results": [{"id": "botania:mana_spreader"}]}], "transitional_item": {"id": "botania:mana_spreader"}}).id("circles_cogs:ov/handmade/handmade_red_string_relay")
+  // create:portable_storage_interface: Portable Storage Interface: a chute fitted into a placed andesite casing by hand
+  event.remove({ id: 'create:crafting/kinetics/portable_storage_interface' })
+  event.remove({ id: 'createcasing:crafting/storage_interfaces/andesite_manual_only' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:andesite_casing"}, {"item": "create:chute"}], "results": [{"id": "create:portable_storage_interface"}]}).id("circles_cogs:ov/handmade/handmade_portable_storage_interface")
+  // create:portable_fluid_interface: Portable Fluid Interface: a chute fitted into a placed copper casing by hand
+  event.remove({ id: 'create:crafting/kinetics/portable_fluid_interface' })
+  event.remove({ id: 'createcasing:crafting/portable_fluid_interfaces/copper_manual_only' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:copper_casing"}, {"item": "create:chute"}], "results": [{"id": "create:portable_fluid_interface"}]}).id("circles_cogs:ov/handmade/handmade_portable_fluid_interface")
+  // simulated:torsion_spring: Torsion Spring: a spring fitted into a placed andesite casing by hand
+  event.remove({ id: 'simulated:torsion_spring' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:andesite_casing"}, {"item": "simulated:spring"}], "results": [{"id": "simulated:torsion_spring"}]}).id("circles_cogs:ov/handmade/handmade_torsion_spring")
+  // simulated:optical_sensor: Optical Sensor: an amethyst lens fitted into a placed brass casing by hand
+  event.remove({ id: 'simulated:optical_sensor' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:brass_casing"}, {"tag": "c:gems/amethyst"}], "results": [{"id": "simulated:optical_sensor"}]}).id("circles_cogs:ov/handmade/handmade_optical_sensor")
+  // create_radar:data_link: Data Link: a transmitter fitted into a placed brass casing by hand
+  event.remove({ id: 'create_radar:crafting/data_link' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:brass_casing"}, {"item": "create:transmitter"}], "results": [{"id": "create_radar:data_link"}]}).id("circles_cogs:ov/handmade/handmade_data_link")
+  // createbigcannons:worm_head: Worm Head: a deployer twists iron bars onto a piston pole
+  event.remove({ id: 'createbigcannons:worm_head' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:piston_extension_pole"}, {"item": "minecraft:iron_bars"}], "results": [{"id": "createbigcannons:worm_head"}]}).id("circles_cogs:ov/handmade/handmade_worm_head")
+  // createbigcannons:ram_rod: Ram Rod: a deployer fits a stick handle to a ram head
+  event.remove({ id: 'createbigcannons:ram_rod' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "createbigcannons:ram_head"}, {"item": "minecraft:stick"}], "results": [{"id": "createbigcannons:ram_rod"}]}).id("circles_cogs:ov/handmade/handmade_ram_rod")
+  // tfmg:cast_iron_flywheel: Cast Iron Flywheel: a deployer seats a cast iron block on a shaft
+  event.remove({ id: 'tfmg:cast_iron_flywheel' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:shaft"}, {"tag": "c:storage_blocks/cast_iron"}], "results": [{"id": "tfmg:cast_iron_flywheel"}]}).id("circles_cogs:ov/handmade/handmade_cast_iron_flywheel")
+  // createdieselgenerators:bulk_fermenter: Bulk Fermenter: iron hoops fixed round a placed barrel by hand
+  event.remove({ id: 'createdieselgenerators:crafting/bulk_fermenter' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:barrel"}, {"tag": "c:nuggets/iron"}], "results": [{"id": "createdieselgenerators:bulk_fermenter"}]}).id("circles_cogs:ov/handmade/handmade_bulk_fermenter")
+  // create_new_age:electrical_connector: Electrical Connector: a deployer sets copper contacts into andesite alloy
+  event.remove({ id: 'create_new_age:shaped/electrical_connector' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:andesite_alloy"}, {"tag": "c:nuggets/copper"}], "results": [{"id": "create_new_age:electrical_connector", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_electrical_connector")
   // thaumaturge:plate_thaumium: Thaumium Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)
   event.remove({ id: 'thaumaturge:plate_thaumium' })
   // thaumaturge:plate_void: Void Metal Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)
