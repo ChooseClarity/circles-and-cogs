@@ -54,7 +54,7 @@ hash = "45727cebfadb9f8fcf5fe468822653330b01a732a7a227d0e1317fe8e18dfaac"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s11_factory.snbt"
-hash = "5eca53bc9ee8b4b3046e87ac2b09e305b22e7beea23b60f39a424ea82b141557"
+hash = "57b8115e44b3c8a1d4869a478f5e1f1de4adf57eb1dd54f16591954024d44451"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s12_annex.snbt"
@@ -95,6 +95,10 @@ hash = "9007d9dab21353111ed070b23906c64b4f41714aeed0822e001940cefe0c9aef"
 [[files]]
 file = "config/ftbquests/quests/chapters/s20_mining.snbt"
 hash = "0ab6108c3bbe7786057f3a7a35b04da278680e3d15440eef7b32b61df8a7bfea"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/s21_artillery.snbt"
+hash = "19d0db87150cfc66de0efe3faccb355fbdcb39990a2a3c4203d17be858495dfa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/s2_horizons.snbt"
@@ -162,7 +166,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "cf234c2087ef70331e9c24b24d59ae5beea8d952f782b79fc471170f497201cc"
+hash = "7abdc1306c4c9ee8658e0f1ede661fc637dc338b01e8c590bba195bb4e1278e7"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"

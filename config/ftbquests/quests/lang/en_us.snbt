@@ -2873,6 +2873,92 @@
 	quest.1690F9E54ABDA5CA.title: "&b&lDeep Pockets"
 	quest.1690F9E54ABDA5CA.quest_subtitle: "More than you need"
 	quest.1690F9E54ABDA5CA.quest_desc: ["Ore from veins, from flowers, and from machines that dig while you sleep, refined twice before it ever reaches a mold.", "The ground has nothing left to hide from you.", "", "&8Compass path"]
+	chapter.5AC015C8C63B3B00.title: "&cThe Gun Foundry"
+	chapter.5AC015C8C63B3B00.chapter_subtitle: ["Casting, boring, loading, and firing real artillery."]
+	image.3A814CFE72706E7A.title: "&cThe Gun Foundry"
+	image.5509A5E6E72D45D2.title: "&7&oCasting, boring, loading, and firing real artillery."
+	quest.6E1DFDEBA641608B.title: "&c&lThe Gun Foundry"
+	quest.6E1DFDEBA641608B.quest_subtitle: "Artillery as a craft"
+	quest.6E1DFDEBA641608B.quest_desc: ["&7&oA cannon is a foundry job, a machining job, and a loading drill, all before the first shot.", "Chapter VI builds one cannon to hold the line. This chapter covers the whole craft: how guns are cast and bored, how they are loaded safely, what each shell and fuze does, and how to build the bigger, faster, and stranger guns.", "The ponders in JEI show every step. Read them before the first cast, because a badly built cannon fails in spectacular ways.", "", "&8Shield path"]
+	quest.36D4A310671238FB.title: "&c&lBuilding a Cannon"
+	quest.36D4A310671238FB.quest_subtitle: "Breech, chamber, barrels"
+	quest.36D4A310671238FB.quest_desc: ["A big cannon is a straight line of blocks on a mount: a breech at the back, one or more chambers for the powder, and barrels in front. A cannon end closes a gun that has no breech, for muzzle loading.", "The material decides how much powder the gun can take. Log and wrought iron guns are weak, cast iron and bronze are sturdy, and steel and nethersteel take the heaviest charges.", "", "&8Shield path"]
+	quest.08B1249809C986D3.title: "&6Casting the Parts"
+	quest.08B1249809C986D3.quest_subtitle: "Moulds and molten metal"
+	quest.08B1249809C986D3.quest_desc: ["Cannon casts are moulds cut at the woodcutter. Stack them into the shape of the part and fill them with molten metal through a pipe or a spout.", "Casting sand, mixed from sand, dirt, and clay, makes the moulds for the larger parts. A basin foundry lid melts metal right into the cast from a basin.", "", "&8Hammer path"]
+	quest.526AFE2100F1767D.title: "&6Boring"
+	quest.526AFE2100F1767D.quest_subtitle: "Drill it true"
+	quest.526AFE2100F1767D.quest_desc: ["A cast part comes out solid and has to be bored. A cannon drill, built on the mechanical crafters, pushes a drill bit through it on the end of a piston.", "Every material has its own drill bit. An unbored barrel is only a heavy pipe of metal.", "", "&8Hammer path"]
+	quest.5181AADA44B54CC1.title: "&6&lCannon Builder"
+	quest.5181AADA44B54CC1.quest_subtitle: "Built up, layer by layer"
+	quest.5181AADA44B54CC1.quest_desc: ["Iron nuggets, a hex plate, andesite casing, and a piston pole make the cannon builder. It pushes cannon layers together and joins them.", "Built up cannons are layered from several pieces, and they hold more powder than a single cast of the same metal.", "", "&8Hammer path"]
+	quest.57D789DC3AFBD441.quest_subtitle: "Hot work"
+	quest.57D789DC3AFBD441.quest_desc: ["A hex plate, an empty blaze burner, a brass plate, and a valve handle are forged in a hellfire forge into the cannon welder.", "Welded joints hold the parts of a gun together under the shock of firing. A cannon that is not welded can come apart at its seams.", "", "&8Hammer path"]
+	quest.4FCDADB163C31A78.quest_subtitle: "Guns on wheels"
+	quest.4FCDADB163C31A78.quest_desc: ["Planks, a shaft, and two pairs of cannon wheels make the cannon carriage at the arcane workbench. A small gun on a carriage can be pushed around and fired anywhere.", "A fixed mount is cheaper still for a gun that will never move.", "", "&8Shield path"]
+	quest.3351EB61189AB03A.title: "&cMount Extensions"
+	quest.3351EB61189AB03A.quest_subtitle: "Bigger guns, bigger mounts"
+	quest.3351EB61189AB03A.quest_desc: ["A heavy cannon is too much for one mount to turn. Mount extensions beside the mount share the load.", "A yaw controller turns the mount from a shaft, so a gun can be aimed from a seat with a gearshift.", "", "&8Shield path"]
+	quest.2A126F833ED0EB31.title: "&c&lLoading Drill"
+	quest.2A126F833ED0EB31.quest_subtitle: "Powder first, then the shot"
+	quest.2A126F833ED0EB31.quest_desc: ["A big cannon is loaded from the muzzle or through an open breech. Powder charges go in first, and the projectile goes in last.", "Too much powder for the material bursts the gun. Too little leaves the shot stuck in the barrel, which is called a squib and has to be cleared before the next shot.", "", "&8Shield path"]
+	quest.389EB9DABA4FAE04.title: "&cRam Rod and Worm"
+	quest.389EB9DABA4FAE04.quest_subtitle: "Loading by hand"
+	quest.389EB9DABA4FAE04.quest_desc: ["A ram rod pushes powder and shot down the barrel, and a worm pulls them back out. Both are a head on a stick, deployed or crafted from a piston pole.", "They are the tools for a small gun, and for clearing a squib from a big one.", "", "&8Shield path"]
+	quest.0D64459C0382CB86.title: "&6&lCannon Loader"
+	quest.0D64459C0382CB86.quest_subtitle: "Loading by machine"
+	quest.0D64459C0382CB86.quest_desc: ["Gunpowder, andesite casing, and a piston pole make the cannon loader on mechanical crafters. With ram heads and worm heads on its pole, it loads a gun like a piston.", "Feed it from a deployer or a belt, and a big gun loads itself between shots.", "", "&8Hammer path"]
+	quest.1548EAA1268364E5.title: "&cBetter Powder"
+	quest.1548EAA1268364E5.quest_subtitle: "Nitro and guncotton"
+	quest.1548EAA1268364E5.quest_desc: ["Congealed nitro is mixed from blaze powder, magma cream, and gunpowder, baked hard, and milled into nitropowder. Guncotton is mixed from cotton or paper with gunpowder and an acid, then packed.", "Stronger powders push a shot further, and some shells need them for their filling.", "", "&8Shield path"]
+	quest.5F11BF0E9ECB09A4.title: "&c&lShells"
+	quest.5F11BF0E9ECB09A4.quest_subtitle: "Choose the right one"
+	quest.5F11BF0E9ECB09A4.quest_desc: ["Every shell is built on the mechanical crafters, and each does a different job. Solid shot punches holes, high explosive blows them open, and shrapnel clears a crowd.", "Most shells need a fuze screwed into the nose to explode. Without one, they simply hit hard.", "", "&8Shield path"]
+	quest.5D0C98DC740A5E59.title: "&cSolid Shot and AP"
+	quest.5D0C98DC740A5E59.quest_subtitle: "Through the wall"
+	quest.5D0C98DC740A5E59.quest_desc: ["Solid shot is a block of iron compacted onto a wooden slab. Armour piercing shot and shell are cast iron and iron over a slab, and they keep going through what stops other rounds.", "Use them on fortified targets and on anything wearing a lot of armour.", "", "&8Shield path"]
+	quest.44DCFD9942273BE4.title: "&cHigh Explosive"
+	quest.44DCFD9942273BE4.quest_subtitle: "A big bang"
+	quest.44DCFD9942273BE4.quest_desc: ["Iron and two loads of explosive material over a wooden slab make the high explosive shell. With an impact fuze it bursts where it lands.", "It is the shell for the horde, packed together and coming at the walls.", "", "&8Shield path"]
+	quest.3B6E9AD7780D58DE.title: "&cShrapnel and Grapeshot"
+	quest.3B6E9AD7780D58DE.quest_subtitle: "A cloud of iron"
+	quest.3B6E9AD7780D58DE.quest_desc: ["Shot balls are milled from iron nuggets. Packed into a shell with gunpowder, they burst into a cone of fragments in front of the shell.", "A bag of grapeshot does the same from the muzzle, at short range.", "", "&8Shield path"]
+	quest.3DB0B806DA437635.title: "&cSmoke and Fluid Shells"
+	quest.3DB0B806DA437635.quest_subtitle: "Not every shot is to kill"
+	quest.3DB0B806DA437635.quest_desc: ["Smoke shells hide a position, and fluid shells carry a tank of whatever you fill them with. A fluid shell of water puts out fires, and one of lava starts them.", "Wear a gas mask if the fluid is anything you would not drink.", "", "&8Shield path"]
+	quest.32AE395E23AFD70B.title: "&6Fuzes"
+	quest.32AE395E23AFD70B.quest_subtitle: "When to go off"
+	quest.32AE395E23AFD70B.quest_desc: ["An impact fuze is an impact fuze head deployed with redstone, and it fires on contact. A timed fuze comes off an assembly line from a clock, redstone, and an iron sheet.", "Set a timed fuze with a right click. The shell bursts after that many ticks in the air, which is how shrapnel is aimed over a crowd.", "", "&8Hammer path"]
+	quest.64803F77859A5D8A.title: "&6Clever Fuzes"
+	quest.64803F77859A5D8A.quest_subtitle: "Inertia, proximity, and wire"
+	quest.64803F77859A5D8A.quest_desc: ["An inertia fuze waits for the shell to slow down. A proximity fuze, drawn up at the arcane workbench, bursts near anything alive. A wired fuze takes its orders from a redstone signal on the gun.", "Delayed versions of the impact and inertia fuzes wait a moment after the trigger, so the shell goes off inside its target.", "", "&8Hammer path"]
+	quest.5F3AE03807CB25F6.title: "&c&lFaster Guns"
+	quest.5F3AE03807CB25F6.quest_subtitle: "Rate of fire"
+	quest.5F3AE03807CB25F6.quest_desc: ["Big cannons hit hard but load slowly. Quick firing breeches and autocannons trade weight of shot for speed.", "Both use cartridges, which carry the powder and the projectile in one piece.", "", "&8Shield path"]
+	quest.4ACA1D431A96DC3C.title: "&6&lQuick Firing Mechanism"
+	quest.4ACA1D431A96DC3C.quest_subtitle: "Faster, faster"
+	quest.4ACA1D431A96DC3C.quest_desc: ["An arcane cog, a large cogwheel, a lever, and cast iron are forged in a hellfire forge into the quick firing mechanism. It turns a sliding breech into a quick firing one.", "A quick firing gun takes big cartridges through its breech, one after another.", "", "&8Hammer path"]
+	quest.5E993546C14178E9.title: "&6Big Cartridges"
+	quest.5E993546C14178E9.quest_subtitle: "Powder in a case"
+	quest.5E993546C14178E9.quest_desc: ["Four brass plates make a big cartridge sheet at the arcane workbench, and an assembly line forms it into a big cartridge. Fill it with powder and seat a shell on top.", "One cartridge is one shot, loaded in one motion.", "", "&8Hammer path"]
+	quest.53887D2B3282E1F9.title: "&6Recoil Springs"
+	quest.53887D2B3282E1F9.quest_subtitle: "For the autocannon"
+	quest.53887D2B3282E1F9.quest_desc: ["Steel sheets are cut into spring wire, and an assembly line winds the wire into a recoil spring. Every autocannon breech and recoil barrel needs one.", "An ammo container on the breech holds a belt of cartridges, so the gun keeps firing until the box runs dry.", "", "&8Hammer path"]
+	quest.6784329553E9F324.title: "&cMachine Gun Rounds"
+	quest.6784329553E9F324.quest_subtitle: "Small, fast, many"
+	quest.6784329553E9F324.quest_desc: ["Autocannon cartridge sheets are cut into empty rounds, and an assembly line adds a pinch of gunpowder and a copper nugget.", "They are cheap, and an autocannon goes through them quickly.", "", "&8Shield path"]
+	quest.55A9CB3E320AC043.title: "&cDrop Mortars"
+	quest.55A9CB3E320AC043.quest_subtitle: "Over the wall"
+	quest.55A9CB3E320AC043.quest_desc: ["A wrought iron cannon end with iron bars makes a drop mortar end. Drop a mortar shell down the barrel and it fires itself in a high arc.", "Mortar stones are the cheap round for a mortar. They are slow, and they land right where the enemy is not looking.", "", "&8Shield path"]
+	quest.4419875EB1441718.title: "&cTracers and Armour"
+	quest.4419875EB1441718.quest_subtitle: "See where it went"
+	quest.4419875EB1441718.quest_desc: ["A tracer tip on a shell lights its path. Glowstone and blaze powder make one.", "The block armour inspection tool shows how much of a beating each block can take, which is how you choose what to build the walls from.", "", "&8Shield path"]
+	quest.5F72E58905C6F835.title: "&e&lNethersteel"
+	quest.5F72E58905C6F835.quest_subtitle: "The heaviest guns"
+	quest.5F72E58905C6F835.quest_desc: ["Netherite scrap melted with steel in the arc furnace becomes molten nethersteel. Nethersteel guns take the largest charges of all.", "A nethersteel gun is the end of the gun foundry, and the start of a very quiet front line.", "", "&8Braid path"]
+	quest.4C5DE51AF5333A90.title: "&e&lMaster Gunner"
+	quest.4C5DE51AF5333A90.quest_subtitle: "Every gun has its job"
+	quest.4C5DE51AF5333A90.quest_desc: ["A built up gun on a welded mount, loaded by machine, fed by a quick firing breech, with the right fuze in every shell.", "The horde has learned to fear the sound of a shell going over.", "", "&8Braid path"]
 	reward_table.27A8013091FB4804.title: "Tinker's Satchel"
 	reward_table.4F124B179C45C330.title: "Alchemist's Pouch"
 	reward_table.554A57C28B11681F.title: "Explorer's Cache"
