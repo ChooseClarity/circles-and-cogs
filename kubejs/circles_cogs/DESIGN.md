@@ -443,6 +443,16 @@ built from (whisk -> mixer, propeller -> fan, brass hand -> deployer), which mus
 Also: the light lens (its route had picked up the phantom-lens variant: a loop) is bound on the runic altar, and the
 quickfiring mechanism takes any cast iron ingot (it asked for Big Cannons' own, which the unifier hides).
 
+## Hand-made recipes, batch 3 (HAND4)
+The mechanical-crafter fallbacks and the leftover compactor/mixer/hand routes. Rule from Sophie: a mechanical-crafter
+layout of the original recipe is fine when a crafting table doesn't make sense; replace it only for a cool alternative.
+So plow, seeder, crank and linear chassis stay laid out on crafters. New: knives and felting needles ground with
+sandpaper, the mincer is an iron plate on a grindstone, the sprinkler a barrel filled at a spout, sails are wool
+stretched on a placed frame, sticky pistons and stickers get slime by hand, the chain conveyor is a chain looped over
+a large cogwheel, pulse repeater/extender/timer are a repeater fitted with brass / a torch / amethyst, the hourglass
+is glass with gold caps and sand, the gas mask a leather cap with visor and filter, powder charges are packed by a
+deployer, casting sand is mixed, and so on.
+
 ## Dependency checker (gen/depcheck.py)
 Works forward from what the world gives you over the live recipe dump: an item counts as reachable once one of its
 recipes has every ingredient, its machine, its heat source and its Thaumonomicon research reachable. Research entries

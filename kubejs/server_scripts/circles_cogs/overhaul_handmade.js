@@ -298,4 +298,151 @@ ServerEvents.recipes(event => {
   // create:chute: Chute: an iron ingot drawn into a duct on the mechanical saw
   event.remove({ id: 'create:crafting/kinetics/chute' })
   event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:iron_ingot"}], "processing_time": 100, "results": [{"id": "create:chute", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_chute")
+  // farmersdelight:iron_knife: Iron Knife: an iron sheet ground to an edge with sandpaper
+  event.remove({ id: 'farmersdelight:iron_knife' })
+  event.custom({"type": "create:sandpaper_polishing", "ingredients": [{"item": "create:iron_sheet"}], "results": [{"id": "farmersdelight:iron_knife"}]}).id("circles_cogs:ov/handmade/handmade_iron_knife")
+  // meadow:felting_needle: Felting Needle: an iron nugget ground to a needle with sandpaper
+  event.remove({ id: 'meadow:felting_needle' })
+  event.custom({"type": "create:sandpaper_polishing", "ingredients": [{"item": "minecraft:iron_nugget"}], "results": [{"id": "meadow:felting_needle"}]}).id("circles_cogs:ov/handmade/handmade_felting_needle")
+  // herbalbrews:copper_tea_kettle: Copper Tea Kettle: copper sheets pressed into a kettle around a stick handle
+  event.remove({ id: 'herbalbrews:copper_tea_kettle' })
+  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}, {"item": "minecraft:stick"}], "results": [{"id": "herbalbrews:copper_tea_kettle"}]}).id("circles_cogs:ov/handmade/handmade_copper_tea_kettle")
+  // farm_and_charm:mincer: Mincer: an iron hopper plate fixed onto a grindstone by hand
+  event.remove({ id: 'farm_and_charm:mincer' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:grindstone"}, {"tag": "c:plates/iron"}], "results": [{"id": "farm_and_charm:mincer"}]}).id("circles_cogs:ov/handmade/handmade_mincer")
+  // farm_and_charm:crafting_bowl: Crafting Bowl: carved from a log at the woodcutter
+  event.remove({ id: 'farm_and_charm:crafting_bowl' })
+  event.custom({"type": "sawmill:woodcutting", "group": "logs", "ingredient": {"tag": "minecraft:logs"}, "result": {"id": "farm_and_charm:crafting_bowl", "count": 1}}).id("circles_cogs:ov/handmade/handmade_crafting_bowl")
+  // farm_and_charm:water_sprinkler: Water Sprinkler: a barrel filled with water by a spout and pierced for spraying
+  event.remove({ id: 'farm_and_charm:water_sprinkler' })
+  event.custom({"type": "create:filling", "ingredients": [{"item": "minecraft:barrel"}, {"type": "neoforge:single", "fluid": "minecraft:water", "amount": 1000}], "results": [{"id": "farm_and_charm:water_sprinkler"}]}).id("circles_cogs:ov/handmade/handmade_water_sprinkler")
+  // farm_and_charm:diamond_cleaver: Diamond Cleaver: a deployer sets diamond into an iron cleaver
+  event.remove({ id: 'farm_and_charm:diamond_cleaver' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "farm_and_charm:iron_cleaver"}, {"tag": "c:gems/diamond"}], "results": [{"id": "farm_and_charm:diamond_cleaver"}]}).id("circles_cogs:ov/handmade/handmade_diamond_cleaver")
+  // create:andesite_funnel: Andesite Funnel: a deployer sets a dried-kelp flap into andesite alloy
+  event.remove({ id: 'create:crafting/logistics/andesite_funnel' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:andesite_alloy"}, {"item": "minecraft:dried_kelp"}], "results": [{"id": "create:andesite_funnel", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_andesite_funnel")
+  // create:andesite_tunnel: Andesite Tunnel: a deployer roofs a funnel with dried kelp
+  event.remove({ id: 'create:crafting/logistics/andesite_tunnel' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:andesite_funnel"}, {"item": "minecraft:dried_kelp"}], "results": [{"id": "create:andesite_tunnel"}]}).id("circles_cogs:ov/handmade/handmade_andesite_tunnel")
+  // create:sticky_mechanical_piston: Sticky Mechanical Piston: slime spread over a placed mechanical piston by hand
+  event.remove({ id: 'create:crafting/kinetics/sticky_mechanical_piston' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:mechanical_piston"}, {"tag": "c:slimeballs"}], "results": [{"id": "create:sticky_mechanical_piston"}]}).id("circles_cogs:ov/handmade/handmade_sticky_mechanical_piston")
+  // create:piston_extension_pole: Piston Extension Pole: a deployer sheathes planks in andesite alloy
+  event.remove({ id: 'create:crafting/kinetics/piston_extension_pole' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:andesite_alloy"}, {"tag": "minecraft:planks"}], "results": [{"id": "create:piston_extension_pole", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_piston_extension_pole")
+  // create:cart_assembler: Cart Assembler: a rail set into an andesite casing by hand
+  event.remove({ id: 'create:crafting/kinetics/cart_assembler' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:andesite_casing"}, {"item": "minecraft:rail"}], "results": [{"id": "create:cart_assembler"}]}).id("circles_cogs:ov/handmade/handmade_cart_assembler")
+  // create:radial_chassis: Radial Chassis: andesite alloy bracing fixed into a placed linear chassis by hand
+  event.remove({ id: 'create:crafting/kinetics/radial_chassis' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:linear_chassis"}, {"item": "create:andesite_alloy"}], "results": [{"id": "create:radial_chassis"}]}).id("circles_cogs:ov/handmade/handmade_radial_chassis")
+  // create:sticker: Sticker: slime spread over a placed andesite casing by hand
+  event.remove({ id: 'create:crafting/kinetics/sticker' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:andesite_casing"}, {"tag": "c:slimeballs"}], "results": [{"id": "create:sticker"}]}).id("circles_cogs:ov/handmade/handmade_sticker")
+  // create:white_sail: Windmill Sail: wool stretched over a placed sail frame by hand
+  event.remove({ id: 'create:crafting/kinetics/white_sail' })
+  event.remove({ id: 'create:crafting/kinetics/white_sail_from_conversion' })
+  event.remove({ id: 'create:white_sail' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:sail_frame"}, {"tag": "minecraft:wool"}], "results": [{"id": "create:white_sail"}]}).id("circles_cogs:ov/handmade/handmade_white_sail")
+  // create:redstone_contact: Redstone Contact: cobblestone on the belt; deployers inlay redstone and an iron contact plate
+  event.remove({ id: 'create:crafting/logistics/redstone_contact' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:cobblestone"}, "loops": 1, "results": [{"id": "create:redstone_contact", "count": 2}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:cobblestone"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "minecraft:cobblestone"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:cobblestone"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:cobblestone"}]}], "transitional_item": {"id": "minecraft:cobblestone"}}).id("circles_cogs:ov/handmade/handmade_redstone_contact")
+  // create:pulse_repeater: Pulse Repeater: a deployer fits a brass sheet into a repeater
+  event.remove({ id: 'create:crafting/logistics/pulse_repeater' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:repeater"}, {"tag": "c:plates/brass"}], "results": [{"id": "create:pulse_repeater"}]}).id("circles_cogs:ov/handmade/handmade_pulse_repeater")
+  // create:pulse_extender: Pulse Extender: a deployer fits a second torch into a repeater
+  event.remove({ id: 'create:crafting/logistics/pulse_extender' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:repeater"}, {"item": "minecraft:redstone_torch"}], "results": [{"id": "create:pulse_extender"}]}).id("circles_cogs:ov/handmade/handmade_pulse_extender")
+  // create:pulse_timer: Pulse Timer: a deployer sets an amethyst oscillator into a repeater
+  event.remove({ id: 'create:crafting/logistics/pulse_timer' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:repeater"}, {"item": "minecraft:amethyst_shard"}], "results": [{"id": "create:pulse_timer"}]}).id("circles_cogs:ov/handmade/handmade_pulse_timer")
+  // create:analog_lever: Analog Lever: a lever set into an andesite casing by hand
+  event.remove({ id: 'create:crafting/kinetics/analog_lever' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:andesite_casing"}, {"item": "minecraft:lever"}], "results": [{"id": "create:analog_lever"}]}).id("circles_cogs:ov/handmade/handmade_analog_lever")
+  // create:chain_conveyor: Chain Conveyor: a chain looped over a placed large cogwheel by hand
+  event.remove({ id: 'create:crafting/kinetics/chain_conveyor' })
+  event.remove({ id: 'createcasing:crafting/chain_conveyors/andesite_manual_only' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:large_cogwheel"}, {"item": "minecraft:chain"}], "results": [{"id": "create:chain_conveyor"}]}).id("circles_cogs:ov/handmade/handmade_chain_conveyor")
+  // mechanical_botany:mechanical_composter: Mechanical Composter: a cogwheel fitted into a placed composter by hand
+  event.remove({ id: 'mechanical_botany:mechanical_composter' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:composter"}, {"item": "create:cogwheel"}], "results": [{"id": "mechanical_botany:mechanical_composter"}]}).id("circles_cogs:ov/handmade/handmade_mechanical_composter")
+  // create_connected:freewheel_clutch: Freewheel Clutch: an iron pawl fitted into a placed clutch by hand
+  event.remove({ id: 'create_connected:crafting/kinetics/freewheel_clutch' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:clutch"}, {"tag": "c:plates/iron"}], "results": [{"id": "create_connected:freewheel_clutch"}]}).id("circles_cogs:ov/handmade/handmade_freewheel_clutch")
+  // create_connected:six_way_gearbox: 6-way Gearbox: a large cogwheel fitted into a placed gearbox by hand
+  event.remove({ id: 'create_connected:crafting/kinetics/six_way_gearbox' })
+  event.remove({ id: 'create_connected:crafting/kinetics/six_way_gearbox_from_conversion' })
+  event.remove({ id: 'create_connected:crafting/kinetics/six_way_gearbox_from_gearbox' })
+  event.remove({ id: 'create_connected:crafting/kinetics/six_way_gearbox_from_parallel' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:gearbox"}, {"item": "create:large_cogwheel"}], "results": [{"id": "create_connected:six_way_gearbox"}]}).id("circles_cogs:ov/handmade/handmade_six_way_gearbox")
+  // bits_n_bobs:lightbulb: Lightbulb: a glass block on the belt; deployers add a glowstone filament and a redstone contact
+  event.remove({ id: 'bits_n_bobs:crafting/lightbulb' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:glass"}, "loops": 1, "results": [{"id": "bits_n_bobs:lightbulb"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:glass"}, {"item": "minecraft:glowstone_dust"}], "results": [{"id": "minecraft:glass"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:glass"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "minecraft:glass"}]}], "transitional_item": {"id": "minecraft:glass"}}).id("circles_cogs:ov/handmade/handmade_lightbulb")
+  // bits_n_bobs:cogwheel_chain_carriage: Cogwheel Chain Carriage: a deployer hangs an andesite casing from a chain
+  event.remove({ id: 'bits_n_bobs:crafting/cogwheel_chain_carriage' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:andesite_casing"}, {"item": "minecraft:chain"}], "results": [{"id": "bits_n_bobs:cogwheel_chain_carriage"}]}).id("circles_cogs:ov/handmade/handmade_cogwheel_chain_carriage")
+  // createdieselgenerators:hammer: Hammer: a stick on the belt; deployers fit an andesite core and an iron face, then pressed
+  event.remove({ id: 'createdieselgenerators:crafting/hammer' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:stick"}, "loops": 1, "results": [{"id": "createdieselgenerators:hammer"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:stick"}, {"item": "create:andesite_alloy"}], "results": [{"id": "minecraft:stick"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:stick"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:stick"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:stick"}], "results": [{"id": "minecraft:stick"}]}], "transitional_item": {"id": "minecraft:stick"}}).id("circles_cogs:ov/handmade/handmade_hammer")
+  // createdieselgenerators:wire_cutters: Wire Cutters: a deployer hardens shears with an andesite pivot
+  event.remove({ id: 'createdieselgenerators:crafting/wire_cutters' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:shears"}, {"item": "create:andesite_alloy"}], "results": [{"id": "createdieselgenerators:wire_cutters"}]}).id("circles_cogs:ov/handmade/handmade_wire_cutters")
+  // createbigcannons:casting_sand: Casting Sand: sand, dirt and clay stirred together in a mixer
+  event.remove({ id: 'createbigcannons:casting_sand' })
+  event.custom({"type": "create:mixing", "ingredients": [{"tag": "c:sands"}, {"tag": "c:sands"}, {"item": "minecraft:dirt"}, {"item": "minecraft:clay_ball"}], "results": [{"id": "createbigcannons:casting_sand", "count": 4}]}).id("circles_cogs:ov/handmade/handmade_casting_sand")
+  // createbigcannons:powder_charge: Powder Charge: a deployer packs gunpowder into an empty charge bag
+  event.remove({ id: 'createbigcannons:powder_charge' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "createbigcannons:empty_powder_charge"}, {"item": "createbigcannons:packed_gunpowder"}], "results": [{"id": "createbigcannons:powder_charge"}]}).id("circles_cogs:ov/handmade/handmade_powder_charge")
+  // createbigcannons:gas_mask: Gas Mask: a leather cap on the belt; deployers fit a glass visor and a wool filter
+  event.remove({ id: 'createbigcannons:gas_mask' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:leather_helmet"}, "loops": 1, "results": [{"id": "createbigcannons:gas_mask"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:leather_helmet"}, {"tag": "c:glass_panes/colorless"}], "results": [{"id": "minecraft:leather_helmet"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:leather_helmet"}, {"tag": "minecraft:wool"}], "results": [{"id": "minecraft:leather_helmet"}]}], "transitional_item": {"id": "minecraft:leather_helmet"}}).id("circles_cogs:ov/handmade/handmade_gas_mask")
+  // simulated:rope_coupling: Rope Coupling: string twisted round iron clasps on the spinning wheel
+  event.remove({ id: 'simulated:rope_coupling' })
+  event.custom({"type": "witchery:spinning_wheel", "altar_power": 5, "cooking_time": 100, "input_items": [{"count": 3, "id": "minecraft:string"}, {"count": 2, "id": "minecraft:iron_nugget"}], "output_item": {"count": 1, "id": "simulated:rope_coupling"}}).id("circles_cogs:ov/handmade/handmade_rope_coupling")
+  // createpropulsion:cable: Cable: a platinum sheet on the belt; deployers lay a redstone core and black insulation, then the saw slits it into cable
+  event.remove({ id: 'createpropulsion:crafting/cable' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "createpropulsion:platinum_sheet"}, "loops": 1, "results": [{"id": "createpropulsion:cable", "count": 2}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "createpropulsion:platinum_sheet"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "createpropulsion:platinum_sheet"}]}, {"type": "create:deploying", "ingredients": [{"item": "createpropulsion:platinum_sheet"}, {"tag": "c:dyes/black"}], "results": [{"id": "createpropulsion:platinum_sheet"}]}, {"type": "create:cutting", "ingredients": [{"item": "createpropulsion:platinum_sheet"}], "results": [{"id": "createpropulsion:platinum_sheet"}]}], "transitional_item": {"id": "createpropulsion:platinum_sheet"}}).id("circles_cogs:ov/handmade/handmade_cable")
+  // sophisticatedstorage:upgrade_base: Upgrade Base: a deployer frames an iron sheet in planks
+  event.remove({ id: 'sophisticatedstorage:upgrade_base' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:iron_sheet"}, {"tag": "minecraft:planks"}], "results": [{"id": "sophisticatedstorage:upgrade_base"}]}).id("circles_cogs:ov/handmade/handmade_upgrade_base")
+  // sophisticatedbackpacks:upgrade_base: Upgrade Base: a deployer stitches an iron sheet onto leather
+  event.remove({ id: 'sophisticatedbackpacks:upgrade_base' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:leather"}, {"tag": "c:plates/iron"}], "results": [{"id": "sophisticatedbackpacks:upgrade_base"}]}).id("circles_cogs:ov/handmade/handmade_sophisticatedbackpacks_upgrade_base")
+  // sophisticatedstorage:stack_upgrade_tier_1: Stack Upgrade Tier 1: an upgrade base on the belt; deployers pack in logs, then pressed
+  event.remove({ id: 'sophisticatedstorage:stack_upgrade_tier_1' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "sophisticatedstorage:upgrade_base"}, "loops": 1, "results": [{"id": "sophisticatedstorage:stack_upgrade_tier_1"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "sophisticatedstorage:upgrade_base"}, {"tag": "minecraft:logs"}], "results": [{"id": "sophisticatedstorage:upgrade_base"}]}, {"type": "create:deploying", "ingredients": [{"item": "sophisticatedstorage:upgrade_base"}, {"tag": "minecraft:logs"}], "results": [{"id": "sophisticatedstorage:upgrade_base"}]}, {"type": "create:pressing", "ingredients": [{"item": "sophisticatedstorage:upgrade_base"}], "results": [{"id": "sophisticatedstorage:upgrade_base"}]}], "transitional_item": {"id": "sophisticatedstorage:upgrade_base"}}).id("circles_cogs:ov/handmade/handmade_stack_upgrade_tier_1")
+  // sophisticatedstorage:packing_tape: Packing Tape: a deployer spreads slime along paper
+  event.remove({ id: 'sophisticatedstorage:packing_tape' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:paper"}, {"tag": "c:slimeballs"}], "results": [{"id": "sophisticatedstorage:packing_tape"}]}).id("circles_cogs:ov/handmade/handmade_packing_tape")
+  // sophisticatedstorage:storage_tool: Storage Tool: a deployer sets an ender pearl onto a redstone torch
+  event.remove({ id: 'sophisticatedstorage:storage_tool' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:redstone_torch"}, {"item": "minecraft:ender_pearl"}], "results": [{"id": "sophisticatedstorage:storage_tool"}]}).id("circles_cogs:ov/handmade/handmade_storage_tool")
+  // sophisticatedstorage:paintbrush: Paintbrush: a deployer binds wool onto a stick
+  event.remove({ id: 'sophisticatedstorage:paintbrush' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:stick"}, {"tag": "minecraft:wool"}], "results": [{"id": "sophisticatedstorage:paintbrush"}]}).id("circles_cogs:ov/handmade/handmade_paintbrush")
+  // supplementaries:bellows: Bellows: a deployer stitches leather between wooden slabs
+  event.remove({ id: 'supplementaries:bellows' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:leather"}, {"tag": "minecraft:wooden_slabs"}], "results": [{"id": "supplementaries:bellows"}]}).id("circles_cogs:ov/handmade/handmade_bellows")
+  // supplementaries:relayer: Relayer: an iron plate fixed over a placed observer by hand
+  event.remove({ id: 'supplementaries:relayer' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:observer"}, {"tag": "c:plates/iron"}], "results": [{"id": "supplementaries:relayer"}]}).id("circles_cogs:ov/handmade/handmade_relayer")
+  // supplementaries:hourglass: Hourglass: a glass block on the belt; deployers fit gold caps and pour in sand, then pressed
+  event.remove({ id: 'supplementaries:hourglass' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:glass"}, "loops": 1, "results": [{"id": "supplementaries:hourglass"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:glass"}, {"tag": "c:ingots/gold"}], "results": [{"id": "minecraft:glass"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:glass"}, {"tag": "c:sands"}], "results": [{"id": "minecraft:glass"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:glass"}], "results": [{"id": "minecraft:glass"}]}], "transitional_item": {"id": "minecraft:glass"}}).id("circles_cogs:ov/handmade/handmade_hourglass")
+  // supplementaries:crystal_display: Crystal Display: a deployer sets amethyst into deepslate
+  event.remove({ id: 'supplementaries:crystal_display' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:deepslate"}, {"item": "minecraft:amethyst_shard"}], "results": [{"id": "supplementaries:crystal_display"}]}).id("circles_cogs:ov/handmade/handmade_crystal_display")
+  // bellsandwhistles:station_platform: Station Platform: cut from smooth stone at the stonecutter
+  event.remove({ id: 'bellsandwhistles:station_platform' })
+  event.custom({"type": "minecraft:stonecutting", "ingredient": {"item": "minecraft:smooth_stone"}, "result": {"id": "bellsandwhistles:station_platform", "count": 2}}).id("circles_cogs:ov/handmade/handmade_station_platform")
+  // minecraft:piston: Piston: smooth stone on the belt; deployers fit a plank head, an iron plate and redstone, then pressed
+  event.remove({ id: 'aether:skyroot_piston' })
+  event.remove({ id: 'minecraft:piston' })
+  event.remove({ id: 'supplementaries:soap/piston' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:smooth_stone"}, "loops": 1, "results": [{"id": "minecraft:piston"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:smooth_stone"}, {"tag": "minecraft:planks"}], "results": [{"id": "minecraft:smooth_stone"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:smooth_stone"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:smooth_stone"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:smooth_stone"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "minecraft:smooth_stone"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:smooth_stone"}], "results": [{"id": "minecraft:smooth_stone"}]}], "transitional_item": {"id": "minecraft:smooth_stone"}}).id("circles_cogs:ov/handmade/handmade_piston")
+  // minecraft:tripwire_hook: Tripwire Hook: a deployer bends an iron sheet over a stick
+  event.remove({ id: 'aether:skyroot_tripwire_hook' })
+  event.remove({ id: 'minecraft:tripwire_hook' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:iron_sheet"}, {"item": "minecraft:stick"}], "results": [{"id": "minecraft:tripwire_hook", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_tripwire_hook")
 })
