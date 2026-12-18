@@ -128,7 +128,7 @@
 	quest.64E53C2E3845EBEC.quest_subtitle: "Things dropped in change"
 	quest.64E53C2E3845EBEC.quest_desc: ["Mana collects in the pool, and items dropped into a full pool are changed by the mana.", "&7Quartz is a good place to start.", "", "&8Candle path"]
 	quest.3C24CF6DC477B169.quest_subtitle: "Steeped to perfection"
-	quest.3C24CF6DC477B169.quest_desc: ["Quartz and redstone come out of a full mana pool as rose quartz. The electronics of the engineers start with this quartz.", "", "&8Hammer path"]
+	quest.3C24CF6DC477B169.quest_desc: ["A block of quartz dropped into a mana pool comes out as four rose quartz (a single quartz turns into mana quartz instead). The electronics of the engineers start with this quartz.", "", "&8Hammer path"]
 	quest.714A0E4B7DCB149E.title: "&6Electron Tubes"
 	quest.714A0E4B7DCB149E.quest_subtitle: "The nerves of a smarter machine"
 	quest.714A0E4B7DCB149E.quest_desc: ["Electron tubes are needed for the more precise machines of the engineers. Polished rose quartz is turned into the tube by the crucible.", "", "&8Hammer path"]

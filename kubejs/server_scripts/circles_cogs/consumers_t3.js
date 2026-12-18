@@ -90,8 +90,8 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'neovitae:ritual_reader' })
   event.custom({"type": "neovitae:array", "baseinput": {"item": "kubejs:sanguine_ingot"}, "addedinput": {"item": "neovitae:tabula_spiritus"}, "output": {"count": 1, "id": "neovitae:ritual_reader"}, "texture": "neovitae:textures/models/alchemyarrays/defaultarray.png"}).id("circles_cogs:wrapped/ritual_reader_array")
 
-  // skyforged_frame -> simulated:gimbal_sensor (re-made as aether:enchanting)
+  // skyforged_frame -> simulated:gimbal_sensor (re-made as create:deploying)
   event.remove({ id: 'simulated:gimbal_sensor' })
-  event.custom({"type": "aether:enchanting", "category": "enchanting_blocks", "cookingtime": 500, "experience": 1.0, "ingredient": {"item": "kubejs:skyforged_frame"}, "result": {"count": 1, "id": "simulated:gimbal_sensor"}}).id("circles_cogs:wrapped/gimbal_sensor_altar")
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "kubejs:skyforged_frame"}, {"item": "minecraft:compass"}], "results": [{"id": "simulated:gimbal_sensor"}]}).id("circles_cogs:wrapped/gimbal_sensor_altar")
 
 })

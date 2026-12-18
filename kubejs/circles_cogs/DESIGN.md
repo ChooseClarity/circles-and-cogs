@@ -451,6 +451,11 @@ for entries with research notes). Run after every server test:
   depcheck.py ITEM...    the tree that first makes each item, or the chain of missing pieces down to the loop
   depcheck.py --ours     everything our recipes make      --quests   everything the quest book asks for
   depcheck.py --all      every item some recipe needs      --hidden   our recipes asking for unifier-hidden items
+  depcheck.py --conflicts  two recipes a machine can't tell apart (same input, different result); --basin adds
+                           basin subsets (only a problem when items trickle in one at a time: Create tries big recipes first)
+Shapeless machines (runic altar, infusion, mixer, ...) now refuse a second item with the same ingredients; the
+second goes to a shaped station instead (that is why some axes are at the arcane workbench while their pickaxes
+are infused). Rose quartz is a quartz BLOCK in a mana pool (4 out): single quartz in a pool is Botania's mana quartz.
 Natural items: nothing makes them, NATURAL list/tags, stone families, other mods' crate pairs, weathered copper.
 
 ## EMC values (kubejs/data/circles_cogs/pe_custom_conversions/circles_cogs_emc.json)

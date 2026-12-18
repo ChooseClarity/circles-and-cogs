@@ -7,9 +7,9 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'create:crafting/materials/electron_tube' })
   event.custom({"type": "thaumaturge:crucible", "aspects": [{"amount": 5, "aspect": "thaumaturge:potentia"}, {"amount": 5, "aspect": "thaumaturge:metallum"}], "catalyst": {"item": "create:polished_rose_quartz"}, "research": {"entry": "circles_cogs:brewed_circuits"}, "result": {"count": 1, "id": "create:electron_tube"}}).id("circles_cogs:crossmod/electron_tube_crucible")
 
-  // create:rose_quartz: made by dropping quartz into a Botania mana pool
+  // create:rose_quartz: made by dropping a block of quartz into a Botania mana pool (a single quartz makes mana quartz there)
   event.remove({ id: 'create:crafting/materials/rose_quartz' })
-  event.custom({"type": "botania:mana_infusion", "input": {"tag": "c:gems/quartz"}, "mana": 2000, "output": {"count": 1, "id": "create:rose_quartz"}}).id("circles_cogs:crossmod/rose_quartz_mana")
+  event.custom({"type": "botania:mana_infusion", "input": {"item": "minecraft:quartz_block"}, "mana": 8000, "output": {"count": 4, "id": "create:rose_quartz"}}).id("circles_cogs:crossmod/rose_quartz_mana")
 
   // thaumaturge:mechanism_simple: assembled on a Create sequenced-assembly line
   event.remove({ id: 'thaumaturge:arcane_workbench/mechanism_simple' })

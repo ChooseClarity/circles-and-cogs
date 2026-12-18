@@ -258,4 +258,44 @@ ServerEvents.recipes(event => {
   // farm_and_charm:silo_copper: Copper Silo: a wooden silo clad in copper by hand
   event.remove({ id: 'farm_and_charm:silo_copper' })
   event.custom({"type": "create:item_application", "ingredients": [{"item": "farm_and_charm:silo_wood"}, {"tag": "c:plates/copper"}], "results": [{"id": "farm_and_charm:silo_copper"}]}).id("circles_cogs:ov/handmade/handmade_silo_copper")
+  // minecraft:minecart: Minecart: an iron sheet on the belt; deployers rivet on two more sheets and the nugget axles, then pressed
+  event.remove({ id: 'create:crafting/kinetics/minecart_from_contraption_cart' })
+  event.remove({ id: 'minecraft:minecart' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:iron_sheet"}, "loops": 1, "results": [{"id": "minecraft:minecart"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "create:iron_sheet"}, {"tag": "c:plates/iron"}], "results": [{"id": "create:iron_sheet"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:iron_sheet"}, {"tag": "c:plates/iron"}], "results": [{"id": "create:iron_sheet"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:iron_sheet"}, {"tag": "c:nuggets/iron"}], "results": [{"id": "create:iron_sheet"}]}, {"type": "create:pressing", "ingredients": [{"item": "create:iron_sheet"}], "results": [{"id": "create:iron_sheet"}]}], "transitional_item": {"id": "create:iron_sheet"}}).id("circles_cogs:ov/handmade/handmade_minecart")
+  // minecraft:cauldron: Cauldron: hollowed out of an iron block on the mechanical saw
+  event.remove({ id: 'minecraft:cauldron' })
+  event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:iron_block"}], "processing_time": 100, "results": [{"id": "minecraft:cauldron"}]}).id("circles_cogs:ov/handmade/handmade_minecraft_cauldron")
+  // minecraft:iron_door: Iron Door: an iron block sawn into door panels
+  event.remove({ id: 'minecraft:iron_door' })
+  event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:iron_block"}], "processing_time": 100, "results": [{"id": "minecraft:iron_door", "count": 3}]}).id("circles_cogs:ov/handmade/handmade_iron_door")
+  // minecraft:iron_trapdoor: Iron Trapdoor: an iron sheet cut to a hatch on the mechanical saw
+  event.remove({ id: 'minecraft:iron_trapdoor' })
+  event.custom({"type": "create:cutting", "ingredients": [{"item": "create:iron_sheet"}], "processing_time": 100, "results": [{"id": "minecraft:iron_trapdoor"}]}).id("circles_cogs:ov/handmade/handmade_iron_trapdoor")
+  // farmerstoolkit:watering_can: Watering Can: a bucket on the belt; deployers fit a sheet-iron spout and a nugget rose, then pressed
+  event.remove({ id: 'farmerstoolkit:watering_can' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:bucket"}, "loops": 1, "results": [{"id": "farmerstoolkit:watering_can"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:bucket"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:bucket"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:bucket"}, {"tag": "c:nuggets/iron"}], "results": [{"id": "minecraft:bucket"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:bucket"}], "results": [{"id": "minecraft:bucket"}]}], "transitional_item": {"id": "minecraft:bucket"}}).id("circles_cogs:ov/handmade/handmade_watering_can")
+  // create:metal_girder: Metal Girder: a deployer bolts an iron sheet onto andesite alloy
+  event.remove({ id: 'create:crafting/kinetics/metal_girder' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:andesite_alloy"}, {"tag": "c:plates/iron"}], "results": [{"id": "create:metal_girder", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_metal_girder")
+  // createbigcannons:basin_foundry_lid: Basin Foundry Lid: a deployer caps a basin with andesite alloy
+  event.remove({ id: 'createbigcannons:basin_foundry_lid' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:basin"}, {"item": "create:andesite_alloy"}], "results": [{"id": "createbigcannons:basin_foundry_lid"}]}).id("circles_cogs:ov/handmade/handmade_basin_foundry_lid")
+  // createbigcannons:solid_shot: Solid Shot: an iron block pressed onto a wooden sabot in the compactor
+  event.remove({ id: 'createbigcannons:solid_shot' })
+  event.custom({"type": "create:compacting", "ingredients": [{"item": "minecraft:iron_block"}, {"tag": "minecraft:wooden_slabs"}], "results": [{"id": "createbigcannons:solid_shot", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_solid_shot")
+  // createbigcannons:shot_balls: Shot Balls: iron nuggets tumbled round in a millstone
+  event.remove({ id: 'createbigcannons:shot_balls' })
+  event.custom({"type": "create:milling", "ingredients": [{"tag": "c:nuggets/iron"}], "results": [{"id": "createbigcannons:shot_balls"}], "processing_time": 100}).id("circles_cogs:ov/handmade/handmade_shot_balls")
+  // simulated:spring: Spring: an iron sheet cut into a coil on the mechanical saw
+  event.remove({ id: 'simulated:spring' })
+  event.custom({"type": "create:cutting", "ingredients": [{"item": "create:iron_sheet"}], "processing_time": 100, "results": [{"id": "simulated:spring", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_spring")
+  // supplementaries:bubble_blower: Bubble Blower: a deployer bends an iron nugget ring onto an iron sheet handle
+  event.remove({ id: 'supplementaries:bubble_blower' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:iron_sheet"}, {"tag": "c:nuggets/iron"}], "results": [{"id": "supplementaries:bubble_blower"}]}).id("circles_cogs:ov/handmade/handmade_bubble_blower")
+  // create:whisk: Whisk: iron sheet blades fixed onto a placed shaft by hand (the mixer is made from it, so no mixer here)
+  event.remove({ id: 'create:crafting/kinetics/whisk' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:shaft"}, {"tag": "c:plates/iron"}], "results": [{"id": "create:whisk"}]}).id("circles_cogs:ov/handmade/handmade_whisk")
+  // create:chute: Chute: an iron ingot drawn into a duct on the mechanical saw
+  event.remove({ id: 'create:crafting/kinetics/chute' })
+  event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:iron_ingot"}], "processing_time": 100, "results": [{"id": "create:chute", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_chute")
 })

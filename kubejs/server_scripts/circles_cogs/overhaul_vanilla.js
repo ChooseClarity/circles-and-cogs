@@ -10,10 +10,6 @@ ServerEvents.recipes(event => {
   // minecraft:dropper: Dropper: laid out on mechanical crafters
   event.remove({ id: 'minecraft:dropper' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"#": {"tag": "c:cobblestones/normal"}, "R": {"item": "minecraft:redstone"}}, "pattern": ["###", "# #", "#R#"], "result": {"id": "minecraft:dropper", "count": 1}}).id("circles_cogs:ov/vanilla/clockwork/minecraft_dropper")
-  // minecraft:minecart: Minecart: pressed into shape in a compactor
-  event.remove({ id: 'create:crafting/kinetics/minecart_from_contraption_cart' })
-  event.remove({ id: 'minecraft:minecart' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:minecart"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_minecart")
   // minecraft:rail: Rail: sawn from iron sheet
   event.remove({ id: 'minecraft:rail' })
   event.custom({"type": "create:cutting", "ingredients": [{"tag": "c:plates/iron"}], "processing_time": 100, "results": [{"id": "minecraft:rail", "count": 2}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_rail")
@@ -26,9 +22,6 @@ ServerEvents.recipes(event => {
   // minecraft:activator_rail: Activator Rail: built on an assembly line: a rail on the belt, deployers fit redstone torch and iron sheet
   event.remove({ id: 'minecraft:activator_rail' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:rail"}, "loops": 1, "results": [{"id": "minecraft:activator_rail"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:rail"}, {"item": "minecraft:redstone_torch"}], "results": [{"id": "minecraft:rail"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:rail"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:rail"}]}], "transitional_item": {"id": "minecraft:rail"}}).id("circles_cogs:ov/vanilla/clockwork/minecraft_activator_rail")
-  // minecraft:cauldron: Cauldron: pressed into shape in a compactor
-  event.remove({ id: 'minecraft:cauldron' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:cauldron"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_cauldron")
   // minecraft:tripwire_hook: Tripwire Hook: laid out on mechanical crafters
   event.remove({ id: 'aether:skyroot_tripwire_hook' })
   event.remove({ id: 'minecraft:tripwire_hook' })
@@ -50,12 +43,6 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'create:crafting/appliances/chain_from_zinc' })
   event.remove({ id: 'minecraft:chain' })
   event.custom({"type": "create:cutting", "ingredients": [{"tag": "c:plates/iron"}], "processing_time": 100, "results": [{"id": "minecraft:chain"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_chain")
-  // minecraft:iron_door: Iron Door: pressed into shape in a compactor
-  event.remove({ id: 'minecraft:iron_door' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:iron_door", "count": 3}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_iron_door")
-  // minecraft:iron_trapdoor: Iron Trapdoor: pressed into shape in a compactor
-  event.remove({ id: 'minecraft:iron_trapdoor' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:iron_trapdoor"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_iron_trapdoor")
   // minecraft:heavy_weighted_pressure_plate: Heavy Weighted Pressure Plate: an iron sheet pressed flat
   event.remove({ id: 'minecraft:heavy_weighted_pressure_plate' })
   event.custom({"type": "create:pressing", "ingredients": [{"tag": "c:plates/iron"}], "results": [{"id": "minecraft:heavy_weighted_pressure_plate"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_heavy_weighted_pressure_plate")
