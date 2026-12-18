@@ -35,11 +35,6 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'create:crafting/kinetics/fluid_pipe_vertical' })
   event.remove({ id: 'createcasing:crafting/fluid_pipes/copper_manual_only' })
   event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}, {"tag": "c:ingots/copper"}], "results": [{"id": "create:fluid_pipe", "count": 4}]}).id("circles_cogs:ov/create/clockwork/create_fluid_pipe")
-  // create:fluid_tank: Fluid Tank: pressed into shape in a compactor
-  event.remove({ id: 'create:crafting/kinetics/fluid_tank' })
-  event.remove({ id: 'create_connected:crafting/kinetics/fluid_tank_from_conversion' })
-  event.remove({ id: 'createcasing:crafting/fluid_tanks/copper_manual_only' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}, {"tag": "c:barrels/wooden"}], "results": [{"id": "create:fluid_tank"}]}).id("circles_cogs:ov/create/clockwork/create_fluid_tank")
   // create:fluid_valve: Fluid Valve: a deployer fits iron sheet to fluid pipe
   event.remove({ id: 'create:crafting/kinetics/fluid_valve' })
   event.remove({ id: 'createcasing:crafting/fluid_valves/copper_manual_only' })
@@ -59,9 +54,6 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'create:crafting/kinetics/mechanical_mixer' })
   event.remove({ id: 'createcasing:crafting/mixers/andesite_manual_only' })
   event.custom({"type": "create:item_application", "ingredients": [{"item": "create:andesite_casing"}, {"item": "create:whisk"}], "results": [{"id": "create:mechanical_mixer"}]}).id("circles_cogs:ov/create/clockwork/create_mechanical_mixer")
-  // create:empty_blaze_burner: Empty Blaze Burner: pressed into shape in a compactor
-  event.remove({ id: 'create:crafting/kinetics/empty_blaze_burner' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:netherracks"}], "results": [{"id": "create:empty_blaze_burner"}]}).id("circles_cogs:ov/create/clockwork/create_empty_blaze_burner")
   // create:encased_fan: Encased Fan: a propeller pressed into an andesite casing by hand
   event.remove({ id: 'create:crafting/kinetics/encased_fan' })
   event.remove({ id: 'createcasing:crafting/encased_fans/andesite_manual_only' })
@@ -91,9 +83,6 @@ ServerEvents.recipes(event => {
   // create:piston_extension_pole: Piston Extension Pole: laid out on mechanical crafters
   event.remove({ id: 'create:crafting/kinetics/piston_extension_pole' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:andesite_alloy"}, "P": {"tag": "minecraft:planks"}}, "pattern": ["P", "A", "P"], "result": {"id": "create:piston_extension_pole", "count": 8}}).id("circles_cogs:ov/create/clockwork/create_piston_extension_pole")
-  // create:gantry_shaft: Gantry Shaft: pressed into shape in a compactor
-  event.remove({ id: 'create:crafting/kinetics/gantry_shaft' })
-  event.custom({"type": "create:compacting", "ingredients": [{"item": "create:andesite_alloy"}, {"item": "create:andesite_alloy"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "create:gantry_shaft", "count": 8}]}).id("circles_cogs:ov/create/clockwork/create_gantry_shaft")
   // create:gantry_carriage: Gantry Carriage: built on an assembly line: andesite casing on the belt, deployers fit wooden slab, cogwheel, then trimmed on a saw
   event.remove({ id: 'create:crafting/kinetics/gantry_carriage' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:andesite_casing"}, "loops": 1, "results": [{"id": "create:gantry_carriage"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "create:andesite_casing"}, {"tag": "minecraft:wooden_slabs"}], "results": [{"id": "create:andesite_casing"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:andesite_casing"}, {"item": "create:cogwheel"}], "results": [{"id": "create:andesite_casing"}]}, {"type": "create:cutting", "ingredients": [{"item": "create:andesite_casing"}], "results": [{"id": "create:andesite_casing"}]}], "transitional_item": {"id": "create:andesite_casing"}}).id("circles_cogs:ov/create/clockwork/create_gantry_carriage")
@@ -140,34 +129,18 @@ ServerEvents.recipes(event => {
   // create:attribute_filter: Attribute Filter: a deployer pins wool into a brass frame
   event.remove({ id: 'create:crafting/kinetics/attribute_filter' })
   event.custom({"type": "create:deploying", "ingredients": [{"tag": "minecraft:wool"}, {"tag": "c:nuggets/brass"}], "results": [{"id": "create:attribute_filter"}]}).id("circles_cogs:ov/create/clockwork/create_attribute_filter")
-  // create:steam_whistle: Steam Whistle: pressed into shape in a compactor
-  event.remove({ id: 'create:crafting/kinetics/steam_whistle' })
-  event.remove({ id: 'createcasing:crafting/steam_whistles/copper_manual_only' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/gold"}, {"tag": "c:ingots/copper"}], "results": [{"id": "create:steam_whistle"}]}).id("circles_cogs:ov/create/clockwork/create_steam_whistle")
-  // create:flywheel: Flywheel: pressed into shape in a compactor
-  event.remove({ id: 'create:crafting/kinetics/flywheel' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:ingots/brass"}, {"tag": "c:ingots/brass"}, {"tag": "c:ingots/brass"}, {"tag": "c:ingots/brass"}, {"tag": "c:ingots/brass"}, {"tag": "c:ingots/brass"}, {"tag": "c:ingots/brass"}, {"tag": "c:ingots/brass"}, {"item": "create:shaft"}], "results": [{"id": "create:flywheel"}]}).id("circles_cogs:ov/create/clockwork/create_flywheel")
   // create:controller_rail: Controller Rail: built on an assembly line: electron tube on the belt, deployers fit wooden, gold ingot, then pressed
   event.remove({ id: 'create:crafting/kinetics/controller_rail' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:electron_tube"}, "loops": 1, "results": [{"id": "create:controller_rail", "count": 6}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "create:electron_tube"}, {"tag": "c:rods/wooden"}], "results": [{"id": "create:electron_tube"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:electron_tube"}, {"tag": "c:ingots/gold"}], "results": [{"id": "create:electron_tube"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:electron_tube"}, {"tag": "c:ingots/gold"}], "results": [{"id": "create:electron_tube"}]}, {"type": "create:pressing", "ingredients": [{"item": "create:electron_tube"}], "results": [{"id": "create:electron_tube"}]}], "transitional_item": {"id": "create:electron_tube"}}).id("circles_cogs:ov/create/clockwork/create_controller_rail")
-  // create:minecart_coupling: Minecart Coupling: pressed into shape in a compactor
-  event.remove({ id: 'create:crafting/curiosities/minecart_coupling' })
-  event.custom({"type": "create:compacting", "ingredients": [{"item": "create:andesite_alloy"}, {"item": "create:andesite_alloy"}, {"tag": "c:plates/iron"}], "results": [{"id": "create:minecart_coupling"}]}).id("circles_cogs:ov/create/clockwork/create_minecart_coupling")
   // create:white_sail: Windmill Sail: laid out on mechanical crafters
   event.remove({ id: 'create:crafting/kinetics/white_sail' })
   event.remove({ id: 'create:crafting/kinetics/white_sail_from_conversion' })
   event.remove({ id: 'create:white_sail' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "create:andesite_alloy"}, "S": {"tag": "c:rods/wooden"}, "W": {"tag": "minecraft:wool"}}, "pattern": ["WS", "SA"], "result": {"id": "create:white_sail", "count": 2}}).id("circles_cogs:ov/create/clockwork/create_white_sail")
-  // create:nozzle: Nozzle: pressed into shape in a compactor
-  event.remove({ id: 'create:crafting/kinetics/nozzle' })
-  event.custom({"type": "create:compacting", "ingredients": [{"item": "create:andesite_alloy"}, {"item": "create:andesite_alloy"}, {"item": "create:andesite_alloy"}, {"item": "create:andesite_alloy"}, {"tag": "minecraft:wool"}], "results": [{"id": "create:nozzle"}]}).id("circles_cogs:ov/create/clockwork/create_nozzle")
   // create:mechanical_roller: Mechanical Roller: built on an assembly line: andesite casing on the belt, deployers fit crushing wheel, electron tube
   event.remove({ id: 'create:crafting/kinetics/mechanical_roller' })
   event.remove({ id: 'createcasing:crafting/rollers/andesite_manual_only' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:andesite_casing"}, "loops": 1, "results": [{"id": "create:mechanical_roller"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "create:andesite_casing"}, {"item": "create:crushing_wheel"}], "results": [{"id": "create:andesite_casing"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:andesite_casing"}, {"item": "create:electron_tube"}], "results": [{"id": "create:andesite_casing"}]}], "transitional_item": {"id": "create:andesite_casing"}}).id("circles_cogs:ov/create/clockwork/create_mechanical_roller")
-  // create:metal_bracket: Metal Bracket: pressed into shape in a compactor
-  event.remove({ id: 'create:crafting/kinetics/metal_bracket' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:nuggets/iron"}, {"tag": "c:nuggets/iron"}, {"tag": "c:nuggets/iron"}, {"tag": "c:ingots/iron"}, {"tag": "c:ingots/iron"}, {"item": "create:andesite_alloy"}], "results": [{"id": "create:metal_bracket", "count": 4}]}).id("circles_cogs:ov/create/clockwork/create_metal_bracket")
   // create:metal_girder: Metal Girder: pressed into shape in a compactor
   event.remove({ id: 'create:crafting/kinetics/metal_girder' })
   event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"item": "create:andesite_alloy"}, {"item": "create:andesite_alloy"}, {"item": "create:andesite_alloy"}], "results": [{"id": "create:metal_girder", "count": 8}]}).id("circles_cogs:ov/create/clockwork/create_metal_girder")
@@ -238,12 +211,6 @@ ServerEvents.recipes(event => {
   // create:copper_backtank: Copper Backtank: built on an assembly line: shaft on the belt, deployers fit copper, andesite alloy, copper ingot, then pressed
   event.remove({ id: 'create:crafting/appliances/copper_backtank' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:shaft"}, "loops": 1, "results": [{"id": "create:copper_backtank"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "create:shaft"}, {"tag": "c:storage_blocks/copper"}], "results": [{"id": "create:shaft"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:shaft"}, {"item": "create:andesite_alloy"}], "results": [{"id": "create:shaft"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:shaft"}, {"item": "create:andesite_alloy"}], "results": [{"id": "create:shaft"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:shaft"}, {"tag": "c:ingots/copper"}], "results": [{"id": "create:shaft"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:shaft"}, {"tag": "c:ingots/copper"}], "results": [{"id": "create:shaft"}]}, {"type": "create:pressing", "ingredients": [{"item": "create:shaft"}], "results": [{"id": "create:shaft"}]}], "transitional_item": {"id": "create:shaft"}}).id("circles_cogs:ov/create/clockwork/create_copper_backtank")
-  // create:copper_diving_helmet: Copper Diving Helmet: pressed into shape in a compactor
-  event.remove({ id: 'create:crafting/appliances/copper_diving_helmet' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:ingots/copper"}, {"tag": "c:ingots/copper"}, {"tag": "c:ingots/copper"}, {"tag": "c:ingots/copper"}, {"tag": "c:ingots/copper"}, {"tag": "c:glass_blocks"}], "results": [{"id": "create:copper_diving_helmet"}]}).id("circles_cogs:ov/create/clockwork/create_copper_diving_helmet")
-  // create:copper_diving_boots: Copper Diving Boots: pressed into shape in a compactor
-  event.remove({ id: 'create:crafting/appliances/copper_diving_boots' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:ingots/copper"}, {"tag": "c:ingots/copper"}, {"tag": "c:ingots/copper"}, {"tag": "c:ingots/copper"}, {"item": "create:andesite_alloy"}, {"item": "create:andesite_alloy"}], "results": [{"id": "create:copper_diving_boots"}]}).id("circles_cogs:ov/create/clockwork/create_copper_diving_boots")
   // create:brass_funnel: Brass Funnel: made at the arcane workbench
   event.remove({ id: 'create:crafting/logistics/brass_funnel' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 6}, {"aspect": "thaumaturge:terra", "amount": 3}], "key": {"A": {"tag": "c:ingots/brass"}, "E": {"item": "create:electron_tube"}, "K": {"item": "minecraft:dried_kelp"}}, "pattern": ["E", "A", "K"], "research": {"entry": "circles_cogs:ov_clockwork"}, "result": {"id": "create:brass_funnel", "count": 2}, "vis": 40}).id("circles_cogs:ov/create/clockwork/create_brass_funnel")
@@ -409,12 +376,6 @@ ServerEvents.recipes(event => {
   // bits_n_bobs:lightbulb: Lightbulb: laid out on mechanical crafters
   event.remove({ id: 'bits_n_bobs:crafting/lightbulb' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"A": {"item": "minecraft:redstone"}, "B": {"item": "minecraft:glowstone_dust"}, "C": {"tag": "c:glass_blocks"}}, "pattern": ["AB", "C "], "result": {"id": "bits_n_bobs:lightbulb", "count": 3}}).id("circles_cogs:ov/create/clockwork/bits_n_bobs_lightbulb")
-  // bits_n_bobs:nixie_board: Nixie Board: pressed into shape in a compactor
-  event.remove({ id: 'bits_n_bobs:crafting/nixie_board' })
-  event.custom({"type": "create:compacting", "ingredients": [{"item": "create:polished_rose_quartz"}, {"item": "create:polished_rose_quartz"}, {"item": "create:polished_rose_quartz"}, {"item": "create:polished_rose_quartz"}, {"item": "create:polished_rose_quartz"}, {"item": "create:polished_rose_quartz"}, {"item": "create:iron_sheet"}], "results": [{"id": "bits_n_bobs:nixie_board", "count": 8}]}).id("circles_cogs:ov/create/clockwork/bits_n_bobs_nixie_board")
-  // bits_n_bobs:large_nixie_tube: Large Nixie Tube: pressed into shape in a compactor
-  event.remove({ id: 'bits_n_bobs:crafting/large_nixie_tube' })
-  event.custom({"type": "create:compacting", "ingredients": [{"item": "create:polished_rose_quartz"}, {"item": "create:polished_rose_quartz"}, {"item": "create:polished_rose_quartz"}, {"item": "create:polished_rose_quartz"}, {"item": "create:iron_sheet"}, {"item": "create:iron_sheet"}], "results": [{"id": "bits_n_bobs:large_nixie_tube", "count": 4}]}).id("circles_cogs:ov/create/clockwork/bits_n_bobs_large_nixie_tube")
   // bits_n_bobs:flywheel_bearing: Flywheel Bearing: built on an assembly line: brass casing on the belt, deployers fit large cogwheel, wooden slab, andesite alloy, then pressed
   event.remove({ id: 'bits_n_bobs:crafting/flywheel_bearing' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:brass_casing"}, "loops": 1, "results": [{"id": "bits_n_bobs:flywheel_bearing"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "create:brass_casing"}, {"item": "create:large_cogwheel"}], "results": [{"id": "create:brass_casing"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:brass_casing"}, {"tag": "minecraft:wooden_slabs"}], "results": [{"id": "create:brass_casing"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:brass_casing"}, {"item": "create:andesite_alloy"}], "results": [{"id": "create:brass_casing"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:brass_casing"}, {"item": "create:andesite_alloy"}], "results": [{"id": "create:brass_casing"}]}, {"type": "create:pressing", "ingredients": [{"item": "create:brass_casing"}], "results": [{"id": "create:brass_casing"}]}], "transitional_item": {"id": "create:brass_casing"}}).id("circles_cogs:ov/create/clockwork/bits_n_bobs_flywheel_bearing")
@@ -483,22 +444,9 @@ ServerEvents.recipes(event => {
   // sliceanddice:floor_sprinkler: Floor Sprinkler: a deployer turns a sprinkler with a wrench
   event.remove({ id: 'minecraft:sprinkler_conversion_1' })
   event.custom({"type": "create:deploying", "ingredients": [{"item": "sliceanddice:sprinkler"}, {"item": "create:wrench"}], "results": [{"id": "sliceanddice:floor_sprinkler"}], "keep_held_item": true}).id("circles_cogs:ov/create/clockwork/sliceanddice_floor_sprinkler")
-  // bellsandwhistles:headlight: Headlight: pressed into shape in a compactor
-  event.remove({ id: 'bellsandwhistles:headlight' })
-  event.remove({ id: 'bellsandwhistles:headlight_2' })
-  event.custom({"type": "create:compacting", "ingredients": [{"item": "minecraft:iron_nugget"}, {"item": "minecraft:iron_nugget"}, {"item": "minecraft:iron_nugget"}, {"item": "minecraft:torch"}], "results": [{"id": "bellsandwhistles:headlight", "count": 2}]}).id("circles_cogs:ov/create/clockwork/bellsandwhistles_headlight")
   // bellsandwhistles:station_platform: Station Platform: packed tight in a compactor
   event.remove({ id: 'bellsandwhistles:station_platform' })
   event.custom({"type": "create:compacting", "ingredients": [{"item": "minecraft:smooth_stone_slab"}, {"item": "minecraft:smooth_stone"}], "results": [{"id": "bellsandwhistles:station_platform", "count": 2}]}).id("circles_cogs:ov/create/clockwork/bellsandwhistles_station_platform")
-  // createdieselgenerators:basin_lid: Basin Lid: pressed into shape in a compactor
-  event.remove({ id: 'createdieselgenerators:crafting/basin_lid' })
-  event.custom({"type": "create:compacting", "ingredients": [{"item": "minecraft:clock"}, {"item": "create:andesite_alloy"}, {"item": "create:andesite_alloy"}, {"item": "create:andesite_alloy"}], "results": [{"id": "createdieselgenerators:basin_lid"}]}).id("circles_cogs:ov/create/clockwork/createdieselgenerators_basin_lid")
-  // createdieselgenerators:canister: Canister: pressed into shape in a compactor
-  event.remove({ id: 'createdieselgenerators:crafting/canister' })
-  event.custom({"type": "create:compacting", "ingredients": [{"item": "create:andesite_alloy"}, {"item": "create:andesite_alloy"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:barrels/wooden"}], "results": [{"id": "createdieselgenerators:canister"}]}).id("circles_cogs:ov/create/clockwork/createdieselgenerators_canister")
-  // createdieselgenerators:oil_barrel: Oil Barrel: pressed into shape in a compactor
-  event.remove({ id: 'createdieselgenerators:crafting/oil_barrel' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:barrels/wooden"}], "results": [{"id": "createdieselgenerators:oil_barrel"}]}).id("circles_cogs:ov/create/clockwork/createdieselgenerators_oil_barrel")
   // createdieselgenerators:hammer: Hammer: laid out on mechanical crafters
   event.remove({ id: 'createdieselgenerators:crafting/hammer' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"S": {"tag": "c:rods/wooden"}, "A": {"item": "create:andesite_alloy"}, "I": {"tag": "c:plates/iron"}}, "pattern": ["AIA", "ISI", "SIA"], "result": {"id": "createdieselgenerators:hammer", "count": 1}}).id("circles_cogs:ov/create/clockwork/createdieselgenerators_hammer")

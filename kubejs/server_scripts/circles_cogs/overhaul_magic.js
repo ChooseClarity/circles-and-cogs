@@ -576,11 +576,6 @@ ServerEvents.recipes(event => {
   // botania:lens_piston: Force Lens: bound on the runic altar
   event.remove({ id: 'botania:lens_piston' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:lens_normal"}, {"item": "botania:piston_relay"}], "mana": 8000, "output": {"id": "botania:lens_piston", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_lens_piston")
-  // botania:lens_light: Flash Lens: bound on the runic altar
-  event.remove({ id: 'botania:botania_extras/phantom_flash_lens_undo' })
-  event.remove({ id: 'botania:lens_light' })
-  event.remove({ id: 'botania:lens_light_alt' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:phantom_flash_lens"}, {"item": "botania:phantom_ink"}], "mana": 8000, "output": {"id": "botania:lens_light", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_lens_light")
   // botania:lens_warp: Warp Lens: bound on the runic altar
   event.remove({ id: 'botania:lens_warp' })
   event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:lens_normal"}, {"item": "botania:pixie_dust"}], "mana": 8000, "output": {"id": "botania:lens_warp", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_lens_warp")

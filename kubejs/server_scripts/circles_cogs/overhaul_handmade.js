@@ -148,7 +148,114 @@ ServerEvents.recipes(event => {
   // dndesires:industrial_fan: Industrial Fan: an industrial casing on the belt; deployers fit a propeller and a cogwheel
   event.remove({ id: 'dndesires:crafting/industrial_fan' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "dndesires:industrial_casing"}, "loops": 1, "results": [{"id": "dndesires:industrial_fan"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "dndesires:industrial_casing"}, {"item": "create:propeller"}], "results": [{"id": "dndesires:industrial_casing"}]}, {"type": "create:deploying", "ingredients": [{"item": "dndesires:industrial_casing"}, {"item": "create:cogwheel"}], "results": [{"id": "dndesires:industrial_casing"}]}], "transitional_item": {"id": "dndesires:industrial_casing"}}).id("circles_cogs:ov/handmade/handmade_industrial_fan")
+  // botania:lens_light: Flash Lens: a mana lens bound with glowstone and fire charges on the runic altar (the route had picked up the phantom-lens variant, a loop)
+  event.remove({ id: 'botania:botania_extras/phantom_flash_lens_undo' })
+  event.remove({ id: 'botania:lens_light' })
+  event.remove({ id: 'botania:lens_light_alt' })
+  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "botania:lens_normal"}, {"item": "minecraft:glowstone"}, {"item": "minecraft:glowstone"}, {"item": "minecraft:fire_charge"}, {"item": "minecraft:fire_charge"}], "mana": 4000, "output": {"id": "botania:lens_light", "count": 1}}).id("circles_cogs:ov/handmade/handmade_lens_light")
   // witchery:iron_witches_oven: Iron Witches Oven: a furnace cased in molten iron by a spout
   event.remove({ id: 'witchery:iron_witches_oven' })
   event.custom({"type": "create:filling", "ingredients": [{"item": "minecraft:furnace"}, {"type": "neoforge:single", "fluid": "blazinghot:molten_iron", "amount": 450}], "results": [{"id": "witchery:iron_witches_oven"}]}).id("circles_cogs:ov/handmade/handmade_iron_witches_oven")
+  // minecraft:spyglass: Spyglass: a copper sheet on the belt; deployers set an amethyst lens and roll a second sheet into a tube, then pressed
+  event.remove({ id: 'minecraft:spyglass' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:copper_sheet"}, "loops": 1, "results": [{"id": "minecraft:spyglass"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "create:copper_sheet"}, {"tag": "c:gems/amethyst"}], "results": [{"id": "create:copper_sheet"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:copper_sheet"}, {"tag": "c:plates/copper"}], "results": [{"id": "create:copper_sheet"}]}, {"type": "create:pressing", "ingredients": [{"item": "create:copper_sheet"}], "results": [{"id": "create:copper_sheet"}]}], "transitional_item": {"id": "create:copper_sheet"}}).id("circles_cogs:ov/handmade/handmade_spyglass")
+  // minecraft:lightning_rod: Lightning Rod: a copper ingot drawn out into a rod on the mechanical saw
+  event.remove({ id: 'minecraft:lightning_rod' })
+  event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:copper_ingot"}], "processing_time": 100, "results": [{"id": "minecraft:lightning_rod"}]}).id("circles_cogs:ov/handmade/handmade_lightning_rod")
+  // minecraft:lantern: Lantern: a torch set into an iron-bar cage by hand
+  event.remove({ id: 'minecraft:lantern' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:iron_bars"}, {"item": "minecraft:torch"}], "results": [{"id": "minecraft:lantern"}]}).id("circles_cogs:ov/handmade/handmade_lantern")
+  // create:fluid_tank: Fluid Tank: copper plating fixed around a barrel by hand
+  event.remove({ id: 'create:crafting/kinetics/fluid_tank' })
+  event.remove({ id: 'create_connected:crafting/kinetics/fluid_tank_from_conversion' })
+  event.remove({ id: 'createcasing:crafting/fluid_tanks/copper_manual_only' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:barrel"}, {"tag": "c:plates/copper"}], "results": [{"id": "create:fluid_tank"}]}).id("circles_cogs:ov/handmade/handmade_fluid_tank")
+  // create:empty_blaze_burner: Empty Blaze Burner: a netherrack hearth caged in iron bars by hand
+  event.remove({ id: 'create:crafting/kinetics/empty_blaze_burner' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:netherrack"}, {"item": "minecraft:iron_bars"}], "results": [{"id": "create:empty_blaze_burner"}]}).id("circles_cogs:ov/handmade/handmade_empty_blaze_burner")
+  // create:gantry_shaft: Gantry Shaft: a deployer threads redstone along a shaft
+  event.remove({ id: 'create:crafting/kinetics/gantry_shaft' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:shaft"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "create:gantry_shaft"}]}).id("circles_cogs:ov/handmade/handmade_gantry_shaft")
+  // create:steam_whistle: Steam Whistle: a deployer wraps a gold sheet into a whistle on a fluid pipe
+  event.remove({ id: 'create:crafting/kinetics/steam_whistle' })
+  event.remove({ id: 'createcasing:crafting/steam_whistles/copper_manual_only' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:fluid_pipe"}, {"tag": "c:plates/gold"}], "results": [{"id": "create:steam_whistle"}]}).id("circles_cogs:ov/handmade/handmade_steam_whistle")
+  // create:flywheel: Flywheel: a deployer seats a brass block on a shaft
+  event.remove({ id: 'create:crafting/kinetics/flywheel' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:shaft"}, {"tag": "c:storage_blocks/brass"}], "results": [{"id": "create:flywheel"}]}).id("circles_cogs:ov/handmade/handmade_flywheel")
+  // create:minecart_coupling: Minecart Coupling: a chain on the belt; deployers fit an andesite hook at each end
+  event.remove({ id: 'create:crafting/curiosities/minecart_coupling' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:chain"}, "loops": 1, "results": [{"id": "create:minecart_coupling"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:chain"}, {"item": "create:andesite_alloy"}], "results": [{"id": "minecraft:chain"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:chain"}, {"item": "create:andesite_alloy"}], "results": [{"id": "minecraft:chain"}]}], "transitional_item": {"id": "minecraft:chain"}}).id("circles_cogs:ov/handmade/handmade_minecart_coupling")
+  // create:nozzle: Nozzle: a deployer lines a chute with wool
+  event.remove({ id: 'create:crafting/kinetics/nozzle' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:chute"}, {"tag": "minecraft:wool"}], "results": [{"id": "create:nozzle"}]}).id("circles_cogs:ov/handmade/handmade_nozzle")
+  // create:metal_bracket: Metal Bracket: a deployer rivets iron nuggets onto andesite alloy
+  event.remove({ id: 'create:crafting/kinetics/metal_bracket' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:andesite_alloy"}, {"tag": "c:nuggets/iron"}], "results": [{"id": "create:metal_bracket", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_metal_bracket")
+  // create:copper_diving_helmet: Copper Diving Helmet: a copper block on the belt; a deployer sets a glass visor, then pressed into a helmet
+  event.remove({ id: 'create:crafting/appliances/copper_diving_helmet' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:copper_block"}, "loops": 1, "results": [{"id": "create:copper_diving_helmet"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:copper_block"}, {"tag": "c:glass_panes/colorless"}], "results": [{"id": "minecraft:copper_block"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:copper_block"}], "results": [{"id": "minecraft:copper_block"}]}], "transitional_item": {"id": "minecraft:copper_block"}}).id("circles_cogs:ov/handmade/handmade_copper_diving_helmet")
+  // create:copper_diving_boots: Copper Diving Boots: a copper block on the belt; deployers fit andesite weights, then pressed into boots
+  event.remove({ id: 'create:crafting/appliances/copper_diving_boots' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:copper_block"}, "loops": 1, "results": [{"id": "create:copper_diving_boots"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:copper_block"}, {"item": "create:andesite_alloy"}], "results": [{"id": "minecraft:copper_block"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:copper_block"}, {"item": "create:andesite_alloy"}], "results": [{"id": "minecraft:copper_block"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:copper_block"}], "results": [{"id": "minecraft:copper_block"}]}], "transitional_item": {"id": "minecraft:copper_block"}}).id("circles_cogs:ov/handmade/handmade_copper_diving_boots")
+  // bits_n_bobs:nixie_board: Nixie Board: a deployer sets polished rose quartz into an iron sheet
+  event.remove({ id: 'bits_n_bobs:crafting/nixie_board' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:iron_sheet"}, {"item": "create:polished_rose_quartz"}], "results": [{"id": "bits_n_bobs:nixie_board", "count": 2}]}).id("circles_cogs:ov/handmade/handmade_nixie_board")
+  // bits_n_bobs:large_nixie_tube: Large Nixie Tube: a deployer sets polished rose quartz inside a glass block
+  event.remove({ id: 'bits_n_bobs:crafting/large_nixie_tube' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:glass"}, {"item": "create:polished_rose_quartz"}], "results": [{"id": "bits_n_bobs:large_nixie_tube"}]}).id("circles_cogs:ov/handmade/handmade_large_nixie_tube")
+  // bellsandwhistles:headlight: Headlight: a deployer fits a glass lens over a lantern
+  event.remove({ id: 'bellsandwhistles:headlight' })
+  event.remove({ id: 'bellsandwhistles:headlight_2' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:lantern"}, {"tag": "c:glass_panes/colorless"}], "results": [{"id": "bellsandwhistles:headlight"}]}).id("circles_cogs:ov/handmade/handmade_headlight")
+  // createdieselgenerators:basin_lid: Basin Lid: a clock-timed lid fitted onto a basin by hand
+  event.remove({ id: 'createdieselgenerators:crafting/basin_lid' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:basin"}, {"item": "minecraft:clock"}], "results": [{"id": "createdieselgenerators:basin_lid"}]}).id("circles_cogs:ov/handmade/handmade_basin_lid")
+  // createdieselgenerators:oil_barrel: Oil Barrel: iron plating fixed around a barrel by hand
+  event.remove({ id: 'createdieselgenerators:crafting/oil_barrel' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:barrel"}, {"tag": "c:plates/iron"}], "results": [{"id": "createdieselgenerators:oil_barrel"}]}).id("circles_cogs:ov/handmade/handmade_oil_barrel")
+  // createdieselgenerators:canister: Canister: a barrel on the belt; deployers fit an andesite spout and iron plating, then pressed
+  event.remove({ id: 'createdieselgenerators:crafting/canister' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:barrel"}, "loops": 1, "results": [{"id": "createdieselgenerators:canister"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:barrel"}, {"item": "create:andesite_alloy"}], "results": [{"id": "minecraft:barrel"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:barrel"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:barrel"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:barrel"}], "results": [{"id": "minecraft:barrel"}]}], "transitional_item": {"id": "minecraft:barrel"}}).id("circles_cogs:ov/handmade/handmade_canister")
+  // sophisticatedstorage:basic_to_copper_tier_upgrade: Basic to Copper Tier Upgrade: a lever on the belt; deployers fit four copper sheets, then pressed
+  event.remove({ id: 'sophisticatedstorage:basic_to_copper_tier_upgrade' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:lever"}, "loops": 1, "results": [{"id": "sophisticatedstorage:basic_to_copper_tier_upgrade"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:lever"}, {"tag": "c:plates/copper"}], "results": [{"id": "minecraft:lever"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:lever"}, {"tag": "c:plates/copper"}], "results": [{"id": "minecraft:lever"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:lever"}, {"tag": "c:plates/copper"}], "results": [{"id": "minecraft:lever"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:lever"}, {"tag": "c:plates/copper"}], "results": [{"id": "minecraft:lever"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:lever"}], "results": [{"id": "minecraft:lever"}]}], "transitional_item": {"id": "minecraft:lever"}}).id("circles_cogs:ov/handmade/handmade_basic_to_copper_tier_upgrade")
+  // sophisticatedstorage:copper_to_iron_tier_upgrade: Copper to Iron Tier Upgrade: a lever on the belt; deployers fit four iron sheets, then pressed
+  event.remove({ id: 'sophisticatedstorage:copper_to_iron_tier_upgrade' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:lever"}, "loops": 1, "results": [{"id": "sophisticatedstorage:copper_to_iron_tier_upgrade"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:lever"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:lever"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:lever"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:lever"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:lever"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:lever"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:lever"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:lever"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:lever"}], "results": [{"id": "minecraft:lever"}]}], "transitional_item": {"id": "minecraft:lever"}}).id("circles_cogs:ov/handmade/handmade_copper_to_iron_tier_upgrade")
+  // sophisticatedstorage:basic_to_iron_tier_upgrade: Basic to Iron Tier Upgrade: a copper tier upgrade on the belt; deployers add two iron sheets, then pressed
+  event.remove({ id: 'sophisticatedstorage:basic_to_iron_tier_from_basic_to_copper_tier' })
+  event.remove({ id: 'sophisticatedstorage:basic_to_iron_tier_upgrade' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "sophisticatedstorage:basic_to_copper_tier_upgrade"}, "loops": 1, "results": [{"id": "sophisticatedstorage:basic_to_iron_tier_upgrade"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "sophisticatedstorage:basic_to_copper_tier_upgrade"}, {"tag": "c:plates/iron"}], "results": [{"id": "sophisticatedstorage:basic_to_copper_tier_upgrade"}]}, {"type": "create:deploying", "ingredients": [{"item": "sophisticatedstorage:basic_to_copper_tier_upgrade"}, {"tag": "c:plates/iron"}], "results": [{"id": "sophisticatedstorage:basic_to_copper_tier_upgrade"}]}, {"type": "create:pressing", "ingredients": [{"item": "sophisticatedstorage:basic_to_copper_tier_upgrade"}], "results": [{"id": "sophisticatedstorage:basic_to_copper_tier_upgrade"}]}], "transitional_item": {"id": "sophisticatedstorage:basic_to_copper_tier_upgrade"}}).id("circles_cogs:ov/handmade/handmade_basic_to_iron_tier_upgrade")
+  // sophisticatedbackpacks:stack_upgrade_starter_tier: Stack Upgrade Starter Tier: an upgrade base on the belt; deployers pack in two copper blocks, then pressed
+  event.remove({ id: 'sophisticatedbackpacks:stack_upgrade_starter_tier' })
+  event.remove({ id: 'sophisticatedstorage:backpack_stack_upgrade_starter_tier_from_storage_stack_upgrade_tier_1_plus' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "sophisticatedbackpacks:upgrade_base"}, "loops": 1, "results": [{"id": "sophisticatedbackpacks:stack_upgrade_starter_tier"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "sophisticatedbackpacks:upgrade_base"}, {"tag": "c:storage_blocks/copper"}], "results": [{"id": "sophisticatedbackpacks:upgrade_base"}]}, {"type": "create:deploying", "ingredients": [{"item": "sophisticatedbackpacks:upgrade_base"}, {"tag": "c:storage_blocks/copper"}], "results": [{"id": "sophisticatedbackpacks:upgrade_base"}]}, {"type": "create:pressing", "ingredients": [{"item": "sophisticatedbackpacks:upgrade_base"}], "results": [{"id": "sophisticatedbackpacks:upgrade_base"}]}], "transitional_item": {"id": "sophisticatedbackpacks:upgrade_base"}}).id("circles_cogs:ov/handmade/handmade_stack_upgrade_starter_tier")
+  // supplementaries:faucet: Faucet: a deployer fits a lever valve onto a fluid pipe
+  event.remove({ id: 'supplementaries:faucet' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "create:fluid_pipe"}, {"item": "minecraft:lever"}], "results": [{"id": "supplementaries:faucet"}]}).id("circles_cogs:ov/handmade/handmade_faucet")
+  // supplementaries:altimeter: Altimeter: a deployer fits a copper dial onto a clock
+  event.remove({ id: 'supplementaries:altimeter' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:clock"}, {"tag": "c:plates/copper"}], "results": [{"id": "supplementaries:altimeter"}]}).id("circles_cogs:ov/handmade/handmade_altimeter")
+  // supplementaries:key: Key: a gold ingot filed into a key on the mechanical saw
+  event.remove({ id: 'supplementaries:key' })
+  event.custom({"type": "create:cutting", "ingredients": [{"item": "minecraft:gold_ingot"}], "processing_time": 100, "results": [{"id": "supplementaries:key"}]}).id("circles_cogs:ov/handmade/handmade_key")
+  // farmerstoolkit:sickle: Sickle: a stick on the belt; a deployer fits an iron sheet blade, then the saw curves it
+  event.remove({ id: 'farmerstoolkit:sickle' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:stick"}, "loops": 1, "results": [{"id": "farmerstoolkit:sickle"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:stick"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:stick"}]}, {"type": "create:cutting", "ingredients": [{"item": "minecraft:stick"}], "results": [{"id": "minecraft:stick"}]}], "transitional_item": {"id": "minecraft:stick"}}).id("circles_cogs:ov/handmade/handmade_sickle")
+  // farm_and_charm:iron_cleaver: Iron Cleaver: a stick on the belt; a deployer fits an iron ingot, then the press flattens the blade
+  event.remove({ id: 'farm_and_charm:iron_cleaver' })
+  event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:stick"}, "loops": 1, "results": [{"id": "farm_and_charm:iron_cleaver"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:stick"}, {"tag": "c:ingots/iron"}], "results": [{"id": "minecraft:stick"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:stick"}], "results": [{"id": "minecraft:stick"}]}], "transitional_item": {"id": "minecraft:stick"}}).id("circles_cogs:ov/handmade/handmade_iron_cleaver")
+  // farmersdelight:skillet: Skillet: a deployer presses an iron sheet pan onto a brick handle
+  event.remove({ id: 'farmersdelight:skillet' })
+  event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:brick"}, {"tag": "c:plates/iron"}], "results": [{"id": "farmersdelight:skillet"}]}).id("circles_cogs:ov/handmade/handmade_skillet")
+  // meadow:cookpot: Cookpot: a cauldron lined with copper by hand
+  event.remove({ id: 'meadow:cookpot' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:cauldron"}, {"tag": "c:plates/copper"}], "results": [{"id": "meadow:cookpot"}]}).id("circles_cogs:ov/handmade/handmade_cookpot")
+  // farm_and_charm:roaster: Roaster: an iron grate set over a campfire by hand
+  event.remove({ id: 'farm_and_charm:roaster' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "minecraft:campfire"}, {"tag": "c:plates/iron"}], "results": [{"id": "farm_and_charm:roaster"}]}).id("circles_cogs:ov/handmade/handmade_roaster")
+  // farm_and_charm:silo_copper: Copper Silo: a wooden silo clad in copper by hand
+  event.remove({ id: 'farm_and_charm:silo_copper' })
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "farm_and_charm:silo_wood"}, {"tag": "c:plates/copper"}], "results": [{"id": "farm_and_charm:silo_copper"}]}).id("circles_cogs:ov/handmade/handmade_silo_copper")
 })

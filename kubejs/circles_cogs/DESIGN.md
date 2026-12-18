@@ -431,6 +431,28 @@ imported at the top of ov_sections.py, so they claim their items before the rout
   metal around a void-laced core (Gifts from Below).
 Every deployer start is checked against the live pack and claimed (no clashes); tiercheck stays clean.
 
+## Hand-made recipes, batch 2: the compactor routes
+35 of the 49 items still "pressed into shape in a compactor" now have a real recipe: lanterns are torches caged in
+iron bars, fluid tanks and oil barrels are barrels clad in metal, the flywheel is a brass block seated on a shaft, the
+steam whistle is gold wrapped round a pipe, the faucet is a pipe with a lever valve, keys are filed from gold on the saw,
+the roaster is an iron grate over a campfire, the cookpot a cauldron lined with copper, sickles and cleavers are built
+on a stick, the sophisticated storage tier upgrades are levers fitted with sheets, and so on (gen/ov_handmade.py, HAND2).
+14 stay in the compactor on purpose: plain sheet forming (minecart, cauldron, iron door and trapdoor, watering can,
+girder, foundry lid, shot, shot balls, spring, fluid and platinum pipes) and the three parts Create's own machines are
+built from (whisk -> mixer, propeller -> fan, brass hand -> deployer), which must not need those machines.
+Also: the light lens (its route had picked up the phantom-lens variant: a loop) is bound on the runic altar, and the
+quickfiring mechanism takes any cast iron ingot (it asked for Big Cannons' own, which the unifier hides).
+
+## Dependency checker (gen/depcheck.py)
+Works forward from what the world gives you over the live recipe dump: an item counts as reachable once one of its
+recipes has every ingredient, its machine, its heat source and its Thaumonomicon research reachable. Research entries
+open when their parents are complete and complete when their craft/obtain asks are met (and the research table exists,
+for entries with research notes). Run after every server test:
+  depcheck.py ITEM...    the tree that first makes each item, or the chain of missing pieces down to the loop
+  depcheck.py --ours     everything our recipes make      --quests   everything the quest book asks for
+  depcheck.py --all      every item some recipe needs      --hidden   our recipes asking for unifier-hidden items
+Natural items: nothing makes them, NATURAL list/tags, stone families, other mods' crate pairs, weathered copper.
+
 ## EMC values (kubejs/data/circles_cogs/pe_custom_conversions/circles_cogs_emc.json)
 
 Generated, do not hand-edit. Every item with a price is listed as a fixed ProjectE value (26,869 items). `kubejs/circles_cogs/emc_values.csv` lists each price and what set it.

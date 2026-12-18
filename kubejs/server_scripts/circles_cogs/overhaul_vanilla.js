@@ -29,12 +29,6 @@ ServerEvents.recipes(event => {
   // minecraft:cauldron: Cauldron: pressed into shape in a compactor
   event.remove({ id: 'minecraft:cauldron' })
   event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:cauldron"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_cauldron")
-  // minecraft:spyglass: Spyglass: pressed into shape in a compactor
-  event.remove({ id: 'minecraft:spyglass' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:gems/amethyst"}, {"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}], "results": [{"id": "minecraft:spyglass"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_spyglass")
-  // minecraft:lightning_rod: Lightning Rod: pressed into shape in a compactor
-  event.remove({ id: 'minecraft:lightning_rod' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}], "results": [{"id": "minecraft:lightning_rod"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_lightning_rod")
   // minecraft:tripwire_hook: Tripwire Hook: laid out on mechanical crafters
   event.remove({ id: 'aether:skyroot_tripwire_hook' })
   event.remove({ id: 'minecraft:tripwire_hook' })
@@ -46,9 +40,6 @@ ServerEvents.recipes(event => {
   // minecraft:target: Target: packed tight in a compactor
   event.remove({ id: 'minecraft:target' })
   event.custom({"type": "create:compacting", "ingredients": [{"item": "minecraft:redstone"}, {"item": "minecraft:redstone"}, {"item": "minecraft:redstone"}, {"item": "minecraft:redstone"}, {"item": "minecraft:hay_block"}], "results": [{"id": "minecraft:target"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_target")
-  // minecraft:lantern: Lantern: pressed into shape in a compactor
-  event.remove({ id: 'minecraft:lantern' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:nuggets/iron"}, {"tag": "c:nuggets/iron"}, {"tag": "c:nuggets/iron"}, {"tag": "c:nuggets/iron"}, {"tag": "c:nuggets/iron"}, {"tag": "c:nuggets/iron"}, {"tag": "c:nuggets/iron"}, {"tag": "c:nuggets/iron"}, {"item": "minecraft:torch"}], "results": [{"id": "minecraft:lantern"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_lantern")
   // minecraft:soul_lantern: Soul Lantern: a lantern haunted in a soul-fire fan
   event.remove({ id: 'minecraft:soul_lantern' })
   event.custom({"type": "create:haunting", "ingredients": [{"item": "minecraft:lantern"}], "results": [{"id": "minecraft:soul_lantern"}]}).id("circles_cogs:ov/vanilla/clockwork/minecraft_soul_lantern")

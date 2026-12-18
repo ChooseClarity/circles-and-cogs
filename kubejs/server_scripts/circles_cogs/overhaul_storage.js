@@ -158,23 +158,9 @@ ServerEvents.recipes(event => {
   // sophisticatedbackpacks:upgrade_base: Upgrade Base: stirred together in a mixer
   event.remove({ id: 'sophisticatedbackpacks:upgrade_base' })
   event.custom({"type": "create:mixing", "ingredients": [{"tag": "c:strings"}, {"tag": "c:strings"}, {"tag": "c:strings"}, {"tag": "c:strings"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:leathers"}], "results": [{"id": "sophisticatedbackpacks:upgrade_base"}]}).id("circles_cogs:ov/storage/storage/sophisticatedbackpacks_upgrade_base")
-  // sophisticatedstorage:basic_to_copper_tier_upgrade: Basic to Copper Tier Upgrade: pressed into shape in a compactor
-  event.remove({ id: 'sophisticatedstorage:basic_to_copper_tier_upgrade' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}, {"tag": "c:plates/copper"}, {"item": "minecraft:lever"}], "results": [{"id": "sophisticatedstorage:basic_to_copper_tier_upgrade"}]}).id("circles_cogs:ov/storage/storage/sophisticatedstorage_basic_to_copper_tier_upgrade")
-  // sophisticatedstorage:basic_to_iron_tier_upgrade: Basic to Iron Tier Upgrade: pressed into shape in a compactor
-  event.remove({ id: 'sophisticatedstorage:basic_to_iron_tier_from_basic_to_copper_tier' })
-  event.remove({ id: 'sophisticatedstorage:basic_to_iron_tier_upgrade' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"item": "sophisticatedstorage:basic_to_copper_tier_upgrade"}], "results": [{"id": "sophisticatedstorage:basic_to_iron_tier_upgrade"}]}).id("circles_cogs:ov/storage/storage/sophisticatedstorage_basic_to_iron_tier_upgrade")
-  // sophisticatedstorage:copper_to_iron_tier_upgrade: Copper to Iron Tier Upgrade: pressed into shape in a compactor
-  event.remove({ id: 'sophisticatedstorage:copper_to_iron_tier_upgrade' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"item": "minecraft:lever"}], "results": [{"id": "sophisticatedstorage:copper_to_iron_tier_upgrade"}]}).id("circles_cogs:ov/storage/storage/sophisticatedstorage_copper_to_iron_tier_upgrade")
   // sophisticatedstorage:stack_upgrade_tier_1: Stack Upgrade Tier 1: packed tight in a compactor
   event.remove({ id: 'sophisticatedstorage:stack_upgrade_tier_1' })
   event.custom({"type": "create:compacting", "ingredients": [{"tag": "minecraft:logs"}, {"tag": "minecraft:logs"}, {"tag": "minecraft:logs"}, {"tag": "minecraft:logs"}, {"tag": "minecraft:logs"}, {"tag": "minecraft:logs"}, {"tag": "minecraft:logs"}, {"tag": "minecraft:logs"}, {"item": "sophisticatedstorage:upgrade_base"}], "results": [{"id": "sophisticatedstorage:stack_upgrade_tier_1"}]}).id("circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1")
-  // sophisticatedbackpacks:stack_upgrade_starter_tier: Stack Upgrade Starter Tier: pressed into shape in a compactor
-  event.remove({ id: 'sophisticatedbackpacks:stack_upgrade_starter_tier' })
-  event.remove({ id: 'sophisticatedstorage:backpack_stack_upgrade_starter_tier_from_storage_stack_upgrade_tier_1_plus' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:storage_blocks/copper"}, {"tag": "c:storage_blocks/copper"}, {"tag": "c:storage_blocks/copper"}, {"tag": "c:storage_blocks/copper"}, {"tag": "c:storage_blocks/copper"}, {"tag": "c:storage_blocks/copper"}, {"tag": "c:storage_blocks/copper"}, {"tag": "c:storage_blocks/copper"}, {"item": "sophisticatedbackpacks:upgrade_base"}], "results": [{"id": "sophisticatedbackpacks:stack_upgrade_starter_tier"}]}).id("circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_starter_tier")
   // sophisticatedstorage:pickup_upgrade: Pickup Upgrade: built on an assembly line: upgrade base on the belt, deployers fit sticky piston, redstone dust dust, plank, then trimmed on a saw
   event.remove({ id: 'sophisticatedstorage:pickup_upgrade' })
   event.remove({ id: 'sophisticatedstorage:storage_pickup_upgrade_from_backpack_pickup_upgrade' })
@@ -674,9 +660,6 @@ ServerEvents.recipes(event => {
   // supplementaries:bellows: Bellows: laid out on mechanical crafters
   event.remove({ id: 'supplementaries:bellows' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"0": {"tag": "minecraft:wooden_slabs"}, "1": {"item": "minecraft:leather"}}, "pattern": ["000", "1 1", "000"], "result": {"id": "supplementaries:bellows", "count": 1}}).id("circles_cogs:ov/storage/household/supplementaries_bellows")
-  // supplementaries:faucet: Faucet: pressed into shape in a compactor
-  event.remove({ id: 'supplementaries:faucet' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:rods/wooden"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}], "results": [{"id": "supplementaries:faucet"}]}).id("circles_cogs:ov/storage/household/supplementaries_faucet")
   // supplementaries:crank: Crank: laid out on mechanical crafters
   event.remove({ id: 'supplementaries:crank' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"1": {"tag": "c:rods/wooden"}, "3": {"item": "minecraft:stone"}}, "pattern": [" 1 ", "333"], "result": {"id": "supplementaries:crank", "count": 1}}).id("circles_cogs:ov/storage/household/supplementaries_crank")
@@ -689,9 +672,6 @@ ServerEvents.recipes(event => {
   // supplementaries:wind_vane: Wind Vane: built on an assembly line: iron bars on the belt, deployers fit redstone dust, iron sheet, then pressed
   event.remove({ id: 'supplementaries:wind_vane' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "minecraft:iron_bars"}, "loops": 1, "results": [{"id": "supplementaries:wind_vane"}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "minecraft:iron_bars"}, {"item": "minecraft:redstone"}], "results": [{"id": "minecraft:iron_bars"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:iron_bars"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:iron_bars"}]}, {"type": "create:deploying", "ingredients": [{"item": "minecraft:iron_bars"}, {"tag": "c:plates/iron"}], "results": [{"id": "minecraft:iron_bars"}]}, {"type": "create:pressing", "ingredients": [{"item": "minecraft:iron_bars"}], "results": [{"id": "minecraft:iron_bars"}]}], "transitional_item": {"id": "minecraft:iron_bars"}}).id("circles_cogs:ov/storage/household/supplementaries_wind_vane")
-  // supplementaries:altimeter: Altimeter: pressed into shape in a compactor
-  event.remove({ id: 'supplementaries:altimeter' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:ingots/copper"}, {"tag": "c:ingots/copper"}, {"tag": "c:ingots/copper"}, {"tag": "c:ingots/copper"}, {"item": "minecraft:redstone"}], "results": [{"id": "supplementaries:altimeter"}]}).id("circles_cogs:ov/storage/household/supplementaries_altimeter")
   // supplementaries:hourglass: Hourglass: laid out on mechanical crafters
   event.remove({ id: 'supplementaries:hourglass' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"0": {"item": "minecraft:glass"}, "1": {"tag": "c:ingots/gold"}}, "pattern": ["010", " 0 ", "010"], "result": {"id": "supplementaries:hourglass", "count": 1}}).id("circles_cogs:ov/storage/household/supplementaries_hourglass")
@@ -705,9 +685,6 @@ ServerEvents.recipes(event => {
   // supplementaries:bubble_blower: Bubble Blower: pressed into shape in a compactor
   event.remove({ id: 'supplementaries:bubble_blower' })
   event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:nuggets/iron"}, {"tag": "c:nuggets/iron"}, {"tag": "c:nuggets/iron"}, {"tag": "c:nuggets/iron"}, {"tag": "c:plates/iron"}], "results": [{"id": "supplementaries:bubble_blower"}]}).id("circles_cogs:ov/storage/household/supplementaries_bubble_blower")
-  // supplementaries:key: Key: pressed into shape in a compactor
-  event.remove({ id: 'supplementaries:key' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:ingots/gold"}, {"tag": "c:nuggets/gold"}, {"tag": "c:nuggets/gold"}], "results": [{"id": "supplementaries:key"}]}).id("circles_cogs:ov/storage/household/supplementaries_key")
   // supplementaries:globe: Globe: a deployer fits soap to sepia globe
   event.remove({ id: 'supplementaries:soap/globe_sepia' })
   event.custom({"type": "create:deploying", "ingredients": [{"item": "supplementaries:globe_sepia"}, {"item": "supplementaries:soap"}], "results": [{"id": "supplementaries:globe"}]}).id("circles_cogs:ov/storage/household/supplementaries_globe")
@@ -730,9 +707,6 @@ ServerEvents.recipes(event => {
   // farmerstoolkit:watering_can: Watering Can: pressed into shape in a compactor
   event.remove({ id: 'farmerstoolkit:watering_can' })
   event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}], "results": [{"id": "farmerstoolkit:watering_can"}]}).id("circles_cogs:ov/storage/household/farmerstoolkit_watering_can")
-  // farmerstoolkit:sickle: Sickle: pressed into shape in a compactor
-  event.remove({ id: 'farmerstoolkit:sickle' })
-  event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"tag": "c:plates/iron"}, {"item": "minecraft:stick"}], "results": [{"id": "farmerstoolkit:sickle"}]}).id("circles_cogs:ov/storage/household/farmerstoolkit_sickle")
   // easy_villagers:farmer: Farmer: built on mechanical crafters
   event.remove({ id: 'easy_villagers:farmer' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"G": {"tag": "c:glass_panes/colorless"}, "I": {"tag": "c:ingots/iron"}, "D": {"item": "minecraft:dirt"}, "W": {"item": "minecraft:water_bucket"}}, "pattern": ["GGG", "GWG", "IDI"], "result": {"id": "easy_villagers:farmer", "count": 1}}).id("circles_cogs:ov/storage/household/easy_villagers_farmer")

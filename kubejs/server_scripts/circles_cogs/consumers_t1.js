@@ -60,7 +60,7 @@ ServerEvents.recipes(event => {
 
   // arcane_cog -> createbigcannons:quickfiring_mechanism (re-made as neovitae:hellfire_forge)
   event.remove({ id: 'createbigcannons:quickfiring_mechanism' })
-  event.custom({"type": "neovitae:hellfire_forge", "drain": 2.0, "minDrain": 16.0, "inputs": [{"item": "kubejs:arcane_cog"}, {"item": "create:large_cogwheel"}, {"item": "minecraft:lever"}, {"item": "createbigcannons:cast_iron_ingot"}], "output": {"count": 1, "id": "createbigcannons:quickfiring_mechanism"}}).id("circles_cogs:wrapped/quickfiring_hellfire")
+  event.custom({"type": "neovitae:hellfire_forge", "drain": 2.0, "minDrain": 16.0, "inputs": [{"item": "kubejs:arcane_cog"}, {"item": "create:large_cogwheel"}, {"item": "minecraft:lever"}, {"tag": "c:ingots/cast_iron"}], "output": {"count": 1, "id": "createbigcannons:quickfiring_mechanism"}}).id("circles_cogs:wrapped/quickfiring_hellfire")
 
   // arcane_cog -> create_enchantment_industry:crafting/mechanical_grindstone (re-made as create:sequenced_assembly)
   event.remove({ id: 'create_enchantment_industry:crafting/mechanical_grindstone' })
