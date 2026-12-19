@@ -23136,18 +23136,18 @@ supplementaries:witchery/way_sign_hawthorn,,8,recipe: sawmill:supplementaries_wi
 supplementaries:witchery/way_sign_rowan,,8,recipe: supplementaries:way_sign_rowan
 supplementaries:wrench,Wrench,512,recipe: supplementaries:wrench
 tfmg:accumulator,Accumulator,9903,recipe: circles_cogs:ov/create/clockwork/tfmg_accumulator
-tfmg:advanced_potato_cannon,Advanced Potato Cannon,20694,recipe: tfmg:mechanical_crafting/advanced_potato_cannon
+tfmg:advanced_potato_cannon,Advanced Potato Cannon,19011,recipe: tfmg:mechanical_crafting/advanced_potato_cannon
 tfmg:air_bucket,Air Tank,1024,judgement (loop with no entry)
-tfmg:air_intake,Air Intake,421,recipe: circles_cogs:ov/create/clockwork/tfmg_air_intake
+tfmg:air_intake,Air Intake,421,recipe: circles_cogs:ov/handmade/handmade_air_intake
 tfmg:aluminum_axe,Aluminum Axe,3367,recipe: circles_cogs:ov/create/warfare/tfmg_aluminum_axe
 tfmg:aluminum_bars,Aluminum Bars,32,recipe: tfmg:aluminum_bars_from_ingots_aluminum_stonecutting
 tfmg:aluminum_block,Block of Aluminum,1152,recipe: circles_cogs:ov/foundry/pack/tfmg_aluminum_block
-tfmg:aluminum_cable_hub,Aluminum Cable Hub,1991,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_cable_hub
-tfmg:aluminum_cogwheel,Aluminum Cogwheel,777,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_cogwheel
+tfmg:aluminum_cable_hub,Aluminum Cable Hub,296,recipe: circles_cogs:ov/handmade/handmade_aluminum_cable_hub
+tfmg:aluminum_cogwheel,Aluminum Cogwheel,777,recipe: circles_cogs:ov/handmade/handmade_aluminum_cogwheel
 tfmg:aluminum_door,Aluminum Door,256,recipe: tfmg:crafting/materials/aluminum_door
-tfmg:aluminum_fluid_tank,Aluminum Fluid Tank,3239,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_fluid_tank
+tfmg:aluminum_fluid_tank,Aluminum Fluid Tank,3239,recipe: circles_cogs:ov/handmade/handmade_aluminum_fluid_tank
 tfmg:aluminum_fluid_valve,Aluminum Fluid Valve,4071,recipe: circles_cogs:ov/handmade/handmade_aluminum_fluid_valve
-tfmg:aluminum_flywheel,Aluminum Flywheel,4004,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_flywheel
+tfmg:aluminum_flywheel,Aluminum Flywheel,4004,recipe: circles_cogs:ov/handmade/handmade_aluminum_flywheel
 tfmg:aluminum_frame,Aluminum Frame,28,recipe: tfmg:crafting/materials/aluminum_frame
 tfmg:aluminum_hoe,Aluminum Hoe,3239,recipe: circles_cogs:ov/create/warfare/tfmg_aluminum_hoe
 tfmg:aluminum_ingot,Aluminum Ingot,128,ProjectE default
@@ -23160,10 +23160,10 @@ tfmg:aluminum_pipe,Aluminum Pipe,839,recipe: circles_cogs:ov/create/clockwork/tf
 tfmg:aluminum_scaffolding,Aluminum Scaffolding,64,recipe: tfmg:aluminum_scaffolding_from_ingots_aluminum_stonecutting
 tfmg:aluminum_sheet,Aluminum Sheet,128,recipe: tfmg:pressing/aluminum_ingot
 tfmg:aluminum_shovel,Aluminum Shovel,3111,recipe: circles_cogs:ov/create/warfare/tfmg_aluminum_shovel
-tfmg:aluminum_smart_fluid_pipe,Aluminum Smart Fluid Pipe,4315,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_smart_fluid_pipe
-tfmg:aluminum_spool,Aluminum Spool,3503,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_spool
+tfmg:aluminum_smart_fluid_pipe,Aluminum Smart Fluid Pipe,4315,recipe: circles_cogs:ov/handmade/handmade_aluminum_smart_fluid_pipe
+tfmg:aluminum_spool,Aluminum Spool,528,recipe: circles_cogs:ov/handmade/handmade_aluminum_spool
 tfmg:aluminum_sword,Aluminum Sword,3235,recipe: circles_cogs:ov/create/warfare/tfmg_aluminum_sword
-tfmg:aluminum_truss,Aluminum Truss,768,recipe: circles_cogs:ov/create/clockwork/tfmg_aluminum_truss
+tfmg:aluminum_truss,Aluminum Truss,24,recipe: circles_cogs:ov/handmade/handmade_aluminum_truss
 tfmg:aluminum_wire,Aluminum Wire,64,recipe: tfmg:aluminum_wire_from_ingots_aluminum_stonecutting
 tfmg:asphalt,Asphalt,16,judgement (rarity fallback)
 tfmg:asphalt_mixture,Asphalt Mixture,2,recipe: tfmg:mixing/asphalt_mixture_from_slag
@@ -23199,13 +23199,13 @@ tfmg:blue_rebar_concrete,Blue Rebar Concrete,16,recipe: pack:pseudo/colour/tfmg:
 tfmg:blue_rebar_concrete_slab,Blue Rebar Concrete Slab,8,recipe: pack:pseudo/colour/tfmg:blue_rebar_concrete_slab
 tfmg:blue_rebar_concrete_stairs,Blue Rebar Concrete Stairs,16,recipe: pack:pseudo/colour/tfmg:blue_rebar_concrete_stairs
 tfmg:blue_rebar_concrete_wall,Blue Rebar Concrete Wall,16,recipe: pack:pseudo/colour/tfmg:blue_rebar_concrete_wall
-tfmg:brass_cable_hub,Brass Cable Hub,1775,recipe: circles_cogs:ov/create/clockwork/tfmg_brass_cable_hub
+tfmg:brass_cable_hub,Brass Cable Hub,1775,recipe: circles_cogs:ov/handmade/handmade_brass_cable_hub
 tfmg:brass_fluid_valve,Brass Fluid Valve,304,recipe: circles_cogs:ov/handmade/handmade_brass_fluid_valve
 tfmg:brass_frame,Brass Frame,14,recipe: tfmg:crafting/materials/brass_frame
 tfmg:brass_mechanical_pump,Brass Mechanical Pump,60,recipe: circles_cogs:ov/handmade/handmade_brass_mechanical_pump
 tfmg:brass_pipe,Brass Pipe,48,recipe: circles_cogs:ov/create/clockwork/tfmg_brass_pipe
 tfmg:brass_smart_fluid_pipe,Brass Smart Fluid Pipe,612,recipe: circles_cogs:ov/handmade/handmade_brass_smart_fluid_pipe
-tfmg:brass_truss,Brass Truss,12,recipe: circles_cogs:ov/create/clockwork/tfmg_brass_truss
+tfmg:brass_truss,Brass Truss,12,recipe: circles_cogs:ov/handmade/handmade_brass_truss
 tfmg:brick_smokestack,Brick Smokestack,54,recipe: tfmg:crafting/materials/brick_smokestack
 tfmg:brown_caution_block,Brown Caution Block,64,recipe: tfmg:brown_caution_block_from_ingots_aluminum_stonecutting
 tfmg:brown_concrete,Brown Concrete,4,recipe: pack:pseudo/colour/tfmg:brown_concrete
@@ -23219,7 +23219,7 @@ tfmg:brown_rebar_concrete_stairs,Brown Rebar Concrete Stairs,16,recipe: pack:pse
 tfmg:brown_rebar_concrete_wall,Brown Rebar Concrete Wall,16,recipe: pack:pseudo/colour/tfmg:brown_rebar_concrete_wall
 tfmg:butane_bucket,Butane Tank,1024,judgement (loop with no entry)
 tfmg:cable_connector,Cable Insulator,16,judgement (loop with no entry)
-tfmg:cable_tube,Cable Tube,391,recipe: circles_cogs:ov/create/clockwork/tfmg_cable_tube
+tfmg:cable_tube,Cable Tube,391,recipe: circles_cogs:ov/handmade/handmade_cable_tube
 tfmg:capacitor,Capacitor,82,recipe: tfmg:sequenced_assembly/capacitor
 tfmg:carbon_dioxide_bucket,Carbon Dioxide Tank,1024,judgement (loop with no entry)
 tfmg:cast_iron_bars,Cast Iron Bars,16,recipe: tfmg:cast_iron_bars_from_ingots_cast_iron_stonecutting
@@ -23236,19 +23236,19 @@ tfmg:cast_iron_nugget,Cast Iron Nugget,7,recipe: pack:unify/c:nuggets/cast_iron/
 tfmg:cast_iron_pipe,Cast Iron Pipe,48,recipe: circles_cogs:ov/create/clockwork/tfmg_cast_iron_pipe
 tfmg:cast_iron_sheet,Cast Iron Sheet,64,recipe: tfmg:pressing/cast_iron_ingot
 tfmg:cast_iron_smart_fluid_pipe,Cast Iron Smart Fluid Pipe,548,recipe: circles_cogs:ov/handmade/handmade_cast_iron_smart_fluid_pipe
-tfmg:cast_iron_truss,Cast Iron Truss,12,recipe: circles_cogs:ov/create/clockwork/tfmg_cast_iron_truss
+tfmg:cast_iron_truss,Cast Iron Truss,12,recipe: circles_cogs:ov/handmade/handmade_cast_iron_truss
 tfmg:casting_basin,Casting Basin,538,recipe: circles_cogs:ov/handmade/handmade_casting_basin
 tfmg:cement,Cement,6,recipe: tfmg:mixing/cement
-tfmg:centrifuge,Centrifuge,3551,recipe: circles_cogs:ov/create/clockwork/tfmg_centrifuge
+tfmg:centrifuge,Centrifuge,3551,recipe: circles_cogs:ov/handmade/handmade_tfmg_centrifuge
 tfmg:cinder_block,Cinder Block,40,recipe: tfmg:crafting/materials/cinder_block
 tfmg:cinderflour_block,Cinderflour Block,38,recipe: tfmg:crafting/materials/cinderflour_block
 tfmg:cinderflourblock,Cinderflourblock,4,recipe: tfmg:compacting/cinderflourblock
-tfmg:circuit_board,Circuit Board,8071,recipe: tfmg:sequenced_assembly/unfinished_circuit_board
-tfmg:circular_light,Circular Lamp,4656,recipe: circles_cogs:ov/create/clockwork/tfmg_circular_light
+tfmg:circuit_board,Circuit Board,7943,recipe: tfmg:sequenced_assembly/unfinished_circuit_board
+tfmg:circular_light,Circular Lamp,4656,recipe: circles_cogs:ov/handmade/handmade_circular_light
 tfmg:coal_coke,Coal Coke,128,recipe: tfmg:coking/coal
 tfmg:coal_coke_block,Block of Coal Coke,1152,recipe: tfmg:crafting/materials/coal_coke_block
 tfmg:coal_coke_dust,Coal Coke Dust,128,recipe: tfmg:crushing/coal_coke
-tfmg:coated_circuit_board,Coated Circuit Board,5216,recipe: tfmg:deploying/coated_circuit_board
+tfmg:coated_circuit_board,Coated Circuit Board,5088,recipe: tfmg:deploying/coated_circuit_board
 tfmg:coke_oven,Coke Oven,160,recipe: circles_cogs:ov/handmade/handmade_coke_oven
 tfmg:compressor,Compressor,11063,recipe: circles_cogs:ov/create/clockwork/tfmg_compressor
 tfmg:concrete,Concrete,4,judgement (raw material)
@@ -23262,21 +23262,21 @@ tfmg:constantan_frame,Constantan Frame,128,recipe: tfmg:crafting/materials/const
 tfmg:constantan_ingot,Constantan Ingot,578,recipe: circles_cogs:ov/foundry/pack/tfmg_constantan_ingot
 tfmg:constantan_ladder,Constantan Ladder,289,recipe: tfmg:constantan_ladder_from_ingots_constantan_stonecutting
 tfmg:constantan_nugget,Constantan Nugget,64,recipe: circles_cogs:ov/foundry/cast/sturdy_nugget_constantan
-tfmg:constantan_spool,Constantan Spool,5303,recipe: circles_cogs:ov/create/clockwork/tfmg_constantan_spool
-tfmg:constantan_truss,Constantan Truss,856,recipe: circles_cogs:ov/create/clockwork/tfmg_constantan_truss
+tfmg:constantan_spool,Constantan Spool,2328,recipe: circles_cogs:ov/handmade/handmade_constantan_spool
+tfmg:constantan_truss,Constantan Truss,112,recipe: circles_cogs:ov/handmade/handmade_constantan_truss
 tfmg:constantan_wire,Constantan Wire,289,recipe: tfmg:constantan_wire_from_ingots_constantan_stonecutting
 tfmg:cooling_fluid_bottle,Cooling Fluid Bottle,592,recipe: circles_cogs:ov/create/clockwork/tfmg_cooling_fluid_bottle
 tfmg:cooling_fluid_bucket,Cooling Fluid Bucket,1024,judgement (loop with no entry)
-tfmg:copper_cable_hub,Copper Cable Hub,1871,recipe: circles_cogs:ov/create/clockwork/tfmg_copper_cable_hub
+tfmg:copper_cable_hub,Copper Cable Hub,1871,recipe: circles_cogs:ov/handmade/handmade_copper_cable_hub
 tfmg:copper_electrode,Copper Electrode,1152,recipe: tfmg:copper_electrode_from_storage_blocks_copper_stonecutting
 tfmg:copper_frame,Copper Frame,28,recipe: tfmg:crafting/materials/copper_frame
-tfmg:copper_grenade,Copper Grenade,4722,recipe: circles_cogs:ov/create/warfare/tfmg_copper_grenade
+tfmg:copper_grenade,Copper Grenade,4722,recipe: circles_cogs:ov/handmade/handmade_copper_grenade
 tfmg:copper_spool,Copper Spool,528,recipe: circles_cogs:ov/handmade/handmade_copper_spool
 tfmg:copper_sulfate,Copper Sulfate,161,recipe: tfmg:mixing/copper_sulfate
 tfmg:copper_truss,Copper Truss,76,recipe: circles_cogs:ov/create/clockwork/tfmg_copper_truss
 tfmg:copper_wire,Copper Wire,64,recipe: tfmg:copper_wire_from_ingots_copper_stonecutting
-tfmg:copycat_cable_block,Copycat Cable Block,1242,recipe: tfmg:crafting/materials/copycat_cable_block
-tfmg:crankshaft,Crankshaft,3455,recipe: circles_cogs:ov/create/clockwork/tfmg_crankshaft
+tfmg:copycat_cable_block,Copycat Cable Block,312,recipe: tfmg:crafting/materials/copycat_cable_block
+tfmg:crankshaft,Crankshaft,3391,recipe: circles_cogs:ov/handmade/handmade_crankshaft
 tfmg:creosote_bucket,Creosote Bucket,1024,judgement (loop with no entry)
 tfmg:crude_oil_bucket,Crude Oil Bucket,304,recipe: pack:pseudo/tfmg:crude_oil_bucket
 tfmg:crushed_raw_lithium,Crushed Raw Lithium,576,ProjectE default
@@ -23308,33 +23308,33 @@ tfmg:cyan_rebar_concrete_stairs,Cyan Rebar Concrete Stairs,16,recipe: pack:pseud
 tfmg:cyan_rebar_concrete_wall,Cyan Rebar Concrete Wall,16,recipe: pack:pseudo/colour/tfmg:cyan_rebar_concrete_wall
 tfmg:diagonal_cable_block,Diagonal Cable Block,19,recipe: tfmg:crafting/materials/diagonal_cable_block
 tfmg:diesel_bucket,Diesel Bucket,1024,judgement (loop with no entry)
-tfmg:diesel_engine_cylinder,Diesel Engine Cylinder,3487,recipe: circles_cogs:ov/create/clockwork/tfmg_diesel_engine_cylinder
+tfmg:diesel_engine_cylinder,Diesel Engine Cylinder,3487,recipe: circles_cogs:ov/handmade/handmade_diesel_engine_cylinder
 tfmg:electric_diode,Diode,4848,recipe: circles_cogs:ov/create/clockwork/tfmg_electric_diode
 tfmg:electric_measurement_block,Electric Measurement Block,2931,recipe: tfmg:crafting/materials/electric_measurement_block
-tfmg:electric_motor,Electric Motor,34327,recipe: tfmg:sequenced_assembly/motor
+tfmg:electric_motor,Electric Motor,29350,recipe: tfmg:sequenced_assembly/motor
 tfmg:electric_post,Electric Post,51,recipe: tfmg:crafting/materials/electric_post
-tfmg:electric_pump,Electric Pump,17537,recipe: tfmg:electric_pump
+tfmg:electric_pump,Electric Pump,17409,recipe: tfmg:electric_pump
 tfmg:electrical_switch,Electric Switch,4503,recipe: circles_cogs:ov/create/clockwork/tfmg_electrical_switch
-tfmg:electricians_wrench,Configuration Wrench,4153,recipe: circles_cogs:ov/create/clockwork/tfmg_electricians_wrench
+tfmg:electricians_wrench,Configuration Wrench,4153,recipe: circles_cogs:ov/handmade/handmade_electricians_wrench
 tfmg:electrode_holder,Electrode Holder,4527,recipe: circles_cogs:ov/create/clockwork/tfmg_electrode_holder
 tfmg:electromagnetic_coil,Electromagnetic Coil,1024,judgement (loop with no entry)
-tfmg:empty_circuit_board,Empty Circuit Board,3168,recipe: circles_cogs:ov/create/clockwork/tfmg_empty_circuit_board
+tfmg:empty_circuit_board,Empty Circuit Board,3040,recipe: circles_cogs:ov/handmade/handmade_empty_circuit_board
 tfmg:empty_spool,Empty Spool,16,recipe: tfmg:empty_spool_from_hardened_planks_stonecutting
 tfmg:engine_cylinder,Engine Cylinder,6595,recipe: circles_cogs:ov/handmade/handmade_engine_cylinder
-tfmg:engine_gearbox,Engine Gearbox,11793,recipe: circles_cogs:ov/create/clockwork/tfmg_engine_gearbox
-tfmg:etched_circuit_board,Etched Circuit Board,5233,recipe: tfmg:vat/etched_circuit_board
+tfmg:engine_gearbox,Engine Gearbox,10238,recipe: circles_cogs:ov/create/clockwork/tfmg_engine_gearbox
+tfmg:etched_circuit_board,Etched Circuit Board,5105,recipe: tfmg:vat/etched_circuit_board
 tfmg:ethylene_bucket,Ethylene Tank,1024,judgement (loop with no entry)
-tfmg:exhaust,Exhaust,613,recipe: circles_cogs:ov/create/clockwork/tfmg_exhaust
+tfmg:exhaust,Exhaust,613,recipe: circles_cogs:ov/handmade/handmade_exhaust
 tfmg:factory_floor,Factory Floor,128,recipe: tfmg:factory_floor_from_ingots_aluminum_stonecutting
 tfmg:fire_extinguisher,Fire Extinguisher,1175,recipe: circles_cogs:ov/create/clockwork/tfmg_fire_extinguisher
-tfmg:firebox,Firebox,5235,recipe: circles_cogs:ov/create/clockwork/tfmg_firebox
+tfmg:firebox,Firebox,2259,recipe: circles_cogs:ov/handmade/handmade_firebox
 tfmg:fireclay,Fireclay,336,recipe: circles_cogs:ov/create/clockwork/tfmg_fireclay
 tfmg:fireclay_ball,Fireclay Ball,32,judgement (raw material)
 tfmg:fireproof_brick,Fireproof Brick,32,recipe: tfmg:smelting/fireproof_brick
 tfmg:fireproof_brick_reinforcement,Fireproof Brick Reinforcement,128,recipe: tfmg:crafting/materials/fireproof_brick_reinforcement
 tfmg:fireproof_bricks,Fireproof Bricks,128,recipe: tfmg:crafting/materials/fireproof_bricks
-tfmg:fireproof_chemical_vat,Fireproof Chemical Vat,23144,recipe: circles_cogs:ov/create/clockwork/tfmg_fireproof_chemical_vat
-tfmg:flamethrower,Flamethrower,20162,recipe: tfmg:mechanical_crafting/flamethrower
+tfmg:fireproof_chemical_vat,Fireproof Chemical Vat,22888,recipe: circles_cogs:ov/create/clockwork/tfmg_fireproof_chemical_vat
+tfmg:flamethrower,Flamethrower,18479,recipe: tfmg:mechanical_crafting/flamethrower
 tfmg:flarestack,Flarestack,3433,recipe: circles_cogs:ov/handmade/handmade_flarestack
 tfmg:fossilstone,Fossilstone,2,judgement (raw material)
 tfmg:freezer,Freezer,18839,recipe: circles_cogs:ov/create/clockwork/tfmg_freezer
@@ -23343,9 +23343,9 @@ tfmg:galena,Galena,16,recipe: tfmg:galena_from_stone_types_galena_stonecutting
 tfmg:galena_pillar,Galena Pillar,16,recipe: tfmg:galena_pillar_from_stone_types_galena_stonecutting
 tfmg:gas_lamp,Gas Lamp,105,recipe: tfmg:crafting/materials/gas_lamp
 tfmg:gasoline_bucket,Gasoline Bucket,1024,judgement (loop with no entry)
-tfmg:generator,Generator,39144,recipe: tfmg:sequenced_assembly/generator
-tfmg:glass_cable_insulator,Glass Cable Insulator,12042,recipe: circles_cogs:ov/create/clockwork/tfmg_glass_cable_insulator
-tfmg:glass_insulator_segment,Glass Insulator Segment,2998,recipe: circles_cogs:ov/create/clockwork/tfmg_glass_insulator_segment
+tfmg:generator,Generator,33544,recipe: tfmg:sequenced_assembly/generator
+tfmg:glass_cable_insulator,Glass Cable Insulator,12039,recipe: circles_cogs:ov/handmade/handmade_glass_cable_insulator
+tfmg:glass_insulator_segment,Glass Insulator Segment,2997,recipe: circles_cogs:ov/handmade/handmade_glass_insulator_segment
 tfmg:golden_turbo,Golden Turbo,64,judgement (rarity fallback)
 tfmg:graphite_electrode,Graphite Electrode,1152,recipe: tfmg:graphite_electrode_from_storage_blocks_coal_coke_stonecutting
 tfmg:gray_caution_block,Gray Caution Block,64,recipe: tfmg:gray_caution_block_from_ingots_aluminum_stonecutting
@@ -23369,14 +23369,14 @@ tfmg:green_rebar_concrete_slab,Green Rebar Concrete Slab,8,recipe: pack:pseudo/c
 tfmg:green_rebar_concrete_stairs,Green Rebar Concrete Stairs,16,recipe: pack:pseudo/colour/tfmg:green_rebar_concrete_stairs
 tfmg:green_rebar_concrete_wall,Green Rebar Concrete Wall,16,recipe: pack:pseudo/colour/tfmg:green_rebar_concrete_wall
 tfmg:hardened_planks,Hardened Planks,16,judgement (loop with no entry)
-tfmg:heavy_cable_hub,Heavy Cable Hub,1751,recipe: circles_cogs:ov/create/clockwork/tfmg_heavy_cable_hub
+tfmg:heavy_cable_hub,Heavy Cable Hub,264,recipe: circles_cogs:ov/handmade/handmade_heavy_cable_hub
 tfmg:heavy_casing_door,Heavy Casing Door,146,recipe: tfmg:crafting/materials/heavy_casing_door
-tfmg:heavy_electric_motor,Heavy Electric Motor,70939,recipe: tfmg:sequenced_assembly/heavy_motor
+tfmg:heavy_electric_motor,Heavy Electric Motor,60652,recipe: tfmg:sequenced_assembly/heavy_motor
 tfmg:heavy_encased_aluminum_cogwheel,Heavy Encased Aluminum Cogwheel,921,recipe: pack:pseudo/tfmg:heavy_encased_aluminum_cogwheel
 tfmg:heavy_encased_cogwheel,Heavy Encased Cogwheel,156,recipe: pack:pseudo/tfmg:heavy_encased_cogwheel
-tfmg:heavy_encased_large_aluminum_cogwheel,Heavy Encased Large Aluminum Cogwheel,1762,recipe: pack:pseudo/tfmg:heavy_encased_large_aluminum_cogwheel
+tfmg:heavy_encased_large_aluminum_cogwheel,Heavy Encased Large Aluminum Cogwheel,1049,recipe: pack:pseudo/tfmg:heavy_encased_large_aluminum_cogwheel
 tfmg:heavy_encased_large_cogwheel,Heavy Encased Large Cogwheel,164,recipe: pack:pseudo/tfmg:heavy_encased_large_cogwheel
-tfmg:heavy_encased_large_steel_cogwheel,Heavy Encased Large Steel Cogwheel,1698,recipe: pack:pseudo/tfmg:heavy_encased_large_steel_cogwheel
+tfmg:heavy_encased_large_steel_cogwheel,Heavy Encased Large Steel Cogwheel,969,recipe: pack:pseudo/tfmg:heavy_encased_large_steel_cogwheel
 tfmg:heavy_encased_shaft,Heavy Encased Shaft,148,recipe: pack:pseudo/tfmg:heavy_encased_shaft
 tfmg:heavy_encased_steel_cogwheel,Heavy Encased Steel Cogwheel,905,recipe: pack:pseudo/tfmg:heavy_encased_steel_cogwheel
 tfmg:heavy_machinery_casing,Heavy Machinery Casing,144,recipe: tfmg:item_application/heavy_machinery_casing
@@ -23388,29 +23388,29 @@ tfmg:hydrogen_bucket,Hydrogen Tank,1024,judgement (loop with no entry)
 tfmg:industrial_aluminum_casing,Aluminum Casing,208,recipe: tfmg:item_application/aluminum_casing
 tfmg:industrial_encased_aluminum_cogwheel,Industrial Encased Aluminum Cogwheel,905,recipe: pack:pseudo/tfmg:industrial_encased_aluminum_cogwheel
 tfmg:industrial_encased_cogwheel,Industrial Encased Cogwheel,140,recipe: pack:pseudo/tfmg:industrial_encased_cogwheel
-tfmg:industrial_encased_large_aluminum_cogwheel,Industrial Encased Large Aluminum Cogwheel,1746,recipe: pack:pseudo/tfmg:industrial_encased_large_aluminum_cogwheel
+tfmg:industrial_encased_large_aluminum_cogwheel,Industrial Encased Large Aluminum Cogwheel,1033,recipe: pack:pseudo/tfmg:industrial_encased_large_aluminum_cogwheel
 tfmg:industrial_encased_large_cogwheel,Industrial Encased Large Cogwheel,148,recipe: pack:pseudo/tfmg:industrial_encased_large_cogwheel
-tfmg:industrial_encased_large_steel_cogwheel,Industrial Encased Large Steel Cogwheel,1682,recipe: pack:pseudo/tfmg:industrial_encased_large_steel_cogwheel
+tfmg:industrial_encased_large_steel_cogwheel,Industrial Encased Large Steel Cogwheel,953,recipe: pack:pseudo/tfmg:industrial_encased_large_steel_cogwheel
 tfmg:industrial_encased_shaft,Industrial Encased Shaft,132,recipe: pack:pseudo/tfmg:industrial_encased_shaft
 tfmg:industrial_encased_steel_cogwheel,Industrial Encased Steel Cogwheel,889,recipe: pack:pseudo/tfmg:industrial_encased_steel_cogwheel
-tfmg:industrial_mixer,Industrial Mixer,22062,recipe: circles_cogs:ov/create/clockwork/tfmg_industrial_mixer
+tfmg:industrial_mixer,Industrial Mixer,18222,recipe: circles_cogs:ov/create/clockwork/tfmg_industrial_mixer
 tfmg:industrial_pipe,Industrial Pipe,8,recipe: tfmg:industrial_pipe_from_ingots_steel_stonecutting
 tfmg:kerosene_bucket,Kerosene Bucket,1024,judgement (loop with no entry)
 tfmg:laminated_magnetic_alloy_block,Laminated Magnetic Alloy Block,12402,recipe: tfmg:laminated_magnetic_alloy_block
-tfmg:large_aluminum_cogwheel,Large Aluminum Cogwheel,1618,recipe: circles_cogs:ov/create/clockwork/tfmg_large_aluminum_cogwheel
+tfmg:large_aluminum_cogwheel,Large Aluminum Cogwheel,905,recipe: circles_cogs:ov/handmade/handmade_large_aluminum_cogwheel
 tfmg:large_coil,Large Coil,12930,recipe: tfmg:winding/large_coil
-tfmg:large_engine,Large Engine,38183,recipe: tfmg:mechanical_crafting/large_engine
-tfmg:large_pumpjack_hammer_connector,Large Pumpjack Hammer Connector,1620,recipe: circles_cogs:ov/create/clockwork/tfmg_large_pumpjack_hammer_connector
-tfmg:large_pumpjack_hammer_head,Large Pumpjack Hammer Head,1908,recipe: circles_cogs:ov/create/clockwork/tfmg_large_pumpjack_hammer_head
+tfmg:large_engine,Large Engine,31962,recipe: tfmg:mechanical_crafting/large_engine
+tfmg:large_pumpjack_hammer_connector,Large Pumpjack Hammer Connector,1620,recipe: circles_cogs:ov/handmade/handmade_large_pumpjack_hammer_connector
+tfmg:large_pumpjack_hammer_head,Large Pumpjack Hammer Head,1972,recipe: circles_cogs:ov/handmade/handmade_large_pumpjack_hammer_head
 tfmg:large_pumpjack_hammer_part,Large Pumpjack Hammer Part,288,recipe: tfmg:large_pumpjack_hammer_part_from_storage_blocks_steel_stonecutting
-tfmg:large_steel_cogwheel,Large Steel Cogwheel,1554,recipe: circles_cogs:ov/create/clockwork/tfmg_large_steel_cogwheel
-tfmg:large_switch,Large Switch,13585,recipe: circles_cogs:ov/create/clockwork/tfmg_large_switch
+tfmg:large_steel_cogwheel,Large Steel Cogwheel,825,recipe: circles_cogs:ov/handmade/handmade_large_steel_cogwheel
+tfmg:large_switch,Large Switch,12030,recipe: circles_cogs:ov/create/clockwork/tfmg_large_switch
 tfmg:layered_bauxite,Layered Bauxite,16,recipe: tfmg:layered_bauxite_from_stone_types_bauxite_stonecutting
 tfmg:layered_galena,Layered Galena,16,recipe: tfmg:layered_galena_from_stone_types_galena_stonecutting
 tfmg:lead_axe,Lead Axe,4519,recipe: circles_cogs:ov/create/warfare/tfmg_lead_axe
 tfmg:lead_bars,Lead Bars,128,recipe: tfmg:lead_bars_from_ingots_lead_stonecutting
 tfmg:lead_block,Block of Lead,4608,recipe: circles_cogs:ov/foundry/pack/tfmg_lead_block
-tfmg:lead_flywheel,Lead Flywheel,7076,recipe: circles_cogs:ov/create/clockwork/tfmg_lead_flywheel
+tfmg:lead_flywheel,Lead Flywheel,7076,recipe: circles_cogs:ov/handmade/handmade_lead_flywheel
 tfmg:lead_frame,Lead Frame,113,recipe: tfmg:crafting/materials/lead_frame
 tfmg:lead_hoe,Lead Hoe,4007,recipe: circles_cogs:ov/create/warfare/tfmg_lead_hoe
 tfmg:lead_ingot,Lead Ingot,512,ProjectE default
@@ -23420,7 +23420,7 @@ tfmg:lead_pickaxe,Lead Pickaxe,4519,recipe: circles_cogs:ov/create/warfare/tfmg_
 tfmg:lead_sheet,Lead Sheet,512,recipe: circles_cogs:ov/foundry/cast/sturdy_sheet_lead
 tfmg:lead_shovel,Lead Shovel,3495,recipe: circles_cogs:ov/create/warfare/tfmg_lead_shovel
 tfmg:lead_sword,Lead Sword,4003,recipe: circles_cogs:ov/create/warfare/tfmg_lead_sword
-tfmg:lead_truss,Lead Truss,843,recipe: circles_cogs:ov/create/clockwork/tfmg_lead_truss
+tfmg:lead_truss,Lead Truss,99,recipe: circles_cogs:ov/handmade/handmade_lead_truss
 tfmg:light_blue_caution_block,Light Blue Caution Block,64,recipe: tfmg:light_blue_caution_block_from_ingots_aluminum_stonecutting
 tfmg:light_blue_concrete,Light Blue Concrete,4,recipe: pack:pseudo/colour/tfmg:light_blue_concrete
 tfmg:light_blue_concrete_slab,Light Blue Concrete Slab,2,recipe: pack:pseudo/colour/tfmg:light_blue_concrete_slab
@@ -23431,7 +23431,7 @@ tfmg:light_blue_rebar_concrete,Light Blue Rebar Concrete,16,recipe: pack:pseudo/
 tfmg:light_blue_rebar_concrete_slab,Light Blue Rebar Concrete Slab,8,recipe: pack:pseudo/colour/tfmg:light_blue_rebar_concrete_slab
 tfmg:light_blue_rebar_concrete_stairs,Light Blue Rebar Concrete Stairs,16,recipe: pack:pseudo/colour/tfmg:light_blue_rebar_concrete_stairs
 tfmg:light_blue_rebar_concrete_wall,Light Blue Rebar Concrete Wall,16,recipe: pack:pseudo/colour/tfmg:light_blue_rebar_concrete_wall
-tfmg:light_bulb,Light Bulb,1672,recipe: circles_cogs:ov/create/clockwork/tfmg_light_bulb
+tfmg:light_bulb,Light Bulb,1672,recipe: circles_cogs:ov/handmade/handmade_light_bulb
 tfmg:light_gray_caution_block,Light Gray Caution Block,64,recipe: tfmg:light_gray_caution_block_from_ingots_aluminum_stonecutting
 tfmg:light_gray_concrete,Light Gray Concrete,4,recipe: pack:pseudo/colour/tfmg:light_gray_concrete
 tfmg:light_gray_concrete_slab,Light Gray Concrete Slab,2,recipe: pack:pseudo/colour/tfmg:light_gray_concrete_slab
@@ -23473,15 +23473,15 @@ tfmg:liquid_red_concrete_bucket,Liquid Red Concrete Bucket,256,recipe: pack:pseu
 tfmg:liquid_silicon_bucket,Liquid Silicon Bucket,6656,recipe: pack:pseudo/tfmg:liquid_silicon_bucket
 tfmg:liquid_white_concrete_bucket,Liquid White Concrete Bucket,256,recipe: pack:pseudo/colour/tfmg:liquid_white_concrete_bucket
 tfmg:liquid_yellow_concrete_bucket,Liquid Yellow Concrete Bucket,256,recipe: pack:pseudo/colour/tfmg:liquid_yellow_concrete_bucket
-tfmg:lithium_blade,Lithium Blade,14670,recipe: circles_cogs:ov/create/warfare/tfmg_lithium_blade
+tfmg:lithium_blade,Lithium Blade,14542,recipe: circles_cogs:ov/handmade/handmade_lithium_blade
 tfmg:lithium_block,Block of Lithium,3456,recipe: circles_cogs:ov/foundry/pack/tfmg_lithium_block
-tfmg:lithium_charge,Lithium Charge,4319,recipe: circles_cogs:ov/create/warfare/tfmg_lithium_charge
+tfmg:lithium_charge,Lithium Charge,4319,recipe: circles_cogs:ov/handmade/handmade_lithium_charge
 tfmg:lithium_ingot,Lithium Ingot,384,ProjectE default
 tfmg:lithium_nugget,Lithium Nugget,42,ProjectE default
-tfmg:lithium_torch,Lithium Torch,128,recipe: circles_cogs:ov/create/clockwork/tfmg_lithium_torch
+tfmg:lithium_torch,Lithium Torch,128,recipe: circles_cogs:ov/handmade/handmade_lithium_torch
 tfmg:lpg_bucket,Lpg Tank,1024,judgement (loop with no entry)
 tfmg:lubrication_oil_bucket,Lubrication Oil Bucket,1024,judgement (loop with no entry)
-tfmg:machine_input,Machine Input,8808,recipe: circles_cogs:ov/handmade/handmade_machine_input
+tfmg:machine_input,Machine Input,7253,recipe: circles_cogs:ov/handmade/handmade_machine_input
 tfmg:magenta_caution_block,Magenta Caution Block,64,recipe: tfmg:magenta_caution_block_from_ingots_aluminum_stonecutting
 tfmg:magenta_concrete,Magenta Concrete,4,recipe: pack:pseudo/colour/tfmg:magenta_concrete
 tfmg:magenta_concrete_slab,Magenta Concrete Slab,2,recipe: pack:pseudo/colour/tfmg:magenta_concrete_slab
@@ -23495,33 +23495,33 @@ tfmg:magenta_rebar_concrete_wall,Magenta Rebar Concrete Wall,16,recipe: pack:pse
 tfmg:magnet,Magnet,1378,recipe: tfmg:polarizing/magnet
 tfmg:magnetic_alloy_ingot,Magnetic Alloy Ingot,1378,recipe: tfmg:mixing/magnetic_alloy
 tfmg:magnetic_alloy_sheet,Magnetic Alloy Sheet,1378,recipe: tfmg:pressing/magnetic_alloy_ingot
-tfmg:metal_smokestack,Metal Smokestack,16,recipe: circles_cogs:ov/create/clockwork/tfmg_metal_smokestack
-tfmg:mixer_blade,Mixer Blade,1188,recipe: circles_cogs:ov/create/clockwork/tfmg_mixer_blade
-tfmg:modern_light,Light Panel,4669,recipe: circles_cogs:ov/create/clockwork/tfmg_modern_light
+tfmg:metal_smokestack,Metal Smokestack,16,recipe: circles_cogs:ov/handmade/handmade_metal_smokestack
+tfmg:mixer_blade,Mixer Blade,1188,recipe: circles_cogs:ov/handmade/handmade_mixer_blade
+tfmg:modern_light,Light Panel,4669,recipe: circles_cogs:ov/handmade/handmade_modern_light
 tfmg:molten_plastic_bucket,Molten Plastic Bucket,1024,judgement (loop with no entry)
 tfmg:molten_slag_bucket,Molten Slag Bucket,1024,judgement (loop with no entry)
 tfmg:molten_steel_bucket,Molten Steel Bucket,972,recipe: pack:pseudo/tfmg:molten_steel_bucket
 tfmg:multimeter,Multimeter,3507,recipe: circles_cogs:ov/create/clockwork/tfmg_multimeter
 tfmg:n_semiconductor,N-Semiconductor,576,recipe: tfmg:mixing/n_semiconductor
-tfmg:napalm_bomb,Napalm Bomb,4127,recipe: circles_cogs:ov/create/warfare/tfmg_napalm_bomb
+tfmg:napalm_bomb,Napalm Bomb,16,judgement (loop with no entry)
 tfmg:napalm_bucket,Napalm Bucket,1024,judgement (loop with no entry)
 tfmg:napalm_potato,Napalm Potato,64,judgement (loop with no entry)
 tfmg:naphtha_bucket,Naphtha Bucket,1024,judgement (loop with no entry)
 tfmg:neon_bucket,Neon Tank,1024,judgement (loop with no entry)
-tfmg:neon_tube,Neon Tube,886,recipe: circles_cogs:ov/create/clockwork/tfmg_neon_tube
+tfmg:neon_tube,Neon Tube,16,judgement (loop with no entry)
 tfmg:nickel_bars,Nickel Bars,256,recipe: tfmg:nickel_bars_from_ingots_nickel_stonecutting
 tfmg:nickel_block,Block of Nickel,9216,recipe: circles_cogs:ov/foundry/pack/tfmg_nickel_block
-tfmg:nickel_flywheel,Nickel Flywheel,11172,recipe: circles_cogs:ov/create/clockwork/tfmg_nickel_flywheel
+tfmg:nickel_flywheel,Nickel Flywheel,11172,recipe: circles_cogs:ov/handmade/handmade_nickel_flywheel
 tfmg:nickel_frame,Nickel Frame,227,recipe: tfmg:crafting/materials/nickel_frame
 tfmg:nickel_ingot,Nickel Ingot,1024,ProjectE default
 tfmg:nickel_ladder,Nickel Ladder,512,recipe: tfmg:nickel_ladder_from_ingots_nickel_stonecutting
 tfmg:nickel_nugget,Nickel Nugget,113,ProjectE default
 tfmg:nickel_sheet,Nickel Sheet,1024,recipe: circles_cogs:ov/foundry/cast/sturdy_sheet_nickel
-tfmg:nickel_truss,Nickel Truss,943,recipe: circles_cogs:ov/create/clockwork/tfmg_nickel_truss
+tfmg:nickel_truss,Nickel Truss,199,recipe: circles_cogs:ov/handmade/handmade_nickel_truss
 tfmg:nitrate_dust,Nitrate Dust,32,judgement (loop with no entry)
-tfmg:oil_can,Oil Can,334,recipe: circles_cogs:ov/create/clockwork/tfmg_oil_can
+tfmg:oil_can,Oil Can,334,recipe: circles_cogs:ov/handmade/handmade_oil_can
 tfmg:oil_deposit,Oil Deposit,16,judgement (rarity fallback)
-tfmg:oil_hammer,Oil Hammer,1588,recipe: circles_cogs:ov/create/clockwork/tfmg_oil_hammer
+tfmg:oil_hammer,Oil Hammer,1556,recipe: circles_cogs:ov/handmade/handmade_oil_hammer
 tfmg:orange_caution_block,Orange Caution Block,64,recipe: tfmg:orange_caution_block_from_ingots_aluminum_stonecutting
 tfmg:orange_concrete,Orange Concrete,4,recipe: pack:pseudo/colour/tfmg:orange_concrete
 tfmg:orange_concrete_slab,Orange Concrete Slab,2,recipe: pack:pseudo/colour/tfmg:orange_concrete_slab
@@ -23543,13 +23543,13 @@ tfmg:pink_rebar_concrete,Pink Rebar Concrete,16,recipe: pack:pseudo/colour/tfmg:
 tfmg:pink_rebar_concrete_slab,Pink Rebar Concrete Slab,8,recipe: pack:pseudo/colour/tfmg:pink_rebar_concrete_slab
 tfmg:pink_rebar_concrete_stairs,Pink Rebar Concrete Stairs,16,recipe: pack:pseudo/colour/tfmg:pink_rebar_concrete_stairs
 tfmg:pink_rebar_concrete_wall,Pink Rebar Concrete Wall,16,recipe: pack:pseudo/colour/tfmg:pink_rebar_concrete_wall
-tfmg:pipe_bomb,Pipe Bomb,2125,recipe: circles_cogs:ov/create/warfare/tfmg_pipe_bomb
+tfmg:pipe_bomb,Pipe Bomb,2125,recipe: circles_cogs:ov/handmade/handmade_pipe_bomb
 tfmg:plastic_block,Block of Plastic,576,recipe: circles_cogs:ov/foundry/pack/tfmg_plastic_block
-tfmg:plastic_fluid_valve,Plastic Fluid Valve,3975,recipe: circles_cogs:ov/handmade/handmade_plastic_fluid_valve
-tfmg:plastic_mechanical_pump,Plastic Mechanical Pump,3732,recipe: circles_cogs:ov/handmade/handmade_plastic_mechanical_pump
-tfmg:plastic_pipe,Plastic Pipe,743,recipe: circles_cogs:ov/create/clockwork/tfmg_plastic_pipe
+tfmg:plastic_fluid_valve,Plastic Fluid Valve,3279,recipe: circles_cogs:ov/handmade/handmade_plastic_fluid_valve
+tfmg:plastic_mechanical_pump,Plastic Mechanical Pump,3036,recipe: circles_cogs:ov/handmade/handmade_plastic_mechanical_pump
+tfmg:plastic_pipe,Plastic Pipe,48,recipe: circles_cogs:ov/handmade/handmade_plastic_pipe
 tfmg:plastic_sheet,Plastic Sheet,64,judgement (loop with no entry)
-tfmg:plastic_smart_fluid_pipe,Plastic Smart Fluid Pipe,4219,recipe: circles_cogs:ov/create/clockwork/tfmg_plastic_smart_fluid_pipe
+tfmg:plastic_smart_fluid_pipe,Plastic Smart Fluid Pipe,3523,recipe: circles_cogs:ov/handmade/handmade_plastic_smart_fluid_pipe
 tfmg:polarizer,Polarizer,6231,recipe: circles_cogs:ov/create/clockwork/tfmg_polarizer
 tfmg:polished_cut_bauxite,Polished Cut Bauxite,16,recipe: tfmg:polished_cut_bauxite_from_stone_types_bauxite_stonecutting
 tfmg:polished_cut_bauxite_slab,Polished Cut Bauxite Slab,8,recipe: tfmg:polished_cut_bauxite_slab_from_stone_types_bauxite_stonecutting
@@ -23562,11 +23562,11 @@ tfmg:polished_cut_galena_wall,Polished Cut Galena Wall,16,recipe: create_dragons
 tfmg:potentiometer,Potentiometer,16,judgement (loop with no entry)
 tfmg:propane_bucket,Propane Tank,1024,judgement (loop with no entry)
 tfmg:propylene_bucket,Propylene Tank,1024,judgement (loop with no entry)
-tfmg:pumpjack_base,Pumpjack Base,21888,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_base
-tfmg:pumpjack_crank,Pumpjack Crank,10272,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_crank
-tfmg:pumpjack_hammer,Pumpjack Hammer Holder,3037,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_hammer
-tfmg:pumpjack_hammer_connector,Pumpjack Hammer Connector,1620,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_hammer_connector
-tfmg:pumpjack_hammer_head,Pumpjack Hammer Head,1908,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_hammer_head
+tfmg:pumpjack_base,Pumpjack Base,18777,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_base
+tfmg:pumpjack_crank,Pumpjack Crank,8716,recipe: circles_cogs:ov/create/clockwork/tfmg_pumpjack_crank
+tfmg:pumpjack_hammer,Pumpjack Hammer Holder,1536,recipe: circles_cogs:ov/handmade/handmade_pumpjack_hammer
+tfmg:pumpjack_hammer_connector,Pumpjack Hammer Connector,1620,recipe: circles_cogs:ov/handmade/handmade_pumpjack_hammer_connector
+tfmg:pumpjack_hammer_head,Pumpjack Hammer Head,1908,recipe: circles_cogs:ov/handmade/handmade_pumpjack_hammer_head
 tfmg:pumpjack_hammer_part,Pumpjack Hammer Part,288,recipe: tfmg:pumpjack_hammer_part_from_storage_blocks_steel_stonecutting
 tfmg:purple_caution_block,Purple Caution Block,64,recipe: tfmg:purple_caution_block_from_ingots_aluminum_stonecutting
 tfmg:purple_concrete,Purple Concrete,4,recipe: pack:pseudo/colour/tfmg:purple_concrete
@@ -23578,7 +23578,7 @@ tfmg:purple_rebar_concrete,Purple Rebar Concrete,16,recipe: pack:pseudo/colour/t
 tfmg:purple_rebar_concrete_slab,Purple Rebar Concrete Slab,8,recipe: pack:pseudo/colour/tfmg:purple_rebar_concrete_slab
 tfmg:purple_rebar_concrete_stairs,Purple Rebar Concrete Stairs,16,recipe: pack:pseudo/colour/tfmg:purple_rebar_concrete_stairs
 tfmg:purple_rebar_concrete_wall,Purple Rebar Concrete Wall,16,recipe: pack:pseudo/colour/tfmg:purple_rebar_concrete_wall
-tfmg:quad_potato_cannon,Quad Potato Cannon,20679,recipe: tfmg:mechanical_crafting/quad_potato_cannon
+tfmg:quad_potato_cannon,Quad Potato Cannon,17568,recipe: tfmg:mechanical_crafting/quad_potato_cannon
 tfmg:radial_engine,Radial Engine,3259,recipe: circles_cogs:ov/handmade/handmade_radial_engine
 tfmg:raw_lead,Raw Lead,683,ProjectE default
 tfmg:raw_lead_block,Block of Raw Lead,6147,ProjectE default
@@ -23613,10 +23613,10 @@ tfmg:rotor,Rotor,14580,recipe: tfmg:mechanical_crafting/rotor
 tfmg:rubber_sheet,Rubber Sheet,16,recipe: tfmg:vat/rubber
 tfmg:rusted_blast_furnace_reinforcement,Rusted Blast Furnace Reinforcement,244,recipe: tfmg:crafting/materials/rusted_blast_furnace_reinforcement
 tfmg:screw,Screws,16,recipe: tfmg:screw_from_ingots_steel_stonecutting
-tfmg:screwdriver,Screwdriver,160,recipe: circles_cogs:ov/create/clockwork/tfmg_screwdriver
-tfmg:segmented_display,Segmented Display,3165,recipe: circles_cogs:ov/create/clockwork/tfmg_segmented_display
+tfmg:screwdriver,Screwdriver,160,recipe: circles_cogs:ov/handmade/handmade_screwdriver
+tfmg:segmented_display,Segmented Display,3133,recipe: circles_cogs:ov/create/clockwork/tfmg_segmented_display
 tfmg:silicon_ingot,Silicon Ingot,576,recipe: tfmg:casting/silicon
-tfmg:simple_engine_cylinder,Simple Engine Cylinder,4259,recipe: circles_cogs:ov/create/clockwork/tfmg_simple_engine_cylinder
+tfmg:simple_engine_cylinder,Simple Engine Cylinder,4259,recipe: circles_cogs:ov/handmade/handmade_simple_engine_cylinder
 tfmg:simple_large_engine,Simple Large Engine,1112,recipe: tfmg:mechanical_crafting/simple_large_engine
 tfmg:slag,Slag,8,recipe: tfmg:crushing/slag_block
 tfmg:slag_block,Block of Slag,16,judgement (loop with no entry)
@@ -23634,49 +23634,49 @@ tfmg:stator,Stator,3358,recipe: tfmg:mechanical_crafting/stator
 tfmg:steel_axe,Steel Axe,3175,recipe: circles_cogs:ov/create/warfare/tfmg_steel_axe
 tfmg:steel_bars,Steel Bars,16,recipe: tfmg:steel_bars_from_ingots_steel_stonecutting
 tfmg:steel_block,Block of Steel,576,recipe: pack:unify/c:storage_blocks/steel/tfmg:steel_block
-tfmg:steel_cable_hub,Steel Cable Hub,1690,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_cable_hub
+tfmg:steel_cable_hub,Steel Cable Hub,1690,recipe: circles_cogs:ov/handmade/handmade_steel_cable_hub
 tfmg:steel_casing,Steel Casing,80,recipe: tfmg:item_application/steel_casing
-tfmg:steel_casing_cable_hub,Steel Casing Cable Hub,1719,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_casing_cable_hub
+tfmg:steel_casing_cable_hub,Steel Casing Cable Hub,232,recipe: circles_cogs:ov/handmade/handmade_steel_casing_cable_hub
 tfmg:steel_chemical_vat,Steel Chemical Vat,3353,recipe: circles_cogs:ov/handmade/handmade_steel_chemical_vat
-tfmg:steel_cogwheel,Steel Cogwheel,761,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_cogwheel
+tfmg:steel_cogwheel,Steel Cogwheel,761,recipe: circles_cogs:ov/handmade/handmade_steel_cogwheel
 tfmg:steel_distillation_controller,Steel Distillation Controller,2960,recipe: circles_cogs:ov/create/clockwork/distillation_controller_showpiece
 tfmg:steel_distillation_output,Steel Distillation Output,7815,recipe: circles_cogs:ov/handmade/handmade_steel_distillation_output
 tfmg:steel_door,Steel Door,82,recipe: tfmg:crafting/materials/steel_door
 tfmg:steel_encased_aluminum_cogwheel,Steel Encased Aluminum Cogwheel,857,recipe: pack:pseudo/tfmg:steel_encased_aluminum_cogwheel
 tfmg:steel_encased_cogwheel,Steel Encased Cogwheel,92,recipe: pack:pseudo/tfmg:steel_encased_cogwheel
-tfmg:steel_encased_large_aluminum_cogwheel,Steel Encased Large Aluminum Cogwheel,1698,recipe: pack:pseudo/tfmg:steel_encased_large_aluminum_cogwheel
+tfmg:steel_encased_large_aluminum_cogwheel,Steel Encased Large Aluminum Cogwheel,985,recipe: pack:pseudo/tfmg:steel_encased_large_aluminum_cogwheel
 tfmg:steel_encased_large_cogwheel,Steel Encased Large Cogwheel,100,recipe: pack:pseudo/tfmg:steel_encased_large_cogwheel
-tfmg:steel_encased_large_steel_cogwheel,Steel Encased Large Steel Cogwheel,1634,recipe: pack:pseudo/tfmg:steel_encased_large_steel_cogwheel
+tfmg:steel_encased_large_steel_cogwheel,Steel Encased Large Steel Cogwheel,905,recipe: pack:pseudo/tfmg:steel_encased_large_steel_cogwheel
 tfmg:steel_encased_shaft,Steel Encased Shaft,84,recipe: pack:pseudo/tfmg:steel_encased_shaft
 tfmg:steel_encased_steel_cogwheel,Steel Encased Steel Cogwheel,841,recipe: pack:pseudo/tfmg:steel_encased_steel_cogwheel
-tfmg:steel_fluid_tank,Steel Fluid Tank,1555,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_fluid_tank
+tfmg:steel_fluid_tank,Steel Fluid Tank,1555,recipe: circles_cogs:ov/handmade/handmade_steel_fluid_tank
 tfmg:steel_fluid_valve,Steel Fluid Valve,4023,recipe: circles_cogs:ov/handmade/handmade_steel_fluid_valve
-tfmg:steel_flywheel,Steel Flywheel,3492,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_flywheel
+tfmg:steel_flywheel,Steel Flywheel,3492,recipe: circles_cogs:ov/handmade/handmade_steel_flywheel
 tfmg:steel_frame,Steel Frame,14,recipe: tfmg:crafting/materials/steel_frame
 tfmg:steel_gearbox,Steel Gearbox,3188,recipe: tfmg:crafting/materials/steel_gearbox
 tfmg:steel_hoe,Steel Hoe,3111,recipe: circles_cogs:ov/create/warfare/tfmg_steel_hoe
 tfmg:steel_ingot,Steel Ingot,64,recipe: pack:unify/c:ingots/steel/tfmg:steel_ingot
 tfmg:steel_ladder,Steel Ladder,32,recipe: tfmg:steel_ladder_from_ingots_steel_stonecutting
 tfmg:steel_mechanical_pump,Steel Mechanical Pump,3780,recipe: circles_cogs:ov/handmade/handmade_steel_mechanical_pump
-tfmg:steel_mechanism,Steel Mechanism,8659,recipe: tfmg:sequenced_assembly/steel_mechanism
+tfmg:steel_mechanism,Steel Mechanism,7104,recipe: tfmg:sequenced_assembly/steel_mechanism
 tfmg:steel_nugget,Steel Nugget,7,recipe: pack:unify/c:nuggets/steel/tfmg:steel_nugget
 tfmg:steel_pickaxe,Steel Pickaxe,3175,recipe: circles_cogs:ov/create/warfare/tfmg_steel_pickaxe
 tfmg:steel_pipe,Steel Pipe,791,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_pipe
 tfmg:steel_scaffolding,Steel Scaffolding,32,recipe: tfmg:steel_scaffolding_from_ingots_steel_stonecutting
 tfmg:steel_shovel,Steel Shovel,3047,recipe: circles_cogs:ov/create/warfare/tfmg_steel_shovel
-tfmg:steel_smart_fluid_pipe,Steel Smart Fluid Pipe,4331,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_smart_fluid_pipe
+tfmg:steel_smart_fluid_pipe,Steel Smart Fluid Pipe,4331,recipe: circles_cogs:ov/handmade/handmade_steel_smart_fluid_pipe
 tfmg:steel_sword,Steel Sword,3107,recipe: circles_cogs:ov/create/warfare/tfmg_steel_sword
 tfmg:steel_trapdoor,Steel Trapdoor,192,recipe: tfmg:crafting/materials/steel_trapdoor
-tfmg:steel_truss,Steel Truss,756,recipe: circles_cogs:ov/create/clockwork/tfmg_steel_truss
+tfmg:steel_truss,Steel Truss,12,recipe: circles_cogs:ov/handmade/handmade_steel_truss
 tfmg:steel_vertical_gearbox,Steel Vertical Gearbox,16,judgement (rarity fallback)
 tfmg:sulfur,Sulfur,64,judgement (raw material)
 tfmg:sulfuric_acid_bucket,Sulfuric Acid Bucket,323,recipe: pack:pseudo/tfmg:sulfuric_acid_bucket
-tfmg:surface_scanner,Surface Scanner,20079,recipe: tfmg:crafting/materials/surface_scanner
+tfmg:surface_scanner,Surface Scanner,16968,recipe: tfmg:crafting/materials/surface_scanner
 tfmg:synthetic_leather,Synthetic Leather,16,recipe: tfmg:pressing/synthetic_leather
 tfmg:synthetic_string,Synthetic String,4,recipe: tfmg:synthetic_string_from_ingots_rubber_stonecutting
 tfmg:thermite_grenade,Thermite Grenade,1490,recipe: circles_cogs:ov/handmade/handmade_thermite_grenade
 tfmg:thermite_powder,Thermite Powder,340,recipe: tfmg:mixing/thermite
-tfmg:traffic_light,Traffic Light,13296,recipe: tfmg:crafting/materials/traffic_light
+tfmg:traffic_light,Traffic Light,13168,recipe: tfmg:crafting/materials/traffic_light
 tfmg:transformer,Transformer,8122,recipe: tfmg:crafting/materials/transformer
 tfmg:transistor,Transistor,595,recipe: tfmg:sequenced_assembly/transistor
 tfmg:turbine_blade,Turbine Blade,2052,recipe: tfmg:crafting/turbine_blade
@@ -23695,7 +23695,7 @@ tfmg:white_rebar_concrete,White Rebar Concrete,16,recipe: pack:pseudo/colour/tfm
 tfmg:white_rebar_concrete_slab,White Rebar Concrete Slab,8,recipe: pack:pseudo/colour/tfmg:white_rebar_concrete_slab
 tfmg:white_rebar_concrete_stairs,White Rebar Concrete Stairs,16,recipe: pack:pseudo/colour/tfmg:white_rebar_concrete_stairs
 tfmg:white_rebar_concrete_wall,White Rebar Concrete Wall,16,recipe: pack:pseudo/colour/tfmg:white_rebar_concrete_wall
-tfmg:winding_machine,Winding Machine,9000,recipe: tfmg:crafting/materials/winding_machine
+tfmg:winding_machine,Winding Machine,7445,recipe: tfmg:crafting/materials/winding_machine
 tfmg:yellow_caution_block,Yellow Caution Block,64,recipe: tfmg:yellow_caution_block_from_ingots_aluminum_stonecutting
 tfmg:yellow_concrete,Yellow Concrete,4,recipe: pack:pseudo/colour/tfmg:yellow_concrete
 tfmg:yellow_concrete_slab,Yellow Concrete Slab,2,recipe: pack:pseudo/colour/tfmg:yellow_concrete_slab

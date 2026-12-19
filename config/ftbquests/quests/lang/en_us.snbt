@@ -2399,7 +2399,7 @@
 	quest.4C5AC645EB87A075.quest_desc: ["A chemical vat with three graphite electrodes becomes an arc furnace. Graphite electrodes are cut from blocks of coal coke at the stonecutter.", "It melts crushed iron, limesand, and coal coke dust into steel without any hot air, and it turns netherite scrap and molten steel into nethersteel for the largest guns.", "", "&8Hammer path"]
 	quest.49F02195F700CF81.title: "&6&lSteel Parts"
 	quest.49F02195F700CF81.quest_subtitle: "The bones of the machines"
-	quest.49F02195F700CF81.quest_desc: ["Steel is cut into screws at the stonecutter, cast into heavy plates, and built into cogwheels on the mechanical crafters with a precision mechanism.", "A screwdriver is rebar and aluminum. Many machines of the factory are put together with screws and a screwdriver, which is used up slowly.", "", "&8Hammer path"]
+	quest.49F02195F700CF81.quest_desc: ["Steel is cut into screws at the stonecutter, cast into heavy plates, and fitted onto shafts with a precision mechanism to make cogwheels on a deployer belt.", "A screwdriver is rebar and aluminum. Many machines of the factory are put together with screws and a screwdriver, which is used up slowly.", "", "&8Hammer path"]
 	quest.5AF81394572E8ACD.title: "&6&lSteel Mechanism"
 	quest.5AF81394572E8ACD.quest_subtitle: "Precision for the steel age"
 	quest.5AF81394572E8ACD.quest_desc: ["A steel sheet starts down an assembly line and collects steel cogwheels, nickel and lead sheets, large steel cogwheels, screws, and a screwdriver. It comes off as a steel mechanism.", "It is the precision mechanism of the steel age, and most of the heavy machines ask for one. Build the line once and leave it running.", "", "&8Hammer path"]
@@ -2455,7 +2455,7 @@
 	quest.25B32FC5CD4BCB0E.quest_subtitle: "Built for big factories"
 	quest.25B32FC5CD4BCB0E.quest_desc: ["The large engine burns diesel, kerosene, naphtha, or furnace gas, and it needs a steady supply of air from an intake. The simple large engine is a cheaper version that runs less efficiently.", "Both are big builds on the mechanical crafters. One large engine can drive a whole row of crushing wheels.", "", "&8Hammer path"]
 	quest.7BFD8C1E7BB99FE3.quest_subtitle: "Heat from fuel"
-	quest.7BFD8C1E7BB99FE3.quest_desc: ["Fireproof bricks, a steel fluid tank, brass pipes, and a precision mechanism make the firebox on mechanical crafters. Fill it with gas, diesel, naphtha, or kerosene.", "It heats the machine above it like a blaze burner, without any blaze. Pump the carbon dioxide out of it.", "", "&8Hammer path"]
+	quest.7BFD8C1E7BB99FE3.quest_desc: ["Send a steel fluid tank down a deployer belt to make the firebox. The deployers add fireproof bricks and brass pipes, four of each. Fill it with gas, diesel, naphtha, or kerosene.", "It heats the machine above it like a blaze burner, without any blaze. Pump the carbon dioxide out of it.", "", "&8Hammer path"]
 	quest.61A88C81D01F5722.title: "&6&lChemical Vat"
 	quest.61A88C81D01F5722.quest_subtitle: "One vat, many machines"
 	quest.61A88C81D01F5722.quest_desc: ["A steel fluid tank, nickel sheets, and heavy plates go down a deployer belt to make the steel chemical vat. Vats placed together join into one.", "The vat takes attachments. A mixer blade makes it an industrial mixer, two copper electrodes make an electrolyser, and three graphite electrodes make an arc furnace. Some recipes need heat below.", "", "&8Hammer path"]
@@ -3397,7 +3397,7 @@
 	quest.389EB9DABA4FAE04.quest_desc: ["A ram rod pushes powder and shot down the barrel, and a worm pulls them back out. Both are a head on a stick, deployed or crafted from a piston pole.", "They are the tools for a small gun, and for clearing a squib from a big one.", "", "&8Shield path"]
 	quest.0D64459C0382CB86.title: "&6&lCannon Loader"
 	quest.0D64459C0382CB86.quest_subtitle: "Loading by machine"
-	quest.0D64459C0382CB86.quest_desc: ["Gunpowder, andesite casing, and a piston pole make the cannon loader on mechanical crafters. With ram heads and worm heads on its pole, it loads a gun like a piston.", "Feed it from a deployer or a belt, and a big gun loads itself between shots.", "", "&8Hammer path"]
+	quest.0D64459C0382CB86.quest_desc: ["Send andesite casing down a deployer belt to make the cannon loader. The deployers fit a piston pole and then gunpowder. With ram heads and worm heads on its pole, it loads a gun like a piston.", "Feed it from a deployer or a belt, and a big gun loads itself between shots.", "", "&8Hammer path"]
 	quest.1548EAA1268364E5.title: "&cBetter Powder"
 	quest.1548EAA1268364E5.quest_subtitle: "Nitro and guncotton"
 	quest.1548EAA1268364E5.quest_desc: ["Congealed nitro is mixed from blaze powder, magma cream, and gunpowder, baked hard, and milled into nitropowder. Guncotton is mixed from cotton or paper with gunpowder and an acid, then packed.", "Stronger powders push a shot further, and some shells need them for their filling.", "", "&8Shield path"]
@@ -3494,7 +3494,7 @@
 	quest.1D30FBA54DAAE84E.quest_desc: ["An optical sensor sees blocks in front of it, a velocity sensor reads speed, and a laser sensor measures distance. Each one gives a redstone signal.", "Wired to gearshifts and links, sensors let a vehicle stop at walls, hold a speed, or land itself.", "", "&8Hammer path"]
 	quest.435770FD52D3B907.title: "&6Ropes and Winches"
 	quest.435770FD52D3B907.quest_subtitle: "Tow it, lift it"
-	quest.435770FD52D3B907.quest_desc: ["A rope winch is an iron sheet, a shaft, and industrial iron on the mechanical crafters. Rope connectors attach it to another contraption.", "Winches haul loads up cliffs, tow trailers, and lower cargo from an airship. The plunger launcher fires a sucker on a rope that grabs whatever it hits.", "", "&8Hammer path"]
+	quest.435770FD52D3B907.quest_desc: ["Send industrial iron down a deployer belt to make a rope winch. The deployers fit a shaft and then an iron sheet. Rope connectors attach it to another contraption.", "Winches haul loads up cliffs, tow trailers, and lower cargo from an airship. The plunger launcher fires a sucker on a rope that grabs whatever it hits.", "", "&8Hammer path"]
 	quest.002EF54A8E7AEB89.title: "&6Docking Connectors"
 	quest.002EF54A8E7AEB89.quest_subtitle: "Join two craft"
 	quest.002EF54A8E7AEB89.quest_desc: ["Iron and brass sheets, chutes, pistons, brass casing, and an electron tube make the docking connector on the mechanical crafters.", "Two connectors that meet lock their contraptions together rigidly, and they part again on a signal. A train of linked wagons or a shuttle that docks with a mothership both start here.", "", "&8Hammer path"]
@@ -3503,7 +3503,7 @@
 	quest.178BA778DD96DBA8.quest_desc: ["Offroad adds tyres. Small tyres are dried kelp on a shaft, larger ones use belts or kelp blocks. A wheel mount, a spring in andesite casing, holds one on a contraption.", "Spin the wheel mounts with an engine and the vehicle drives. Bigger tyres climb rougher ground.", "", "&8Compass path"]
 	quest.20765CE71121DF66.title: "&6Swivel Bearings"
 	quest.20765CE71121DF66.quest_subtitle: "Steer the wheels"
-	quest.20765CE71121DF66.quest_desc: ["A wooden slab, industrial iron, and a cogwheel make the swivel bearing on the mechanical crafters. Put the front wheel mounts on swivels and connect them to the steering wheel.", "Directional gearshifts send power to one side or the other for tank steering instead.", "", "&8Hammer path"]
+	quest.20765CE71121DF66.quest_desc: ["Send industrial iron down a deployer belt to make the swivel bearing. The deployers fit a cogwheel and then a wooden slab. Put the front wheel mounts on swivels and connect them to the steering wheel.", "Directional gearshifts send power to one side or the other for tank steering instead.", "", "&8Hammer path"]
 	quest.061E52D4849D70EA.title: "&6&lBorehead Bearing"
 	quest.061E52D4849D70EA.quest_subtitle: "A tunnelling machine"
 	quest.061E52D4849D70EA.quest_desc: ["A borehead bearing holds rock cutting wheels, which break blocks in a range around themselves and join up without glue. With a storage container aboard, it digs and keeps what it digs.", "Mount one on the front of a ground vehicle for a machine that tunnels while it drives. More boreheads offset the slowdown of a big face.", "", "&8Hammer path"]
