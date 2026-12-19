@@ -3078,13 +3078,13 @@ chipped:boarded_warped_door,Boarded Warped Door,16,recipe: pack:chisel/chipped:w
 chipped:bolby_nether_sprouts,Bolby Nether Sprouts,1,recipe: pack:chisel/chipped:nether_sprouts/chipped:bolby_nether_sprouts
 chipped:bolted_black_concrete,Bolted Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:bolted_black_concrete
 chipped:bolted_blue_concrete,Bolted Blue Concrete,2,recipe: pack:pseudo/colour/chipped:bolted_blue_concrete
-chipped:bolted_brown_concrete,Bolted Brown Concrete,2,recipe: pack:pseudo/colour/chipped:bolted_brown_concrete
+chipped:bolted_brown_concrete,Bolted Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:bolted_brown_concrete
 chipped:bolted_cyan_concrete,Bolted Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:bolted_cyan_concrete
 chipped:bolted_gray_concrete,Bolted Gray Concrete,2,recipe: pack:pseudo/colour/chipped:bolted_gray_concrete
 chipped:bolted_green_concrete,Bolted Green Concrete,2,recipe: pack:pseudo/colour/chipped:bolted_green_concrete
 chipped:bolted_iron_bars,Bolted Iron Bars,85,recipe: pack:chisel/chipped:iron_bars/chipped:bolted_iron_bars
 chipped:bolted_light_blue_concrete,Bolted Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:bolted_light_blue_concrete
-chipped:bolted_light_gray_concrete,Bolted Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:bolted_light_gray_concrete
+chipped:bolted_light_gray_concrete,Bolted Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:bolted_light_gray_concrete
 chipped:bolted_lime_concrete,Bolted Lime Concrete,2,recipe: pack:pseudo/colour/chipped:bolted_lime_concrete
 chipped:bolted_magenta_concrete,Bolted Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:bolted_magenta_concrete
 chipped:bolted_orange_concrete,Bolted Orange Concrete,2,recipe: pack:pseudo/colour/chipped:bolted_orange_concrete
@@ -3246,10 +3246,10 @@ chipped:broken_lily_pad,Broken Lily Pad,16,recipe: pack:chisel/chipped:lily_pad/
 chipped:broken_mushroom_stem,Broken Mushroom Stem,1,recipe: pack:chisel/chipped:mushroom_stem/chipped:broken_mushroom_stem
 chipped:broken_sea_lantern,Broken Sea Lantern,3584,recipe: pack:chisel/chipped:sea_lantern/chipped:broken_sea_lantern
 chipped:broken_shroomlight,Broken Shroomlight,337,recipe: pack:chisel/chipped:shroomlight/chipped:broken_shroomlight
-chipped:brown_concrete_bricks,Brown Concrete Bricks,2,recipe: pack:pseudo/colour/chipped:brown_concrete_bricks
-chipped:brown_concrete_panel,Brown Concrete Panel,2,recipe: pack:pseudo/colour/chipped:brown_concrete_panel
-chipped:brown_concrete_pillar,Brown Concrete Pillar,2,recipe: pack:pseudo/colour/chipped:brown_concrete_pillar
-chipped:brown_concrete_tiles,Brown Concrete Tiles,2,recipe: pack:pseudo/colour/chipped:brown_concrete_tiles
+chipped:brown_concrete_bricks,Brown Concrete Bricks,2,recipe: pack:chisel/chipped:brown_concrete/chipped:brown_concrete_bricks
+chipped:brown_concrete_panel,Brown Concrete Panel,2,recipe: pack:chisel/chipped:brown_concrete/chipped:brown_concrete_panel
+chipped:brown_concrete_pillar,Brown Concrete Pillar,2,recipe: pack:chisel/chipped:brown_concrete/chipped:brown_concrete_pillar
+chipped:brown_concrete_tiles,Brown Concrete Tiles,2,recipe: pack:chisel/chipped:brown_concrete/chipped:brown_concrete_tiles
 chipped:brown_dried_kelp_block,Brown Dried Kelp Block,9,recipe: pack:chisel/chipped:dried_kelp_block/chipped:brown_dried_kelp_block
 chipped:brown_glazed_terracotta_pillar_sides,Brown Glazed Terracotta Pillar Sides,32,recipe: pack:chisel/chipped:brown_glazed_terracotta/chipped:brown_glazed_terracotta_pillar_sides
 chipped:brown_glazed_terracotta_pillar_top,Brown Glazed Terracotta Pillar Top,32,recipe: pack:chisel/chipped:brown_glazed_terracotta/chipped:brown_glazed_terracotta_pillar_top
@@ -3259,11 +3259,11 @@ chipped:brown_mushroom_bulb,Brown Mushroom Bulb,32,recipe: pack:chisel/chipped:b
 chipped:brown_mushroom_bushel,Brown Mushroom Bushel,32,recipe: pack:chisel/chipped:brown_mushroom/chipped:brown_mushroom_bushel
 chipped:brown_mushroom_cluster,Brown Mushroom Cluster,32,recipe: pack:chisel/chipped:brown_mushroom/chipped:brown_mushroom_cluster
 chipped:brown_mushroom_trio,Brown Mushroom Trio,32,recipe: pack:chisel/chipped:brown_mushroom/chipped:brown_mushroom_trio
-chipped:brown_terracotta_bricks,Brown Terracotta Bricks,32,recipe: pack:pseudo/colour/chipped:brown_terracotta_bricks
-chipped:brown_terracotta_column,Brown Terracotta Column,32,recipe: pack:pseudo/colour/chipped:brown_terracotta_column
-chipped:brown_terracotta_pillar,Brown Terracotta Pillar,32,recipe: pack:pseudo/colour/chipped:brown_terracotta_pillar
-chipped:brown_terracotta_tile,Brown Terracotta Tile,32,recipe: pack:pseudo/colour/chipped:brown_terracotta_tile
-chipped:brown_terracotta_tiles,Brown Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:brown_terracotta_tiles
+chipped:brown_terracotta_bricks,Brown Terracotta Bricks,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:brown_terracotta_bricks
+chipped:brown_terracotta_column,Brown Terracotta Column,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:brown_terracotta_column
+chipped:brown_terracotta_pillar,Brown Terracotta Pillar,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:brown_terracotta_pillar
+chipped:brown_terracotta_tile,Brown Terracotta Tile,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:brown_terracotta_tile
+chipped:brown_terracotta_tiles,Brown Terracotta Tiles,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:brown_terracotta_tiles
 chipped:bubbling_nether_wart_block,Bubbling Nether Wart Block,216,recipe: pack:chisel/chipped:nether_wart_block/chipped:bubbling_nether_wart_block
 chipped:bubbling_warped_wart_block,Bubbling Warped Wart Block,16,recipe: pack:chisel/chipped:warped_wart_block/chipped:bubbling_warped_wart_block
 chipped:budding_crimson_roots,Budding Crimson Roots,1,recipe: pack:chisel/chipped:crimson_roots/chipped:budding_crimson_roots
@@ -3497,25 +3497,25 @@ chipped:chipped_waxed_weathered_copper,Chipped Waxed Weathered Copper,1152,recip
 chipped:chisel,Chisel,824,recipe: chipped:chisel
 chipped:chiseled_black_terracotta,Chiseled Black Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_black_terracotta
 chipped:chiseled_blue_terracotta,Chiseled Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_blue_terracotta
-chipped:chiseled_brown_terracotta,Chiseled Brown Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_brown_terracotta
+chipped:chiseled_brown_terracotta,Chiseled Brown Terracotta,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:chiseled_brown_terracotta
 chipped:chiseled_cyan_terracotta,Chiseled Cyan Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_cyan_terracotta
 chipped:chiseled_gray_terracotta,Chiseled Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_gray_terracotta
 chipped:chiseled_green_terracotta,Chiseled Green Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_green_terracotta
 chipped:chiseled_light_blue_terracotta,Chiseled Light Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_light_blue_terracotta
 chipped:chiseled_light_gray_terracotta,Chiseled Light Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_light_gray_terracotta
-chipped:chiseled_lime_terracotta,Chiseled Lime Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_lime_terracotta
+chipped:chiseled_lime_terracotta,Chiseled Lime Terracotta,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:chiseled_lime_terracotta
 chipped:chiseled_magenta_terracotta,Chiseled Magenta Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_magenta_terracotta
 chipped:chiseled_mangrove_planks,Chiseled Mangrove Planks,8,ProjectE default
 chipped:chiseled_mud,Chiseled Mud,1,recipe: pack:chisel/chipped:mud/chipped:chiseled_mud
 chipped:chiseled_mud_bricks,Chiseled Mud Bricks,1,recipe: pack:chisel/chipped:mud_bricks/chipped:chiseled_mud_bricks
 chipped:chiseled_orange_terracotta,Chiseled Orange Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_orange_terracotta
 chipped:chiseled_packed_mud,Chiseled Packed Mud,1,recipe: pack:chisel/chipped:packed_mud/chipped:chiseled_packed_mud
-chipped:chiseled_pink_terracotta,Chiseled Pink Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_pink_terracotta
+chipped:chiseled_pink_terracotta,Chiseled Pink Terracotta,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:chiseled_pink_terracotta
 chipped:chiseled_purple_terracotta,Chiseled Purple Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_purple_terracotta
 chipped:chiseled_red_terracotta,Chiseled Red Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_red_terracotta
 chipped:chiseled_stripped_mangrove_log,Chiseled Stripped Mangrove Log,32,recipe: pack:chisel/chipped:stripped_mangrove_log/chipped:chiseled_stripped_mangrove_log
 chipped:chiseled_terracotta,Chiseled Terracotta,32,recipe: pack:chisel/chipped:terracotta/chipped:chiseled_terracotta
-chipped:chiseled_white_terracotta,Chiseled White Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_white_terracotta
+chipped:chiseled_white_terracotta,Chiseled White Terracotta,32,recipe: pack:chisel/chipped:white_terracotta/chipped:chiseled_white_terracotta
 chipped:chiseled_yellow_terracotta,Chiseled Yellow Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_yellow_terracotta
 chipped:chunky_gilded_blackstone,Chunky Gilded Blackstone,2048,recipe: pack:chisel/chipped:gilded_blackstone/chipped:chunky_gilded_blackstone
 chipped:circle_oak_glass,Circle Oak Glass,1,recipe: pack:chisel/chipped:glass/chipped:circle_oak_glass
@@ -3524,7 +3524,7 @@ chipped:circular_black_terracotta,Circular Black Terracotta,32,recipe: pack:pseu
 chipped:circular_blue_stained_glass,Circular Blue Stained Glass,1,recipe: pack:pseudo/colour/chipped:circular_blue_stained_glass
 chipped:circular_blue_terracotta,Circular Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_blue_terracotta
 chipped:circular_brown_stained_glass,Circular Brown Stained Glass,1,recipe: pack:chisel/chipped:brown_stained_glass/chipped:circular_brown_stained_glass
-chipped:circular_brown_terracotta,Circular Brown Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_brown_terracotta
+chipped:circular_brown_terracotta,Circular Brown Terracotta,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:circular_brown_terracotta
 chipped:circular_cyan_stained_glass,Circular Cyan Stained Glass,1,recipe: pack:chisel/chipped:cyan_stained_glass/chipped:circular_cyan_stained_glass
 chipped:circular_cyan_terracotta,Circular Cyan Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_cyan_terracotta
 chipped:circular_gray_stained_glass,Circular Gray Stained Glass,1,recipe: pack:chisel/chipped:gray_stained_glass/chipped:circular_gray_stained_glass
@@ -3536,20 +3536,20 @@ chipped:circular_light_blue_terracotta,Circular Light Blue Terracotta,32,recipe:
 chipped:circular_light_gray_stained_glass,Circular Light Gray Stained Glass,1,recipe: pack:pseudo/colour/chipped:circular_light_gray_stained_glass
 chipped:circular_light_gray_terracotta,Circular Light Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_light_gray_terracotta
 chipped:circular_lime_stained_glass,Circular Lime Stained Glass,1,recipe: pack:pseudo/colour/chipped:circular_lime_stained_glass
-chipped:circular_lime_terracotta,Circular Lime Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_lime_terracotta
+chipped:circular_lime_terracotta,Circular Lime Terracotta,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:circular_lime_terracotta
 chipped:circular_magenta_stained_glass,Circular Magenta Stained Glass,1,recipe: pack:chisel/chipped:magenta_stained_glass/chipped:circular_magenta_stained_glass
 chipped:circular_magenta_terracotta,Circular Magenta Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_magenta_terracotta
 chipped:circular_orange_stained_glass,Circular Orange Stained Glass,1,recipe: pack:chisel/chipped:orange_stained_glass/chipped:circular_orange_stained_glass
 chipped:circular_orange_terracotta,Circular Orange Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_orange_terracotta
 chipped:circular_pink_stained_glass,Circular Pink Stained Glass,1,recipe: pack:chisel/chipped:pink_stained_glass/chipped:circular_pink_stained_glass
-chipped:circular_pink_terracotta,Circular Pink Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_pink_terracotta
+chipped:circular_pink_terracotta,Circular Pink Terracotta,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:circular_pink_terracotta
 chipped:circular_purple_stained_glass,Circular Purple Stained Glass,1,recipe: pack:chisel/chipped:purple_stained_glass/chipped:circular_purple_stained_glass
 chipped:circular_purple_terracotta,Circular Purple Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_purple_terracotta
 chipped:circular_red_stained_glass,Circular Red Stained Glass,1,recipe: pack:chisel/chipped:red_stained_glass/chipped:circular_red_stained_glass
 chipped:circular_red_terracotta,Circular Red Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_red_terracotta
 chipped:circular_terracotta,Circular Terracotta,32,recipe: pack:chisel/chipped:terracotta/chipped:circular_terracotta
 chipped:circular_white_stained_glass,Circular White Stained Glass,1,recipe: pack:chisel/chipped:white_stained_glass/chipped:circular_white_stained_glass
-chipped:circular_white_terracotta,Circular White Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_white_terracotta
+chipped:circular_white_terracotta,Circular White Terracotta,32,recipe: pack:chisel/chipped:white_terracotta/chipped:circular_white_terracotta
 chipped:circular_yellow_stained_glass,Circular Yellow Stained Glass,1,recipe: pack:chisel/chipped:yellow_stained_glass/chipped:circular_yellow_stained_glass
 chipped:circular_yellow_terracotta,Circular Yellow Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_yellow_terracotta
 chipped:classic_acacia_trapdoor,Classic Acacia Trapdoor,16,recipe: pack:chisel/chipped:acacia_trapdoor/chipped:classic_acacia_trapdoor
@@ -3889,7 +3889,7 @@ chipped:creeper_blue_concrete,Creeper Blue Concrete,2,recipe: pack:pseudo/colour
 chipped:creeper_blue_ice_carving,Creeper Blue Ice Carving,1,recipe: pack:chisel/chipped:blue_ice/chipped:creeper_blue_ice_carving
 chipped:creeper_borderless_bricks_carving,Creeper Borderless Bricks Carving,32,recipe: pack:chisel/chipped:borderless_bricks/chipped:creeper_borderless_bricks_carving
 chipped:creeper_bricks_carving,Creeper Bricks Carving,32,recipe: pack:chisel/chipped:bricks/chipped:creeper_bricks_carving
-chipped:creeper_brown_concrete,Creeper Brown Concrete,2,recipe: pack:pseudo/colour/chipped:creeper_brown_concrete
+chipped:creeper_brown_concrete,Creeper Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:creeper_brown_concrete
 chipped:creeper_calcite_carving,Creeper Calcite Carving,32,recipe: pack:chisel/chipped:calcite/chipped:creeper_calcite_carving
 chipped:creeper_clay_carving,Creeper Clay Carving,32,recipe: pack:chisel/chipped:clay/chipped:creeper_clay_carving
 chipped:creeper_coal_block_carving,Creeper Coal Block Carving,1152,recipe: pack:chisel/chipped:coal_block/chipped:creeper_coal_block_carving
@@ -3909,7 +3909,7 @@ chipped:creeper_green_concrete,Creeper Green Concrete,2,recipe: pack:pseudo/colo
 chipped:creeper_ice_carving,Creeper Ice Carving,1,recipe: pack:chisel/chipped:ice/chipped:creeper_ice_carving
 chipped:creeper_lapis_block_carving,Creeper Lapis Block Carving,7776,recipe: pack:chisel/chipped:lapis_block/chipped:creeper_lapis_block_carving
 chipped:creeper_light_blue_concrete,Creeper Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:creeper_light_blue_concrete
-chipped:creeper_light_gray_concrete,Creeper Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:creeper_light_gray_concrete
+chipped:creeper_light_gray_concrete,Creeper Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:creeper_light_gray_concrete
 chipped:creeper_lime_concrete,Creeper Lime Concrete,2,recipe: pack:pseudo/colour/chipped:creeper_lime_concrete
 chipped:creeper_lodestone_carving,Creeper Lodestone Carving,28918,recipe: pack:chisel/chipped:lodestone/chipped:creeper_lodestone_carving
 chipped:creeper_magenta_concrete,Creeper Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:creeper_magenta_concrete
@@ -4016,7 +4016,7 @@ chipped:crossed_bamboo_planks,Crossed Bamboo Planks,8,ProjectE default
 chipped:crossed_birch_planks,Crossed Birch Planks,8,ProjectE default
 chipped:crossed_black_terracotta,Crossed Black Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_black_terracotta
 chipped:crossed_blue_terracotta,Crossed Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_blue_terracotta
-chipped:crossed_brown_terracotta,Crossed Brown Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_brown_terracotta
+chipped:crossed_brown_terracotta,Crossed Brown Terracotta,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:crossed_brown_terracotta
 chipped:crossed_cherry_planks,Crossed Cherry Planks,8,ProjectE default
 chipped:crossed_crimson_planks,Crossed Crimson Planks,8,ProjectE default
 chipped:crossed_cyan_terracotta,Crossed Cyan Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_cyan_terracotta
@@ -4027,18 +4027,18 @@ chipped:crossed_iron_bars,Crossed Iron Bars,85,recipe: pack:chisel/chipped:iron_
 chipped:crossed_jungle_planks,Crossed Jungle Planks,8,ProjectE default
 chipped:crossed_light_blue_terracotta,Crossed Light Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_light_blue_terracotta
 chipped:crossed_light_gray_terracotta,Crossed Light Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_light_gray_terracotta
-chipped:crossed_lime_terracotta,Crossed Lime Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_lime_terracotta
+chipped:crossed_lime_terracotta,Crossed Lime Terracotta,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:crossed_lime_terracotta
 chipped:crossed_magenta_terracotta,Crossed Magenta Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_magenta_terracotta
 chipped:crossed_mangrove_planks,Crossed Mangrove Planks,8,ProjectE default
 chipped:crossed_oak_planks,Crossed Oak Planks,8,ProjectE default
 chipped:crossed_orange_terracotta,Crossed Orange Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_orange_terracotta
-chipped:crossed_pink_terracotta,Crossed Pink Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_pink_terracotta
+chipped:crossed_pink_terracotta,Crossed Pink Terracotta,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:crossed_pink_terracotta
 chipped:crossed_purple_terracotta,Crossed Purple Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_purple_terracotta
 chipped:crossed_red_terracotta,Crossed Red Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_red_terracotta
 chipped:crossed_spruce_planks,Crossed Spruce Planks,8,ProjectE default
 chipped:crossed_terracotta,Crossed Terracotta,32,recipe: pack:chisel/chipped:terracotta/chipped:crossed_terracotta
 chipped:crossed_warped_planks,Crossed Warped Planks,8,ProjectE default
-chipped:crossed_white_terracotta,Crossed White Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_white_terracotta
+chipped:crossed_white_terracotta,Crossed White Terracotta,32,recipe: pack:chisel/chipped:white_terracotta/chipped:crossed_white_terracotta
 chipped:crossed_yellow_terracotta,Crossed Yellow Terracotta,32,recipe: pack:pseudo/colour/chipped:crossed_yellow_terracotta
 chipped:crumbled_nether_wart_block,Crumbled Nether Wart Block,216,recipe: pack:chisel/chipped:nether_wart_block/chipped:crumbled_nether_wart_block
 chipped:crumbled_warped_wart_block,Crumbled Warped Wart Block,16,recipe: pack:chisel/chipped:warped_wart_block/chipped:crumbled_warped_wart_block
@@ -4140,20 +4140,20 @@ chipped:cubed_yellow_carpet,Cubed Yellow Carpet,32,recipe: pack:chisel/chipped:y
 chipped:cubed_yellow_wool,Cubed Yellow Wool,48,ProjectE default
 chipped:curled_black_terracotta,Curled Black Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_black_terracotta
 chipped:curled_blue_terracotta,Curled Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_blue_terracotta
-chipped:curled_brown_terracotta,Curled Brown Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_brown_terracotta
+chipped:curled_brown_terracotta,Curled Brown Terracotta,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:curled_brown_terracotta
 chipped:curled_cyan_terracotta,Curled Cyan Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_cyan_terracotta
 chipped:curled_gray_terracotta,Curled Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_gray_terracotta
 chipped:curled_green_terracotta,Curled Green Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_green_terracotta
 chipped:curled_light_blue_terracotta,Curled Light Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_light_blue_terracotta
 chipped:curled_light_gray_terracotta,Curled Light Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_light_gray_terracotta
-chipped:curled_lime_terracotta,Curled Lime Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_lime_terracotta
+chipped:curled_lime_terracotta,Curled Lime Terracotta,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:curled_lime_terracotta
 chipped:curled_magenta_terracotta,Curled Magenta Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_magenta_terracotta
 chipped:curled_orange_terracotta,Curled Orange Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_orange_terracotta
-chipped:curled_pink_terracotta,Curled Pink Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_pink_terracotta
+chipped:curled_pink_terracotta,Curled Pink Terracotta,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:curled_pink_terracotta
 chipped:curled_purple_terracotta,Curled Purple Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_purple_terracotta
 chipped:curled_red_terracotta,Curled Red Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_red_terracotta
 chipped:curled_terracotta,Curled Terracotta,32,recipe: pack:chisel/chipped:terracotta/chipped:curled_terracotta
-chipped:curled_white_terracotta,Curled White Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_white_terracotta
+chipped:curled_white_terracotta,Curled White Terracotta,32,recipe: pack:chisel/chipped:white_terracotta/chipped:curled_white_terracotta
 chipped:curled_yellow_terracotta,Curled Yellow Terracotta,32,recipe: pack:pseudo/colour/chipped:curled_yellow_terracotta
 chipped:curly_amethyst_block_pillar,Curly Amethyst Block Pillar,128,recipe: pack:chisel/chipped:amethyst_block/chipped:curly_amethyst_block_pillar
 chipped:curly_ancient_debris_pillar,Curly Ancient Debris Pillar,1,recipe: pack:chisel/chipped:ancient_debris/chipped:curly_ancient_debris_pillar
@@ -4262,7 +4262,7 @@ chipped:cut_blue_ice_column,Cut Blue Ice Column,1,recipe: pack:chisel/chipped:bl
 chipped:cut_blue_terracotta,Cut Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:cut_blue_terracotta
 chipped:cut_borderless_bricks_column,Cut Borderless Bricks Column,32,recipe: pack:chisel/chipped:borderless_bricks/chipped:cut_borderless_bricks_column
 chipped:cut_bricks_column,Cut Bricks Column,32,recipe: pack:chisel/chipped:bricks/chipped:cut_bricks_column
-chipped:cut_brown_terracotta,Cut Brown Terracotta,32,recipe: pack:pseudo/colour/chipped:cut_brown_terracotta
+chipped:cut_brown_terracotta,Cut Brown Terracotta,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:cut_brown_terracotta
 chipped:cut_calcite_column,Cut Calcite Column,32,recipe: pack:chisel/chipped:calcite/chipped:cut_calcite_column
 chipped:cut_clay_column,Cut Clay Column,32,recipe: pack:chisel/chipped:clay/chipped:cut_clay_column
 chipped:cut_coal_block_column,Cut Coal Block Column,1152,recipe: pack:chisel/chipped:coal_block/chipped:cut_coal_block_column
@@ -4283,7 +4283,7 @@ chipped:cut_ice_column,Cut Ice Column,1,recipe: pack:chisel/chipped:ice/chipped:
 chipped:cut_lapis_block_column,Cut Lapis Block Column,7776,recipe: pack:chisel/chipped:lapis_block/chipped:cut_lapis_block_column
 chipped:cut_light_blue_terracotta,Cut Light Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:cut_light_blue_terracotta
 chipped:cut_light_gray_terracotta,Cut Light Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:cut_light_gray_terracotta
-chipped:cut_lime_terracotta,Cut Lime Terracotta,32,recipe: pack:pseudo/colour/chipped:cut_lime_terracotta
+chipped:cut_lime_terracotta,Cut Lime Terracotta,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:cut_lime_terracotta
 chipped:cut_lodestone_column,Cut Lodestone Column,28918,recipe: pack:chisel/chipped:lodestone/chipped:cut_lodestone_column
 chipped:cut_magenta_terracotta,Cut Magenta Terracotta,32,recipe: pack:pseudo/colour/chipped:cut_magenta_terracotta
 chipped:cut_magma_block_column,Cut Magma Block Column,128,recipe: pack:chisel/chipped:magma_block/chipped:cut_magma_block_column
@@ -4295,7 +4295,7 @@ chipped:cut_netherrack_column,Cut Netherrack Column,1,recipe: pack:chisel/chippe
 chipped:cut_obsidian_column,Cut Obsidian Column,64,recipe: pack:chisel/chipped:obsidian/chipped:cut_obsidian_column
 chipped:cut_orange_terracotta,Cut Orange Terracotta,32,recipe: pack:pseudo/colour/chipped:cut_orange_terracotta
 chipped:cut_packed_ice_column,Cut Packed Ice Column,1,recipe: pack:chisel/chipped:packed_ice/chipped:cut_packed_ice_column
-chipped:cut_pink_terracotta,Cut Pink Terracotta,32,recipe: pack:pseudo/colour/chipped:cut_pink_terracotta
+chipped:cut_pink_terracotta,Cut Pink Terracotta,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:cut_pink_terracotta
 chipped:cut_prismarine_column,Cut Prismarine Column,1024,recipe: pack:chisel/chipped:prismarine/chipped:cut_prismarine_column
 chipped:cut_purple_terracotta,Cut Purple Terracotta,32,recipe: pack:pseudo/colour/chipped:cut_purple_terracotta
 chipped:cut_purpur_block_column,Cut Purpur Block Column,192,recipe: pack:chisel/chipped:purpur_block/chipped:cut_purpur_block_column
@@ -4313,7 +4313,7 @@ chipped:cut_snow_block_column,Cut Snow Block Column,1,recipe: pack:chisel/chippe
 chipped:cut_stone_column,Cut Stone Column,1,recipe: pack:chisel/chipped:stone/chipped:cut_stone_column
 chipped:cut_terracotta,Cut Terracotta,32,recipe: pack:chisel/chipped:terracotta/chipped:cut_terracotta
 chipped:cut_tuff_column,Cut Tuff Column,4,recipe: pack:chisel/chipped:tuff/chipped:cut_tuff_column
-chipped:cut_white_terracotta,Cut White Terracotta,32,recipe: pack:pseudo/colour/chipped:cut_white_terracotta
+chipped:cut_white_terracotta,Cut White Terracotta,32,recipe: pack:chisel/chipped:white_terracotta/chipped:cut_white_terracotta
 chipped:cut_yellow_terracotta,Cut Yellow Terracotta,32,recipe: pack:pseudo/colour/chipped:cut_yellow_terracotta
 chipped:cyan_concrete_bricks,Cyan Concrete Bricks,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:cyan_concrete_bricks
 chipped:cyan_concrete_panel,Cyan Concrete Panel,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:cyan_concrete_panel
@@ -4391,7 +4391,7 @@ chipped:decorated_black_terracotta,Decorated Black Terracotta,32,recipe: pack:ps
 chipped:decorated_blue_glazed_terracotta,Decorated Blue Glazed Terracotta,32,recipe: pack:chisel/chipped:blue_glazed_terracotta/chipped:decorated_blue_glazed_terracotta
 chipped:decorated_blue_terracotta,Decorated Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:decorated_blue_terracotta
 chipped:decorated_brown_glazed_terracotta,Decorated Brown Glazed Terracotta,32,recipe: pack:chisel/chipped:brown_glazed_terracotta/chipped:decorated_brown_glazed_terracotta
-chipped:decorated_brown_terracotta,Decorated Brown Terracotta,32,recipe: pack:pseudo/colour/chipped:decorated_brown_terracotta
+chipped:decorated_brown_terracotta,Decorated Brown Terracotta,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:decorated_brown_terracotta
 chipped:decorated_cyan_glazed_terracotta,Decorated Cyan Glazed Terracotta,32,recipe: pack:chisel/chipped:cyan_glazed_terracotta/chipped:decorated_cyan_glazed_terracotta
 chipped:decorated_cyan_terracotta,Decorated Cyan Terracotta,32,recipe: pack:pseudo/colour/chipped:decorated_cyan_terracotta
 chipped:decorated_gray_glazed_terracotta,Decorated Gray Glazed Terracotta,32,recipe: pack:chisel/chipped:gray_glazed_terracotta/chipped:decorated_gray_glazed_terracotta
@@ -4403,20 +4403,20 @@ chipped:decorated_light_blue_terracotta,Decorated Light Blue Terracotta,32,recip
 chipped:decorated_light_gray_glazed_terracotta,Decorated Light Gray Glazed Terracotta,32,recipe: pack:chisel/chipped:light_gray_glazed_terracotta/chipped:decorated_light_gray_glazed_terracotta
 chipped:decorated_light_gray_terracotta,Decorated Light Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:decorated_light_gray_terracotta
 chipped:decorated_lime_glazed_terracotta,Decorated Lime Glazed Terracotta,32,recipe: pack:chisel/chipped:lime_glazed_terracotta/chipped:decorated_lime_glazed_terracotta
-chipped:decorated_lime_terracotta,Decorated Lime Terracotta,32,recipe: pack:pseudo/colour/chipped:decorated_lime_terracotta
+chipped:decorated_lime_terracotta,Decorated Lime Terracotta,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:decorated_lime_terracotta
 chipped:decorated_magenta_glazed_terracotta,Decorated Magenta Glazed Terracotta,32,recipe: pack:chisel/chipped:magenta_glazed_terracotta/chipped:decorated_magenta_glazed_terracotta
 chipped:decorated_magenta_terracotta,Decorated Magenta Terracotta,32,recipe: pack:pseudo/colour/chipped:decorated_magenta_terracotta
 chipped:decorated_orange_glazed_terracotta,Decorated Orange Glazed Terracotta,32,recipe: pack:chisel/chipped:orange_glazed_terracotta/chipped:decorated_orange_glazed_terracotta
 chipped:decorated_orange_terracotta,Decorated Orange Terracotta,32,recipe: pack:pseudo/colour/chipped:decorated_orange_terracotta
 chipped:decorated_pink_glazed_terracotta,Decorated Pink Glazed Terracotta,32,recipe: pack:chisel/chipped:pink_glazed_terracotta/chipped:decorated_pink_glazed_terracotta
-chipped:decorated_pink_terracotta,Decorated Pink Terracotta,32,recipe: pack:pseudo/colour/chipped:decorated_pink_terracotta
+chipped:decorated_pink_terracotta,Decorated Pink Terracotta,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:decorated_pink_terracotta
 chipped:decorated_purple_glazed_terracotta,Decorated Purple Glazed Terracotta,32,recipe: pack:chisel/chipped:purple_glazed_terracotta/chipped:decorated_purple_glazed_terracotta
 chipped:decorated_purple_terracotta,Decorated Purple Terracotta,32,recipe: pack:pseudo/colour/chipped:decorated_purple_terracotta
 chipped:decorated_red_glazed_terracotta,Decorated Red Glazed Terracotta,32,recipe: pack:chisel/chipped:red_glazed_terracotta/chipped:decorated_red_glazed_terracotta
 chipped:decorated_red_terracotta,Decorated Red Terracotta,32,recipe: pack:pseudo/colour/chipped:decorated_red_terracotta
 chipped:decorated_terracotta,Decorated Terracotta,32,recipe: pack:chisel/chipped:terracotta/chipped:decorated_terracotta
 chipped:decorated_white_glazed_terracotta,Decorated White Glazed Terracotta,32,recipe: pack:chisel/chipped:white_glazed_terracotta/chipped:decorated_white_glazed_terracotta
-chipped:decorated_white_terracotta,Decorated White Terracotta,32,recipe: pack:pseudo/colour/chipped:decorated_white_terracotta
+chipped:decorated_white_terracotta,Decorated White Terracotta,32,recipe: pack:chisel/chipped:white_terracotta/chipped:decorated_white_terracotta
 chipped:decorated_yellow_glazed_terracotta,Decorated Yellow Glazed Terracotta,32,recipe: pack:chisel/chipped:yellow_glazed_terracotta/chipped:decorated_yellow_glazed_terracotta
 chipped:decorated_yellow_terracotta,Decorated Yellow Terracotta,32,recipe: pack:pseudo/colour/chipped:decorated_yellow_terracotta
 chipped:deepslate_mini_tiles,Deepslate Mini Tiles,2,recipe: pack:chisel/chipped:deepslate/chipped:deepslate_mini_tiles
@@ -5251,12 +5251,12 @@ chipped:green_terracotta_tile,Green Terracotta Tile,32,recipe: pack:pseudo/colou
 chipped:green_terracotta_tiles,Green Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:green_terracotta_tiles
 chipped:grid_black_concrete,Grid Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:grid_black_concrete
 chipped:grid_blue_concrete,Grid Blue Concrete,2,recipe: pack:pseudo/colour/chipped:grid_blue_concrete
-chipped:grid_brown_concrete,Grid Brown Concrete,2,recipe: pack:pseudo/colour/chipped:grid_brown_concrete
+chipped:grid_brown_concrete,Grid Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:grid_brown_concrete
 chipped:grid_cyan_concrete,Grid Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:grid_cyan_concrete
 chipped:grid_gray_concrete,Grid Gray Concrete,2,recipe: pack:pseudo/colour/chipped:grid_gray_concrete
 chipped:grid_green_concrete,Grid Green Concrete,2,recipe: pack:pseudo/colour/chipped:grid_green_concrete
 chipped:grid_light_blue_concrete,Grid Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:grid_light_blue_concrete
-chipped:grid_light_gray_concrete,Grid Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:grid_light_gray_concrete
+chipped:grid_light_gray_concrete,Grid Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:grid_light_gray_concrete
 chipped:grid_lime_concrete,Grid Lime Concrete,2,recipe: pack:pseudo/colour/chipped:grid_lime_concrete
 chipped:grid_magenta_concrete,Grid Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:grid_magenta_concrete
 chipped:grid_orange_concrete,Grid Orange Concrete,2,recipe: pack:pseudo/colour/chipped:grid_orange_concrete
@@ -5267,12 +5267,12 @@ chipped:grid_white_concrete,Grid White Concrete,2,recipe: pack:pseudo/colour/chi
 chipped:grid_yellow_concrete,Grid Yellow Concrete,2,recipe: pack:chisel/chipped:yellow_concrete/chipped:grid_yellow_concrete
 chipped:grill_black_concrete,Grill Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:grill_black_concrete
 chipped:grill_blue_concrete,Grill Blue Concrete,2,recipe: pack:pseudo/colour/chipped:grill_blue_concrete
-chipped:grill_brown_concrete,Grill Brown Concrete,2,recipe: pack:pseudo/colour/chipped:grill_brown_concrete
+chipped:grill_brown_concrete,Grill Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:grill_brown_concrete
 chipped:grill_cyan_concrete,Grill Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:grill_cyan_concrete
 chipped:grill_gray_concrete,Grill Gray Concrete,2,recipe: pack:pseudo/colour/chipped:grill_gray_concrete
 chipped:grill_green_concrete,Grill Green Concrete,2,recipe: pack:pseudo/colour/chipped:grill_green_concrete
 chipped:grill_light_blue_concrete,Grill Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:grill_light_blue_concrete
-chipped:grill_light_gray_concrete,Grill Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:grill_light_gray_concrete
+chipped:grill_light_gray_concrete,Grill Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:grill_light_gray_concrete
 chipped:grill_lime_concrete,Grill Lime Concrete,2,recipe: pack:pseudo/colour/chipped:grill_lime_concrete
 chipped:grill_magenta_concrete,Grill Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:grill_magenta_concrete
 chipped:grill_orange_concrete,Grill Orange Concrete,2,recipe: pack:pseudo/colour/chipped:grill_orange_concrete
@@ -5326,12 +5326,12 @@ chipped:harsh_quilted_yellow_carpet,Harsh Quilted Yellow Carpet,32,recipe: pack:
 chipped:harsh_quilted_yellow_wool,Harsh Quilted Yellow Wool,48,ProjectE default
 chipped:hazard_black_concrete,Hazard Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:hazard_black_concrete
 chipped:hazard_blue_concrete,Hazard Blue Concrete,2,recipe: pack:pseudo/colour/chipped:hazard_blue_concrete
-chipped:hazard_brown_concrete,Hazard Brown Concrete,2,recipe: pack:pseudo/colour/chipped:hazard_brown_concrete
+chipped:hazard_brown_concrete,Hazard Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:hazard_brown_concrete
 chipped:hazard_cyan_concrete,Hazard Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:hazard_cyan_concrete
 chipped:hazard_gray_concrete,Hazard Gray Concrete,2,recipe: pack:pseudo/colour/chipped:hazard_gray_concrete
 chipped:hazard_green_concrete,Hazard Green Concrete,2,recipe: pack:pseudo/colour/chipped:hazard_green_concrete
 chipped:hazard_light_blue_concrete,Hazard Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:hazard_light_blue_concrete
-chipped:hazard_light_gray_concrete,Hazard Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:hazard_light_gray_concrete
+chipped:hazard_light_gray_concrete,Hazard Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:hazard_light_gray_concrete
 chipped:hazard_lime_concrete,Hazard Lime Concrete,2,recipe: pack:pseudo/colour/chipped:hazard_lime_concrete
 chipped:hazard_magenta_concrete,Hazard Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:hazard_magenta_concrete
 chipped:hazard_orange_concrete,Hazard Orange Concrete,2,recipe: pack:pseudo/colour/chipped:hazard_orange_concrete
@@ -5391,7 +5391,7 @@ chipped:hexagonical_black_terracotta,Hexagonical Black Terracotta,32,recipe: pac
 chipped:hexagonical_blue_glazed_terracotta,Hexagonical Blue Glazed Terracotta,32,recipe: pack:chisel/chipped:blue_glazed_terracotta/chipped:hexagonical_blue_glazed_terracotta
 chipped:hexagonical_blue_terracotta,Hexagonical Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:hexagonical_blue_terracotta
 chipped:hexagonical_brown_glazed_terracotta,Hexagonical Brown Glazed Terracotta,32,recipe: pack:chisel/chipped:brown_glazed_terracotta/chipped:hexagonical_brown_glazed_terracotta
-chipped:hexagonical_brown_terracotta,Hexagonical Brown Terracotta,32,recipe: pack:pseudo/colour/chipped:hexagonical_brown_terracotta
+chipped:hexagonical_brown_terracotta,Hexagonical Brown Terracotta,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:hexagonical_brown_terracotta
 chipped:hexagonical_cyan_glazed_terracotta,Hexagonical Cyan Glazed Terracotta,32,recipe: pack:chisel/chipped:cyan_glazed_terracotta/chipped:hexagonical_cyan_glazed_terracotta
 chipped:hexagonical_cyan_terracotta,Hexagonical Cyan Terracotta,32,recipe: pack:pseudo/colour/chipped:hexagonical_cyan_terracotta
 chipped:hexagonical_gray_glazed_terracotta,Hexagonical Gray Glazed Terracotta,32,recipe: pack:chisel/chipped:gray_glazed_terracotta/chipped:hexagonical_gray_glazed_terracotta
@@ -5403,20 +5403,20 @@ chipped:hexagonical_light_blue_terracotta,Hexagonical Light Blue Terracotta,32,r
 chipped:hexagonical_light_gray_glazed_terracotta,Hexagonical Light Gray Glazed Terracotta,32,recipe: pack:chisel/chipped:light_gray_glazed_terracotta/chipped:hexagonical_light_gray_glazed_terracotta
 chipped:hexagonical_light_gray_terracotta,Hexagonical Light Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:hexagonical_light_gray_terracotta
 chipped:hexagonical_lime_glazed_terracotta,Hexagonical Lime Glazed Terracotta,32,recipe: pack:chisel/chipped:lime_glazed_terracotta/chipped:hexagonical_lime_glazed_terracotta
-chipped:hexagonical_lime_terracotta,Hexagonical Lime Terracotta,32,recipe: pack:pseudo/colour/chipped:hexagonical_lime_terracotta
+chipped:hexagonical_lime_terracotta,Hexagonical Lime Terracotta,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:hexagonical_lime_terracotta
 chipped:hexagonical_magenta_glazed_terracotta,Hexagonical Magenta Glazed Terracotta,32,recipe: pack:chisel/chipped:magenta_glazed_terracotta/chipped:hexagonical_magenta_glazed_terracotta
 chipped:hexagonical_magenta_terracotta,Hexagonical Magenta Terracotta,32,recipe: pack:pseudo/colour/chipped:hexagonical_magenta_terracotta
 chipped:hexagonical_orange_glazed_terracotta,Hexagonical Orange Glazed Terracotta,32,recipe: pack:chisel/chipped:orange_glazed_terracotta/chipped:hexagonical_orange_glazed_terracotta
 chipped:hexagonical_orange_terracotta,Hexagonical Orange Terracotta,32,recipe: pack:pseudo/colour/chipped:hexagonical_orange_terracotta
 chipped:hexagonical_pink_glazed_terracotta,Hexagonical Pink Glazed Terracotta,32,recipe: pack:chisel/chipped:pink_glazed_terracotta/chipped:hexagonical_pink_glazed_terracotta
-chipped:hexagonical_pink_terracotta,Hexagonical Pink Terracotta,32,recipe: pack:pseudo/colour/chipped:hexagonical_pink_terracotta
+chipped:hexagonical_pink_terracotta,Hexagonical Pink Terracotta,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:hexagonical_pink_terracotta
 chipped:hexagonical_purple_glazed_terracotta,Hexagonical Purple Glazed Terracotta,32,recipe: pack:chisel/chipped:purple_glazed_terracotta/chipped:hexagonical_purple_glazed_terracotta
 chipped:hexagonical_purple_terracotta,Hexagonical Purple Terracotta,32,recipe: pack:pseudo/colour/chipped:hexagonical_purple_terracotta
 chipped:hexagonical_red_glazed_terracotta,Hexagonical Red Glazed Terracotta,32,recipe: pack:chisel/chipped:red_glazed_terracotta/chipped:hexagonical_red_glazed_terracotta
 chipped:hexagonical_red_terracotta,Hexagonical Red Terracotta,32,recipe: pack:pseudo/colour/chipped:hexagonical_red_terracotta
 chipped:hexagonical_terracotta,Hexagonical Terracotta,32,recipe: pack:chisel/chipped:terracotta/chipped:hexagonical_terracotta
 chipped:hexagonical_white_glazed_terracotta,Hexagonical White Glazed Terracotta,32,recipe: pack:chisel/chipped:white_glazed_terracotta/chipped:hexagonical_white_glazed_terracotta
-chipped:hexagonical_white_terracotta,Hexagonical White Terracotta,32,recipe: pack:pseudo/colour/chipped:hexagonical_white_terracotta
+chipped:hexagonical_white_terracotta,Hexagonical White Terracotta,32,recipe: pack:chisel/chipped:white_terracotta/chipped:hexagonical_white_terracotta
 chipped:hexagonical_yellow_glazed_terracotta,Hexagonical Yellow Glazed Terracotta,32,recipe: pack:chisel/chipped:yellow_glazed_terracotta/chipped:hexagonical_yellow_glazed_terracotta
 chipped:hexagonical_yellow_terracotta,Hexagonical Yellow Terracotta,32,recipe: pack:pseudo/colour/chipped:hexagonical_yellow_terracotta
 chipped:high_nether_sprouts,High Nether Sprouts,1,recipe: pack:chisel/chipped:nether_sprouts/chipped:high_nether_sprouts
@@ -5515,7 +5515,7 @@ chipped:inscribed_blue_terracotta,Inscribed Blue Terracotta,32,recipe: pack:pseu
 chipped:inscribed_bone_block,Inscribed Bone Block,36,recipe: pack:chisel/chipped:bone_block/chipped:inscribed_bone_block
 chipped:inscribed_borderless_bricks,Inscribed Borderless Bricks,32,recipe: pack:chisel/chipped:borderless_bricks/chipped:inscribed_borderless_bricks
 chipped:inscribed_bricks,Inscribed Bricks,32,recipe: pack:chisel/chipped:bricks/chipped:inscribed_bricks
-chipped:inscribed_brown_terracotta,Inscribed Brown Terracotta,32,recipe: pack:pseudo/colour/chipped:inscribed_brown_terracotta
+chipped:inscribed_brown_terracotta,Inscribed Brown Terracotta,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:inscribed_brown_terracotta
 chipped:inscribed_calcite,Inscribed Calcite,32,recipe: pack:chisel/chipped:calcite/chipped:inscribed_calcite
 chipped:inscribed_clay,Inscribed Clay,32,recipe: pack:chisel/chipped:clay/chipped:inscribed_clay
 chipped:inscribed_coal_block,Inscribed Coal Block,1152,recipe: pack:chisel/chipped:coal_block/chipped:inscribed_coal_block
@@ -5536,7 +5536,7 @@ chipped:inscribed_ice,Inscribed Ice,1,recipe: pack:chisel/chipped:ice/chipped:in
 chipped:inscribed_lapis_block,Inscribed Lapis Block,7776,recipe: pack:chisel/chipped:lapis_block/chipped:inscribed_lapis_block
 chipped:inscribed_light_blue_terracotta,Inscribed Light Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:inscribed_light_blue_terracotta
 chipped:inscribed_light_gray_terracotta,Inscribed Light Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:inscribed_light_gray_terracotta
-chipped:inscribed_lime_terracotta,Inscribed Lime Terracotta,32,recipe: pack:pseudo/colour/chipped:inscribed_lime_terracotta
+chipped:inscribed_lime_terracotta,Inscribed Lime Terracotta,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:inscribed_lime_terracotta
 chipped:inscribed_lodestone,Inscribed Lodestone,28918,recipe: pack:chisel/chipped:lodestone/chipped:inscribed_lodestone
 chipped:inscribed_magenta_terracotta,Inscribed Magenta Terracotta,32,recipe: pack:pseudo/colour/chipped:inscribed_magenta_terracotta
 chipped:inscribed_magma_block,Inscribed Magma Block,128,recipe: pack:chisel/chipped:magma_block/chipped:inscribed_magma_block
@@ -5547,7 +5547,7 @@ chipped:inscribed_netherrack,Inscribed Netherrack,1,recipe: pack:chisel/chipped:
 chipped:inscribed_obsidian,Inscribed Obsidian,64,recipe: pack:chisel/chipped:obsidian/chipped:inscribed_obsidian
 chipped:inscribed_orange_terracotta,Inscribed Orange Terracotta,32,recipe: pack:pseudo/colour/chipped:inscribed_orange_terracotta
 chipped:inscribed_packed_ice,Inscribed Packed Ice,1,recipe: pack:chisel/chipped:packed_ice/chipped:inscribed_packed_ice
-chipped:inscribed_pink_terracotta,Inscribed Pink Terracotta,32,recipe: pack:pseudo/colour/chipped:inscribed_pink_terracotta
+chipped:inscribed_pink_terracotta,Inscribed Pink Terracotta,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:inscribed_pink_terracotta
 chipped:inscribed_prismarine,Inscribed Prismarine,1024,recipe: pack:chisel/chipped:prismarine/chipped:inscribed_prismarine
 chipped:inscribed_purple_terracotta,Inscribed Purple Terracotta,32,recipe: pack:pseudo/colour/chipped:inscribed_purple_terracotta
 chipped:inscribed_purpur_block,Inscribed Purpur Block,192,recipe: pack:chisel/chipped:purpur_block/chipped:inscribed_purpur_block
@@ -5565,7 +5565,7 @@ chipped:inscribed_snow_block,Inscribed Snow Block,1,recipe: pack:chisel/chipped:
 chipped:inscribed_stone,Inscribed Stone,1,recipe: pack:chisel/chipped:stone/chipped:inscribed_stone
 chipped:inscribed_terracotta,Inscribed Terracotta,32,recipe: pack:chisel/chipped:terracotta/chipped:inscribed_terracotta
 chipped:inscribed_tuff,Inscribed Tuff,4,recipe: pack:chisel/chipped:tuff/chipped:inscribed_tuff
-chipped:inscribed_white_terracotta,Inscribed White Terracotta,32,recipe: pack:pseudo/colour/chipped:inscribed_white_terracotta
+chipped:inscribed_white_terracotta,Inscribed White Terracotta,32,recipe: pack:chisel/chipped:white_terracotta/chipped:inscribed_white_terracotta
 chipped:inscribed_yellow_terracotta,Inscribed Yellow Terracotta,32,recipe: pack:pseudo/colour/chipped:inscribed_yellow_terracotta
 chipped:iron_barred_acacia_trapdoor,Iron Barred Acacia Trapdoor,16,recipe: pack:chisel/chipped:acacia_trapdoor/chipped:iron_barred_acacia_trapdoor
 chipped:iron_barred_bamboo_trapdoor,Iron Barred Bamboo Trapdoor,24,recipe: pack:chisel/chipped:bamboo_trapdoor/chipped:iron_barred_bamboo_trapdoor
@@ -5746,7 +5746,7 @@ chipped:layed_stone_bricks,Layed Stone Bricks,1,recipe: pack:chisel/chipped:ston
 chipped:layed_tuff_bricks,Layed Tuff Bricks,4,recipe: pack:chisel/chipped:tuff/chipped:layed_tuff_bricks
 chipped:layered_black_terracotta,Layered Black Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_black_terracotta
 chipped:layered_blue_terracotta,Layered Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_blue_terracotta
-chipped:layered_brown_terracotta,Layered Brown Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_brown_terracotta
+chipped:layered_brown_terracotta,Layered Brown Terracotta,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:layered_brown_terracotta
 chipped:layered_cyan_terracotta,Layered Cyan Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_cyan_terracotta
 chipped:layered_diamond_block,Layered Diamond Block,73728,recipe: pack:chisel/chipped:diamond_block/chipped:layered_diamond_block
 chipped:layered_emerald_block,Layered Emerald Block,147456,recipe: pack:chisel/chipped:emerald_block/chipped:layered_emerald_block
@@ -5756,11 +5756,11 @@ chipped:layered_green_terracotta,Layered Green Terracotta,32,recipe: pack:pseudo
 chipped:layered_iron_block,Layered Iron Block,2304,recipe: pack:chisel/chipped:iron_block/chipped:layered_iron_block
 chipped:layered_light_blue_terracotta,Layered Light Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_light_blue_terracotta
 chipped:layered_light_gray_terracotta,Layered Light Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_light_gray_terracotta
-chipped:layered_lime_terracotta,Layered Lime Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_lime_terracotta
+chipped:layered_lime_terracotta,Layered Lime Terracotta,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:layered_lime_terracotta
 chipped:layered_magenta_terracotta,Layered Magenta Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_magenta_terracotta
 chipped:layered_netherite_block,Layered Netherite Block,258192,recipe: pack:chisel/chipped:netherite_block/chipped:layered_netherite_block
 chipped:layered_orange_terracotta,Layered Orange Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_orange_terracotta
-chipped:layered_pink_terracotta,Layered Pink Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_pink_terracotta
+chipped:layered_pink_terracotta,Layered Pink Terracotta,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:layered_pink_terracotta
 chipped:layered_purple_terracotta,Layered Purple Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_purple_terracotta
 chipped:layered_red_terracotta,Layered Red Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_red_terracotta
 chipped:layered_stripped_acacia_log,Layered Stripped Acacia Log,32,recipe: pack:chisel/chipped:stripped_acacia_log/chipped:layered_stripped_acacia_log
@@ -5777,7 +5777,7 @@ chipped:layered_waxed_copper_block,Layered Waxed Copper Block,1152,recipe: pack:
 chipped:layered_waxed_exposed_copper,Layered Waxed Exposed Copper,1152,recipe: pack:chisel/chipped:waxed_exposed_copper_block/chipped:layered_waxed_exposed_copper
 chipped:layered_waxed_oxidized_copper,Layered Waxed Oxidized Copper,1152,recipe: pack:chisel/chipped:waxed_oxidized_copper/chipped:layered_waxed_oxidized_copper
 chipped:layered_waxed_weathered_copper,Layered Waxed Weathered Copper,1152,recipe: pack:chisel/chipped:waxed_weathered_copper/chipped:layered_waxed_weathered_copper
-chipped:layered_white_terracotta,Layered White Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_white_terracotta
+chipped:layered_white_terracotta,Layered White Terracotta,32,recipe: pack:chisel/chipped:white_terracotta/chipped:layered_white_terracotta
 chipped:layered_yellow_terracotta,Layered Yellow Terracotta,32,recipe: pack:pseudo/colour/chipped:layered_yellow_terracotta
 chipped:lead_woven_glass,Lead Woven Glass,1,recipe: pack:chisel/chipped:glass/chipped:lead_woven_glass
 chipped:leaf_lily_pad,Leaf Lily Pad,16,recipe: pack:chisel/chipped:lily_pad/chipped:leaf_lily_pad
@@ -5816,10 +5816,10 @@ chipped:light_dusted_brown_mushroom_block,Light Dusted Brown Mushroom Block,32,r
 chipped:light_dusted_red_mushroom_block,Light Dusted Red Mushroom Block,32,recipe: pack:chisel/chipped:red_mushroom_block/chipped:light_dusted_red_mushroom_block
 chipped:light_freckled_brown_mushroom_block,Light Freckled Brown Mushroom Block,32,recipe: pack:chisel/chipped:brown_mushroom_block/chipped:light_freckled_brown_mushroom_block
 chipped:light_freckled_red_mushroom_block,Light Freckled Red Mushroom Block,32,recipe: pack:chisel/chipped:red_mushroom_block/chipped:light_freckled_red_mushroom_block
-chipped:light_gray_concrete_bricks,Light Gray Concrete Bricks,2,recipe: pack:pseudo/colour/chipped:light_gray_concrete_bricks
-chipped:light_gray_concrete_panel,Light Gray Concrete Panel,2,recipe: pack:pseudo/colour/chipped:light_gray_concrete_panel
-chipped:light_gray_concrete_pillar,Light Gray Concrete Pillar,2,recipe: pack:pseudo/colour/chipped:light_gray_concrete_pillar
-chipped:light_gray_concrete_tiles,Light Gray Concrete Tiles,2,recipe: pack:pseudo/colour/chipped:light_gray_concrete_tiles
+chipped:light_gray_concrete_bricks,Light Gray Concrete Bricks,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:light_gray_concrete_bricks
+chipped:light_gray_concrete_panel,Light Gray Concrete Panel,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:light_gray_concrete_panel
+chipped:light_gray_concrete_pillar,Light Gray Concrete Pillar,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:light_gray_concrete_pillar
+chipped:light_gray_concrete_tiles,Light Gray Concrete Tiles,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:light_gray_concrete_tiles
 chipped:light_gray_glazed_terracotta_pillar_sides,Light Gray Glazed Terracotta Pillar Sides,32,recipe: pack:chisel/chipped:light_gray_glazed_terracotta/chipped:light_gray_glazed_terracotta_pillar_sides
 chipped:light_gray_glazed_terracotta_pillar_top,Light Gray Glazed Terracotta Pillar Top,32,recipe: pack:chisel/chipped:light_gray_glazed_terracotta/chipped:light_gray_glazed_terracotta_pillar_top
 chipped:light_gray_glazed_terracotta_smooth_tiles,Light Gray Glazed Terracotta Smooth Tiles,32,recipe: pack:chisel/chipped:light_gray_glazed_terracotta/chipped:light_gray_glazed_terracotta_smooth_tiles
@@ -5849,11 +5849,11 @@ chipped:lime_glazed_terracotta_smooth_tiles,Lime Glazed Terracotta Smooth Tiles,
 chipped:lime_glazed_terracotta_tiles,Lime Glazed Terracotta Tiles,32,recipe: pack:chisel/chipped:lime_glazed_terracotta/chipped:lime_glazed_terracotta_tiles
 chipped:lime_moss_block,Lime Moss Block,12,recipe: pack:chisel/chipped:moss_block/chipped:lime_moss_block
 chipped:lime_paper_soul_lantern,Lime Paper Soul Lantern,86,recipe: pack:chisel/chipped:soul_lantern/chipped:lime_paper_soul_lantern
-chipped:lime_terracotta_bricks,Lime Terracotta Bricks,32,recipe: pack:pseudo/colour/chipped:lime_terracotta_bricks
-chipped:lime_terracotta_column,Lime Terracotta Column,32,recipe: pack:pseudo/colour/chipped:lime_terracotta_column
-chipped:lime_terracotta_pillar,Lime Terracotta Pillar,32,recipe: pack:pseudo/colour/chipped:lime_terracotta_pillar
-chipped:lime_terracotta_tile,Lime Terracotta Tile,32,recipe: pack:pseudo/colour/chipped:lime_terracotta_tile
-chipped:lime_terracotta_tiles,Lime Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:lime_terracotta_tiles
+chipped:lime_terracotta_bricks,Lime Terracotta Bricks,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:lime_terracotta_bricks
+chipped:lime_terracotta_column,Lime Terracotta Column,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:lime_terracotta_column
+chipped:lime_terracotta_pillar,Lime Terracotta Pillar,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:lime_terracotta_pillar
+chipped:lime_terracotta_tile,Lime Terracotta Tile,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:lime_terracotta_tile
+chipped:lime_terracotta_tiles,Lime Terracotta Tiles,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:lime_terracotta_tiles
 chipped:linked_iron_bars,Linked Iron Bars,85,recipe: pack:chisel/chipped:iron_bars/chipped:linked_iron_bars
 chipped:loded_amethyst_block,Loded Amethyst Block,128,recipe: pack:chisel/chipped:amethyst_block/chipped:loded_amethyst_block
 chipped:loded_ancient_debris,Loded Ancient Debris,1,recipe: pack:chisel/chipped:ancient_debris/chipped:loded_ancient_debris
@@ -6070,12 +6070,12 @@ chipped:mixed_oak_log,Mixed Oak Log,32,recipe: pack:chisel/chipped:oak_log/chipp
 chipped:mixed_spruce_log,Mixed Spruce Log,32,recipe: pack:chisel/chipped:spruce_log/chipped:mixed_spruce_log
 chipped:mosaic_black_concrete,Mosaic Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:mosaic_black_concrete
 chipped:mosaic_blue_concrete,Mosaic Blue Concrete,2,recipe: pack:pseudo/colour/chipped:mosaic_blue_concrete
-chipped:mosaic_brown_concrete,Mosaic Brown Concrete,2,recipe: pack:pseudo/colour/chipped:mosaic_brown_concrete
+chipped:mosaic_brown_concrete,Mosaic Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:mosaic_brown_concrete
 chipped:mosaic_cyan_concrete,Mosaic Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:mosaic_cyan_concrete
 chipped:mosaic_gray_concrete,Mosaic Gray Concrete,2,recipe: pack:pseudo/colour/chipped:mosaic_gray_concrete
 chipped:mosaic_green_concrete,Mosaic Green Concrete,2,recipe: pack:pseudo/colour/chipped:mosaic_green_concrete
 chipped:mosaic_light_blue_concrete,Mosaic Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:mosaic_light_blue_concrete
-chipped:mosaic_light_gray_concrete,Mosaic Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:mosaic_light_gray_concrete
+chipped:mosaic_light_gray_concrete,Mosaic Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:mosaic_light_gray_concrete
 chipped:mosaic_lime_concrete,Mosaic Lime Concrete,2,recipe: pack:pseudo/colour/chipped:mosaic_lime_concrete
 chipped:mosaic_magenta_concrete,Mosaic Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:mosaic_magenta_concrete
 chipped:mosaic_orange_concrete,Mosaic Orange Concrete,2,recipe: pack:pseudo/colour/chipped:mosaic_orange_concrete
@@ -6520,7 +6520,7 @@ chipped:pegged_acacia_planks,Pegged Acacia Planks,8,ProjectE default
 chipped:pegged_birch_planks,Pegged Birch Planks,8,ProjectE default
 chipped:pegged_black_concrete,Pegged Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:pegged_black_concrete
 chipped:pegged_blue_concrete,Pegged Blue Concrete,2,recipe: pack:pseudo/colour/chipped:pegged_blue_concrete
-chipped:pegged_brown_concrete,Pegged Brown Concrete,2,recipe: pack:pseudo/colour/chipped:pegged_brown_concrete
+chipped:pegged_brown_concrete,Pegged Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:pegged_brown_concrete
 chipped:pegged_cherry_planks,Pegged Cherry Planks,8,ProjectE default
 chipped:pegged_crimson_planks,Pegged Crimson Planks,8,ProjectE default
 chipped:pegged_cyan_concrete,Pegged Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:pegged_cyan_concrete
@@ -6529,7 +6529,7 @@ chipped:pegged_gray_concrete,Pegged Gray Concrete,2,recipe: pack:pseudo/colour/c
 chipped:pegged_green_concrete,Pegged Green Concrete,2,recipe: pack:pseudo/colour/chipped:pegged_green_concrete
 chipped:pegged_jungle_planks,Pegged Jungle Planks,8,ProjectE default
 chipped:pegged_light_blue_concrete,Pegged Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:pegged_light_blue_concrete
-chipped:pegged_light_gray_concrete,Pegged Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:pegged_light_gray_concrete
+chipped:pegged_light_gray_concrete,Pegged Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:pegged_light_gray_concrete
 chipped:pegged_lime_concrete,Pegged Lime Concrete,2,recipe: pack:pseudo/colour/chipped:pegged_lime_concrete
 chipped:pegged_magenta_concrete,Pegged Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:pegged_magenta_concrete
 chipped:pegged_mangrove_planks,Pegged Mangrove Planks,8,ProjectE default
@@ -6597,11 +6597,11 @@ chipped:pink_glazed_terracotta_pillar_sides,Pink Glazed Terracotta Pillar Sides,
 chipped:pink_glazed_terracotta_pillar_top,Pink Glazed Terracotta Pillar Top,32,recipe: pack:chisel/chipped:pink_glazed_terracotta/chipped:pink_glazed_terracotta_pillar_top
 chipped:pink_glazed_terracotta_smooth_tiles,Pink Glazed Terracotta Smooth Tiles,32,recipe: pack:chisel/chipped:pink_glazed_terracotta/chipped:pink_glazed_terracotta_smooth_tiles
 chipped:pink_glazed_terracotta_tiles,Pink Glazed Terracotta Tiles,32,recipe: pack:chisel/chipped:pink_glazed_terracotta/chipped:pink_glazed_terracotta_tiles
-chipped:pink_terracotta_bricks,Pink Terracotta Bricks,32,recipe: pack:pseudo/colour/chipped:pink_terracotta_bricks
-chipped:pink_terracotta_column,Pink Terracotta Column,32,recipe: pack:pseudo/colour/chipped:pink_terracotta_column
-chipped:pink_terracotta_pillar,Pink Terracotta Pillar,32,recipe: pack:pseudo/colour/chipped:pink_terracotta_pillar
-chipped:pink_terracotta_tile,Pink Terracotta Tile,32,recipe: pack:pseudo/colour/chipped:pink_terracotta_tile
-chipped:pink_terracotta_tiles,Pink Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:pink_terracotta_tiles
+chipped:pink_terracotta_bricks,Pink Terracotta Bricks,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:pink_terracotta_bricks
+chipped:pink_terracotta_column,Pink Terracotta Column,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:pink_terracotta_column
+chipped:pink_terracotta_pillar,Pink Terracotta Pillar,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:pink_terracotta_pillar
+chipped:pink_terracotta_tile,Pink Terracotta Tile,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:pink_terracotta_tile
+chipped:pink_terracotta_tiles,Pink Terracotta Tiles,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:pink_terracotta_tiles
 chipped:placed_mud,Placed Mud,1,recipe: pack:chisel/chipped:mud/chipped:placed_mud
 chipped:placed_mud_bricks,Placed Mud Bricks,1,recipe: pack:chisel/chipped:mud_bricks/chipped:placed_mud_bricks
 chipped:placed_packed_mud,Placed Packed Mud,1,recipe: pack:chisel/chipped:packed_mud/chipped:placed_packed_mud
@@ -6807,7 +6807,7 @@ chipped:railed_bamboo_planks,Railed Bamboo Planks,8,ProjectE default
 chipped:railed_birch_planks,Railed Birch Planks,8,ProjectE default
 chipped:railed_black_concrete,Railed Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:railed_black_concrete
 chipped:railed_blue_concrete,Railed Blue Concrete,2,recipe: pack:pseudo/colour/chipped:railed_blue_concrete
-chipped:railed_brown_concrete,Railed Brown Concrete,2,recipe: pack:pseudo/colour/chipped:railed_brown_concrete
+chipped:railed_brown_concrete,Railed Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:railed_brown_concrete
 chipped:railed_cherry_planks,Railed Cherry Planks,8,ProjectE default
 chipped:railed_crimson_planks,Railed Crimson Planks,8,ProjectE default
 chipped:railed_cyan_concrete,Railed Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:railed_cyan_concrete
@@ -6818,7 +6818,7 @@ chipped:railed_iron_bars,Railed Iron Bars,85,recipe: pack:chisel/chipped:iron_ba
 chipped:railed_jungle_planks,Railed Jungle Planks,8,ProjectE default
 chipped:railed_ladder,Railed Ladder,8,recipe: pack:chisel/chipped:ladder/chipped:railed_ladder
 chipped:railed_light_blue_concrete,Railed Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:railed_light_blue_concrete
-chipped:railed_light_gray_concrete,Railed Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:railed_light_gray_concrete
+chipped:railed_light_gray_concrete,Railed Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:railed_light_gray_concrete
 chipped:railed_lime_concrete,Railed Lime Concrete,2,recipe: pack:pseudo/colour/chipped:railed_lime_concrete
 chipped:railed_magenta_concrete,Railed Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:railed_magenta_concrete
 chipped:railed_mangrove_planks,Railed Mangrove Planks,8,ProjectE default
@@ -6944,7 +6944,7 @@ chipped:reinforced_birch_log,Reinforced Birch Log,32,recipe: pack:chisel/chipped
 chipped:reinforced_black_concrete,Reinforced Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:reinforced_black_concrete
 chipped:reinforced_blue_concrete,Reinforced Blue Concrete,2,recipe: pack:pseudo/colour/chipped:reinforced_blue_concrete
 chipped:reinforced_bone_block,Reinforced Bone Block,36,recipe: pack:chisel/chipped:bone_block/chipped:reinforced_bone_block
-chipped:reinforced_brown_concrete,Reinforced Brown Concrete,2,recipe: pack:pseudo/colour/chipped:reinforced_brown_concrete
+chipped:reinforced_brown_concrete,Reinforced Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:reinforced_brown_concrete
 chipped:reinforced_cherry_log,Reinforced Cherry Log,32,recipe: pack:chisel/chipped:cherry_log/chipped:reinforced_cherry_log
 chipped:reinforced_crimson_crate,Reinforced Crimson Crate,8,recipe: pack:chisel/chipped:barrel/chipped:reinforced_crimson_crate
 chipped:reinforced_cyan_concrete,Reinforced Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:reinforced_cyan_concrete
@@ -6960,7 +6960,7 @@ chipped:reinforced_iron_block,Reinforced Iron Block,2304,recipe: pack:chisel/chi
 chipped:reinforced_jungle_crate,Reinforced Jungle Crate,8,recipe: pack:chisel/chipped:barrel/chipped:reinforced_jungle_crate
 chipped:reinforced_jungle_log,Reinforced Jungle Log,32,recipe: pack:chisel/chipped:jungle_log/chipped:reinforced_jungle_log
 chipped:reinforced_light_blue_concrete,Reinforced Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:reinforced_light_blue_concrete
-chipped:reinforced_light_gray_concrete,Reinforced Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:reinforced_light_gray_concrete
+chipped:reinforced_light_gray_concrete,Reinforced Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:reinforced_light_gray_concrete
 chipped:reinforced_lime_concrete,Reinforced Lime Concrete,2,recipe: pack:pseudo/colour/chipped:reinforced_lime_concrete
 chipped:reinforced_magenta_concrete,Reinforced Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:reinforced_magenta_concrete
 chipped:reinforced_mangrove_crate,Reinforced Mangrove Crate,8,recipe: pack:chisel/chipped:barrel/chipped:reinforced_mangrove_crate
@@ -7192,12 +7192,12 @@ chipped:runic_carved_stone,Runic Carved Stone,1,recipe: pack:chisel/chipped:ston
 chipped:runic_carved_tuff,Runic Carved Tuff,4,recipe: pack:chisel/chipped:tuff/chipped:runic_carved_tuff
 chipped:rusted_black_concrete,Rusted Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:rusted_black_concrete
 chipped:rusted_blue_concrete,Rusted Blue Concrete,2,recipe: pack:pseudo/colour/chipped:rusted_blue_concrete
-chipped:rusted_brown_concrete,Rusted Brown Concrete,2,recipe: pack:pseudo/colour/chipped:rusted_brown_concrete
+chipped:rusted_brown_concrete,Rusted Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:rusted_brown_concrete
 chipped:rusted_cyan_concrete,Rusted Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:rusted_cyan_concrete
 chipped:rusted_gray_concrete,Rusted Gray Concrete,2,recipe: pack:pseudo/colour/chipped:rusted_gray_concrete
 chipped:rusted_green_concrete,Rusted Green Concrete,2,recipe: pack:pseudo/colour/chipped:rusted_green_concrete
 chipped:rusted_light_blue_concrete,Rusted Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:rusted_light_blue_concrete
-chipped:rusted_light_gray_concrete,Rusted Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:rusted_light_gray_concrete
+chipped:rusted_light_gray_concrete,Rusted Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:rusted_light_gray_concrete
 chipped:rusted_lime_concrete,Rusted Lime Concrete,2,recipe: pack:pseudo/colour/chipped:rusted_lime_concrete
 chipped:rusted_magenta_concrete,Rusted Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:rusted_magenta_concrete
 chipped:rusted_orange_concrete,Rusted Orange Concrete,2,recipe: pack:pseudo/colour/chipped:rusted_orange_concrete
@@ -7557,7 +7557,7 @@ chipped:small_blue_terracotta_tiles,Small Blue Terracotta Tiles,32,recipe: pack:
 chipped:small_borderless_bricks_bricks,Small Borderless Bricks Bricks,32,recipe: pack:chisel/chipped:borderless_bricks/chipped:small_borderless_bricks_bricks
 chipped:small_bricks_bricks,Small Bricks Bricks,32,recipe: pack:chisel/chipped:bricks/chipped:small_bricks_bricks
 chipped:small_brown_stained_glass,Small Brown Stained Glass,1,recipe: pack:chisel/chipped:brown_stained_glass/chipped:small_brown_stained_glass
-chipped:small_brown_terracotta_tiles,Small Brown Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_brown_terracotta_tiles
+chipped:small_brown_terracotta_tiles,Small Brown Terracotta Tiles,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:small_brown_terracotta_tiles
 chipped:small_calcite_bricks,Small Calcite Bricks,32,recipe: pack:chisel/chipped:calcite/chipped:small_calcite_bricks
 chipped:small_clay_bricks,Small Clay Bricks,32,recipe: pack:chisel/chipped:clay/chipped:small_clay_bricks
 chipped:small_coal_block_bricks,Small Coal Block Bricks,1152,recipe: pack:chisel/chipped:coal_block/chipped:small_coal_block_bricks
@@ -7587,7 +7587,7 @@ chipped:small_light_blue_terracotta_tiles,Small Light Blue Terracotta Tiles,32,r
 chipped:small_light_gray_stained_glass,Small Light Gray Stained Glass,1,recipe: pack:pseudo/colour/chipped:small_light_gray_stained_glass
 chipped:small_light_gray_terracotta_tiles,Small Light Gray Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_light_gray_terracotta_tiles
 chipped:small_lime_stained_glass,Small Lime Stained Glass,1,recipe: pack:pseudo/colour/chipped:small_lime_stained_glass
-chipped:small_lime_terracotta_tiles,Small Lime Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_lime_terracotta_tiles
+chipped:small_lime_terracotta_tiles,Small Lime Terracotta Tiles,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:small_lime_terracotta_tiles
 chipped:small_lodestone_bricks,Small Lodestone Bricks,28918,recipe: pack:chisel/chipped:lodestone/chipped:small_lodestone_bricks
 chipped:small_magenta_stained_glass,Small Magenta Stained Glass,1,recipe: pack:chisel/chipped:magenta_stained_glass/chipped:small_magenta_stained_glass
 chipped:small_magenta_terracotta_tiles,Small Magenta Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_magenta_terracotta_tiles
@@ -7604,7 +7604,7 @@ chipped:small_orange_terracotta_tiles,Small Orange Terracotta Tiles,32,recipe: p
 chipped:small_packed_ice_bricks,Small Packed Ice Bricks,1,recipe: pack:chisel/chipped:packed_ice/chipped:small_packed_ice_bricks
 chipped:small_packed_mud_bricks,Small Packed Mud Bricks,1,recipe: pack:chisel/chipped:packed_mud/chipped:small_packed_mud_bricks
 chipped:small_pink_stained_glass,Small Pink Stained Glass,1,recipe: pack:chisel/chipped:pink_stained_glass/chipped:small_pink_stained_glass
-chipped:small_pink_terracotta_tiles,Small Pink Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_pink_terracotta_tiles
+chipped:small_pink_terracotta_tiles,Small Pink Terracotta Tiles,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:small_pink_terracotta_tiles
 chipped:small_prismarine_bricks,Small Prismarine Bricks,1024,recipe: pack:chisel/chipped:prismarine/chipped:small_prismarine_bricks
 chipped:small_purple_stained_glass,Small Purple Stained Glass,1,recipe: pack:chisel/chipped:purple_stained_glass/chipped:small_purple_stained_glass
 chipped:small_purple_terracotta_tiles,Small Purple Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_purple_terracotta_tiles
@@ -7626,7 +7626,7 @@ chipped:small_stone_bricks,Small Stone Bricks,1,recipe: pack:chisel/chipped:ston
 chipped:small_terracotta_tiles,Small Terracotta Tiles,32,recipe: pack:chisel/chipped:terracotta/chipped:small_terracotta_tiles
 chipped:small_tuff_bricks,Small Tuff Bricks,4,recipe: pack:chisel/chipped:tuff/chipped:small_tuff_bricks
 chipped:small_white_stained_glass,Small White Stained Glass,1,recipe: pack:chisel/chipped:white_stained_glass/chipped:small_white_stained_glass
-chipped:small_white_terracotta_tiles,Small White Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_white_terracotta_tiles
+chipped:small_white_terracotta_tiles,Small White Terracotta Tiles,32,recipe: pack:chisel/chipped:white_terracotta/chipped:small_white_terracotta_tiles
 chipped:small_yellow_stained_glass,Small Yellow Stained Glass,1,recipe: pack:chisel/chipped:yellow_stained_glass/chipped:small_yellow_stained_glass
 chipped:small_yellow_terracotta_tiles,Small Yellow Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_yellow_terracotta_tiles
 chipped:smiling_carved_pumpkin,Smiling Carved Pumpkin,144,recipe: pack:chisel/chipped:carved_pumpkin/chipped:smiling_carved_pumpkin
@@ -7647,7 +7647,7 @@ chipped:smooth_blue_concrete,Smooth Blue Concrete,2,recipe: pack:pseudo/colour/c
 chipped:smooth_blue_ice_column,Smooth Blue Ice Column,1,recipe: pack:chisel/chipped:blue_ice/chipped:smooth_blue_ice_column
 chipped:smooth_borderless_bricks_column,Smooth Borderless Bricks Column,32,recipe: pack:chisel/chipped:borderless_bricks/chipped:smooth_borderless_bricks_column
 chipped:smooth_bricks_column,Smooth Bricks Column,32,recipe: pack:chisel/chipped:bricks/chipped:smooth_bricks_column
-chipped:smooth_brown_concrete,Smooth Brown Concrete,2,recipe: pack:pseudo/colour/chipped:smooth_brown_concrete
+chipped:smooth_brown_concrete,Smooth Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:smooth_brown_concrete
 chipped:smooth_brown_mushroom_block,Smooth Brown Mushroom Block,32,recipe: pack:chisel/chipped:brown_mushroom_block/chipped:smooth_brown_mushroom_block
 chipped:smooth_calcite_column,Smooth Calcite Column,32,recipe: pack:chisel/chipped:calcite/chipped:smooth_calcite_column
 chipped:smooth_cherry_planks,Smooth Cherry Planks,8,ProjectE default
@@ -7718,7 +7718,7 @@ chipped:smooth_inlayed_tuff,Smooth Inlayed Tuff,4,recipe: pack:chisel/chipped:tu
 chipped:smooth_jungle_planks,Smooth Jungle Planks,8,ProjectE default
 chipped:smooth_lapis_block_column,Smooth Lapis Block Column,7776,recipe: pack:chisel/chipped:lapis_block/chipped:smooth_lapis_block_column
 chipped:smooth_light_blue_concrete,Smooth Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:smooth_light_blue_concrete
-chipped:smooth_light_gray_concrete,Smooth Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:smooth_light_gray_concrete
+chipped:smooth_light_gray_concrete,Smooth Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:smooth_light_gray_concrete
 chipped:smooth_lily_pad,Smooth Lily Pad,16,recipe: pack:chisel/chipped:lily_pad/chipped:smooth_lily_pad
 chipped:smooth_lime_concrete,Smooth Lime Concrete,2,recipe: pack:pseudo/colour/chipped:smooth_lime_concrete
 chipped:smooth_lodestone_column,Smooth Lodestone Column,28918,recipe: pack:chisel/chipped:lodestone/chipped:smooth_lodestone_column
@@ -8067,7 +8067,7 @@ chipped:stacked_blue_concrete,Stacked Blue Concrete,2,recipe: pack:pseudo/colour
 chipped:stacked_blue_ice_bricks,Stacked Blue Ice Bricks,1,recipe: pack:chisel/chipped:blue_ice/chipped:stacked_blue_ice_bricks
 chipped:stacked_borderless_bricks_bricks,Stacked Borderless Bricks Bricks,32,recipe: pack:chisel/chipped:borderless_bricks/chipped:stacked_borderless_bricks_bricks
 chipped:stacked_bricks_bricks,Stacked Bricks Bricks,32,recipe: pack:chisel/chipped:bricks/chipped:stacked_bricks_bricks
-chipped:stacked_brown_concrete,Stacked Brown Concrete,2,recipe: pack:pseudo/colour/chipped:stacked_brown_concrete
+chipped:stacked_brown_concrete,Stacked Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:stacked_brown_concrete
 chipped:stacked_calcite_bricks,Stacked Calcite Bricks,32,recipe: pack:chisel/chipped:calcite/chipped:stacked_calcite_bricks
 chipped:stacked_cherry_planks,Stacked Cherry Planks,8,ProjectE default
 chipped:stacked_clay_bricks,Stacked Clay Bricks,32,recipe: pack:chisel/chipped:clay/chipped:stacked_clay_bricks
@@ -8095,7 +8095,7 @@ chipped:stacked_iron_block,Stacked Iron Block,2304,recipe: pack:chisel/chipped:i
 chipped:stacked_jungle_planks,Stacked Jungle Planks,8,ProjectE default
 chipped:stacked_lapis_block_bricks,Stacked Lapis Block Bricks,7776,recipe: pack:chisel/chipped:lapis_block/chipped:stacked_lapis_block_bricks
 chipped:stacked_light_blue_concrete,Stacked Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:stacked_light_blue_concrete
-chipped:stacked_light_gray_concrete,Stacked Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:stacked_light_gray_concrete
+chipped:stacked_light_gray_concrete,Stacked Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:stacked_light_gray_concrete
 chipped:stacked_lime_concrete,Stacked Lime Concrete,2,recipe: pack:pseudo/colour/chipped:stacked_lime_concrete
 chipped:stacked_lodestone_bricks,Stacked Lodestone Bricks,28918,recipe: pack:chisel/chipped:lodestone/chipped:stacked_lodestone_bricks
 chipped:stacked_magenta_concrete,Stacked Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:stacked_magenta_concrete
@@ -8146,7 +8146,7 @@ chipped:starry_black_terracotta,Starry Black Terracotta,32,recipe: pack:pseudo/c
 chipped:starry_blue_glazed_terracotta,Starry Blue Glazed Terracotta,32,recipe: pack:chisel/chipped:blue_glazed_terracotta/chipped:starry_blue_glazed_terracotta
 chipped:starry_blue_terracotta,Starry Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:starry_blue_terracotta
 chipped:starry_brown_glazed_terracotta,Starry Brown Glazed Terracotta,32,recipe: pack:chisel/chipped:brown_glazed_terracotta/chipped:starry_brown_glazed_terracotta
-chipped:starry_brown_terracotta,Starry Brown Terracotta,32,recipe: pack:pseudo/colour/chipped:starry_brown_terracotta
+chipped:starry_brown_terracotta,Starry Brown Terracotta,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:starry_brown_terracotta
 chipped:starry_cyan_glazed_terracotta,Starry Cyan Glazed Terracotta,32,recipe: pack:chisel/chipped:cyan_glazed_terracotta/chipped:starry_cyan_glazed_terracotta
 chipped:starry_cyan_terracotta,Starry Cyan Terracotta,32,recipe: pack:pseudo/colour/chipped:starry_cyan_terracotta
 chipped:starry_gray_glazed_terracotta,Starry Gray Glazed Terracotta,32,recipe: pack:chisel/chipped:gray_glazed_terracotta/chipped:starry_gray_glazed_terracotta
@@ -8158,20 +8158,20 @@ chipped:starry_light_blue_terracotta,Starry Light Blue Terracotta,32,recipe: pac
 chipped:starry_light_gray_glazed_terracotta,Starry Light Gray Glazed Terracotta,32,recipe: pack:chisel/chipped:light_gray_glazed_terracotta/chipped:starry_light_gray_glazed_terracotta
 chipped:starry_light_gray_terracotta,Starry Light Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:starry_light_gray_terracotta
 chipped:starry_lime_glazed_terracotta,Starry Lime Glazed Terracotta,32,recipe: pack:chisel/chipped:lime_glazed_terracotta/chipped:starry_lime_glazed_terracotta
-chipped:starry_lime_terracotta,Starry Lime Terracotta,32,recipe: pack:pseudo/colour/chipped:starry_lime_terracotta
+chipped:starry_lime_terracotta,Starry Lime Terracotta,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:starry_lime_terracotta
 chipped:starry_magenta_glazed_terracotta,Starry Magenta Glazed Terracotta,32,recipe: pack:chisel/chipped:magenta_glazed_terracotta/chipped:starry_magenta_glazed_terracotta
 chipped:starry_magenta_terracotta,Starry Magenta Terracotta,32,recipe: pack:pseudo/colour/chipped:starry_magenta_terracotta
 chipped:starry_orange_glazed_terracotta,Starry Orange Glazed Terracotta,32,recipe: pack:chisel/chipped:orange_glazed_terracotta/chipped:starry_orange_glazed_terracotta
 chipped:starry_orange_terracotta,Starry Orange Terracotta,32,recipe: pack:pseudo/colour/chipped:starry_orange_terracotta
 chipped:starry_pink_glazed_terracotta,Starry Pink Glazed Terracotta,32,recipe: pack:chisel/chipped:pink_glazed_terracotta/chipped:starry_pink_glazed_terracotta
-chipped:starry_pink_terracotta,Starry Pink Terracotta,32,recipe: pack:pseudo/colour/chipped:starry_pink_terracotta
+chipped:starry_pink_terracotta,Starry Pink Terracotta,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:starry_pink_terracotta
 chipped:starry_purple_glazed_terracotta,Starry Purple Glazed Terracotta,32,recipe: pack:chisel/chipped:purple_glazed_terracotta/chipped:starry_purple_glazed_terracotta
 chipped:starry_purple_terracotta,Starry Purple Terracotta,32,recipe: pack:pseudo/colour/chipped:starry_purple_terracotta
 chipped:starry_red_glazed_terracotta,Starry Red Glazed Terracotta,32,recipe: pack:chisel/chipped:red_glazed_terracotta/chipped:starry_red_glazed_terracotta
 chipped:starry_red_terracotta,Starry Red Terracotta,32,recipe: pack:pseudo/colour/chipped:starry_red_terracotta
 chipped:starry_terracotta,Starry Terracotta,32,recipe: pack:chisel/chipped:terracotta/chipped:starry_terracotta
 chipped:starry_white_glazed_terracotta,Starry White Glazed Terracotta,32,recipe: pack:chisel/chipped:white_glazed_terracotta/chipped:starry_white_glazed_terracotta
-chipped:starry_white_terracotta,Starry White Terracotta,32,recipe: pack:pseudo/colour/chipped:starry_white_terracotta
+chipped:starry_white_terracotta,Starry White Terracotta,32,recipe: pack:chisel/chipped:white_terracotta/chipped:starry_white_terracotta
 chipped:starry_yellow_glazed_terracotta,Starry Yellow Glazed Terracotta,32,recipe: pack:chisel/chipped:yellow_glazed_terracotta/chipped:starry_yellow_glazed_terracotta
 chipped:starry_yellow_terracotta,Starry Yellow Terracotta,32,recipe: pack:pseudo/colour/chipped:starry_yellow_terracotta
 chipped:stem_warped_roots,Stem Warped Roots,1,recipe: pack:chisel/chipped:warped_roots/chipped:stem_warped_roots
@@ -8194,12 +8194,12 @@ chipped:stone_pointed_dripstone,Stone Pointed Dripstone,16,recipe: pack:chisel/c
 chipped:stone_scales,Stone Scales,1,recipe: pack:chisel/chipped:stone/chipped:stone_scales
 chipped:stop_black_concrete,Stop Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:stop_black_concrete
 chipped:stop_blue_concrete,Stop Blue Concrete,2,recipe: pack:pseudo/colour/chipped:stop_blue_concrete
-chipped:stop_brown_concrete,Stop Brown Concrete,2,recipe: pack:pseudo/colour/chipped:stop_brown_concrete
+chipped:stop_brown_concrete,Stop Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:stop_brown_concrete
 chipped:stop_cyan_concrete,Stop Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:stop_cyan_concrete
 chipped:stop_gray_concrete,Stop Gray Concrete,2,recipe: pack:pseudo/colour/chipped:stop_gray_concrete
 chipped:stop_green_concrete,Stop Green Concrete,2,recipe: pack:pseudo/colour/chipped:stop_green_concrete
 chipped:stop_light_blue_concrete,Stop Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:stop_light_blue_concrete
-chipped:stop_light_gray_concrete,Stop Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:stop_light_gray_concrete
+chipped:stop_light_gray_concrete,Stop Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:stop_light_gray_concrete
 chipped:stop_lime_concrete,Stop Lime Concrete,2,recipe: pack:pseudo/colour/chipped:stop_lime_concrete
 chipped:stop_magenta_concrete,Stop Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:stop_magenta_concrete
 chipped:stop_orange_concrete,Stop Orange Concrete,2,recipe: pack:pseudo/colour/chipped:stop_orange_concrete
@@ -8244,12 +8244,12 @@ chipped:stringed_yellow_wool,Stringed Yellow Wool,48,ProjectE default
 chipped:stringy_cobweb,Stringy Cobweb,12,recipe: pack:chisel/chipped:cobweb/chipped:stringy_cobweb
 chipped:striped_black_concrete,Striped Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:striped_black_concrete
 chipped:striped_blue_concrete,Striped Blue Concrete,2,recipe: pack:pseudo/colour/chipped:striped_blue_concrete
-chipped:striped_brown_concrete,Striped Brown Concrete,2,recipe: pack:pseudo/colour/chipped:striped_brown_concrete
+chipped:striped_brown_concrete,Striped Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:striped_brown_concrete
 chipped:striped_cyan_concrete,Striped Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:striped_cyan_concrete
 chipped:striped_gray_concrete,Striped Gray Concrete,2,recipe: pack:pseudo/colour/chipped:striped_gray_concrete
 chipped:striped_green_concrete,Striped Green Concrete,2,recipe: pack:pseudo/colour/chipped:striped_green_concrete
 chipped:striped_light_blue_concrete,Striped Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:striped_light_blue_concrete
-chipped:striped_light_gray_concrete,Striped Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:striped_light_gray_concrete
+chipped:striped_light_gray_concrete,Striped Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:striped_light_gray_concrete
 chipped:striped_lime_concrete,Striped Lime Concrete,2,recipe: pack:pseudo/colour/chipped:striped_lime_concrete
 chipped:striped_magenta_concrete,Striped Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:striped_magenta_concrete
 chipped:striped_orange_concrete,Striped Orange Concrete,2,recipe: pack:pseudo/colour/chipped:striped_orange_concrete
@@ -8796,20 +8796,20 @@ chipped:traditional_jack_o_lantern,Traditional Jack O Lantern,150,recipe: pack:c
 chipped:trampled_soul_sand,Trampled Soul Sand,49,recipe: pack:chisel/chipped:soul_sand/chipped:trampled_soul_sand
 chipped:triangular_black_terracotta,Triangular Black Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_black_terracotta
 chipped:triangular_blue_terracotta,Triangular Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_blue_terracotta
-chipped:triangular_brown_terracotta,Triangular Brown Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_brown_terracotta
+chipped:triangular_brown_terracotta,Triangular Brown Terracotta,32,recipe: pack:chisel/chipped:brown_terracotta/chipped:triangular_brown_terracotta
 chipped:triangular_cyan_terracotta,Triangular Cyan Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_cyan_terracotta
 chipped:triangular_gray_terracotta,Triangular Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_gray_terracotta
 chipped:triangular_green_terracotta,Triangular Green Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_green_terracotta
 chipped:triangular_light_blue_terracotta,Triangular Light Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_light_blue_terracotta
 chipped:triangular_light_gray_terracotta,Triangular Light Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_light_gray_terracotta
-chipped:triangular_lime_terracotta,Triangular Lime Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_lime_terracotta
+chipped:triangular_lime_terracotta,Triangular Lime Terracotta,32,recipe: pack:chisel/chipped:lime_terracotta/chipped:triangular_lime_terracotta
 chipped:triangular_magenta_terracotta,Triangular Magenta Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_magenta_terracotta
 chipped:triangular_orange_terracotta,Triangular Orange Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_orange_terracotta
-chipped:triangular_pink_terracotta,Triangular Pink Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_pink_terracotta
+chipped:triangular_pink_terracotta,Triangular Pink Terracotta,32,recipe: pack:chisel/chipped:pink_terracotta/chipped:triangular_pink_terracotta
 chipped:triangular_purple_terracotta,Triangular Purple Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_purple_terracotta
 chipped:triangular_red_terracotta,Triangular Red Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_red_terracotta
 chipped:triangular_terracotta,Triangular Terracotta,32,recipe: pack:chisel/chipped:terracotta/chipped:triangular_terracotta
-chipped:triangular_white_terracotta,Triangular White Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_white_terracotta
+chipped:triangular_white_terracotta,Triangular White Terracotta,32,recipe: pack:chisel/chipped:white_terracotta/chipped:triangular_white_terracotta
 chipped:triangular_yellow_terracotta,Triangular Yellow Terracotta,32,recipe: pack:pseudo/colour/chipped:triangular_yellow_terracotta
 chipped:tripped_black_carpet,Tripped Black Carpet,32,recipe: pack:chisel/chipped:black_carpet/chipped:tripped_black_carpet
 chipped:tripped_black_wool,Tripped Black Wool,48,ProjectE default
@@ -9129,12 +9129,12 @@ chipped:vined_warped_trapdoor,Vined Warped Trapdoor,16,recipe: pack:chisel/chipp
 chipped:warm_mushroom_stem,Warm Mushroom Stem,1,recipe: pack:chisel/chipped:mushroom_stem/chipped:warm_mushroom_stem
 chipped:warning_black_concrete,Warning Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:warning_black_concrete
 chipped:warning_blue_concrete,Warning Blue Concrete,2,recipe: pack:pseudo/colour/chipped:warning_blue_concrete
-chipped:warning_brown_concrete,Warning Brown Concrete,2,recipe: pack:pseudo/colour/chipped:warning_brown_concrete
+chipped:warning_brown_concrete,Warning Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:warning_brown_concrete
 chipped:warning_cyan_concrete,Warning Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:warning_cyan_concrete
 chipped:warning_gray_concrete,Warning Gray Concrete,2,recipe: pack:pseudo/colour/chipped:warning_gray_concrete
 chipped:warning_green_concrete,Warning Green Concrete,2,recipe: pack:pseudo/colour/chipped:warning_green_concrete
 chipped:warning_light_blue_concrete,Warning Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:warning_light_blue_concrete
-chipped:warning_light_gray_concrete,Warning Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:warning_light_gray_concrete
+chipped:warning_light_gray_concrete,Warning Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:warning_light_gray_concrete
 chipped:warning_lime_concrete,Warning Lime Concrete,2,recipe: pack:pseudo/colour/chipped:warning_lime_concrete
 chipped:warning_magenta_concrete,Warning Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:warning_magenta_concrete
 chipped:warning_orange_concrete,Warning Orange Concrete,2,recipe: pack:pseudo/colour/chipped:warning_orange_concrete
@@ -9261,11 +9261,11 @@ chipped:white_paper_lantern,White Paper Lantern,91,recipe: pack:chisel/chipped:l
 chipped:white_sand,White Sand,1,recipe: pack:chisel/chipped:sand/chipped:white_sand
 chipped:white_spotted_brown_mushroom_block,White Spotted Brown Mushroom Block,32,recipe: pack:chisel/chipped:brown_mushroom_block/chipped:white_spotted_brown_mushroom_block
 chipped:white_sprinkled_brown_mushroom_block,White Sprinkled Brown Mushroom Block,32,recipe: pack:chisel/chipped:brown_mushroom_block/chipped:white_sprinkled_brown_mushroom_block
-chipped:white_terracotta_bricks,White Terracotta Bricks,32,recipe: pack:pseudo/colour/chipped:white_terracotta_bricks
-chipped:white_terracotta_column,White Terracotta Column,32,recipe: pack:pseudo/colour/chipped:white_terracotta_column
-chipped:white_terracotta_pillar,White Terracotta Pillar,32,recipe: pack:pseudo/colour/chipped:white_terracotta_pillar
-chipped:white_terracotta_tile,White Terracotta Tile,32,recipe: pack:pseudo/colour/chipped:white_terracotta_tile
-chipped:white_terracotta_tiles,White Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:white_terracotta_tiles
+chipped:white_terracotta_bricks,White Terracotta Bricks,32,recipe: pack:chisel/chipped:white_terracotta/chipped:white_terracotta_bricks
+chipped:white_terracotta_column,White Terracotta Column,32,recipe: pack:chisel/chipped:white_terracotta/chipped:white_terracotta_column
+chipped:white_terracotta_pillar,White Terracotta Pillar,32,recipe: pack:chisel/chipped:white_terracotta/chipped:white_terracotta_pillar
+chipped:white_terracotta_tile,White Terracotta Tile,32,recipe: pack:chisel/chipped:white_terracotta/chipped:white_terracotta_tile
+chipped:white_terracotta_tiles,White Terracotta Tiles,32,recipe: pack:chisel/chipped:white_terracotta/chipped:white_terracotta_tiles
 chipped:wicked_brown_mushroom,Wicked Brown Mushroom,32,recipe: pack:chisel/chipped:brown_mushroom/chipped:wicked_brown_mushroom
 chipped:wicked_crimson_fungus,Wicked Crimson Fungus,32,recipe: pack:chisel/chipped:crimson_fungus/chipped:wicked_crimson_fungus
 chipped:wicked_red_mushroom,Wicked Red Mushroom,32,recipe: pack:chisel/chipped:red_mushroom/chipped:wicked_red_mushroom
@@ -9377,12 +9377,12 @@ chipped:windowed_warped_door,Windowed Warped Door,16,recipe: pack:chisel/chipped
 chipped:windowed_warped_trapdoor,Windowed Warped Trapdoor,16,recipe: pack:chisel/chipped:warped_trapdoor/chipped:windowed_warped_trapdoor
 chipped:wired_black_concrete,Wired Black Concrete,2,recipe: pack:chisel/chipped:black_concrete/chipped:wired_black_concrete
 chipped:wired_blue_concrete,Wired Blue Concrete,2,recipe: pack:pseudo/colour/chipped:wired_blue_concrete
-chipped:wired_brown_concrete,Wired Brown Concrete,2,recipe: pack:pseudo/colour/chipped:wired_brown_concrete
+chipped:wired_brown_concrete,Wired Brown Concrete,2,recipe: pack:chisel/chipped:brown_concrete/chipped:wired_brown_concrete
 chipped:wired_cyan_concrete,Wired Cyan Concrete,2,recipe: pack:chisel/chipped:cyan_concrete/chipped:wired_cyan_concrete
 chipped:wired_gray_concrete,Wired Gray Concrete,2,recipe: pack:pseudo/colour/chipped:wired_gray_concrete
 chipped:wired_green_concrete,Wired Green Concrete,2,recipe: pack:pseudo/colour/chipped:wired_green_concrete
 chipped:wired_light_blue_concrete,Wired Light Blue Concrete,2,recipe: pack:chisel/chipped:light_blue_concrete/chipped:wired_light_blue_concrete
-chipped:wired_light_gray_concrete,Wired Light Gray Concrete,2,recipe: pack:pseudo/colour/chipped:wired_light_gray_concrete
+chipped:wired_light_gray_concrete,Wired Light Gray Concrete,2,recipe: pack:chisel/chipped:light_gray_concrete/chipped:wired_light_gray_concrete
 chipped:wired_lime_concrete,Wired Lime Concrete,2,recipe: pack:pseudo/colour/chipped:wired_lime_concrete
 chipped:wired_magenta_concrete,Wired Magenta Concrete,2,recipe: pack:pseudo/colour/chipped:wired_magenta_concrete
 chipped:wired_orange_concrete,Wired Orange Concrete,2,recipe: pack:pseudo/colour/chipped:wired_orange_concrete
@@ -15216,7 +15216,7 @@ minecraft:blue_bed,Blue Bed,96,recipe: pack:pseudo/colour/minecraft:blue_bed
 minecraft:blue_candle,Blue Candle,52,recipe: pack:pseudo/colour/minecraft:blue_candle
 minecraft:blue_carpet,Blue Carpet,32,recipe: minecraft:blue_carpet
 minecraft:blue_concrete,Blue Concrete,2,recipe: pack:pseudo/colour/minecraft:blue_concrete
-minecraft:blue_concrete_powder,Blue Concrete Powder,2,recipe: minecraft:blue_concrete_powder
+minecraft:blue_concrete_powder,Blue Concrete Powder,2,recipe: circles_cogs:ov/foundry/dye/blue_concrete_powder
 minecraft:blue_glazed_terracotta,Blue Glazed Terracotta,32,recipe: minecraft:blue_glazed_terracotta
 minecraft:blue_ice,Blue Ice,1,recipe: dndesires:freezing/blue_ice_from_packed_ice
 minecraft:blue_orchid,Blue Orchid,16,ProjectE default
@@ -15247,14 +15247,14 @@ minecraft:brown_banner,Brown Banner,292,recipe: minecraft:brown_banner
 minecraft:brown_bed,Brown Bed,96,recipe: pack:pseudo/colour/minecraft:brown_bed
 minecraft:brown_candle,Brown Candle,52,recipe: pack:pseudo/colour/minecraft:brown_candle
 minecraft:brown_carpet,Brown Carpet,32,recipe: minecraft:brown_carpet
-minecraft:brown_concrete,Brown Concrete,2,recipe: pack:pseudo/colour/minecraft:brown_concrete
-minecraft:brown_concrete_powder,Brown Concrete Powder,2,recipe: minecraft:brown_concrete_powder
+minecraft:brown_concrete,Brown Concrete,2,recipe: neovitae:athanor/hydration/solidify_brown_concrete
+minecraft:brown_concrete_powder,Brown Concrete Powder,2,recipe: circles_cogs:ov/foundry/dye/brown_concrete_powder
 minecraft:brown_glazed_terracotta,Brown Glazed Terracotta,32,recipe: minecraft:brown_glazed_terracotta
 minecraft:brown_mushroom,Brown Mushroom,32,ProjectE default
 minecraft:brown_mushroom_block,Brown Mushroom Block,32,judgement (set by hand)
 minecraft:brown_shulker_box,Brown Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:brown_shulker_box
 minecraft:brown_stained_glass,Brown Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/brown_stained_glass
-minecraft:brown_terracotta,Brown Terracotta,32,recipe: pack:pseudo/colour/minecraft:brown_terracotta
+minecraft:brown_terracotta,Brown Terracotta,32,recipe: circles_cogs:ov/foundry/dye/brown_terracotta
 minecraft:brown_wool,Brown Wool,48,ProjectE default
 minecraft:brush,Brush,180,recipe: minecraft:brush
 minecraft:bubble_coral,Bubble Coral,16,ProjectE default
@@ -15391,7 +15391,7 @@ minecraft:cyan_bed,Cyan Bed,96,recipe: pack:pseudo/colour/minecraft:cyan_bed
 minecraft:cyan_candle,Cyan Candle,52,recipe: pack:pseudo/colour/minecraft:cyan_candle
 minecraft:cyan_carpet,Cyan Carpet,32,recipe: minecraft:cyan_carpet
 minecraft:cyan_concrete,Cyan Concrete,2,recipe: neovitae:athanor/hydration/solidify_cyan_concrete
-minecraft:cyan_concrete_powder,Cyan Concrete Powder,2,recipe: minecraft:cyan_concrete_powder
+minecraft:cyan_concrete_powder,Cyan Concrete Powder,2,recipe: circles_cogs:ov/foundry/dye/cyan_concrete_powder
 minecraft:cyan_glazed_terracotta,Cyan Glazed Terracotta,32,recipe: minecraft:cyan_glazed_terracotta
 minecraft:cyan_shulker_box,Cyan Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:cyan_shulker_box
 minecraft:cyan_stained_glass,Cyan Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/cyan_stained_glass
@@ -15568,7 +15568,7 @@ minecraft:gray_bed,Gray Bed,96,recipe: pack:pseudo/colour/minecraft:gray_bed
 minecraft:gray_candle,Gray Candle,52,recipe: pack:pseudo/colour/minecraft:gray_candle
 minecraft:gray_carpet,Gray Carpet,32,recipe: minecraft:gray_carpet
 minecraft:gray_concrete,Gray Concrete,2,recipe: pack:pseudo/colour/minecraft:gray_concrete
-minecraft:gray_concrete_powder,Gray Concrete Powder,2,recipe: minecraft:gray_concrete_powder
+minecraft:gray_concrete_powder,Gray Concrete Powder,2,recipe: circles_cogs:ov/foundry/dye/gray_concrete_powder
 minecraft:gray_glazed_terracotta,Gray Glazed Terracotta,32,recipe: minecraft:gray_glazed_terracotta
 minecraft:gray_shulker_box,Gray Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:gray_shulker_box
 minecraft:gray_stained_glass,Gray Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/gray_stained_glass
@@ -15579,7 +15579,7 @@ minecraft:green_bed,Green Bed,96,recipe: pack:pseudo/colour/minecraft:green_bed
 minecraft:green_candle,Green Candle,52,recipe: pack:pseudo/colour/minecraft:green_candle
 minecraft:green_carpet,Green Carpet,32,recipe: minecraft:green_carpet
 minecraft:green_concrete,Green Concrete,2,recipe: pack:pseudo/colour/minecraft:green_concrete
-minecraft:green_concrete_powder,Green Concrete Powder,2,recipe: minecraft:green_concrete_powder
+minecraft:green_concrete_powder,Green Concrete Powder,2,recipe: circles_cogs:ov/foundry/dye/green_concrete_powder
 minecraft:green_glazed_terracotta,Green Glazed Terracotta,32,recipe: minecraft:green_glazed_terracotta
 minecraft:green_shulker_box,Green Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:green_shulker_box
 minecraft:green_stained_glass,Green Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/green_stained_glass
@@ -15675,7 +15675,7 @@ minecraft:light_blue_bed,Light Blue Bed,96,recipe: pack:pseudo/colour/minecraft:
 minecraft:light_blue_candle,Light Blue Candle,52,recipe: pack:pseudo/colour/minecraft:light_blue_candle
 minecraft:light_blue_carpet,Light Blue Carpet,32,recipe: minecraft:light_blue_carpet
 minecraft:light_blue_concrete,Light Blue Concrete,2,recipe: neovitae:athanor/hydration/solidify_light_blue_concrete
-minecraft:light_blue_concrete_powder,Light Blue Concrete Powder,2,recipe: minecraft:light_blue_concrete_powder
+minecraft:light_blue_concrete_powder,Light Blue Concrete Powder,2,recipe: circles_cogs:ov/foundry/dye/light_blue_concrete_powder
 minecraft:light_blue_glazed_terracotta,Light Blue Glazed Terracotta,32,recipe: minecraft:light_blue_glazed_terracotta
 minecraft:light_blue_shulker_box,Light Blue Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:light_blue_shulker_box
 minecraft:light_blue_stained_glass,Light Blue Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/light_blue_stained_glass
@@ -15685,8 +15685,8 @@ minecraft:light_gray_banner,Light Gray Banner,292,recipe: minecraft:light_gray_b
 minecraft:light_gray_bed,Light Gray Bed,96,recipe: pack:pseudo/colour/minecraft:light_gray_bed
 minecraft:light_gray_candle,Light Gray Candle,52,recipe: pack:pseudo/colour/minecraft:light_gray_candle
 minecraft:light_gray_carpet,Light Gray Carpet,32,recipe: minecraft:light_gray_carpet
-minecraft:light_gray_concrete,Light Gray Concrete,2,recipe: pack:pseudo/colour/minecraft:light_gray_concrete
-minecraft:light_gray_concrete_powder,Light Gray Concrete Powder,2,recipe: minecraft:light_gray_concrete_powder
+minecraft:light_gray_concrete,Light Gray Concrete,2,recipe: neovitae:athanor/hydration/solidify_light_gray_concrete
+minecraft:light_gray_concrete_powder,Light Gray Concrete Powder,2,recipe: circles_cogs:ov/foundry/dye/light_gray_concrete_powder
 minecraft:light_gray_glazed_terracotta,Light Gray Glazed Terracotta,32,recipe: minecraft:light_gray_glazed_terracotta
 minecraft:light_gray_shulker_box,Light Gray Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:light_gray_shulker_box
 minecraft:light_gray_stained_glass,Light Gray Stained Glass,1,recipe: pack:pseudo/colour/minecraft:light_gray_stained_glass
@@ -15702,11 +15702,11 @@ minecraft:lime_bed,Lime Bed,96,recipe: pack:pseudo/colour/minecraft:lime_bed
 minecraft:lime_candle,Lime Candle,52,recipe: pack:pseudo/colour/minecraft:lime_candle
 minecraft:lime_carpet,Lime Carpet,32,recipe: minecraft:lime_carpet
 minecraft:lime_concrete,Lime Concrete,2,recipe: pack:pseudo/colour/minecraft:lime_concrete
-minecraft:lime_concrete_powder,Lime Concrete Powder,2,recipe: minecraft:lime_concrete_powder
+minecraft:lime_concrete_powder,Lime Concrete Powder,2,recipe: circles_cogs:ov/foundry/dye/lime_concrete_powder
 minecraft:lime_glazed_terracotta,Lime Glazed Terracotta,32,recipe: minecraft:lime_glazed_terracotta
 minecraft:lime_shulker_box,Lime Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:lime_shulker_box
 minecraft:lime_stained_glass,Lime Stained Glass,1,recipe: pack:pseudo/colour/minecraft:lime_stained_glass
-minecraft:lime_terracotta,Lime Terracotta,32,recipe: pack:pseudo/colour/minecraft:lime_terracotta
+minecraft:lime_terracotta,Lime Terracotta,32,recipe: circles_cogs:ov/foundry/dye/lime_terracotta
 minecraft:lime_wool,Lime Wool,48,ProjectE default
 minecraft:lingering_potion,Lingering Potion,1120,recipe: thaumaturgicbrewing:generated/lingering/deeperdarker/long_sculk_affinity
 minecraft:lodestone,Lodestone,28918,recipe: circles_cogs:ov/vanilla/arcana/minecraft_lodestone
@@ -15878,7 +15878,7 @@ minecraft:pink_glazed_terracotta,Pink Glazed Terracotta,32,recipe: minecraft:pin
 minecraft:pink_petals,Pink Petals,4,ProjectE default
 minecraft:pink_shulker_box,Pink Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:pink_shulker_box
 minecraft:pink_stained_glass,Pink Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/pink_stained_glass
-minecraft:pink_terracotta,Pink Terracotta,32,recipe: pack:pseudo/colour/minecraft:pink_terracotta
+minecraft:pink_terracotta,Pink Terracotta,32,recipe: circles_cogs:ov/foundry/dye/pink_terracotta
 minecraft:pink_tulip,Pink Tulip,16,ProjectE default
 minecraft:pink_wool,Pink Wool,48,ProjectE default
 minecraft:piston,Piston,329,recipe: circles_cogs:ov/handmade/handmade_piston
@@ -15978,7 +15978,7 @@ minecraft:red_bed,Red Bed,96,recipe: pack:pseudo/colour/minecraft:red_bed
 minecraft:red_candle,Red Candle,52,recipe: pack:pseudo/colour/minecraft:red_candle
 minecraft:red_carpet,Red Carpet,32,recipe: minecraft:red_carpet
 minecraft:red_concrete,Red Concrete,2,recipe: pack:pseudo/colour/minecraft:red_concrete
-minecraft:red_concrete_powder,Red Concrete Powder,2,recipe: minecraft:red_concrete_powder
+minecraft:red_concrete_powder,Red Concrete Powder,2,recipe: circles_cogs:ov/foundry/dye/red_concrete_powder
 minecraft:red_glazed_terracotta,Red Glazed Terracotta,32,recipe: minecraft:red_glazed_terracotta
 minecraft:red_mushroom,Red Mushroom,32,ProjectE default
 minecraft:red_mushroom_block,Red Mushroom Block,32,judgement (set by hand)
@@ -16249,7 +16249,7 @@ minecraft:white_concrete_powder,White Concrete Powder,2,recipe: minecraft:white_
 minecraft:white_glazed_terracotta,White Glazed Terracotta,32,recipe: minecraft:white_glazed_terracotta
 minecraft:white_shulker_box,White Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:white_shulker_box
 minecraft:white_stained_glass,White Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/white_stained_glass
-minecraft:white_terracotta,White Terracotta,32,recipe: pack:pseudo/colour/minecraft:white_terracotta
+minecraft:white_terracotta,White Terracotta,32,recipe: circles_cogs:ov/foundry/dye/white_terracotta
 minecraft:white_tulip,White Tulip,16,ProjectE default
 minecraft:white_wool,White Wool,48,ProjectE default
 minecraft:wild_armor_trim_smithing_template,Smithing Template,42641,ProjectE default
@@ -16269,7 +16269,7 @@ minecraft:yellow_bed,Yellow Bed,96,recipe: pack:pseudo/colour/minecraft:yellow_b
 minecraft:yellow_candle,Yellow Candle,52,recipe: pack:pseudo/colour/minecraft:yellow_candle
 minecraft:yellow_carpet,Yellow Carpet,32,recipe: minecraft:yellow_carpet
 minecraft:yellow_concrete,Yellow Concrete,2,recipe: neovitae:athanor/hydration/solidify_yellow_concrete
-minecraft:yellow_concrete_powder,Yellow Concrete Powder,2,recipe: minecraft:yellow_concrete_powder
+minecraft:yellow_concrete_powder,Yellow Concrete Powder,2,recipe: circles_cogs:ov/foundry/dye/yellow_concrete_powder
 minecraft:yellow_glazed_terracotta,Yellow Glazed Terracotta,32,recipe: minecraft:yellow_glazed_terracotta
 minecraft:yellow_shulker_box,Yellow Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:yellow_shulker_box
 minecraft:yellow_stained_glass,Yellow Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/yellow_stained_glass
