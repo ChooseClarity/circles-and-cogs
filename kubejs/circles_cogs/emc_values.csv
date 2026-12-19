@@ -296,7 +296,7 @@ aromara:parchment,Parchment,196,recipe: aromara:arcane/parchment
 aromara:pressing_stone,Pressing Stone,3021,recipe: aromara:arcane/pressing_stone
 aromara:redolent_bundle,Redolent Bundle,446,recipe: aromara:arcane/redolent_bundle_vishroom
 aromara:research_brief,Research Brief,1024,judgement (rarity fallback)
-aromara:scent_phial,Scent Phial,87,recipe: aromara:arcane/scent_phial
+aromara:scent_phial,Scent Phial,73,recipe: aromara:arcane/scent_phial
 aromara:servoscrivener,Servoscrivener,16,judgement (rarity fallback)
 aromara:vishroom_cap,Huge Vishroom Cap,16,judgement (rarity fallback)
 aromara:vishroom_stem,Huge Vishroom Stem,8,judgement (raw material)
@@ -444,7 +444,7 @@ automagia:under_rune,Runed Depthrock,16,judgement (rarity fallback)
 automagia:under_rune_beast,Runed Depthrock (Beast),16,judgement (rarity fallback)
 automagia:under_rune_rock,Runed Depthrock (Rock),1,judgement (raw material)
 automagia:undermind,Undermind,16,judgement (rarity fallback)
-automagia:unseen_scribe,Unseen Scribe,421,recipe: automagia:arcane/unseen_scribe
+automagia:unseen_scribe,Unseen Scribe,392,recipe: automagia:arcane/unseen_scribe
 automagia:vis_reader,Vis Reader,881,recipe: automagia:arcane/vis_reader
 automagia:vishroom_soup_bucket,Bucket of Vishroom Soup,1024,judgement (loop with no entry)
 automagia:vishroom_stew,Vishroom Stew,138,recipe: automagia:arcane/vishroom_stew
@@ -1241,9 +1241,9 @@ bits_n_bobs:weathered_metal_girder,Weathered Metal Girder,16,judgement (rarity f
 bits_n_bobs:white_chair,White Chair,50,recipe: pack:pseudo/colour/bits_n_bobs:white_chair
 bits_n_bobs:yellow_chair,Yellow Chair,50,recipe: bits_n_bobs:crafting/yellow_chair
 blazinghot:ancient_enchanted_apple,Ancient Enchanted Apple,131072,judgement (rarity fallback)
-blazinghot:black_modern_lamp,Black Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:black_modern_lamp
+blazinghot:black_modern_lamp,Black Modern Lamp,1306,recipe: blazinghot:crafting/modern_lamp/black_modern_lamp_from_stained_glass
 blazinghot:black_modern_lamp_double_panel,Black Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:black_modern_lamp_double_panel
-blazinghot:black_modern_lamp_half_panel,Black Modern Lamp Half Panel,326,recipe: blazinghot:stonecutting/modern_lamp_panel/black_modern_lamp_half_panel_from_panel
+blazinghot:black_modern_lamp_half_panel,Black Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:black_modern_lamp_half_panel
 blazinghot:black_modern_lamp_panel,Black Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:black_modern_lamp_panel
 blazinghot:black_modern_lamp_quad_panel,Black Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:black_modern_lamp_quad_panel
 blazinghot:black_modern_lamp_small_panel,Black Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:black_modern_lamp_small_panel
@@ -1261,17 +1261,17 @@ blazinghot:blaze_roll,Blaze Roll,57,recipe: blazinghot:filling/blaze_roll
 blazinghot:blaze_whisk,Blaze Whisk,10864,recipe: blazinghot:crafting/blaze_whisk
 blazinghot:blue_modern_lamp,Blue Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:blue_modern_lamp
 blazinghot:blue_modern_lamp_double_panel,Blue Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:blue_modern_lamp_double_panel
-blazinghot:blue_modern_lamp_half_panel,Blue Modern Lamp Half Panel,326,recipe: blazinghot:stonecutting/modern_lamp_panel/blue_modern_lamp_half_panel_from_panel
+blazinghot:blue_modern_lamp_half_panel,Blue Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:blue_modern_lamp_half_panel
 blazinghot:blue_modern_lamp_panel,Blue Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:blue_modern_lamp_panel
 blazinghot:blue_modern_lamp_quad_panel,Blue Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:blue_modern_lamp_quad_panel
 blazinghot:blue_modern_lamp_small_panel,Blue Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:blue_modern_lamp_small_panel
 blazinghot:brass_apple,Brass Apple,514,recipe: blazinghot:filling/brass_apple
 blazinghot:brass_carrot,Brass Carrot,106,recipe: blazinghot:filling/brass_carrot
 blazinghot:brassy_stellar_brass_apple,Brassy Stellar Brass Apple,32768,judgement (rarity fallback)
-blazinghot:brown_modern_lamp,Brown Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:brown_modern_lamp
+blazinghot:brown_modern_lamp,Brown Modern Lamp,1306,recipe: blazinghot:crafting/modern_lamp/brown_modern_lamp_from_stained_glass
 blazinghot:brown_modern_lamp_double_panel,Brown Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:brown_modern_lamp_double_panel
-blazinghot:brown_modern_lamp_half_panel,Brown Modern Lamp Half Panel,326,recipe: blazinghot:crafting/modern_lamp/half_panel/brown_modern_lamp_half_panel_from_panel
-blazinghot:brown_modern_lamp_panel,Brown Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:brown_modern_lamp_panel
+blazinghot:brown_modern_lamp_half_panel,Brown Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:brown_modern_lamp_half_panel
+blazinghot:brown_modern_lamp_panel,Brown Modern Lamp Panel,653,recipe: blazinghot:stonecutting/modern_lamp/brown_modern_lamp_panel_from_block
 blazinghot:brown_modern_lamp_quad_panel,Brown Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:brown_modern_lamp_quad_panel
 blazinghot:brown_modern_lamp_small_panel,Brown Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:brown_modern_lamp_small_panel
 blazinghot:burning_stellar_blaze_apple,Burning Stellar Blaze Apple,32768,judgement (rarity fallback)
@@ -1284,11 +1284,11 @@ blazinghot:clay_sheet_mold,Clay Sheet Mold,8,recipe: blazinghot:stonecutting/cla
 blazinghot:coated_stellar_copper_apple,Coated Stellar Copper Apple,32768,judgement (rarity fallback)
 blazinghot:copper_apple,Copper Apple,896,recipe: blazinghot:filling/copper_apple
 blazinghot:copper_carrot,Copper Carrot,149,recipe: blazinghot:filling/copper_carrot
-blazinghot:cyan_modern_lamp,Cyan Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:cyan_modern_lamp
-blazinghot:cyan_modern_lamp_double_panel,Cyan Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:cyan_modern_lamp_double_panel
-blazinghot:cyan_modern_lamp_half_panel,Cyan Modern Lamp Half Panel,326,recipe: blazinghot:crafting/modern_lamp/half_panel/cyan_modern_lamp_half_panel_from_panel
-blazinghot:cyan_modern_lamp_panel,Cyan Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:cyan_modern_lamp_panel
-blazinghot:cyan_modern_lamp_quad_panel,Cyan Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:cyan_modern_lamp_quad_panel
+blazinghot:cyan_modern_lamp,Cyan Modern Lamp,1306,recipe: blazinghot:crafting/modern_lamp/cyan_modern_lamp_from_stained_glass
+blazinghot:cyan_modern_lamp_double_panel,Cyan Modern Lamp Double Panel,653,recipe: blazinghot:stonecutting/modern_lamp/cyan_modern_lamp_double_panel_from_block
+blazinghot:cyan_modern_lamp_half_panel,Cyan Modern Lamp Half Panel,326,recipe: blazinghot:stonecutting/modern_lamp_panel/cyan_modern_lamp_half_panel_from_panel
+blazinghot:cyan_modern_lamp_panel,Cyan Modern Lamp Panel,653,recipe: blazinghot:stonecutting/modern_lamp_panel/cyan_modern_lamp_panel
+blazinghot:cyan_modern_lamp_quad_panel,Cyan Modern Lamp Quad Panel,653,recipe: blazinghot:stonecutting/modern_lamp_panel/cyan_modern_lamp_quad_panel
 blazinghot:cyan_modern_lamp_small_panel,Cyan Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:cyan_modern_lamp_small_panel
 blazinghot:enchanted_blaze_apple,Enchanted Blaze Apple,278726,recipe: blazinghot:sequenced_assembly/enchanted_blaze_apple
 blazinghot:enchanted_brass_apple,Enchanted Brass Apple,191250,recipe: blazinghot:sequenced_assembly/enchanted_brass_apple
@@ -1300,40 +1300,40 @@ blazinghot:galvanized_stellar_zinc_apple,Galvanized Stellar Zinc Apple,32768,jud
 blazinghot:gilded_stellar_golden_apple,Gilded Stellar Golden Apple,32768,judgement (rarity fallback)
 blazinghot:gray_modern_lamp,Gray Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:gray_modern_lamp
 blazinghot:gray_modern_lamp_double_panel,Gray Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:gray_modern_lamp_double_panel
-blazinghot:gray_modern_lamp_half_panel,Gray Modern Lamp Half Panel,326,recipe: blazinghot:crafting/modern_lamp/half_panel/gray_modern_lamp_half_panel_from_panel
+blazinghot:gray_modern_lamp_half_panel,Gray Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:gray_modern_lamp_half_panel
 blazinghot:gray_modern_lamp_panel,Gray Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:gray_modern_lamp_panel
 blazinghot:gray_modern_lamp_quad_panel,Gray Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:gray_modern_lamp_quad_panel
 blazinghot:gray_modern_lamp_small_panel,Gray Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:gray_modern_lamp_small_panel
-blazinghot:green_modern_lamp,Green Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:green_modern_lamp
-blazinghot:green_modern_lamp_double_panel,Green Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:green_modern_lamp_double_panel
+blazinghot:green_modern_lamp,Green Modern Lamp,1306,recipe: blazinghot:crafting/modern_lamp/green_modern_lamp_from_stained_glass
+blazinghot:green_modern_lamp_double_panel,Green Modern Lamp Double Panel,653,recipe: blazinghot:stonecutting/modern_lamp_panel/green_modern_lamp_double_panel
 blazinghot:green_modern_lamp_half_panel,Green Modern Lamp Half Panel,326,recipe: blazinghot:crafting/modern_lamp/half_panel/green_modern_lamp_half_panel_from_panel
-blazinghot:green_modern_lamp_panel,Green Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:green_modern_lamp_panel
-blazinghot:green_modern_lamp_quad_panel,Green Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:green_modern_lamp_quad_panel
+blazinghot:green_modern_lamp_panel,Green Modern Lamp Panel,653,recipe: blazinghot:crafting/modern_lamp/panel/green_modern_lamp_panel_from_full_block
+blazinghot:green_modern_lamp_quad_panel,Green Modern Lamp Quad Panel,653,recipe: blazinghot:stonecutting/modern_lamp/green_modern_lamp_quad_panel_from_block
 blazinghot:green_modern_lamp_small_panel,Green Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:green_modern_lamp_small_panel
 blazinghot:heavy_stellar_iron_apple,Heavy Stellar Iron Apple,32768,judgement (rarity fallback)
 blazinghot:iron_apple,Iron Apple,1664,recipe: blazinghot:filling/iron_apple
 blazinghot:iron_carrot,Iron Carrot,234,recipe: blazinghot:filling/iron_carrot
 blazinghot:light_blue_modern_lamp,Light Blue Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:light_blue_modern_lamp
 blazinghot:light_blue_modern_lamp_double_panel,Light Blue Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:light_blue_modern_lamp_double_panel
-blazinghot:light_blue_modern_lamp_half_panel,Light Blue Modern Lamp Half Panel,326,recipe: blazinghot:crafting/modern_lamp/half_panel/light_blue_modern_lamp_half_panel_from_panel
+blazinghot:light_blue_modern_lamp_half_panel,Light Blue Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:light_blue_modern_lamp_half_panel
 blazinghot:light_blue_modern_lamp_panel,Light Blue Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:light_blue_modern_lamp_panel
 blazinghot:light_blue_modern_lamp_quad_panel,Light Blue Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:light_blue_modern_lamp_quad_panel
 blazinghot:light_blue_modern_lamp_small_panel,Light Blue Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:light_blue_modern_lamp_small_panel
-blazinghot:light_gray_modern_lamp,Light Gray Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:light_gray_modern_lamp
-blazinghot:light_gray_modern_lamp_double_panel,Light Gray Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:light_gray_modern_lamp_double_panel
-blazinghot:light_gray_modern_lamp_half_panel,Light Gray Modern Lamp Half Panel,326,recipe: blazinghot:crafting/modern_lamp/half_panel/light_gray_modern_lamp_half_panel_from_panel
-blazinghot:light_gray_modern_lamp_panel,Light Gray Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:light_gray_modern_lamp_panel
-blazinghot:light_gray_modern_lamp_quad_panel,Light Gray Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:light_gray_modern_lamp_quad_panel
-blazinghot:light_gray_modern_lamp_small_panel,Light Gray Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:light_gray_modern_lamp_small_panel
-blazinghot:lime_modern_lamp,Lime Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:lime_modern_lamp
+blazinghot:light_gray_modern_lamp,Light Gray Modern Lamp,1306,recipe: blazinghot:crafting/modern_lamp/light_gray_modern_lamp_from_stained_glass
+blazinghot:light_gray_modern_lamp_double_panel,Light Gray Modern Lamp Double Panel,653,recipe: blazinghot:stonecutting/modern_lamp/light_gray_modern_lamp_double_panel_from_block
+blazinghot:light_gray_modern_lamp_half_panel,Light Gray Modern Lamp Half Panel,326,recipe: blazinghot:stonecutting/modern_lamp_panel/light_gray_modern_lamp_half_panel_from_panel
+blazinghot:light_gray_modern_lamp_panel,Light Gray Modern Lamp Panel,653,recipe: blazinghot:stonecutting/modern_lamp/light_gray_modern_lamp_panel_from_block
+blazinghot:light_gray_modern_lamp_quad_panel,Light Gray Modern Lamp Quad Panel,653,recipe: blazinghot:crafting/modern_lamp/panel/light_gray_modern_lamp_quad_panel_from_small_panels
+blazinghot:light_gray_modern_lamp_small_panel,Light Gray Small Modern Lamp Panel,163,recipe: blazinghot:stonecutting/modern_lamp_panel/light_gray_modern_lamp_small_panel_from_panel
+blazinghot:lime_modern_lamp,Lime Modern Lamp,1306,recipe: blazinghot:crafting/modern_lamp/lime_modern_lamp_from_stained_glass
 blazinghot:lime_modern_lamp_double_panel,Lime Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:lime_modern_lamp_double_panel
-blazinghot:lime_modern_lamp_half_panel,Lime Modern Lamp Half Panel,326,recipe: blazinghot:crafting/modern_lamp/half_panel/lime_modern_lamp_half_panel_from_panel
+blazinghot:lime_modern_lamp_half_panel,Lime Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:lime_modern_lamp_half_panel
 blazinghot:lime_modern_lamp_panel,Lime Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:lime_modern_lamp_panel
 blazinghot:lime_modern_lamp_quad_panel,Lime Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:lime_modern_lamp_quad_panel
 blazinghot:lime_modern_lamp_small_panel,Lime Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:lime_modern_lamp_small_panel
 blazinghot:magenta_modern_lamp,Magenta Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:magenta_modern_lamp
 blazinghot:magenta_modern_lamp_double_panel,Magenta Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:magenta_modern_lamp_double_panel
-blazinghot:magenta_modern_lamp_half_panel,Magenta Modern Lamp Half Panel,326,recipe: blazinghot:crafting/modern_lamp/half_panel/magenta_modern_lamp_half_panel_from_panel
+blazinghot:magenta_modern_lamp_half_panel,Magenta Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:magenta_modern_lamp_half_panel
 blazinghot:magenta_modern_lamp_panel,Magenta Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:magenta_modern_lamp_panel
 blazinghot:magenta_modern_lamp_quad_panel,Magenta Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:magenta_modern_lamp_quad_panel
 blazinghot:magenta_modern_lamp_small_panel,Magenta Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:magenta_modern_lamp_small_panel
@@ -1351,32 +1351,32 @@ blazinghot:nether_compound,Nether Compound,16,recipe: blazinghot:mixing/nether_c
 blazinghot:nether_dough,Nether Dough,41,recipe: blazinghot:mixing/nether_dough
 blazinghot:nether_essence,Crimson Essence,32,judgement (raw material)
 blazinghot:nether_lava_bucket,Nether Lava Bucket,352,recipe: pack:pseudo/blazinghot:nether_lava_bucket
-blazinghot:orange_modern_lamp,Orange Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:orange_modern_lamp
+blazinghot:orange_modern_lamp,Orange Modern Lamp,1306,recipe: blazinghot:crafting/modern_lamp/orange_modern_lamp_from_stained_glass
 blazinghot:orange_modern_lamp_double_panel,Orange Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:orange_modern_lamp_double_panel
-blazinghot:orange_modern_lamp_half_panel,Orange Modern Lamp Half Panel,326,recipe: blazinghot:stonecutting/modern_lamp_panel/orange_modern_lamp_half_panel_from_panel
+blazinghot:orange_modern_lamp_half_panel,Orange Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:orange_modern_lamp_half_panel
 blazinghot:orange_modern_lamp_panel,Orange Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:orange_modern_lamp_panel
 blazinghot:orange_modern_lamp_quad_panel,Orange Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:orange_modern_lamp_quad_panel
 blazinghot:orange_modern_lamp_small_panel,Orange Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:orange_modern_lamp_small_panel
-blazinghot:pink_modern_lamp,Pink Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:pink_modern_lamp
-blazinghot:pink_modern_lamp_double_panel,Pink Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:pink_modern_lamp_double_panel
-blazinghot:pink_modern_lamp_half_panel,Pink Modern Lamp Half Panel,326,recipe: blazinghot:crafting/modern_lamp/half_panel/pink_modern_lamp_half_panel_from_panel
-blazinghot:pink_modern_lamp_panel,Pink Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:pink_modern_lamp_panel
-blazinghot:pink_modern_lamp_quad_panel,Pink Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:pink_modern_lamp_quad_panel
-blazinghot:pink_modern_lamp_small_panel,Pink Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:pink_modern_lamp_small_panel
+blazinghot:pink_modern_lamp,Pink Modern Lamp,1306,recipe: blazinghot:crafting/modern_lamp/pink_modern_lamp_from_stained_glass
+blazinghot:pink_modern_lamp_double_panel,Pink Modern Lamp Double Panel,653,recipe: blazinghot:stonecutting/modern_lamp/pink_modern_lamp_double_panel_from_block
+blazinghot:pink_modern_lamp_half_panel,Pink Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:pink_modern_lamp_half_panel
+blazinghot:pink_modern_lamp_panel,Pink Modern Lamp Panel,653,recipe: blazinghot:stonecutting/modern_lamp/pink_modern_lamp_panel_from_block
+blazinghot:pink_modern_lamp_quad_panel,Pink Modern Lamp Quad Panel,653,recipe: blazinghot:crafting/modern_lamp/panel/pink_modern_lamp_quad_panel_from_small_panels
+blazinghot:pink_modern_lamp_small_panel,Pink Small Modern Lamp Panel,163,recipe: blazinghot:stonecutting/modern_lamp_panel/pink_modern_lamp_small_panel_from_panel
 blazinghot:porcelain_blank_mold,Porcelain Blank Mold,8,recipe: blazinghot:smelting/porcelain_mold/blank_from_clay
 blazinghot:porcelain_ingot_mold,Porcelain Ingot Mold,8,recipe: blazinghot:smelting/porcelain_mold/ingot_from_clay
 blazinghot:porcelain_nugget_mold,Porcelain Nugget Mold,8,recipe: blazinghot:smelting/porcelain_mold/nugget_from_clay
 blazinghot:porcelain_rod_mold,Porcelain Rod Mold,8,recipe: blazinghot:smelting/porcelain_mold/rod_from_clay
 blazinghot:porcelain_sheet_mold,Porcelain Sheet Mold,8,recipe: blazinghot:smelting/porcelain_mold/sheet_from_clay
-blazinghot:purple_modern_lamp,Purple Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:purple_modern_lamp
+blazinghot:purple_modern_lamp,Purple Modern Lamp,1306,recipe: blazinghot:crafting/modern_lamp/purple_modern_lamp_from_stained_glass
 blazinghot:purple_modern_lamp_double_panel,Purple Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:purple_modern_lamp_double_panel
-blazinghot:purple_modern_lamp_half_panel,Purple Modern Lamp Half Panel,326,recipe: blazinghot:crafting/modern_lamp/half_panel/purple_modern_lamp_half_panel_from_panel
-blazinghot:purple_modern_lamp_panel,Purple Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:purple_modern_lamp_panel
-blazinghot:purple_modern_lamp_quad_panel,Purple Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:purple_modern_lamp_quad_panel
-blazinghot:purple_modern_lamp_small_panel,Purple Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:purple_modern_lamp_small_panel
+blazinghot:purple_modern_lamp_half_panel,Purple Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:purple_modern_lamp_half_panel
+blazinghot:purple_modern_lamp_panel,Purple Modern Lamp Panel,653,recipe: blazinghot:stonecutting/modern_lamp/purple_modern_lamp_panel_from_block
+blazinghot:purple_modern_lamp_quad_panel,Purple Modern Lamp Quad Panel,653,recipe: blazinghot:stonecutting/modern_lamp/purple_modern_lamp_quad_panel_from_block
+blazinghot:purple_modern_lamp_small_panel,Purple Small Modern Lamp Panel,163,recipe: blazinghot:stonecutting/modern_lamp_panel/purple_modern_lamp_small_panel_from_panel
 blazinghot:red_modern_lamp,Red Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:red_modern_lamp
 blazinghot:red_modern_lamp_double_panel,Red Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:red_modern_lamp_double_panel
-blazinghot:red_modern_lamp_half_panel,Red Modern Lamp Half Panel,326,recipe: blazinghot:stonecutting/modern_lamp_panel/red_modern_lamp_half_panel_from_panel
+blazinghot:red_modern_lamp_half_panel,Red Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:red_modern_lamp_half_panel
 blazinghot:red_modern_lamp_panel,Red Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:red_modern_lamp_panel
 blazinghot:red_modern_lamp_quad_panel,Red Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:red_modern_lamp_quad_panel
 blazinghot:red_modern_lamp_small_panel,Red Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:red_modern_lamp_small_panel
@@ -1394,15 +1394,15 @@ blazinghot:sturdy_ingot_mold,Sturdy Ingot Mold,276,recipe: blazinghot:casting/st
 blazinghot:sturdy_nugget_mold,Sturdy Nugget Mold,263,recipe: blazinghot:casting/sturdy_nugget_mold
 blazinghot:sturdy_rod_mold,Sturdy Rod Mold,266,recipe: blazinghot:casting/sturdy_rod_mold
 blazinghot:sturdy_sheet_mold,Sturdy Sheet Mold,266,recipe: blazinghot:casting/sturdy_sheet_mold
-blazinghot:white_modern_lamp,White Modern Lamp,1306,recipe: blazinghot:crafting/white_modern_lamp
-blazinghot:white_modern_lamp_double_panel,White Modern Lamp Double Panel,653,recipe: blazinghot:stonecutting/modern_lamp_panel/white_modern_lamp_double_panel
-blazinghot:white_modern_lamp_half_panel,White Modern Lamp Half Panel,326,recipe: blazinghot:stonecutting/modern_lamp_panel/white_modern_lamp_half_panel_from_panel
-blazinghot:white_modern_lamp_panel,White Modern Lamp Panel,653,recipe: blazinghot:crafting/modern_lamp/panel/white_modern_lamp_panel_from_full_block
-blazinghot:white_modern_lamp_quad_panel,White Modern Lamp Quad Panel,653,recipe: blazinghot:stonecutting/modern_lamp/white_modern_lamp_quad_panel_from_block
-blazinghot:white_modern_lamp_small_panel,White Small Modern Lamp Panel,163,recipe: blazinghot:stonecutting/modern_lamp_panel/white_modern_lamp_small_panel_from_panel
+blazinghot:white_modern_lamp,White Modern Lamp,1306,recipe: blazinghot:crafting/modern_lamp/white_modern_lamp_from_stained_glass
+blazinghot:white_modern_lamp_double_panel,White Modern Lamp Double Panel,653,recipe: blazinghot:stonecutting/modern_lamp/white_modern_lamp_double_panel_from_block
+blazinghot:white_modern_lamp_half_panel,White Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:white_modern_lamp_half_panel
+blazinghot:white_modern_lamp_panel,White Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:white_modern_lamp_panel
+blazinghot:white_modern_lamp_quad_panel,White Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:white_modern_lamp_quad_panel
+blazinghot:white_modern_lamp_small_panel,White Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:white_modern_lamp_small_panel
 blazinghot:yellow_modern_lamp,Yellow Modern Lamp,1306,recipe: pack:pseudo/colour/blazinghot:yellow_modern_lamp
 blazinghot:yellow_modern_lamp_double_panel,Yellow Modern Lamp Double Panel,653,recipe: pack:pseudo/colour/blazinghot:yellow_modern_lamp_double_panel
-blazinghot:yellow_modern_lamp_half_panel,Yellow Modern Lamp Half Panel,326,recipe: blazinghot:crafting/modern_lamp/half_panel/yellow_modern_lamp_half_panel_from_panel
+blazinghot:yellow_modern_lamp_half_panel,Yellow Modern Lamp Half Panel,326,recipe: pack:pseudo/colour/blazinghot:yellow_modern_lamp_half_panel
 blazinghot:yellow_modern_lamp_panel,Yellow Modern Lamp Panel,653,recipe: pack:pseudo/colour/blazinghot:yellow_modern_lamp_panel
 blazinghot:yellow_modern_lamp_quad_panel,Yellow Modern Lamp Quad Panel,653,recipe: pack:pseudo/colour/blazinghot:yellow_modern_lamp_quad_panel
 blazinghot:yellow_modern_lamp_small_panel,Yellow Small Modern Lamp Panel,163,recipe: pack:pseudo/colour/blazinghot:yellow_modern_lamp_small_panel
@@ -2097,7 +2097,7 @@ botania:mana_distributor,Mana Splitter,111,recipe: botania:mana_distributor
 botania:mana_fluxfield,Mana Fluxfield,1792,recipe: circles_cogs:wrapped/fluxfield_infuser
 botania:mana_glass,Managlass,2,recipe: botania:mana_infusion/mana_glass
 botania:mana_gun,Mana Blaster,12076,recipe: circles_cogs:ov/magic/botany/botania_mana_gun
-botania:mana_inkwell,Botanurgist's Inkwell,1674,recipe: botania:mana_inkwell
+botania:mana_inkwell,Botanurgist's Inkwell,1645,recipe: botania:mana_inkwell
 botania:mana_link_upgrade,Mana Support Upgrade,10932,recipe: botania:sophisticated/mana_link_upgrade
 botania:mana_mirror,Mana Mirror,16983,recipe: circles_cogs:ov/magic/botany/botania_mana_mirror
 botania:mana_motor,Mana Motor,9237,recipe: circles_cogs:ov/magic/botany/botania_mana_motor
@@ -2803,9 +2803,9 @@ chipped:apple_jungle_leaves,Apple Jungle Leaves,1,ProjectE default
 chipped:apple_oak_leaves,Apple Oak Leaves,1,ProjectE default
 chipped:apple_spruce_leaves,Apple Spruce Leaves,1,ProjectE default
 chipped:arched_black_stained_glass_pane_pillar,Arched Black Stained Glass Pane Pillar,16,recipe: pack:pseudo/colour/chipped:arched_black_stained_glass_pane_pillar
-chipped:arched_black_stained_glass_pillar,Arched Black Stained Glass Pillar,1,recipe: pack:chisel/chipped:black_stained_glass/chipped:arched_black_stained_glass_pillar
+chipped:arched_black_stained_glass_pillar,Arched Black Stained Glass Pillar,1,recipe: pack:pseudo/colour/chipped:arched_black_stained_glass_pillar
 chipped:arched_blue_stained_glass_pane_pillar,Arched Blue Stained Glass Pane Pillar,16,recipe: pack:pseudo/colour/chipped:arched_blue_stained_glass_pane_pillar
-chipped:arched_blue_stained_glass_pillar,Arched Blue Stained Glass Pillar,1,recipe: pack:chisel/chipped:blue_stained_glass/chipped:arched_blue_stained_glass_pillar
+chipped:arched_blue_stained_glass_pillar,Arched Blue Stained Glass Pillar,1,recipe: pack:pseudo/colour/chipped:arched_blue_stained_glass_pillar
 chipped:arched_brown_stained_glass_pane_pillar,Arched Brown Stained Glass Pane Pillar,16,recipe: pack:pseudo/colour/chipped:arched_brown_stained_glass_pane_pillar
 chipped:arched_brown_stained_glass_pillar,Arched Brown Stained Glass Pillar,1,recipe: pack:chisel/chipped:brown_stained_glass/chipped:arched_brown_stained_glass_pillar
 chipped:arched_cyan_stained_glass_pane_pillar,Arched Cyan Stained Glass Pane Pillar,16,recipe: pack:pseudo/colour/chipped:arched_cyan_stained_glass_pane_pillar
@@ -2819,9 +2819,9 @@ chipped:arched_leaded_glass_pillar,Arched Leaded Glass Pillar,1,recipe: pack:chi
 chipped:arched_light_blue_stained_glass_pane_pillar,Arched Light Blue Stained Glass Pane Pillar,16,recipe: pack:pseudo/colour/chipped:arched_light_blue_stained_glass_pane_pillar
 chipped:arched_light_blue_stained_glass_pillar,Arched Light Blue Stained Glass Pillar,1,recipe: pack:chisel/chipped:light_blue_stained_glass/chipped:arched_light_blue_stained_glass_pillar
 chipped:arched_light_gray_stained_glass_pane_pillar,Arched Light Gray Stained Glass Pane Pillar,16,recipe: pack:pseudo/colour/chipped:arched_light_gray_stained_glass_pane_pillar
-chipped:arched_light_gray_stained_glass_pillar,Arched Light Gray Stained Glass Pillar,1,recipe: pack:chisel/chipped:light_gray_stained_glass/chipped:arched_light_gray_stained_glass_pillar
+chipped:arched_light_gray_stained_glass_pillar,Arched Light Gray Stained Glass Pillar,1,recipe: pack:pseudo/colour/chipped:arched_light_gray_stained_glass_pillar
 chipped:arched_lime_stained_glass_pane_pillar,Arched Lime Stained Glass Pane Pillar,16,recipe: pack:pseudo/colour/chipped:arched_lime_stained_glass_pane_pillar
-chipped:arched_lime_stained_glass_pillar,Arched Lime Stained Glass Pillar,1,recipe: pack:chisel/chipped:lime_stained_glass/chipped:arched_lime_stained_glass_pillar
+chipped:arched_lime_stained_glass_pillar,Arched Lime Stained Glass Pillar,1,recipe: pack:pseudo/colour/chipped:arched_lime_stained_glass_pillar
 chipped:arched_magenta_stained_glass_pane_pillar,Arched Magenta Stained Glass Pane Pillar,16,recipe: pack:pseudo/colour/chipped:arched_magenta_stained_glass_pane_pillar
 chipped:arched_magenta_stained_glass_pillar,Arched Magenta Stained Glass Pillar,1,recipe: pack:chisel/chipped:magenta_stained_glass/chipped:arched_magenta_stained_glass_pillar
 chipped:arched_orange_stained_glass_pane_pillar,Arched Orange Stained Glass Pane Pillar,16,recipe: pack:pseudo/colour/chipped:arched_orange_stained_glass_pane_pillar
@@ -3519,9 +3519,9 @@ chipped:chiseled_white_terracotta,Chiseled White Terracotta,32,recipe: pack:pseu
 chipped:chiseled_yellow_terracotta,Chiseled Yellow Terracotta,32,recipe: pack:pseudo/colour/chipped:chiseled_yellow_terracotta
 chipped:chunky_gilded_blackstone,Chunky Gilded Blackstone,2048,recipe: pack:chisel/chipped:gilded_blackstone/chipped:chunky_gilded_blackstone
 chipped:circle_oak_glass,Circle Oak Glass,1,recipe: pack:chisel/chipped:glass/chipped:circle_oak_glass
-chipped:circular_black_stained_glass,Circular Black Stained Glass,1,recipe: pack:chisel/chipped:black_stained_glass/chipped:circular_black_stained_glass
+chipped:circular_black_stained_glass,Circular Black Stained Glass,1,recipe: pack:pseudo/colour/chipped:circular_black_stained_glass
 chipped:circular_black_terracotta,Circular Black Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_black_terracotta
-chipped:circular_blue_stained_glass,Circular Blue Stained Glass,1,recipe: pack:chisel/chipped:blue_stained_glass/chipped:circular_blue_stained_glass
+chipped:circular_blue_stained_glass,Circular Blue Stained Glass,1,recipe: pack:pseudo/colour/chipped:circular_blue_stained_glass
 chipped:circular_blue_terracotta,Circular Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_blue_terracotta
 chipped:circular_brown_stained_glass,Circular Brown Stained Glass,1,recipe: pack:chisel/chipped:brown_stained_glass/chipped:circular_brown_stained_glass
 chipped:circular_brown_terracotta,Circular Brown Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_brown_terracotta
@@ -3533,9 +3533,9 @@ chipped:circular_green_stained_glass,Circular Green Stained Glass,1,recipe: pack
 chipped:circular_green_terracotta,Circular Green Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_green_terracotta
 chipped:circular_light_blue_stained_glass,Circular Light Blue Stained Glass,1,recipe: pack:chisel/chipped:light_blue_stained_glass/chipped:circular_light_blue_stained_glass
 chipped:circular_light_blue_terracotta,Circular Light Blue Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_light_blue_terracotta
-chipped:circular_light_gray_stained_glass,Circular Light Gray Stained Glass,1,recipe: pack:chisel/chipped:light_gray_stained_glass/chipped:circular_light_gray_stained_glass
+chipped:circular_light_gray_stained_glass,Circular Light Gray Stained Glass,1,recipe: pack:pseudo/colour/chipped:circular_light_gray_stained_glass
 chipped:circular_light_gray_terracotta,Circular Light Gray Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_light_gray_terracotta
-chipped:circular_lime_stained_glass,Circular Lime Stained Glass,1,recipe: pack:chisel/chipped:lime_stained_glass/chipped:circular_lime_stained_glass
+chipped:circular_lime_stained_glass,Circular Lime Stained Glass,1,recipe: pack:pseudo/colour/chipped:circular_lime_stained_glass
 chipped:circular_lime_terracotta,Circular Lime Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_lime_terracotta
 chipped:circular_magenta_stained_glass,Circular Magenta Stained Glass,1,recipe: pack:chisel/chipped:magenta_stained_glass/chipped:circular_magenta_stained_glass
 chipped:circular_magenta_terracotta,Circular Magenta Terracotta,32,recipe: pack:pseudo/colour/chipped:circular_magenta_terracotta
@@ -4869,8 +4869,8 @@ chipped:faded_soul_sand,Faded Soul Sand,49,recipe: pack:chisel/chipped:soul_sand
 chipped:fancy_acacia_trapdoor,Fancy Acacia Trapdoor,16,recipe: pack:chisel/chipped:acacia_trapdoor/chipped:fancy_acacia_trapdoor
 chipped:fancy_bamboo_trapdoor,Fancy Bamboo Trapdoor,24,recipe: pack:chisel/chipped:bamboo_trapdoor/chipped:fancy_bamboo_trapdoor
 chipped:fancy_birch_trapdoor,Fancy Birch Trapdoor,16,recipe: pack:chisel/chipped:birch_trapdoor/chipped:fancy_birch_trapdoor
-chipped:fancy_black_stained_glass,Fancy Black Stained Glass,1,recipe: pack:chisel/chipped:black_stained_glass/chipped:fancy_black_stained_glass
-chipped:fancy_blue_stained_glass,Fancy Blue Stained Glass,1,recipe: pack:chisel/chipped:blue_stained_glass/chipped:fancy_blue_stained_glass
+chipped:fancy_black_stained_glass,Fancy Black Stained Glass,1,recipe: pack:pseudo/colour/chipped:fancy_black_stained_glass
+chipped:fancy_blue_stained_glass,Fancy Blue Stained Glass,1,recipe: pack:pseudo/colour/chipped:fancy_blue_stained_glass
 chipped:fancy_brown_stained_glass,Fancy Brown Stained Glass,1,recipe: pack:chisel/chipped:brown_stained_glass/chipped:fancy_brown_stained_glass
 chipped:fancy_cherry_trapdoor,Fancy Cherry Trapdoor,16,recipe: pack:chisel/chipped:cherry_trapdoor/chipped:fancy_cherry_trapdoor
 chipped:fancy_chiseled_mud,Fancy Chiseled Mud,1,recipe: pack:chisel/chipped:mud/chipped:fancy_chiseled_mud
@@ -4884,8 +4884,8 @@ chipped:fancy_gray_stained_glass,Fancy Gray Stained Glass,1,recipe: pack:chisel/
 chipped:fancy_green_stained_glass,Fancy Green Stained Glass,1,recipe: pack:chisel/chipped:green_stained_glass/chipped:fancy_green_stained_glass
 chipped:fancy_leaded_glass,Fancy Leaded Glass,1,recipe: pack:chisel/chipped:glass/chipped:fancy_leaded_glass
 chipped:fancy_light_blue_stained_glass,Fancy Light Blue Stained Glass,1,recipe: pack:chisel/chipped:light_blue_stained_glass/chipped:fancy_light_blue_stained_glass
-chipped:fancy_light_gray_stained_glass,Fancy Light Gray Stained Glass,1,recipe: pack:chisel/chipped:light_gray_stained_glass/chipped:fancy_light_gray_stained_glass
-chipped:fancy_lime_stained_glass,Fancy Lime Stained Glass,1,recipe: pack:chisel/chipped:lime_stained_glass/chipped:fancy_lime_stained_glass
+chipped:fancy_light_gray_stained_glass,Fancy Light Gray Stained Glass,1,recipe: pack:pseudo/colour/chipped:fancy_light_gray_stained_glass
+chipped:fancy_lime_stained_glass,Fancy Lime Stained Glass,1,recipe: pack:pseudo/colour/chipped:fancy_lime_stained_glass
 chipped:fancy_magenta_stained_glass,Fancy Magenta Stained Glass,1,recipe: pack:chisel/chipped:magenta_stained_glass/chipped:fancy_magenta_stained_glass
 chipped:fancy_mud,Fancy Mud,1,recipe: pack:chisel/chipped:mud/chipped:fancy_mud
 chipped:fancy_mud_bricks,Fancy Mud Bricks,1,recipe: pack:chisel/chipped:mud_bricks/chipped:fancy_mud_bricks
@@ -5676,16 +5676,16 @@ chipped:lapis_block_mini_tiles,Lapis Block Mini Tiles,7776,recipe: pack:chisel/c
 chipped:lapis_block_pillar,Lapis Block Pillar,7776,recipe: pack:chisel/chipped:lapis_block/chipped:lapis_block_pillar
 chipped:lapis_block_pillar_top,Lapis Block Pillar Top,7776,recipe: pack:chisel/chipped:lapis_block/chipped:lapis_block_pillar_top
 chipped:lapis_block_scales,Lapis Block Scales,7776,recipe: pack:chisel/chipped:lapis_block/chipped:lapis_block_scales
-chipped:large_diamond_black_stained_glass,Large Diamond Black Stained Glass,1,recipe: pack:chisel/chipped:black_stained_glass/chipped:large_diamond_black_stained_glass
-chipped:large_diamond_blue_stained_glass,Large Diamond Blue Stained Glass,1,recipe: pack:chisel/chipped:blue_stained_glass/chipped:large_diamond_blue_stained_glass
+chipped:large_diamond_black_stained_glass,Large Diamond Black Stained Glass,1,recipe: pack:pseudo/colour/chipped:large_diamond_black_stained_glass
+chipped:large_diamond_blue_stained_glass,Large Diamond Blue Stained Glass,1,recipe: pack:pseudo/colour/chipped:large_diamond_blue_stained_glass
 chipped:large_diamond_brown_stained_glass,Large Diamond Brown Stained Glass,1,recipe: pack:chisel/chipped:brown_stained_glass/chipped:large_diamond_brown_stained_glass
 chipped:large_diamond_cyan_stained_glass,Large Diamond Cyan Stained Glass,1,recipe: pack:chisel/chipped:cyan_stained_glass/chipped:large_diamond_cyan_stained_glass
 chipped:large_diamond_gray_stained_glass,Large Diamond Gray Stained Glass,1,recipe: pack:chisel/chipped:gray_stained_glass/chipped:large_diamond_gray_stained_glass
 chipped:large_diamond_green_stained_glass,Large Diamond Green Stained Glass,1,recipe: pack:chisel/chipped:green_stained_glass/chipped:large_diamond_green_stained_glass
 chipped:large_diamond_leaded_glass,Large Diamond Leaded Glass,1,recipe: pack:chisel/chipped:glass/chipped:large_diamond_leaded_glass
 chipped:large_diamond_light_blue_stained_glass,Large Diamond Light Blue Stained Glass,1,recipe: pack:chisel/chipped:light_blue_stained_glass/chipped:large_diamond_light_blue_stained_glass
-chipped:large_diamond_light_gray_stained_glass,Large Diamond Light Gray Stained Glass,1,recipe: pack:chisel/chipped:light_gray_stained_glass/chipped:large_diamond_light_gray_stained_glass
-chipped:large_diamond_lime_stained_glass,Large Diamond Lime Stained Glass,1,recipe: pack:chisel/chipped:lime_stained_glass/chipped:large_diamond_lime_stained_glass
+chipped:large_diamond_light_gray_stained_glass,Large Diamond Light Gray Stained Glass,1,recipe: pack:pseudo/colour/chipped:large_diamond_light_gray_stained_glass
+chipped:large_diamond_lime_stained_glass,Large Diamond Lime Stained Glass,1,recipe: pack:pseudo/colour/chipped:large_diamond_lime_stained_glass
 chipped:large_diamond_magenta_stained_glass,Large Diamond Magenta Stained Glass,1,recipe: pack:chisel/chipped:magenta_stained_glass/chipped:large_diamond_magenta_stained_glass
 chipped:large_diamond_orange_stained_glass,Large Diamond Orange Stained Glass,1,recipe: pack:chisel/chipped:orange_stained_glass/chipped:large_diamond_orange_stained_glass
 chipped:large_diamond_pink_stained_glass,Large Diamond Pink Stained Glass,1,recipe: pack:chisel/chipped:pink_stained_glass/chipped:large_diamond_pink_stained_glass
@@ -6262,10 +6262,10 @@ chipped:ornate_amethyst_block_pillar,Ornate Amethyst Block Pillar,128,recipe: pa
 chipped:ornate_ancient_debris_pillar,Ornate Ancient Debris Pillar,1,recipe: pack:chisel/chipped:ancient_debris/chipped:ornate_ancient_debris_pillar
 chipped:ornate_andesite_pillar,Ornate Andesite Pillar,8,recipe: pack:chisel/chipped:andesite/chipped:ornate_andesite_pillar
 chipped:ornate_basalt_pillar,Ornate Basalt Pillar,4,recipe: pack:chisel/chipped:basalt/chipped:ornate_basalt_pillar
-chipped:ornate_black_stained_glass,Ornate Black Stained Glass,1,recipe: pack:chisel/chipped:black_stained_glass/chipped:ornate_black_stained_glass
+chipped:ornate_black_stained_glass,Ornate Black Stained Glass,1,recipe: pack:pseudo/colour/chipped:ornate_black_stained_glass
 chipped:ornate_blackstone_pillar,Ornate Blackstone Pillar,4,recipe: pack:chisel/chipped:blackstone/chipped:ornate_blackstone_pillar
 chipped:ornate_blue_ice_pillar,Ornate Blue Ice Pillar,1,recipe: pack:chisel/chipped:blue_ice/chipped:ornate_blue_ice_pillar
-chipped:ornate_blue_stained_glass,Ornate Blue Stained Glass,1,recipe: pack:chisel/chipped:blue_stained_glass/chipped:ornate_blue_stained_glass
+chipped:ornate_blue_stained_glass,Ornate Blue Stained Glass,1,recipe: pack:pseudo/colour/chipped:ornate_blue_stained_glass
 chipped:ornate_borderless_bricks_pillar,Ornate Borderless Bricks Pillar,32,recipe: pack:chisel/chipped:borderless_bricks/chipped:ornate_borderless_bricks_pillar
 chipped:ornate_bricks_pillar,Ornate Bricks Pillar,32,recipe: pack:chisel/chipped:bricks/chipped:ornate_bricks_pillar
 chipped:ornate_brown_stained_glass,Ornate Brown Stained Glass,1,recipe: pack:chisel/chipped:brown_stained_glass/chipped:ornate_brown_stained_glass
@@ -6290,8 +6290,8 @@ chipped:ornate_ice_pillar,Ornate Ice Pillar,1,recipe: pack:chisel/chipped:ice/ch
 chipped:ornate_lapis_block_pillar,Ornate Lapis Block Pillar,7776,recipe: pack:chisel/chipped:lapis_block/chipped:ornate_lapis_block_pillar
 chipped:ornate_leaded_glass,Ornate Leaded Glass,1,recipe: pack:chisel/chipped:glass/chipped:ornate_leaded_glass
 chipped:ornate_light_blue_stained_glass,Ornate Light Blue Stained Glass,1,recipe: pack:chisel/chipped:light_blue_stained_glass/chipped:ornate_light_blue_stained_glass
-chipped:ornate_light_gray_stained_glass,Ornate Light Gray Stained Glass,1,recipe: pack:chisel/chipped:light_gray_stained_glass/chipped:ornate_light_gray_stained_glass
-chipped:ornate_lime_stained_glass,Ornate Lime Stained Glass,1,recipe: pack:chisel/chipped:lime_stained_glass/chipped:ornate_lime_stained_glass
+chipped:ornate_light_gray_stained_glass,Ornate Light Gray Stained Glass,1,recipe: pack:pseudo/colour/chipped:ornate_light_gray_stained_glass
+chipped:ornate_lime_stained_glass,Ornate Lime Stained Glass,1,recipe: pack:pseudo/colour/chipped:ornate_lime_stained_glass
 chipped:ornate_lodestone_pillar,Ornate Lodestone Pillar,28918,recipe: pack:chisel/chipped:lodestone/chipped:ornate_lodestone_pillar
 chipped:ornate_magenta_stained_glass,Ornate Magenta Stained Glass,1,recipe: pack:chisel/chipped:magenta_stained_glass/chipped:ornate_magenta_stained_glass
 chipped:ornate_magma_block_pillar,Ornate Magma Block Pillar,128,recipe: pack:chisel/chipped:magma_block/chipped:ornate_magma_block_pillar
@@ -6831,16 +6831,16 @@ chipped:railed_spruce_planks,Railed Spruce Planks,8,ProjectE default
 chipped:railed_warped_planks,Railed Warped Planks,8,ProjectE default
 chipped:railed_white_concrete,Railed White Concrete,2,recipe: pack:pseudo/colour/chipped:railed_white_concrete
 chipped:railed_yellow_concrete,Railed Yellow Concrete,2,recipe: pack:chisel/chipped:yellow_concrete/chipped:railed_yellow_concrete
-chipped:raster_black_stained_glass,Raster Black Stained Glass,1,recipe: pack:chisel/chipped:black_stained_glass/chipped:raster_black_stained_glass
-chipped:raster_blue_stained_glass,Raster Blue Stained Glass,1,recipe: pack:chisel/chipped:blue_stained_glass/chipped:raster_blue_stained_glass
+chipped:raster_black_stained_glass,Raster Black Stained Glass,1,recipe: pack:pseudo/colour/chipped:raster_black_stained_glass
+chipped:raster_blue_stained_glass,Raster Blue Stained Glass,1,recipe: pack:pseudo/colour/chipped:raster_blue_stained_glass
 chipped:raster_brown_stained_glass,Raster Brown Stained Glass,1,recipe: pack:chisel/chipped:brown_stained_glass/chipped:raster_brown_stained_glass
 chipped:raster_cyan_stained_glass,Raster Cyan Stained Glass,1,recipe: pack:chisel/chipped:cyan_stained_glass/chipped:raster_cyan_stained_glass
 chipped:raster_gray_stained_glass,Raster Gray Stained Glass,1,recipe: pack:chisel/chipped:gray_stained_glass/chipped:raster_gray_stained_glass
 chipped:raster_green_stained_glass,Raster Green Stained Glass,1,recipe: pack:chisel/chipped:green_stained_glass/chipped:raster_green_stained_glass
 chipped:raster_leaded_glass,Raster Leaded Glass,1,recipe: pack:chisel/chipped:glass/chipped:raster_leaded_glass
 chipped:raster_light_blue_stained_glass,Raster Light Blue Stained Glass,1,recipe: pack:chisel/chipped:light_blue_stained_glass/chipped:raster_light_blue_stained_glass
-chipped:raster_light_gray_stained_glass,Raster Light Gray Stained Glass,1,recipe: pack:chisel/chipped:light_gray_stained_glass/chipped:raster_light_gray_stained_glass
-chipped:raster_lime_stained_glass,Raster Lime Stained Glass,1,recipe: pack:chisel/chipped:lime_stained_glass/chipped:raster_lime_stained_glass
+chipped:raster_light_gray_stained_glass,Raster Light Gray Stained Glass,1,recipe: pack:pseudo/colour/chipped:raster_light_gray_stained_glass
+chipped:raster_lime_stained_glass,Raster Lime Stained Glass,1,recipe: pack:pseudo/colour/chipped:raster_lime_stained_glass
 chipped:raster_magenta_stained_glass,Raster Magenta Stained Glass,1,recipe: pack:chisel/chipped:magenta_stained_glass/chipped:raster_magenta_stained_glass
 chipped:raster_orange_stained_glass,Raster Orange Stained Glass,1,recipe: pack:chisel/chipped:orange_stained_glass/chipped:raster_orange_stained_glass
 chipped:raster_pink_stained_glass,Raster Pink Stained Glass,1,recipe: pack:chisel/chipped:pink_stained_glass/chipped:raster_pink_stained_glass
@@ -7548,11 +7548,11 @@ chipped:small_amethyst_block_bricks,Small Amethyst Block Bricks,128,recipe: pack
 chipped:small_ancient_debris_bricks,Small Ancient Debris Bricks,1,recipe: pack:chisel/chipped:ancient_debris/chipped:small_ancient_debris_bricks
 chipped:small_andesite_bricks,Small Andesite Bricks,8,recipe: pack:chisel/chipped:andesite/chipped:small_andesite_bricks
 chipped:small_basalt_bricks,Small Basalt Bricks,4,recipe: pack:chisel/chipped:basalt/chipped:small_basalt_bricks
-chipped:small_black_stained_glass,Small Black Stained Glass,1,recipe: pack:chisel/chipped:black_stained_glass/chipped:small_black_stained_glass
+chipped:small_black_stained_glass,Small Black Stained Glass,1,recipe: pack:pseudo/colour/chipped:small_black_stained_glass
 chipped:small_black_terracotta_tiles,Small Black Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_black_terracotta_tiles
 chipped:small_blackstone_bricks,Small Blackstone Bricks,4,recipe: pack:chisel/chipped:blackstone/chipped:small_blackstone_bricks
 chipped:small_blue_ice_bricks,Small Blue Ice Bricks,1,recipe: pack:chisel/chipped:blue_ice/chipped:small_blue_ice_bricks
-chipped:small_blue_stained_glass,Small Blue Stained Glass,1,recipe: pack:chisel/chipped:blue_stained_glass/chipped:small_blue_stained_glass
+chipped:small_blue_stained_glass,Small Blue Stained Glass,1,recipe: pack:pseudo/colour/chipped:small_blue_stained_glass
 chipped:small_blue_terracotta_tiles,Small Blue Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_blue_terracotta_tiles
 chipped:small_borderless_bricks_bricks,Small Borderless Bricks Bricks,32,recipe: pack:chisel/chipped:borderless_bricks/chipped:small_borderless_bricks_bricks
 chipped:small_bricks_bricks,Small Bricks Bricks,32,recipe: pack:chisel/chipped:bricks/chipped:small_bricks_bricks
@@ -7584,9 +7584,9 @@ chipped:small_ice_bricks,Small Ice Bricks,1,recipe: pack:chisel/chipped:ice/chip
 chipped:small_lapis_block_bricks,Small Lapis Block Bricks,7776,recipe: pack:chisel/chipped:lapis_block/chipped:small_lapis_block_bricks
 chipped:small_light_blue_stained_glass,Small Light Blue Stained Glass,1,recipe: pack:chisel/chipped:light_blue_stained_glass/chipped:small_light_blue_stained_glass
 chipped:small_light_blue_terracotta_tiles,Small Light Blue Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_light_blue_terracotta_tiles
-chipped:small_light_gray_stained_glass,Small Light Gray Stained Glass,1,recipe: pack:chisel/chipped:light_gray_stained_glass/chipped:small_light_gray_stained_glass
+chipped:small_light_gray_stained_glass,Small Light Gray Stained Glass,1,recipe: pack:pseudo/colour/chipped:small_light_gray_stained_glass
 chipped:small_light_gray_terracotta_tiles,Small Light Gray Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_light_gray_terracotta_tiles
-chipped:small_lime_stained_glass,Small Lime Stained Glass,1,recipe: pack:chisel/chipped:lime_stained_glass/chipped:small_lime_stained_glass
+chipped:small_lime_stained_glass,Small Lime Stained Glass,1,recipe: pack:pseudo/colour/chipped:small_lime_stained_glass
 chipped:small_lime_terracotta_tiles,Small Lime Terracotta Tiles,32,recipe: pack:pseudo/colour/chipped:small_lime_terracotta_tiles
 chipped:small_lodestone_bricks,Small Lodestone Bricks,28918,recipe: pack:chisel/chipped:lodestone/chipped:small_lodestone_bricks
 chipped:small_magenta_stained_glass,Small Magenta Stained Glass,1,recipe: pack:chisel/chipped:magenta_stained_glass/chipped:small_magenta_stained_glass
@@ -8034,16 +8034,16 @@ chipped:spruce_planks_mosaic,Spruce Planks Mosaic,8,ProjectE default
 chipped:spruce_planks_panel,Spruce Planks Panel,8,ProjectE default
 chipped:spruce_planks_shavings,Spruce Planks Shavings,8,ProjectE default
 chipped:spruce_torch,Spruce Torch,6,recipe: pack:chisel/chipped:torch/chipped:spruce_torch
-chipped:square_black_stained_glass,Square Black Stained Glass,1,recipe: pack:chisel/chipped:black_stained_glass/chipped:square_black_stained_glass
-chipped:square_blue_stained_glass,Square Blue Stained Glass,1,recipe: pack:chisel/chipped:blue_stained_glass/chipped:square_blue_stained_glass
+chipped:square_black_stained_glass,Square Black Stained Glass,1,recipe: pack:pseudo/colour/chipped:square_black_stained_glass
+chipped:square_blue_stained_glass,Square Blue Stained Glass,1,recipe: pack:pseudo/colour/chipped:square_blue_stained_glass
 chipped:square_brown_stained_glass,Square Brown Stained Glass,1,recipe: pack:chisel/chipped:brown_stained_glass/chipped:square_brown_stained_glass
 chipped:square_cyan_stained_glass,Square Cyan Stained Glass,1,recipe: pack:chisel/chipped:cyan_stained_glass/chipped:square_cyan_stained_glass
 chipped:square_gray_stained_glass,Square Gray Stained Glass,1,recipe: pack:chisel/chipped:gray_stained_glass/chipped:square_gray_stained_glass
 chipped:square_green_stained_glass,Square Green Stained Glass,1,recipe: pack:chisel/chipped:green_stained_glass/chipped:square_green_stained_glass
 chipped:square_leaded_glass,Square Leaded Glass,1,recipe: pack:chisel/chipped:glass/chipped:square_leaded_glass
 chipped:square_light_blue_stained_glass,Square Light Blue Stained Glass,1,recipe: pack:chisel/chipped:light_blue_stained_glass/chipped:square_light_blue_stained_glass
-chipped:square_light_gray_stained_glass,Square Light Gray Stained Glass,1,recipe: pack:chisel/chipped:light_gray_stained_glass/chipped:square_light_gray_stained_glass
-chipped:square_lime_stained_glass,Square Lime Stained Glass,1,recipe: pack:chisel/chipped:lime_stained_glass/chipped:square_lime_stained_glass
+chipped:square_light_gray_stained_glass,Square Light Gray Stained Glass,1,recipe: pack:pseudo/colour/chipped:square_light_gray_stained_glass
+chipped:square_lime_stained_glass,Square Lime Stained Glass,1,recipe: pack:pseudo/colour/chipped:square_lime_stained_glass
 chipped:square_magenta_stained_glass,Square Magenta Stained Glass,1,recipe: pack:chisel/chipped:magenta_stained_glass/chipped:square_magenta_stained_glass
 chipped:square_oak_glass,Square Oak Glass,1,recipe: pack:chisel/chipped:glass/chipped:square_oak_glass
 chipped:square_orange_stained_glass,Square Orange Stained Glass,1,recipe: pack:chisel/chipped:orange_stained_glass/chipped:square_orange_stained_glass
@@ -8400,14 +8400,14 @@ chipped:tiled_basalt_column,Tiled Basalt Column,4,recipe: pack:chisel/chipped:ba
 chipped:tiled_birch_door,Tiled Birch Door,16,recipe: pack:chisel/chipped:birch_door/chipped:tiled_birch_door
 chipped:tiled_birch_planks,Tiled Birch Planks,8,ProjectE default
 chipped:tiled_black_carpet,Tiled Black Carpet,32,recipe: pack:chisel/chipped:black_carpet/chipped:tiled_black_carpet
-chipped:tiled_black_stained_glass,Tiled Black Stained Glass,1,recipe: pack:chisel/chipped:black_stained_glass/chipped:tiled_black_stained_glass
+chipped:tiled_black_stained_glass,Tiled Black Stained Glass,1,recipe: pack:pseudo/colour/chipped:tiled_black_stained_glass
 chipped:tiled_black_wool,Tiled Black Wool,48,ProjectE default
 chipped:tiled_blackstone,Tiled Blackstone,4,recipe: pack:chisel/chipped:blackstone/chipped:tiled_blackstone
 chipped:tiled_blackstone_column,Tiled Blackstone Column,4,recipe: pack:chisel/chipped:blackstone/chipped:tiled_blackstone_column
 chipped:tiled_blue_carpet,Tiled Blue Carpet,32,recipe: pack:chisel/chipped:blue_carpet/chipped:tiled_blue_carpet
 chipped:tiled_blue_ice,Tiled Blue Ice,1,recipe: pack:chisel/chipped:blue_ice/chipped:tiled_blue_ice
 chipped:tiled_blue_ice_column,Tiled Blue Ice Column,1,recipe: pack:chisel/chipped:blue_ice/chipped:tiled_blue_ice_column
-chipped:tiled_blue_stained_glass,Tiled Blue Stained Glass,1,recipe: pack:chisel/chipped:blue_stained_glass/chipped:tiled_blue_stained_glass
+chipped:tiled_blue_stained_glass,Tiled Blue Stained Glass,1,recipe: pack:pseudo/colour/chipped:tiled_blue_stained_glass
 chipped:tiled_blue_wool,Tiled Blue Wool,48,ProjectE default
 chipped:tiled_bone_block,Tiled Bone Block,36,recipe: pack:chisel/chipped:bone_block/chipped:tiled_bone_block
 chipped:tiled_bordered_amethyst_block,Tiled Bordered Amethyst Block,128,recipe: pack:chisel/chipped:amethyst_block/chipped:tiled_bordered_amethyst_block
@@ -8517,10 +8517,10 @@ chipped:tiled_light_blue_carpet,Tiled Light Blue Carpet,32,recipe: pack:chisel/c
 chipped:tiled_light_blue_stained_glass,Tiled Light Blue Stained Glass,1,recipe: pack:chisel/chipped:light_blue_stained_glass/chipped:tiled_light_blue_stained_glass
 chipped:tiled_light_blue_wool,Tiled Light Blue Wool,48,ProjectE default
 chipped:tiled_light_gray_carpet,Tiled Light Gray Carpet,32,recipe: pack:chisel/chipped:light_gray_carpet/chipped:tiled_light_gray_carpet
-chipped:tiled_light_gray_stained_glass,Tiled Light Gray Stained Glass,1,recipe: pack:chisel/chipped:light_gray_stained_glass/chipped:tiled_light_gray_stained_glass
+chipped:tiled_light_gray_stained_glass,Tiled Light Gray Stained Glass,1,recipe: pack:pseudo/colour/chipped:tiled_light_gray_stained_glass
 chipped:tiled_light_gray_wool,Tiled Light Gray Wool,48,ProjectE default
 chipped:tiled_lime_carpet,Tiled Lime Carpet,32,recipe: pack:chisel/chipped:lime_carpet/chipped:tiled_lime_carpet
-chipped:tiled_lime_stained_glass,Tiled Lime Stained Glass,1,recipe: pack:chisel/chipped:lime_stained_glass/chipped:tiled_lime_stained_glass
+chipped:tiled_lime_stained_glass,Tiled Lime Stained Glass,1,recipe: pack:pseudo/colour/chipped:tiled_lime_stained_glass
 chipped:tiled_lime_wool,Tiled Lime Wool,48,ProjectE default
 chipped:tiled_lodestone,Tiled Lodestone,28918,recipe: pack:chisel/chipped:lodestone/chipped:tiled_lodestone
 chipped:tiled_lodestone_column,Tiled Lodestone Column,28918,recipe: pack:chisel/chipped:lodestone/chipped:tiled_lodestone_column
@@ -9085,15 +9085,15 @@ chipped:vertical_oak_lighted_bookshelf,Vertical Oak Lighted Bookshelf,83,recipe:
 chipped:vertical_oak_planks,Vertical Oak Planks,8,ProjectE default
 chipped:vertical_oak_webbed_bookshelf,Vertical Oak Webbed Bookshelf,83,recipe: pack:chisel/chipped:bookshelf/chipped:vertical_oak_webbed_bookshelf
 chipped:vertical_spruce_planks,Vertical Spruce Planks,8,ProjectE default
-chipped:vertical_stiped_black_stained_glass,Vertical Stiped Black Stained Glass,1,recipe: pack:chisel/chipped:black_stained_glass/chipped:vertical_stiped_black_stained_glass
-chipped:vertical_stiped_blue_stained_glass,Vertical Stiped Blue Stained Glass,1,recipe: pack:chisel/chipped:blue_stained_glass/chipped:vertical_stiped_blue_stained_glass
+chipped:vertical_stiped_black_stained_glass,Vertical Stiped Black Stained Glass,1,recipe: pack:pseudo/colour/chipped:vertical_stiped_black_stained_glass
+chipped:vertical_stiped_blue_stained_glass,Vertical Stiped Blue Stained Glass,1,recipe: pack:pseudo/colour/chipped:vertical_stiped_blue_stained_glass
 chipped:vertical_stiped_brown_stained_glass,Vertical Stiped Brown Stained Glass,1,recipe: pack:chisel/chipped:brown_stained_glass/chipped:vertical_stiped_brown_stained_glass
 chipped:vertical_stiped_cyan_stained_glass,Vertical Stiped Cyan Stained Glass,1,recipe: pack:chisel/chipped:cyan_stained_glass/chipped:vertical_stiped_cyan_stained_glass
 chipped:vertical_stiped_gray_stained_glass,Vertical Stiped Gray Stained Glass,1,recipe: pack:chisel/chipped:gray_stained_glass/chipped:vertical_stiped_gray_stained_glass
 chipped:vertical_stiped_green_stained_glass,Vertical Stiped Green Stained Glass,1,recipe: pack:chisel/chipped:green_stained_glass/chipped:vertical_stiped_green_stained_glass
 chipped:vertical_stiped_light_blue_stained_glass,Vertical Stiped Light Blue Stained Glass,1,recipe: pack:chisel/chipped:light_blue_stained_glass/chipped:vertical_stiped_light_blue_stained_glass
-chipped:vertical_stiped_light_gray_stained_glass,Vertical Stiped Light Gray Stained Glass,1,recipe: pack:chisel/chipped:light_gray_stained_glass/chipped:vertical_stiped_light_gray_stained_glass
-chipped:vertical_stiped_lime_stained_glass,Vertical Stiped Lime Stained Glass,1,recipe: pack:chisel/chipped:lime_stained_glass/chipped:vertical_stiped_lime_stained_glass
+chipped:vertical_stiped_light_gray_stained_glass,Vertical Stiped Light Gray Stained Glass,1,recipe: pack:pseudo/colour/chipped:vertical_stiped_light_gray_stained_glass
+chipped:vertical_stiped_lime_stained_glass,Vertical Stiped Lime Stained Glass,1,recipe: pack:pseudo/colour/chipped:vertical_stiped_lime_stained_glass
 chipped:vertical_stiped_magenta_stained_glass,Vertical Stiped Magenta Stained Glass,1,recipe: pack:chisel/chipped:magenta_stained_glass/chipped:vertical_stiped_magenta_stained_glass
 chipped:vertical_stiped_orange_stained_glass,Vertical Stiped Orange Stained Glass,1,recipe: pack:chisel/chipped:orange_stained_glass/chipped:vertical_stiped_orange_stained_glass
 chipped:vertical_stiped_pink_stained_glass,Vertical Stiped Pink Stained Glass,1,recipe: pack:chisel/chipped:pink_stained_glass/chipped:vertical_stiped_pink_stained_glass
@@ -9439,8 +9439,8 @@ chipped:woved_yellow_wool,Woved Yellow Wool,48,ProjectE default
 chipped:woven_acacia_trapdoor,Woven Acacia Trapdoor,16,recipe: pack:chisel/chipped:acacia_trapdoor/chipped:woven_acacia_trapdoor
 chipped:woven_bamboo_trapdoor,Woven Bamboo Trapdoor,24,recipe: pack:chisel/chipped:bamboo_trapdoor/chipped:woven_bamboo_trapdoor
 chipped:woven_birch_trapdoor,Woven Birch Trapdoor,16,recipe: pack:chisel/chipped:birch_trapdoor/chipped:woven_birch_trapdoor
-chipped:woven_black_stained_glass,Woven Black Stained Glass,1,recipe: pack:chisel/chipped:black_stained_glass/chipped:woven_black_stained_glass
-chipped:woven_blue_stained_glass,Woven Blue Stained Glass,1,recipe: pack:chisel/chipped:blue_stained_glass/chipped:woven_blue_stained_glass
+chipped:woven_black_stained_glass,Woven Black Stained Glass,1,recipe: pack:pseudo/colour/chipped:woven_black_stained_glass
+chipped:woven_blue_stained_glass,Woven Blue Stained Glass,1,recipe: pack:pseudo/colour/chipped:woven_blue_stained_glass
 chipped:woven_brown_stained_glass,Woven Brown Stained Glass,1,recipe: pack:chisel/chipped:brown_stained_glass/chipped:woven_brown_stained_glass
 chipped:woven_cherry_trapdoor,Woven Cherry Trapdoor,16,recipe: pack:chisel/chipped:cherry_trapdoor/chipped:woven_cherry_trapdoor
 chipped:woven_crimson_trapdoor,Woven Crimson Trapdoor,16,recipe: pack:chisel/chipped:crimson_trapdoor/chipped:woven_crimson_trapdoor
@@ -9451,8 +9451,8 @@ chipped:woven_green_stained_glass,Woven Green Stained Glass,1,recipe: pack:chise
 chipped:woven_iron_bars,Woven Iron Bars,85,recipe: pack:chisel/chipped:iron_bars/chipped:woven_iron_bars
 chipped:woven_jungle_trapdoor,Woven Jungle Trapdoor,16,recipe: pack:chisel/chipped:jungle_trapdoor/chipped:woven_jungle_trapdoor
 chipped:woven_light_blue_stained_glass,Woven Light Blue Stained Glass,1,recipe: pack:chisel/chipped:light_blue_stained_glass/chipped:woven_light_blue_stained_glass
-chipped:woven_light_gray_stained_glass,Woven Light Gray Stained Glass,1,recipe: pack:chisel/chipped:light_gray_stained_glass/chipped:woven_light_gray_stained_glass
-chipped:woven_lime_stained_glass,Woven Lime Stained Glass,1,recipe: pack:chisel/chipped:lime_stained_glass/chipped:woven_lime_stained_glass
+chipped:woven_light_gray_stained_glass,Woven Light Gray Stained Glass,1,recipe: pack:pseudo/colour/chipped:woven_light_gray_stained_glass
+chipped:woven_lime_stained_glass,Woven Lime Stained Glass,1,recipe: pack:pseudo/colour/chipped:woven_lime_stained_glass
 chipped:woven_magenta_stained_glass,Woven Magenta Stained Glass,1,recipe: pack:chisel/chipped:magenta_stained_glass/chipped:woven_magenta_stained_glass
 chipped:woven_mangrove_trapdoor,Woven Mangrove Trapdoor,16,recipe: pack:chisel/chipped:mangrove_trapdoor/chipped:woven_mangrove_trapdoor
 chipped:woven_oak_trapdoor,Woven Oak Trapdoor,16,recipe: pack:chisel/chipped:oak_trapdoor/chipped:woven_oak_trapdoor
@@ -10555,7 +10555,7 @@ create_thaumaturgy:arcane_plaster,Arcane Plaster,6,recipe: create_thaumaturgy:de
 create_thaumaturgy:arcane_projector,Arcane Projector,1705,recipe: create_thaumaturgy:arcane_workbench/arcane_projector
 create_thaumaturgy:arcane_stone_pillar,Arcane Stone Pillar,32,recipe: create_thaumaturgy:decor/arcane_stone_pillar
 create_thaumaturgy:astral_gyroscopic_stabiliser,Astral Gyroscopic Stabiliser,40281,recipe: create_thaumaturgy:infusion/astral_gyroscopic_stabiliser
-create_thaumaturgy:aura_barometer,Aura Barometer,1102,recipe: create_thaumaturgy:arcane_workbench/aura_barometer
+create_thaumaturgy:aura_barometer,Aura Barometer,1044,recipe: create_thaumaturgy:arcane_workbench/aura_barometer
 create_thaumaturgy:aura_churner,Aura Churner,398,recipe: create_thaumaturgy:arcane_workbench/aura_churner
 create_thaumaturgy:aura_diffuser,Aura Diffuser,899,recipe: create_thaumaturgy:arcane_workbench/aura_diffuser
 create_thaumaturgy:brass_gutter_plate,Brass Gutter Plate,77,recipe: create_thaumaturgy:arcane_workbench/brass_gutter_plate
@@ -10577,7 +10577,7 @@ create_thaumaturgy:cut_arcane_stone,Cut Arcane Stone,32,recipe: create_thaumatur
 create_thaumaturgy:cut_arcane_stone_slab,Cut Arcane Stone Slab,16,recipe: create_thaumaturgy:decor/cut_arcane_stone_slab
 create_thaumaturgy:cut_arcane_stone_stairs,Cut Arcane Stone Stairs,32,recipe: create_thaumaturgy:decor/cut_arcane_stone_stairs
 create_thaumaturgy:cut_arcane_stone_wall,Cut Arcane Stone Wall,32,recipe: create_thaumaturgy:decor/cut_arcane_stone_wall
-create_thaumaturgy:dense_buffer,Dense Essentia Buffer,1855,recipe: create_thaumaturgy:arcane_workbench/dense_buffer
+create_thaumaturgy:dense_buffer,Dense Essentia Buffer,1625,recipe: create_thaumaturgy:arcane_workbench/dense_buffer
 create_thaumaturgy:dense_tube,Dense Essentia Tube,256,recipe: create_thaumaturgy:arcane_workbench/dense_tube
 create_thaumaturgy:dense_valve,Dense Essentia Valve,281,recipe: create_thaumaturgy:arcane_workbench/dense_valve
 create_thaumaturgy:derelict_gearbox,Rusted Gearbox,16,judgement (rarity fallback)
@@ -12184,17 +12184,17 @@ createframed:black_cardboard_block,Block of Black Cardboard,16,recipe: pack:pseu
 createframed:black_cardboard_window,Black Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:black_cardboard_window
 createframed:black_cardboard_window_pane,Black Cardboard Peephole Pane,2,recipe: createframed:window/panes/black_cardboard_window_pane
 createframed:black_package,,1024,recipe: pack:pseudo/colour/createframed:black_package
-createframed:black_stained_framed_glass,Black Stained Framed Glass,1,recipe: createframed:framed_glass/black/stonecutting
-createframed:black_stained_framed_glass_door,Black Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:black_stained_framed_glass_door
+createframed:black_stained_framed_glass,Black Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:black_stained_framed_glass
+createframed:black_stained_framed_glass_door,Black Stained Framed Glass Door,3,recipe: createframed:framed_door/black_stained_framed_glass_door
 createframed:black_stained_framed_glass_trapdoor,Black Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:black_stained_framed_glass_trapdoor
-createframed:black_stained_tiled_glass,Black Stained Tiled Glass,1,recipe: createframed:tiled/black/stonecutting
+createframed:black_stained_tiled_glass,Black Stained Tiled Glass,1,recipe: pack:pseudo/colour/createframed:black_stained_tiled_glass
 createframed:blue_cardboard_block,Block of Blue Cardboard,16,recipe: pack:pseudo/colour/createframed:blue_cardboard_block
 createframed:blue_cardboard_window,Blue Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:blue_cardboard_window
 createframed:blue_cardboard_window_pane,Blue Cardboard Peephole Pane,2,recipe: createframed:window/panes/blue_cardboard_window_pane
 createframed:blue_package,,1024,recipe: pack:pseudo/colour/createframed:blue_package
-createframed:blue_stained_framed_glass,Blue Stained Framed Glass,1,recipe: createframed:redyeing/blue_stained_framed_glass
-createframed:blue_stained_framed_glass_door,Blue Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:blue_stained_framed_glass_door
-createframed:blue_stained_framed_glass_trapdoor,Blue Stained Framed Trapdoor,5,recipe: createframed:framed_trapdoor/blue_stained_framed_glass_trapdoor
+createframed:blue_stained_framed_glass,Blue Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:blue_stained_framed_glass
+createframed:blue_stained_framed_glass_door,Blue Stained Framed Glass Door,3,recipe: createframed:framed_door/blue_stained_framed_glass_door
+createframed:blue_stained_framed_glass_trapdoor,Blue Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:blue_stained_framed_glass_trapdoor
 createframed:blue_stained_tiled_glass,Blue Stained Tiled Glass,1,recipe: pack:pseudo/colour/createframed:blue_stained_tiled_glass
 createframed:bound_amber_cardboard_block,Bound Block of Amber Cardboard,20,recipe: createframed:item_application/bound_cardboard/dye_depot/amber
 createframed:bound_aqua_cardboard_block,Bound Block of Aqua Cardboard,20,recipe: createframed:item_application/bound_cardboard/dye_depot/aqua
@@ -12234,9 +12234,9 @@ createframed:brown_cardboard_block,Block of Brown Cardboard,16,recipe: createfra
 createframed:brown_cardboard_window,Brown Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:brown_cardboard_window
 createframed:brown_cardboard_window_pane,Brown Cardboard Peephole Pane,2,recipe: createframed:window/panes/brown_cardboard_window_pane
 createframed:brown_package,,1024,recipe: pack:pseudo/colour/createframed:brown_package
-createframed:brown_stained_framed_glass,Brown Stained Framed Glass,1,recipe: createframed:redyeing/brown_stained_framed_glass
-createframed:brown_stained_framed_glass_door,Brown Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:brown_stained_framed_glass_door
-createframed:brown_stained_framed_glass_trapdoor,Brown Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:brown_stained_framed_glass_trapdoor
+createframed:brown_stained_framed_glass,Brown Stained Framed Glass,1,recipe: createframed:framed_glass/brown/stonecutting
+createframed:brown_stained_framed_glass_door,Brown Stained Framed Glass Door,3,recipe: createframed:framed_door/brown_stained_framed_glass_door
+createframed:brown_stained_framed_glass_trapdoor,Brown Stained Framed Trapdoor,5,recipe: createframed:framed_trapdoor/brown_stained_framed_glass_trapdoor
 createframed:brown_stained_tiled_glass,Brown Stained Tiled Glass,1,recipe: pack:pseudo/colour/createframed:brown_stained_tiled_glass
 createframed:cardboard_window,Cardboard Peephole,6,recipe: createframed:window/cardboard_window
 createframed:cardboard_window_pane,Cardboard Peephole Pane,2,recipe: createframed:window/panes/cardboard_window_pane
@@ -12255,10 +12255,10 @@ createframed:cyan_cardboard_block,Block of Cyan Cardboard,16,recipe: createframe
 createframed:cyan_cardboard_window,Cyan Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:cyan_cardboard_window
 createframed:cyan_cardboard_window_pane,Cyan Cardboard Peephole Pane,2,recipe: createframed:window/panes/cyan_cardboard_window_pane
 createframed:cyan_package,,1024,recipe: pack:pseudo/colour/createframed:cyan_package
-createframed:cyan_stained_framed_glass,Cyan Stained Framed Glass,1,recipe: createframed:redyeing/cyan_stained_framed_glass
-createframed:cyan_stained_framed_glass_door,Cyan Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:cyan_stained_framed_glass_door
+createframed:cyan_stained_framed_glass,Cyan Stained Framed Glass,1,recipe: createframed:framed_glass/cyan/stonecutting
+createframed:cyan_stained_framed_glass_door,Cyan Stained Framed Glass Door,3,recipe: createframed:framed_door/cyan_stained_framed_glass_door
 createframed:cyan_stained_framed_glass_trapdoor,Cyan Stained Framed Trapdoor,5,recipe: createframed:framed_trapdoor/cyan_stained_framed_glass_trapdoor
-createframed:cyan_stained_tiled_glass,Cyan Stained Tiled Glass,1,recipe: createframed:tiled/cyan/stonecutting
+createframed:cyan_stained_tiled_glass,Cyan Stained Tiled Glass,1,recipe: pack:pseudo/colour/createframed:cyan_stained_tiled_glass
 createframed:fordalels_package,,1024,judgement (rarity fallback)
 createframed:forest_cardboard_block,Block of Forest Cardboard,16,judgement (rarity fallback)
 createframed:forest_cardboard_window,Forest Cardboard Peephole,16,judgement (rarity fallback)
@@ -12298,27 +12298,27 @@ createframed:gray_cardboard_block,Block of Gray Cardboard,16,recipe: createframe
 createframed:gray_cardboard_window,Gray Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:gray_cardboard_window
 createframed:gray_cardboard_window_pane,Gray Cardboard Peephole Pane,2,recipe: createframed:window/panes/gray_cardboard_window_pane
 createframed:gray_package,,1024,recipe: pack:pseudo/colour/createframed:gray_package
-createframed:gray_stained_framed_glass,Gray Stained Framed Glass,1,recipe: createframed:framed_glass/gray/stonecutting
-createframed:gray_stained_framed_glass_door,Gray Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:gray_stained_framed_glass_door
+createframed:gray_stained_framed_glass,Gray Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:gray_stained_framed_glass
+createframed:gray_stained_framed_glass_door,Gray Stained Framed Glass Door,3,recipe: createframed:framed_door/gray_stained_framed_glass_door
 createframed:gray_stained_framed_glass_trapdoor,Gray Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:gray_stained_framed_glass_trapdoor
-createframed:gray_stained_tiled_glass,Gray Stained Tiled Glass,1,recipe: createframed:tiled/gray/stonecutting
+createframed:gray_stained_tiled_glass,Gray Stained Tiled Glass,1,recipe: pack:pseudo/colour/createframed:gray_stained_tiled_glass
 createframed:green_cardboard_block,Block of Green Cardboard,16,recipe: createframed:redyeing/cardboard/green_cardboard_block
 createframed:green_cardboard_window,Green Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:green_cardboard_window
 createframed:green_cardboard_window_pane,Green Cardboard Peephole Pane,2,recipe: createframed:window/panes/green_cardboard_window_pane
 createframed:green_package,,1024,recipe: pack:pseudo/colour/createframed:green_package
-createframed:green_stained_framed_glass,Green Stained Framed Glass,1,recipe: createframed:framed_glass/green/stonecutting
-createframed:green_stained_framed_glass_door,Green Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:green_stained_framed_glass_door
-createframed:green_stained_framed_glass_trapdoor,Green Stained Framed Trapdoor,5,recipe: createframed:framed_trapdoor/green_stained_framed_glass_trapdoor
-createframed:green_stained_tiled_glass,Green Stained Tiled Glass,1,recipe: createframed:tiled/green/stonecutting
+createframed:green_stained_framed_glass,Green Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:green_stained_framed_glass
+createframed:green_stained_framed_glass_door,Green Stained Framed Glass Door,3,recipe: createframed:framed_door/green_stained_framed_glass_door
+createframed:green_stained_framed_glass_trapdoor,Green Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:green_stained_framed_glass_trapdoor
+createframed:green_stained_tiled_glass,Green Stained Tiled Glass,1,recipe: pack:pseudo/colour/createframed:green_stained_tiled_glass
 createframed:horizontal_amber_stained_framed_glass,Horizontal Amber Stained Framed Glass,16,judgement (rarity fallback)
 createframed:horizontal_amber_stained_framed_glass_pane,Horizontal Amber Stained Framed Glass Pane,6,recipe: createframed:horizontal_framed_glass/amber/pane
 createframed:horizontal_aqua_stained_framed_glass,Horizontal Aqua Stained Framed Glass,16,judgement (rarity fallback)
 createframed:horizontal_aqua_stained_framed_glass_pane,Horizontal Aqua Stained Framed Glass Pane,6,recipe: createframed:horizontal_framed_glass/aqua/pane
 createframed:horizontal_beige_stained_framed_glass,Horizontal Beige Stained Framed Glass,16,judgement (rarity fallback)
 createframed:horizontal_beige_stained_framed_glass_pane,Horizontal Beige Stained Framed Glass Pane,6,recipe: createframed:horizontal_framed_glass/beige/pane
-createframed:horizontal_black_stained_framed_glass,Horizontal Black Stained Framed Glass,1,recipe: createframed:horizontal_framed_glass/black/stonecutting
-createframed:horizontal_blue_stained_framed_glass,Horizontal Blue Stained Framed Glass,1,recipe: createframed:horizontal_framed_glass/blue/stonecutting
-createframed:horizontal_brown_stained_framed_glass,Horizontal Brown Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_brown_stained_framed_glass
+createframed:horizontal_black_stained_framed_glass,Horizontal Black Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_black_stained_framed_glass
+createframed:horizontal_blue_stained_framed_glass,Horizontal Blue Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_blue_stained_framed_glass
+createframed:horizontal_brown_stained_framed_glass,Horizontal Brown Stained Framed Glass,1,recipe: createframed:horizontal_framed_glass/brown/stonecutting
 createframed:horizontal_coral_stained_framed_glass,Horizontal Coral Stained Framed Glass,16,judgement (rarity fallback)
 createframed:horizontal_coral_stained_framed_glass_pane,Horizontal Coral Stained Framed Glass Pane,6,recipe: createframed:horizontal_framed_glass/coral/pane
 createframed:horizontal_cyan_stained_framed_glass,Horizontal Cyan Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_cyan_stained_framed_glass
@@ -12326,12 +12326,12 @@ createframed:horizontal_forest_stained_framed_glass,Horizontal Forest Stained Fr
 createframed:horizontal_forest_stained_framed_glass_pane,Horizontal Forest Stained Framed Glass Pane,6,recipe: createframed:horizontal_framed_glass/forest/pane
 createframed:horizontal_ginger_stained_framed_glass,Horizontal Ginger Stained Framed Glass,16,judgement (rarity fallback)
 createframed:horizontal_ginger_stained_framed_glass_pane,Horizontal Ginger Stained Framed Glass Pane,6,recipe: createframed:horizontal_framed_glass/ginger/pane
-createframed:horizontal_gray_stained_framed_glass,Horizontal Gray Stained Framed Glass,1,recipe: createframed:horizontal_framed_glass/gray/stonecutting
-createframed:horizontal_green_stained_framed_glass,Horizontal Green Stained Framed Glass,1,recipe: createframed:horizontal_framed_glass/green/stonecutting
+createframed:horizontal_gray_stained_framed_glass,Horizontal Gray Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_gray_stained_framed_glass
+createframed:horizontal_green_stained_framed_glass,Horizontal Green Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_green_stained_framed_glass
 createframed:horizontal_indigo_stained_framed_glass,Horizontal Indigo Stained Framed Glass,16,judgement (rarity fallback)
 createframed:horizontal_indigo_stained_framed_glass_pane,Horizontal Indigo Stained Framed Glass Pane,6,recipe: createframed:horizontal_framed_glass/indigo/pane
-createframed:horizontal_light_blue_stained_framed_glass,Horizontal Light Blue Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_light_blue_stained_framed_glass
-createframed:horizontal_light_gray_stained_framed_glass,Horizontal Light Gray Stained Framed Glass,1,recipe: createframed:horizontal_framed_glass/light_gray/stonecutting
+createframed:horizontal_light_blue_stained_framed_glass,Horizontal Light Blue Stained Framed Glass,1,recipe: createframed:horizontal_framed_glass/light_blue/stonecutting
+createframed:horizontal_light_gray_stained_framed_glass,Horizontal Light Gray Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_light_gray_stained_framed_glass
 createframed:horizontal_lime_stained_framed_glass,Horizontal Lime Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_lime_stained_framed_glass
 createframed:horizontal_magenta_stained_framed_glass,Horizontal Magenta Stained Framed Glass,1,recipe: createframed:horizontal_framed_glass/magenta/stonecutting
 createframed:horizontal_maroon_stained_framed_glass,Horizontal Maroon Stained Framed Glass,16,judgement (rarity fallback)
@@ -12343,8 +12343,8 @@ createframed:horizontal_navy_stained_framed_glass_pane,Horizontal Navy Stained F
 createframed:horizontal_olive_stained_framed_glass,Horizontal Olive Stained Framed Glass,16,judgement (rarity fallback)
 createframed:horizontal_olive_stained_framed_glass_pane,Horizontal Olive Stained Framed Glass Pane,6,recipe: createframed:horizontal_framed_glass/olive/pane
 createframed:horizontal_orange_stained_framed_glass,Horizontal Orange Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_orange_stained_framed_glass
-createframed:horizontal_pink_stained_framed_glass,Horizontal Pink Stained Framed Glass,1,recipe: createframed:horizontal_framed_glass/pink/stonecutting
-createframed:horizontal_purple_stained_framed_glass,Horizontal Purple Stained Framed Glass,1,recipe: createframed:horizontal_framed_glass/purple/stonecutting
+createframed:horizontal_pink_stained_framed_glass,Horizontal Pink Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_pink_stained_framed_glass
+createframed:horizontal_purple_stained_framed_glass,Horizontal Purple Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_purple_stained_framed_glass
 createframed:horizontal_red_stained_framed_glass,Horizontal Red Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:horizontal_red_stained_framed_glass
 createframed:horizontal_rose_stained_framed_glass,Horizontal Rose Stained Framed Glass,16,judgement (rarity fallback)
 createframed:horizontal_rose_stained_framed_glass_pane,Horizontal Rose Stained Framed Glass Pane,6,recipe: createframed:horizontal_framed_glass/rose/pane
@@ -12376,32 +12376,32 @@ createframed:light_blue_cardboard_window,Light Blue Cardboard Peephole,6,recipe:
 createframed:light_blue_cardboard_window_pane,Light Blue Cardboard Peephole Pane,2,recipe: createframed:window/panes/light_blue_cardboard_window_pane
 createframed:light_blue_package,,1024,recipe: pack:pseudo/colour/createframed:light_blue_package
 createframed:light_blue_stained_framed_glass,Light Blue Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:light_blue_stained_framed_glass
-createframed:light_blue_stained_framed_glass_door,Light Blue Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:light_blue_stained_framed_glass_door
+createframed:light_blue_stained_framed_glass_door,Light Blue Stained Framed Glass Door,3,recipe: createframed:framed_door/light_blue_stained_framed_glass_door
 createframed:light_blue_stained_framed_glass_trapdoor,Light Blue Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:light_blue_stained_framed_glass_trapdoor
 createframed:light_blue_stained_tiled_glass,Light Blue Stained Tiled Glass,1,recipe: createframed:tiled/light_blue/stonecutting
 createframed:light_gray_cardboard_block,Block of Light Gray Cardboard,16,recipe: createframed:redyeing/cardboard/light_gray_cardboard_block
 createframed:light_gray_cardboard_window,Light Gray Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:light_gray_cardboard_window
 createframed:light_gray_cardboard_window_pane,Light Gray Cardboard Peephole Pane,2,recipe: createframed:window/panes/light_gray_cardboard_window_pane
 createframed:light_gray_package,,1024,recipe: pack:pseudo/colour/createframed:light_gray_package
-createframed:light_gray_stained_framed_glass,Light Gray Stained Framed Glass,1,recipe: createframed:framed_glass/light_gray/stonecutting
+createframed:light_gray_stained_framed_glass,Light Gray Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:light_gray_stained_framed_glass
 createframed:light_gray_stained_framed_glass_door,Light Gray Stained Framed Glass Door,3,recipe: createframed:framed_door/light_gray_stained_framed_glass_door
-createframed:light_gray_stained_framed_glass_trapdoor,Light Gray Stained Framed Trapdoor,5,recipe: createframed:framed_trapdoor/light_gray_stained_framed_glass_trapdoor
-createframed:light_gray_stained_tiled_glass,Light Gray Stained Tiled Glass,1,recipe: createframed:tiled/light_gray/stonecutting
+createframed:light_gray_stained_framed_glass_trapdoor,Light Gray Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:light_gray_stained_framed_glass_trapdoor
+createframed:light_gray_stained_tiled_glass,Light Gray Stained Tiled Glass,1,recipe: pack:pseudo/colour/createframed:light_gray_stained_tiled_glass
 createframed:lime_cardboard_block,Block of Lime Cardboard,16,recipe: createframed:redyeing/cardboard/lime_cardboard_block
 createframed:lime_cardboard_window,Lime Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:lime_cardboard_window
 createframed:lime_cardboard_window_pane,Lime Cardboard Peephole Pane,2,recipe: createframed:window/panes/lime_cardboard_window_pane
 createframed:lime_package,,1024,recipe: pack:pseudo/colour/createframed:lime_package
-createframed:lime_stained_framed_glass,Lime Stained Framed Glass,1,recipe: createframed:framed_glass/lime/stonecutting
-createframed:lime_stained_framed_glass_door,Lime Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:lime_stained_framed_glass_door
-createframed:lime_stained_framed_glass_trapdoor,Lime Stained Framed Trapdoor,5,recipe: createframed:framed_trapdoor/lime_stained_framed_glass_trapdoor
-createframed:lime_stained_tiled_glass,Lime Stained Tiled Glass,1,recipe: createframed:tiled/lime/stonecutting
+createframed:lime_stained_framed_glass,Lime Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:lime_stained_framed_glass
+createframed:lime_stained_framed_glass_door,Lime Stained Framed Glass Door,3,recipe: createframed:framed_door/lime_stained_framed_glass_door
+createframed:lime_stained_framed_glass_trapdoor,Lime Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:lime_stained_framed_glass_trapdoor
+createframed:lime_stained_tiled_glass,Lime Stained Tiled Glass,1,recipe: pack:pseudo/colour/createframed:lime_stained_tiled_glass
 createframed:magenta_cardboard_block,Block of Magenta Cardboard,16,recipe: createframed:redyeing/cardboard/magenta_cardboard_block
 createframed:magenta_cardboard_window,Magenta Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:magenta_cardboard_window
 createframed:magenta_cardboard_window_pane,Magenta Cardboard Peephole Pane,2,recipe: createframed:window/panes/magenta_cardboard_window_pane
 createframed:magenta_package,,1024,recipe: pack:pseudo/colour/createframed:magenta_package
-createframed:magenta_stained_framed_glass,Magenta Stained Framed Glass,1,recipe: createframed:framed_glass/magenta/stonecutting
-createframed:magenta_stained_framed_glass_door,Magenta Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:magenta_stained_framed_glass_door
-createframed:magenta_stained_framed_glass_trapdoor,Magenta Stained Framed Trapdoor,5,recipe: createframed:framed_trapdoor/magenta_stained_framed_glass_trapdoor
+createframed:magenta_stained_framed_glass,Magenta Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:magenta_stained_framed_glass
+createframed:magenta_stained_framed_glass_door,Magenta Stained Framed Glass Door,3,recipe: createframed:framed_door/magenta_stained_framed_glass_door
+createframed:magenta_stained_framed_glass_trapdoor,Magenta Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:magenta_stained_framed_glass_trapdoor
 createframed:magenta_stained_tiled_glass,Magenta Stained Tiled Glass,1,recipe: createframed:tiled/magenta/stonecutting
 createframed:maroon_cardboard_block,Block of Maroon Cardboard,16,judgement (rarity fallback)
 createframed:maroon_cardboard_window,Maroon Cardboard Peephole,16,judgement (rarity fallback)
@@ -12444,31 +12444,31 @@ createframed:orange_cardboard_window,Orange Cardboard Peephole,6,recipe: pack:ps
 createframed:orange_cardboard_window_pane,Orange Cardboard Peephole Pane,2,recipe: createframed:window/panes/orange_cardboard_window_pane
 createframed:orange_package,,1024,recipe: pack:pseudo/colour/createframed:orange_package
 createframed:orange_stained_framed_glass,Orange Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:orange_stained_framed_glass
-createframed:orange_stained_framed_glass_door,Orange Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:orange_stained_framed_glass_door
+createframed:orange_stained_framed_glass_door,Orange Stained Framed Glass Door,3,recipe: createframed:framed_door/orange_stained_framed_glass_door
 createframed:orange_stained_framed_glass_trapdoor,Orange Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:orange_stained_framed_glass_trapdoor
 createframed:orange_stained_tiled_glass,Orange Stained Tiled Glass,1,recipe: pack:pseudo/colour/createframed:orange_stained_tiled_glass
 createframed:pink_cardboard_block,Block of Pink Cardboard,16,recipe: createframed:redyeing/cardboard/pink_cardboard_block
 createframed:pink_cardboard_window,Pink Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:pink_cardboard_window
 createframed:pink_cardboard_window_pane,Pink Cardboard Peephole Pane,2,recipe: createframed:window/panes/pink_cardboard_window_pane
 createframed:pink_package,,1024,recipe: pack:pseudo/colour/createframed:pink_package
-createframed:pink_stained_framed_glass,Pink Stained Framed Glass,1,recipe: createframed:redyeing/pink_stained_framed_glass
-createframed:pink_stained_framed_glass_door,Pink Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:pink_stained_framed_glass_door
-createframed:pink_stained_framed_glass_trapdoor,Pink Stained Framed Trapdoor,5,recipe: createframed:framed_trapdoor/pink_stained_framed_glass_trapdoor
+createframed:pink_stained_framed_glass,Pink Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:pink_stained_framed_glass
+createframed:pink_stained_framed_glass_door,Pink Stained Framed Glass Door,3,recipe: createframed:framed_door/pink_stained_framed_glass_door
+createframed:pink_stained_framed_glass_trapdoor,Pink Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:pink_stained_framed_glass_trapdoor
 createframed:pink_stained_tiled_glass,Pink Stained Tiled Glass,1,recipe: pack:pseudo/colour/createframed:pink_stained_tiled_glass
 createframed:pulp_block,Block of Pulp,256,recipe: createframed:pulp_block
 createframed:purple_cardboard_block,Block of Purple Cardboard,16,recipe: createframed:redyeing/cardboard/purple_cardboard_block
 createframed:purple_cardboard_window,Purple Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:purple_cardboard_window
 createframed:purple_cardboard_window_pane,Purple Cardboard Peephole Pane,2,recipe: createframed:window/panes/purple_cardboard_window_pane
 createframed:purple_package,,1024,recipe: pack:pseudo/colour/createframed:purple_package
-createframed:purple_stained_framed_glass,Purple Stained Framed Glass,1,recipe: createframed:framed_glass/purple/stonecutting
-createframed:purple_stained_framed_glass_door,Purple Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:purple_stained_framed_glass_door
-createframed:purple_stained_framed_glass_trapdoor,Purple Stained Framed Trapdoor,5,recipe: createframed:framed_trapdoor/purple_stained_framed_glass_trapdoor
+createframed:purple_stained_framed_glass,Purple Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:purple_stained_framed_glass
+createframed:purple_stained_framed_glass_door,Purple Stained Framed Glass Door,3,recipe: createframed:framed_door/purple_stained_framed_glass_door
+createframed:purple_stained_framed_glass_trapdoor,Purple Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:purple_stained_framed_glass_trapdoor
 createframed:purple_stained_tiled_glass,Purple Stained Tiled Glass,1,recipe: createframed:tiled/purple/stonecutting
 createframed:red_cardboard_block,Block of Red Cardboard,16,recipe: pack:pseudo/colour/createframed:red_cardboard_block
 createframed:red_cardboard_window,Red Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:red_cardboard_window
 createframed:red_cardboard_window_pane,Red Cardboard Peephole Pane,2,recipe: createframed:window/panes/red_cardboard_window_pane
 createframed:red_package,,1024,recipe: pack:pseudo/colour/createframed:red_package
-createframed:red_stained_framed_glass,Red Stained Framed Glass,1,recipe: createframed:redyeing/red_stained_framed_glass
+createframed:red_stained_framed_glass,Red Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:red_stained_framed_glass
 createframed:red_stained_framed_glass_door,Red Stained Framed Glass Door,3,recipe: createframed:framed_door/red_stained_framed_glass_door
 createframed:red_stained_framed_glass_trapdoor,Red Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:red_stained_framed_glass_trapdoor
 createframed:red_stained_tiled_glass,Red Stained Tiled Glass,1,recipe: pack:pseudo/colour/createframed:red_stained_tiled_glass
@@ -12533,23 +12533,23 @@ createframed:vertical_aqua_stained_framed_glass_pane,Vertical Aqua Stained Frame
 createframed:vertical_beige_stained_framed_glass,Vertical Beige Stained Framed Glass,16,judgement (rarity fallback)
 createframed:vertical_beige_stained_framed_glass_pane,Vertical Beige Stained Framed Glass Pane,6,recipe: createframed:vertical_framed_glass/beige/pane
 createframed:vertical_black_stained_framed_glass,Vertical Black Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_black_stained_framed_glass
-createframed:vertical_blue_stained_framed_glass,Vertical Blue Stained Framed Glass,1,recipe: createframed:vertical_framed_glass/blue/stonecutting
+createframed:vertical_blue_stained_framed_glass,Vertical Blue Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_blue_stained_framed_glass
 createframed:vertical_brown_stained_framed_glass,Vertical Brown Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_brown_stained_framed_glass
 createframed:vertical_coral_stained_framed_glass,Vertical Coral Stained Framed Glass,16,judgement (rarity fallback)
 createframed:vertical_coral_stained_framed_glass_pane,Vertical Coral Stained Framed Glass Pane,6,recipe: createframed:vertical_framed_glass/coral/pane
-createframed:vertical_cyan_stained_framed_glass,Vertical Cyan Stained Framed Glass,1,recipe: createframed:vertical_framed_glass/cyan/stonecutting
+createframed:vertical_cyan_stained_framed_glass,Vertical Cyan Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_cyan_stained_framed_glass
 createframed:vertical_forest_stained_framed_glass,Vertical Forest Stained Framed Glass,16,judgement (rarity fallback)
 createframed:vertical_forest_stained_framed_glass_pane,Vertical Forest Stained Framed Glass Pane,6,recipe: createframed:vertical_framed_glass/forest/pane
 createframed:vertical_ginger_stained_framed_glass,Vertical Ginger Stained Framed Glass,16,judgement (rarity fallback)
 createframed:vertical_ginger_stained_framed_glass_pane,Vertical Ginger Stained Framed Glass Pane,6,recipe: createframed:vertical_framed_glass/ginger/pane
-createframed:vertical_gray_stained_framed_glass,Vertical Gray Stained Framed Glass,1,recipe: createframed:vertical_framed_glass/gray/stonecutting
-createframed:vertical_green_stained_framed_glass,Vertical Green Stained Framed Glass,1,recipe: createframed:vertical_framed_glass/green/stonecutting
+createframed:vertical_gray_stained_framed_glass,Vertical Gray Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_gray_stained_framed_glass
+createframed:vertical_green_stained_framed_glass,Vertical Green Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_green_stained_framed_glass
 createframed:vertical_indigo_stained_framed_glass,Vertical Indigo Stained Framed Glass,16,judgement (rarity fallback)
 createframed:vertical_indigo_stained_framed_glass_pane,Vertical Indigo Stained Framed Glass Pane,6,recipe: createframed:vertical_framed_glass/indigo/pane
-createframed:vertical_light_blue_stained_framed_glass,Vertical Light Blue Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_light_blue_stained_framed_glass
+createframed:vertical_light_blue_stained_framed_glass,Vertical Light Blue Stained Framed Glass,1,recipe: createframed:vertical_framed_glass/light_blue/stonecutting
 createframed:vertical_light_gray_stained_framed_glass,Vertical Light Gray Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_light_gray_stained_framed_glass
-createframed:vertical_lime_stained_framed_glass,Vertical Lime Stained Framed Glass,1,recipe: createframed:vertical_framed_glass/lime/stonecutting
-createframed:vertical_magenta_stained_framed_glass,Vertical Magenta Stained Framed Glass,1,recipe: createframed:vertical_framed_glass/magenta/stonecutting
+createframed:vertical_lime_stained_framed_glass,Vertical Lime Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_lime_stained_framed_glass
+createframed:vertical_magenta_stained_framed_glass,Vertical Magenta Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_magenta_stained_framed_glass
 createframed:vertical_maroon_stained_framed_glass,Vertical Maroon Stained Framed Glass,16,judgement (rarity fallback)
 createframed:vertical_maroon_stained_framed_glass_pane,Vertical Maroon Stained Framed Glass Pane,6,recipe: createframed:vertical_framed_glass/maroon/pane
 createframed:vertical_mint_stained_framed_glass,Vertical Mint Stained Framed Glass,16,judgement (rarity fallback)
@@ -12558,8 +12558,8 @@ createframed:vertical_navy_stained_framed_glass,Vertical Navy Stained Framed Gla
 createframed:vertical_navy_stained_framed_glass_pane,Vertical Navy Stained Framed Glass Pane,6,recipe: createframed:vertical_framed_glass/navy/pane
 createframed:vertical_olive_stained_framed_glass,Vertical Olive Stained Framed Glass,16,judgement (rarity fallback)
 createframed:vertical_olive_stained_framed_glass_pane,Vertical Olive Stained Framed Glass Pane,6,recipe: createframed:vertical_framed_glass/olive/pane
-createframed:vertical_orange_stained_framed_glass,Vertical Orange Stained Framed Glass,1,recipe: createframed:vertical_framed_glass/orange/stonecutting
-createframed:vertical_pink_stained_framed_glass,Vertical Pink Stained Framed Glass,1,recipe: createframed:vertical_framed_glass/pink/stonecutting
+createframed:vertical_orange_stained_framed_glass,Vertical Orange Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_orange_stained_framed_glass
+createframed:vertical_pink_stained_framed_glass,Vertical Pink Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_pink_stained_framed_glass
 createframed:vertical_purple_stained_framed_glass,Vertical Purple Stained Framed Glass,1,recipe: createframed:vertical_framed_glass/purple/stonecutting
 createframed:vertical_red_stained_framed_glass,Vertical Red Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:vertical_red_stained_framed_glass
 createframed:vertical_rose_stained_framed_glass,Vertical Rose Stained Framed Glass,16,judgement (rarity fallback)
@@ -12580,18 +12580,18 @@ createframed:white_cardboard_block,Block of White Cardboard,16,recipe: pack:pseu
 createframed:white_cardboard_window,White Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:white_cardboard_window
 createframed:white_cardboard_window_pane,White Cardboard Peephole Pane,2,recipe: createframed:window/panes/white_cardboard_window_pane
 createframed:white_package,,1024,recipe: pack:pseudo/colour/createframed:white_package
-createframed:white_stained_framed_glass,White Stained Framed Glass,1,recipe: createframed:redyeing/white_stained_framed_glass
+createframed:white_stained_framed_glass,White Stained Framed Glass,1,recipe: pack:pseudo/colour/createframed:white_stained_framed_glass
 createframed:white_stained_framed_glass_door,White Stained Framed Glass Door,3,recipe: createframed:framed_door/white_stained_framed_glass_door
-createframed:white_stained_framed_glass_trapdoor,White Stained Framed Trapdoor,5,recipe: createframed:framed_trapdoor/white_stained_framed_glass_trapdoor
+createframed:white_stained_framed_glass_trapdoor,White Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:white_stained_framed_glass_trapdoor
 createframed:white_stained_tiled_glass,White Stained Tiled Glass,1,recipe: createframed:tiled/white/stonecutting
 createframed:yellow_cardboard_block,Block of Yellow Cardboard,16,recipe: createframed:redyeing/cardboard/yellow_cardboard_block
 createframed:yellow_cardboard_window,Yellow Cardboard Peephole,6,recipe: pack:pseudo/colour/createframed:yellow_cardboard_window
 createframed:yellow_cardboard_window_pane,Yellow Cardboard Peephole Pane,2,recipe: createframed:window/panes/yellow_cardboard_window_pane
 createframed:yellow_package,,1024,judgement (loop with no entry)
 createframed:yellow_stained_framed_glass,Yellow Stained Framed Glass,1,recipe: createframed:framed_glass/yellow/stonecutting
-createframed:yellow_stained_framed_glass_door,Yellow Stained Framed Glass Door,3,recipe: pack:pseudo/colour/createframed:yellow_stained_framed_glass_door
+createframed:yellow_stained_framed_glass_door,Yellow Stained Framed Glass Door,3,recipe: createframed:framed_door/yellow_stained_framed_glass_door
 createframed:yellow_stained_framed_glass_trapdoor,Yellow Stained Framed Trapdoor,5,recipe: pack:pseudo/colour/createframed:yellow_stained_framed_glass_trapdoor
-createframed:yellow_stained_tiled_glass,Yellow Stained Tiled Glass,1,recipe: pack:pseudo/colour/createframed:yellow_stained_tiled_glass
+createframed:yellow_stained_tiled_glass,Yellow Stained Tiled Glass,1,recipe: createframed:tiled/yellow/stonecutting
 createframed:zinc_window,Zinc Window,32,recipe: createframed:window/zinc_window
 createframed:zinc_window_pane,Zinc Window Pane,12,recipe: createframed:window/panes/zinc_window_pane
 createoplenty:black_sand_paper,Black Sand Paper,9,recipe: pack:pseudo/colour/createoplenty:black_sand_paper
@@ -14186,7 +14186,7 @@ forsakenmagic:bloodwell,Bloody Scrivener's Tools,8609,recipe: forsakenmagic:arca
 forsakenmagic:bound_djinni,Bound Djinni,32768,judgement (rarity fallback)
 forsakenmagic:boundwell,Bound Scribing Tools,8192,judgement (rarity fallback)
 forsakenmagic:corrupted_primewell,Corrupted Primewell,32768,judgement (rarity fallback)
-forsakenmagic:crystalwell,Crystalwell,2185,recipe: forsakenmagic:arcane/crystalwell
+forsakenmagic:crystalwell,Crystalwell,2156,recipe: forsakenmagic:arcane/crystalwell
 forsakenmagic:diabolist_fork,Diabolist Fork,2208,recipe: forsakenmagic:infusion/diabolist_fork
 forsakenmagic:dragon_heart_golem_core_fire,Fire Dragon Heart Golem Core,4096,judgement (rarity fallback)
 forsakenmagic:dragon_heart_golem_core_ice,Ice Dragon Heart Golem Core,4096,judgement (rarity fallback)
@@ -14206,7 +14206,7 @@ forsakenmagic:heart_smelter_lightning,Lightning Heart Smelter,64,judgement (raw 
 forsakenmagic:ichorium_skull_axe,Ichorium Axe of the Skulltaker,176252,recipe: forsakenmagic:infusion/ichorium_skull_axe
 forsakenmagic:ink_flower,Ink Flower,16,ProjectE default
 forsakenmagic:lust_shard,Shard of Lust,2048,judgement (raw material)
-forsakenmagic:mana_inkwell,Botanurgist's Inkwell,379,recipe: forsakenmagic:mana_infusion/mana_inkwell
+forsakenmagic:mana_inkwell,Botanurgist's Inkwell,350,recipe: forsakenmagic:mana_infusion/mana_inkwell
 forsakenmagic:mob_crystal,Empty Mob Crystal,8512,recipe: forsakenmagic:crucible/mob_crystal
 forsakenmagic:moonworm_lantern,Moonworm Lantern,4096,judgement (rarity fallback)
 forsakenmagic:morph_axe,Morphic Axe,10979,recipe: forsakenmagic:infusion/morph_axe
@@ -14740,16 +14740,21 @@ kubejs:elven_circuit,,1268,recipe: circles_cogs:components/elven_circuit_trade
 kubejs:glyphed_plate,,64,recipe: circles_cogs:components/glyphed_plate_assembly
 kubejs:hex_plate,,330,recipe: circles_cogs:components/hex_plate_mixing
 kubejs:mana_gear,,52,recipe: circles_cogs:components/mana_gear_infusion
+kubejs:molten_aerialite_bucket,,150828,recipe: pack:pseudo/kubejs:molten_aerialite_bucket
 kubejs:molten_aluminum_bucket,,1678,recipe: pack:pseudo/kubejs:molten_aluminum_bucket
 kubejs:molten_constantan_bucket,,6678,recipe: pack:pseudo/kubejs:molten_constantan_bucket
 kubejs:molten_elementium_bucket,,6616,recipe: pack:pseudo/kubejs:molten_elementium_bucket
+kubejs:molten_glass_bucket,,260,recipe: pack:pseudo/kubejs:molten_glass_bucket
 kubejs:molten_lead_bucket,,5944,recipe: pack:pseudo/kubejs:molten_lead_bucket
 kubejs:molten_lithium_bucket,,4522,recipe: pack:pseudo/kubejs:molten_lithium_bucket
 kubejs:molten_manasteel_bucket,,3438,recipe: pack:pseudo/kubejs:molten_manasteel_bucket
 kubejs:molten_nickel_bucket,,11633,recipe: pack:pseudo/kubejs:molten_nickel_bucket
+kubejs:molten_orichalcos_bucket,,436179,recipe: pack:pseudo/kubejs:molten_orichalcos_bucket
+kubejs:molten_photonium_bucket,,95211,recipe: pack:pseudo/kubejs:molten_photonium_bucket
 kubejs:molten_platinum_bucket,,45767,recipe: pack:pseudo/kubejs:molten_platinum_bucket
 kubejs:molten_refined_radiance_bucket,,91278,recipe: pack:pseudo/kubejs:molten_refined_radiance_bucket
 kubejs:molten_shadow_steel_bucket,,91278,recipe: pack:pseudo/kubejs:molten_shadow_steel_bucket
+kubejs:molten_shadowium_bucket,,36011,recipe: pack:pseudo/kubejs:molten_shadowium_bucket
 kubejs:molten_terrasteel_bucket,,163206,recipe: pack:pseudo/kubejs:molten_terrasteel_bucket
 kubejs:molten_thauminite_bucket,,7538,recipe: pack:pseudo/kubejs:molten_thauminite_bucket
 kubejs:molten_thaumium_bucket,,4241,recipe: pack:pseudo/kubejs:molten_thaumium_bucket
@@ -15195,7 +15200,7 @@ minecraft:black_concrete,Black Concrete,2,recipe: neovitae:athanor/hydration/sol
 minecraft:black_concrete_powder,Black Concrete Powder,2,recipe: minecraft:black_concrete_powder
 minecraft:black_glazed_terracotta,Black Glazed Terracotta,32,recipe: minecraft:black_glazed_terracotta
 minecraft:black_shulker_box,Black Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:black_shulker_box
-minecraft:black_stained_glass,Black Stained Glass,1,recipe: minecraft:black_stained_glass
+minecraft:black_stained_glass,Black Stained Glass,1,recipe: pack:pseudo/colour/minecraft:black_stained_glass
 minecraft:black_terracotta,Black Terracotta,32,recipe: pack:pseudo/colour/minecraft:black_terracotta
 minecraft:black_wool,Black Wool,48,ProjectE default
 minecraft:blackstone,Blackstone,4,ProjectE default
@@ -15216,7 +15221,7 @@ minecraft:blue_glazed_terracotta,Blue Glazed Terracotta,32,recipe: minecraft:blu
 minecraft:blue_ice,Blue Ice,1,recipe: dndesires:freezing/blue_ice_from_packed_ice
 minecraft:blue_orchid,Blue Orchid,16,ProjectE default
 minecraft:blue_shulker_box,Blue Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:blue_shulker_box
-minecraft:blue_stained_glass,Blue Stained Glass,1,recipe: minecraft:blue_stained_glass
+minecraft:blue_stained_glass,Blue Stained Glass,1,recipe: pack:pseudo/colour/minecraft:blue_stained_glass
 minecraft:blue_terracotta,Blue Terracotta,32,recipe: pack:pseudo/colour/minecraft:blue_terracotta
 minecraft:blue_wool,Blue Wool,48,ProjectE default
 minecraft:bolt_armor_trim_smithing_template,Smithing Template,10176,ProjectE default
@@ -15248,7 +15253,7 @@ minecraft:brown_glazed_terracotta,Brown Glazed Terracotta,32,recipe: minecraft:b
 minecraft:brown_mushroom,Brown Mushroom,32,ProjectE default
 minecraft:brown_mushroom_block,Brown Mushroom Block,32,judgement (set by hand)
 minecraft:brown_shulker_box,Brown Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:brown_shulker_box
-minecraft:brown_stained_glass,Brown Stained Glass,1,recipe: minecraft:brown_stained_glass
+minecraft:brown_stained_glass,Brown Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/brown_stained_glass
 minecraft:brown_terracotta,Brown Terracotta,32,recipe: pack:pseudo/colour/minecraft:brown_terracotta
 minecraft:brown_wool,Brown Wool,48,ProjectE default
 minecraft:brush,Brush,180,recipe: minecraft:brush
@@ -15389,7 +15394,7 @@ minecraft:cyan_concrete,Cyan Concrete,2,recipe: neovitae:athanor/hydration/solid
 minecraft:cyan_concrete_powder,Cyan Concrete Powder,2,recipe: minecraft:cyan_concrete_powder
 minecraft:cyan_glazed_terracotta,Cyan Glazed Terracotta,32,recipe: minecraft:cyan_glazed_terracotta
 minecraft:cyan_shulker_box,Cyan Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:cyan_shulker_box
-minecraft:cyan_stained_glass,Cyan Stained Glass,1,recipe: minecraft:cyan_stained_glass
+minecraft:cyan_stained_glass,Cyan Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/cyan_stained_glass
 minecraft:cyan_terracotta,Cyan Terracotta,32,recipe: pack:pseudo/colour/minecraft:cyan_terracotta
 minecraft:cyan_wool,Cyan Wool,48,ProjectE default
 minecraft:damaged_anvil,Damaged Anvil,2560,judgement (raw material)
@@ -15527,7 +15532,7 @@ minecraft:furnace_minecart,Minecart with Furnace,804,recipe: circles_cogs:ov/van
 minecraft:ghast_tear,Ghast Tear,4096,ProjectE default
 minecraft:gilded_blackstone,Gilded Blackstone,2048,ProjectE default
 minecraft:glass,Glass,1,recipe: minecraft:glass
-minecraft:glass_bottle,Glass Bottle,1,recipe: minecraft:glass_bottle
+minecraft:glass_bottle,Glass Bottle,1,recipe: circles_cogs:ov/foundry/cast/sturdy_glass_bottle
 minecraft:glistering_melon_slice,Glistering Melon Slice,1373,recipe: blazinghot:filling/glistering_melon
 minecraft:globe_banner_pattern,Banner Pattern,1024,judgement (rarity fallback)
 minecraft:glow_berries,Glow Berries,16,ProjectE default
@@ -15566,7 +15571,7 @@ minecraft:gray_concrete,Gray Concrete,2,recipe: pack:pseudo/colour/minecraft:gra
 minecraft:gray_concrete_powder,Gray Concrete Powder,2,recipe: minecraft:gray_concrete_powder
 minecraft:gray_glazed_terracotta,Gray Glazed Terracotta,32,recipe: minecraft:gray_glazed_terracotta
 minecraft:gray_shulker_box,Gray Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:gray_shulker_box
-minecraft:gray_stained_glass,Gray Stained Glass,1,recipe: minecraft:gray_stained_glass
+minecraft:gray_stained_glass,Gray Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/gray_stained_glass
 minecraft:gray_terracotta,Gray Terracotta,32,recipe: pack:pseudo/colour/minecraft:gray_terracotta
 minecraft:gray_wool,Gray Wool,48,ProjectE default
 minecraft:green_banner,Green Banner,292,recipe: minecraft:green_banner
@@ -15577,7 +15582,7 @@ minecraft:green_concrete,Green Concrete,2,recipe: pack:pseudo/colour/minecraft:g
 minecraft:green_concrete_powder,Green Concrete Powder,2,recipe: minecraft:green_concrete_powder
 minecraft:green_glazed_terracotta,Green Glazed Terracotta,32,recipe: minecraft:green_glazed_terracotta
 minecraft:green_shulker_box,Green Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:green_shulker_box
-minecraft:green_stained_glass,Green Stained Glass,1,recipe: minecraft:green_stained_glass
+minecraft:green_stained_glass,Green Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/green_stained_glass
 minecraft:green_terracotta,Green Terracotta,32,recipe: pack:pseudo/colour/minecraft:green_terracotta
 minecraft:green_wool,Green Wool,48,ProjectE default
 minecraft:grindstone,Grindstone,6,recipe: aether:skyroot_grindstone_holystone_slab
@@ -15673,7 +15678,7 @@ minecraft:light_blue_concrete,Light Blue Concrete,2,recipe: neovitae:athanor/hyd
 minecraft:light_blue_concrete_powder,Light Blue Concrete Powder,2,recipe: minecraft:light_blue_concrete_powder
 minecraft:light_blue_glazed_terracotta,Light Blue Glazed Terracotta,32,recipe: minecraft:light_blue_glazed_terracotta
 minecraft:light_blue_shulker_box,Light Blue Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:light_blue_shulker_box
-minecraft:light_blue_stained_glass,Light Blue Stained Glass,1,recipe: minecraft:light_blue_stained_glass
+minecraft:light_blue_stained_glass,Light Blue Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/light_blue_stained_glass
 minecraft:light_blue_terracotta,Light Blue Terracotta,32,recipe: pack:pseudo/colour/minecraft:light_blue_terracotta
 minecraft:light_blue_wool,Light Blue Wool,48,ProjectE default
 minecraft:light_gray_banner,Light Gray Banner,292,recipe: minecraft:light_gray_banner
@@ -15684,7 +15689,7 @@ minecraft:light_gray_concrete,Light Gray Concrete,2,recipe: pack:pseudo/colour/m
 minecraft:light_gray_concrete_powder,Light Gray Concrete Powder,2,recipe: minecraft:light_gray_concrete_powder
 minecraft:light_gray_glazed_terracotta,Light Gray Glazed Terracotta,32,recipe: minecraft:light_gray_glazed_terracotta
 minecraft:light_gray_shulker_box,Light Gray Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:light_gray_shulker_box
-minecraft:light_gray_stained_glass,Light Gray Stained Glass,1,recipe: minecraft:light_gray_stained_glass
+minecraft:light_gray_stained_glass,Light Gray Stained Glass,1,recipe: pack:pseudo/colour/minecraft:light_gray_stained_glass
 minecraft:light_gray_terracotta,Light Gray Terracotta,32,recipe: pack:pseudo/colour/minecraft:light_gray_terracotta
 minecraft:light_gray_wool,Light Gray Wool,48,ProjectE default
 minecraft:light_weighted_pressure_plate,Light Weighted Pressure Plate,2048,recipe: circles_cogs:ov/vanilla/clockwork/minecraft_light_weighted_pressure_plate
@@ -15700,7 +15705,7 @@ minecraft:lime_concrete,Lime Concrete,2,recipe: pack:pseudo/colour/minecraft:lim
 minecraft:lime_concrete_powder,Lime Concrete Powder,2,recipe: minecraft:lime_concrete_powder
 minecraft:lime_glazed_terracotta,Lime Glazed Terracotta,32,recipe: minecraft:lime_glazed_terracotta
 minecraft:lime_shulker_box,Lime Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:lime_shulker_box
-minecraft:lime_stained_glass,Lime Stained Glass,1,recipe: minecraft:lime_stained_glass
+minecraft:lime_stained_glass,Lime Stained Glass,1,recipe: pack:pseudo/colour/minecraft:lime_stained_glass
 minecraft:lime_terracotta,Lime Terracotta,32,recipe: pack:pseudo/colour/minecraft:lime_terracotta
 minecraft:lime_wool,Lime Wool,48,ProjectE default
 minecraft:lingering_potion,Lingering Potion,1120,recipe: thaumaturgicbrewing:generated/lingering/deeperdarker/long_sculk_affinity
@@ -15715,7 +15720,7 @@ minecraft:magenta_concrete,Magenta Concrete,2,recipe: pack:pseudo/colour/minecra
 minecraft:magenta_concrete_powder,Magenta Concrete Powder,2,recipe: minecraft:magenta_concrete_powder
 minecraft:magenta_glazed_terracotta,Magenta Glazed Terracotta,32,recipe: minecraft:magenta_glazed_terracotta
 minecraft:magenta_shulker_box,Magenta Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:magenta_shulker_box
-minecraft:magenta_stained_glass,Magenta Stained Glass,1,recipe: minecraft:magenta_stained_glass
+minecraft:magenta_stained_glass,Magenta Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/magenta_stained_glass
 minecraft:magenta_terracotta,Magenta Terracotta,32,recipe: pack:pseudo/colour/minecraft:magenta_terracotta
 minecraft:magenta_wool,Magenta Wool,48,ProjectE default
 minecraft:magma_block,Magma Block,128,ProjectE default
@@ -15840,7 +15845,7 @@ minecraft:orange_concrete,Orange Concrete,2,recipe: pack:pseudo/colour/minecraft
 minecraft:orange_concrete_powder,Orange Concrete Powder,2,recipe: minecraft:orange_concrete_powder
 minecraft:orange_glazed_terracotta,Orange Glazed Terracotta,32,recipe: minecraft:orange_glazed_terracotta
 minecraft:orange_shulker_box,Orange Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:orange_shulker_box
-minecraft:orange_stained_glass,Orange Stained Glass,1,recipe: minecraft:orange_stained_glass
+minecraft:orange_stained_glass,Orange Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/orange_stained_glass
 minecraft:orange_terracotta,Orange Terracotta,32,recipe: pack:pseudo/colour/minecraft:orange_terracotta
 minecraft:orange_tulip,Orange Tulip,16,ProjectE default
 minecraft:orange_wool,Orange Wool,48,ProjectE default
@@ -15872,7 +15877,7 @@ minecraft:pink_concrete_powder,Pink Concrete Powder,2,recipe: minecraft:pink_con
 minecraft:pink_glazed_terracotta,Pink Glazed Terracotta,32,recipe: minecraft:pink_glazed_terracotta
 minecraft:pink_petals,Pink Petals,4,ProjectE default
 minecraft:pink_shulker_box,Pink Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:pink_shulker_box
-minecraft:pink_stained_glass,Pink Stained Glass,1,recipe: minecraft:pink_stained_glass
+minecraft:pink_stained_glass,Pink Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/pink_stained_glass
 minecraft:pink_terracotta,Pink Terracotta,32,recipe: pack:pseudo/colour/minecraft:pink_terracotta
 minecraft:pink_tulip,Pink Tulip,16,ProjectE default
 minecraft:pink_wool,Pink Wool,48,ProjectE default
@@ -15942,7 +15947,7 @@ minecraft:purple_concrete,Purple Concrete,2,recipe: neovitae:athanor/hydration/s
 minecraft:purple_concrete_powder,Purple Concrete Powder,2,recipe: minecraft:purple_concrete_powder
 minecraft:purple_glazed_terracotta,Purple Glazed Terracotta,32,recipe: minecraft:purple_glazed_terracotta
 minecraft:purple_shulker_box,Purple Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:purple_shulker_box
-minecraft:purple_stained_glass,Purple Stained Glass,1,recipe: minecraft:purple_stained_glass
+minecraft:purple_stained_glass,Purple Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/purple_stained_glass
 minecraft:purple_terracotta,Purple Terracotta,32,recipe: pack:pseudo/colour/minecraft:purple_terracotta
 minecraft:purple_wool,Purple Wool,48,ProjectE default
 minecraft:purpur_block,Purpur Block,192,recipe: minecraft:purpur_block
@@ -15987,7 +15992,7 @@ minecraft:red_sandstone_slab,Red Sandstone Slab,2,recipe: pack:pseudo/colour/min
 minecraft:red_sandstone_stairs,Red Sandstone Stairs,4,recipe: minecraft:red_sandstone_stairs_from_red_sandstone_stonecutting
 minecraft:red_sandstone_wall,Red Sandstone Wall,4,recipe: minecraft:red_sandstone_wall_from_red_sandstone_stonecutting
 minecraft:red_shulker_box,Red Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:red_shulker_box
-minecraft:red_stained_glass,Red Stained Glass,1,recipe: createframed:smelting/red_stained_glass
+minecraft:red_stained_glass,Red Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/red_stained_glass
 minecraft:red_terracotta,Red Terracotta,32,recipe: pack:pseudo/colour/minecraft:red_terracotta
 minecraft:red_tulip,Red Tulip,16,ProjectE default
 minecraft:red_wool,Red Wool,48,ProjectE default
@@ -16243,7 +16248,7 @@ minecraft:white_concrete,White Concrete,2,recipe: pack:pseudo/colour/minecraft:w
 minecraft:white_concrete_powder,White Concrete Powder,2,recipe: minecraft:white_concrete_powder
 minecraft:white_glazed_terracotta,White Glazed Terracotta,32,recipe: minecraft:white_glazed_terracotta
 minecraft:white_shulker_box,White Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:white_shulker_box
-minecraft:white_stained_glass,White Stained Glass,1,recipe: createframed:smelting/white_stained_glass
+minecraft:white_stained_glass,White Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/white_stained_glass
 minecraft:white_terracotta,White Terracotta,32,recipe: pack:pseudo/colour/minecraft:white_terracotta
 minecraft:white_tulip,White Tulip,16,ProjectE default
 minecraft:white_wool,White Wool,48,ProjectE default
@@ -16267,7 +16272,7 @@ minecraft:yellow_concrete,Yellow Concrete,2,recipe: neovitae:athanor/hydration/s
 minecraft:yellow_concrete_powder,Yellow Concrete Powder,2,recipe: minecraft:yellow_concrete_powder
 minecraft:yellow_glazed_terracotta,Yellow Glazed Terracotta,32,recipe: minecraft:yellow_glazed_terracotta
 minecraft:yellow_shulker_box,Yellow Shulker Box,1024,recipe: pack:pseudo/colour/minecraft:yellow_shulker_box
-minecraft:yellow_stained_glass,Yellow Stained Glass,1,recipe: minecraft:yellow_stained_glass
+minecraft:yellow_stained_glass,Yellow Stained Glass,1,recipe: circles_cogs:ov/foundry/dye/yellow_stained_glass
 minecraft:yellow_terracotta,Yellow Terracotta,32,recipe: pack:pseudo/colour/minecraft:yellow_terracotta
 minecraft:yellow_wool,Yellow Wool,48,ProjectE default
 minecraft:zombie_head,Zombie Head,256,ProjectE default
@@ -23002,7 +23007,7 @@ supplementaries:hat_stand,Hat Stand,8,recipe: supplementaries:hat_stand
 supplementaries:hourglass,Hourglass,2050,recipe: circles_cogs:ov/handmade/handmade_hourglass
 supplementaries:iron_gate,Iron Gate,312,recipe: supplementaries:iron_gate
 supplementaries:item_shelf,Item Shelf,1,recipe: sawmill:supplementaries_item_shelf_10
-supplementaries:jar,Jar,2,recipe: circles_cogs:ov/handmade/handmade_jar
+supplementaries:jar,Jar,2,recipe: circles_cogs:ov/foundry/cast/jar_supplementaries
 supplementaries:jar_boat,Boat in a Jar,10,recipe: supplementaries:boat_jar
 supplementaries:key,Key,2048,recipe: circles_cogs:ov/handmade/handmade_key
 supplementaries:lapis_bricks,Lapis Bricks,3456,recipe: supplementaries:lapis_bricks
@@ -23010,7 +23015,7 @@ supplementaries:lapis_bricks_slab,Lapis Brick Slab,1728,recipe: supplementaries:
 supplementaries:lapis_bricks_stairs,Lapis Brick Stairs,3456,recipe: supplementaries:stonecutting/lapis_brick_stairs_from_bricks
 supplementaries:lapis_bricks_wall,Lapis Brick Wall,3456,recipe: supplementaries:lapis_brick_wall
 supplementaries:lock_block,Lock Block,1120,recipe: supplementaries:lock_block
-supplementaries:lumisene_bottle,Lumisene Bottle,33,recipe: supplementaries:lumisene_bottle
+supplementaries:lumisene_bottle,Lumisene Bottle,33,recipe: supplementaries:lumisene_bottle_filling
 supplementaries:lumisene_bucket,Lumisene Bucket,384,recipe: supplementaries:lumisene_bucket
 supplementaries:lunch_basket,Lunch Basket,224,recipe: supplementaries:lunch_basket
 supplementaries:meadow/cannon_boat_pine,,1024,judgement (rarity fallback)
@@ -23871,7 +23876,7 @@ thaumaturge:essentia_crystal,%s Vis Crystal,60,recipe: thaumaturge:crucible/vis_
 thaumaturge:essentia_crystalizer,Essentia Crystallizer,75825,recipe: thaumaturge:arcane_workbench/essentia_crystalizer
 thaumaturge:essentia_input,Filling Essentia Transfuser,1924,recipe: thaumaturge:arcane_workbench/essentia_input
 thaumaturge:essentia_output,Emptying Essentia Transfuser,2613,recipe: thaumaturge:arcane_workbench/essentia_output
-thaumaturge:essentia_reservoir,Essentia Reservoir,10069,recipe: thaumaturge:infusion/essentia_reservoir
+thaumaturge:essentia_reservoir,Essentia Reservoir,9954,recipe: thaumaturge:infusion/essentia_reservoir
 thaumaturge:ethereal_bloom,Ethereal Bloom,1152,recipe: thaumaturge:crucible/ethereal_bloom
 thaumaturge:everfull_urn,Everfull Urn,832,recipe: thaumaturge:crucible/everfull_urn
 thaumaturge:fabric,Enchanted Fabric,48,recipe: circles_cogs:crossmod/fabric_spinning
@@ -23982,7 +23987,6 @@ thaumaturge:pech_wand,Pech Wand,8192,judgement (raw material)
 thaumaturge:pedestal_ancient,Ancient Pedestal,750,recipe: thaumaturge:arcane_workbench/pedestal_ancient
 thaumaturge:pedestal_arcane,Arcane Pedestal,150,recipe: thaumaturge:arcane_workbench/pedestal_arcane
 thaumaturge:pedestal_eldritch,Eldritch Pedestal,364,recipe: thaumaturge:arcane_workbench/pedestal_eldritch
-thaumaturge:phial,,29,recipe: circles_cogs:ov/magic/arcana/thaumaturge_phial
 thaumaturge:pillar_ancient,Ancient Infusion Pillar,16,judgement (rarity fallback)
 thaumaturge:pillar_arcane,Infusion Pillar,16,judgement (rarity fallback)
 thaumaturge:pillar_eldritch,Eldritch Infusion Pillar,16,judgement (rarity fallback)
@@ -24016,7 +24020,7 @@ thaumaturge:sanity_checker,Sanity Checker,929,recipe: thaumaturge:arcane_workben
 thaumaturge:sanity_soap,Sanity Soap,4005,recipe: thaumaturge:crucible/sanity_soap
 thaumaturge:sapling_greatwood,Greatwood Sapling,32,ProjectE default
 thaumaturge:sapling_silverwood,Silverwood Sapling,32,ProjectE default
-thaumaturge:scribing_tools,Scribing Tools,299,recipe: circles_cogs:ov/magic/arcana/thaumaturge_scribing_tools
+thaumaturge:scribing_tools,Scribing Tools,270,recipe: circles_cogs:ov/magic/arcana/thaumaturge_scribing_tools
 thaumaturge:seal_blank,Blank Seal,268,recipe: thaumaturge:arcane_workbench/seal_blank
 thaumaturge:seal_breaker,Control Seal: Block Breaker,15108,recipe: thaumaturge:infusion/seal_breaker
 thaumaturge:seal_breaker_advanced,Control Seal: Advanced Block Breaker,15748,recipe: thaumaturge:crucible/seal_breaker_advanced
@@ -24121,7 +24125,7 @@ thaumaturge:trapdoor_silverwood,Silverwood Trapdoor,16,recipe: sawmill:thaumatur
 thaumaturge:traveller_boots,Boots of the Traveller,3543,recipe: thaumaturge:infusion/traveller_boots
 thaumaturge:triple_meat_treat,Triple Meat Treat,207,recipe: thaumaturge:triple_meat_treat
 thaumaturge:tube,Essentia Tube,74,recipe: thaumaturge:arcane_workbench/tube
-thaumaturge:tube_buffer,Essentia Buffer,831,recipe: thaumaturge:arcane_workbench/tube_buffer
+thaumaturge:tube_buffer,Essentia Buffer,716,recipe: thaumaturge:arcane_workbench/tube_buffer
 thaumaturge:tube_filter,Essentia Filter Tube,2193,recipe: thaumaturge:arcane_workbench/tube_filter
 thaumaturge:tube_oneway,One-Way Essentia Tube,159,recipe: thaumaturge:arcane_workbench/tube_oneway
 thaumaturge:tube_restrict,Restricted Essentia Tube,159,recipe: thaumaturge:arcane_workbench/tube_restrict
@@ -24262,7 +24266,7 @@ thaumaturgicbases:revolver_frame_executioner,Executioner Frame,2048,judgement (r
 thaumaturgicbases:revolver_frame_flintlock,Revolving Flintlock Frame,5308,recipe: thaumaturgicbases:infusion/revolver_frame_flintlock
 thaumaturgicbases:revolver_frame_vis,Dueling Vis Frame,5904,recipe: thaumaturgicbases:infusion/revolver_frame_vis
 thaumaturgicbases:revolver_frame_watcher,Watcher Frame,2048,judgement (rarity fallback)
-thaumaturgicbases:rosehip_syrup,Rosehip Syrup,124,recipe: thaumaturgicbases:arcane/rosehip_syrup
+thaumaturgicbases:rosehip_syrup,Rosehip Syrup,96,recipe: thaumaturgicbases:arcane/rosehip_syrup
 thaumaturgicbases:salis_mundus_block,Salis Mundus Block,882,recipe: thaumaturgicbases:arcane/salis_mundus_block
 thaumaturgicbases:silverwood_pipe,Silverwood Smoking Pipe,928,recipe: thaumaturgicbases:infusion/silverwood_pipe
 thaumaturgicbases:stripped_ender_log,Stripped Ender Wood,32,ProjectE default
@@ -24304,7 +24308,7 @@ thaumaturgicbases:ukulele_buffing,Ukulele of Buffing,4601,recipe: thaumaturgicba
 thaumaturgicbases:ukulele_calming,Ukulele of Calming,8556,recipe: thaumaturgicbases:infusion/ukulele_calming
 thaumaturgicbases:ukulele_confusion,Ukulele of Confusion,10803,recipe: thaumaturgicbases:infusion/ukulele_confusion
 thaumaturgicbases:ukulele_growth,Ukulele of Growth,17732,recipe: thaumaturgicbases:infusion/ukulele_growth
-thaumaturgicbases:ukulele_knowledge,Ukulele of Knowledge,3191,recipe: thaumaturgicbases:infusion/ukulele_knowledge
+thaumaturgicbases:ukulele_knowledge,Ukulele of Knowledge,3162,recipe: thaumaturgicbases:infusion/ukulele_knowledge
 thaumaturgicbases:ukulele_lightning,Ukulele of Lightning,7929,recipe: thaumaturgicbases:infusion/ukulele_lightning
 thaumaturgicbases:ukulele_love,Ukulele of Love,22456,recipe: thaumaturgicbases:infusion/ukulele_love
 thaumaturgicbases:ukulele_resistance,Ukulele of Resistance,78345,recipe: thaumaturgicbases:infusion/ukulele_resistance
@@ -24324,7 +24328,7 @@ thaumaturgicconcilium:astral_monitor,Astral Monitor,32768,judgement (rarity fall
 thaumaturgicconcilium:bottle_of_clear_water,Bottle of Clear Water,33,recipe: thaumaturgicconcilium:crucible/bottle_of_clear_water
 thaumaturgicconcilium:bottle_of_thick_taint,Bottle of Thick Taint,288,recipe: thaumaturgicconcilium:crucible/bottle_of_thick_taint
 thaumaturgicconcilium:burdening_amulet,Burdening Amulet,37664,recipe: thaumaturgicconcilium:infusion/burdening_amulet
-thaumaturgicconcilium:coagulating_eye_drops,Coagulating Eye Drops,77,recipe: thaumaturgicconcilium:crucible/coagulating_eye_drops
+thaumaturgicconcilium:coagulating_eye_drops,Coagulating Eye Drops,48,recipe: thaumaturgicconcilium:crucible/coagulating_eye_drops
 thaumaturgicconcilium:crimson_alchemist_boots,Crimson Alchemist Boots,8192,judgement (rarity fallback)
 thaumaturgicconcilium:crimson_alchemist_chestplate,Crimson Alchemist Robe,8192,judgement (rarity fallback)
 thaumaturgicconcilium:crimson_alchemist_helmet,Crimson Alchemist Hood,8192,judgement (rarity fallback)
@@ -24353,7 +24357,7 @@ thaumaturgicconcilium:crimson_top_hat,Crimson Top Hat,4080,recipe: thaumaturgicc
 thaumaturgicconcilium:crimson_tower_shield,Crimson Tower Shield,15024,recipe: thaumaturgicconcilium:smithing/crimson_tower_shield
 thaumaturgicconcilium:destabilized_crystal,Destabilized Crystal,1028,recipe: thaumaturgicconcilium:arcane/destabilized_crystal
 thaumaturgicconcilium:distortion_pickaxe,Pickaxe of Warped Distortion,4707,recipe: thaumaturgicconcilium:infusion/distortion_pickaxe
-thaumaturgicconcilium:drainage_syringe,Drainage Syringe,21917,recipe: thaumaturgicconcilium:infusion/drainage_syringe_fallback
+thaumaturgicconcilium:drainage_syringe,Drainage Syringe,21658,recipe: thaumaturgicconcilium:infusion/drainage_syringe_fallback
 thaumaturgicconcilium:dump_jackboots,Dump Jackboots,14422,recipe: thaumaturgicconcilium:infusion/dump_jackboots
 thaumaturgicconcilium:embellished_crimson_fabric,Embellished Crimson Fabric,1348,recipe: thaumaturgicconcilium:arcane/embellished_crimson_fabric
 thaumaturgicconcilium:execution_axe,Axe of Execution,7875,recipe: thaumaturgicconcilium:infusion/execution_axe
@@ -24361,7 +24365,7 @@ thaumaturgicconcilium:flesh_crucible,Crucible of Flesh,69320,recipe: thaumaturgi
 thaumaturgicconcilium:greatwood_shard_mill,Greatwood Shard Mill,13453,recipe: thaumaturgicconcilium:arcane/greatwood_shard_mill
 thaumaturgicconcilium:hex_of_predictability,Hex of Predictability,8192,judgement (rarity fallback)
 thaumaturgicconcilium:hex_of_predictability_thick,Carved Hex of Predictability,8192,judgement (rarity fallback)
-thaumaturgicconcilium:knowledge_scribing_tools,Scribing Tools of Knowledge,1000,recipe: thaumaturgicconcilium:arcane/knowledge_scribing_tools
+thaumaturgicconcilium:knowledge_scribing_tools,Scribing Tools of Knowledge,971,recipe: thaumaturgicconcilium:arcane/knowledge_scribing_tools
 thaumaturgicconcilium:lithographer,Lithographer,8192,judgement (rarity fallback)
 thaumaturgicconcilium:nether_membrane,Nether Membrane,512,judgement (raw material)
 thaumaturgicconcilium:polishment_device,Polishment,32768,judgement (rarity fallback)
@@ -24371,30 +24375,30 @@ thaumaturgicconcilium:pontifex_robe_feet,Pontifex's Boots,32768,judgement (rarit
 thaumaturgicconcilium:pontifex_robe_head,Pontifex's Cap,1024,judgement (raw material)
 thaumaturgicconcilium:pontifex_robe_legs,Pontifex's Leggings,32768,judgement (rarity fallback)
 thaumaturgicconcilium:primordial_life,Primordial Life,16384,judgement (raw material)
-thaumaturgicconcilium:primordial_scribing_tools,Primordial Scribing Tools,95330,recipe: thaumaturgicconcilium:infusion/primordial_scribing_tools
+thaumaturgicconcilium:primordial_scribing_tools,Primordial Scribing Tools,95244,recipe: thaumaturgicconcilium:infusion/primordial_scribing_tools
 thaumaturgicconcilium:protection_ring,Ring of Protection,1024,judgement (rarity fallback)
 thaumaturgicconcilium:protobody,Protobody,18954,recipe: thaumaturgicconcilium:infusion/protobody_fallback
 thaumaturgicconcilium:quicksilver_crucible,Quicksilver Reactor,16,judgement (rarity fallback)
 thaumaturgicconcilium:red_crown,Red Crown,131072,judgement (rarity fallback)
 thaumaturgicconcilium:rift_gem,Gem of Rifts,32768,judgement (rarity fallback)
 thaumaturgicconcilium:rift_gem_inert,Inert Gem of Rifts,8192,judgement (raw material)
-thaumaturgicconcilium:ring_of_blustering_light,Ring of Blustering Light,237813,recipe: thaumaturgicconcilium:infusion/ring_of_blustering_light
+thaumaturgicconcilium:ring_of_blustering_light,Ring of Blustering Light,237784,recipe: thaumaturgicconcilium:infusion/ring_of_blustering_light
 thaumaturgicconcilium:runic_amulet,Runic Amulet,14907,recipe: thaumaturgicconcilium:infusion/runic_amulet
 thaumaturgicconcilium:runic_amulet_emergency,Emergency Runic Amulet,17706,recipe: thaumaturgicconcilium:infusion/runic_amulet_emergency
-thaumaturgicconcilium:runic_body_windings,Runic Body Windings,12909,recipe: thaumaturgicconcilium:infusion/runic_body_windings
+thaumaturgicconcilium:runic_body_windings,Runic Body Windings,12880,recipe: thaumaturgicconcilium:infusion/runic_body_windings
 thaumaturgicconcilium:runic_girdle,Runic Girdle,15378,recipe: thaumaturgicconcilium:infusion/runic_girdle
 thaumaturgicconcilium:runic_girdle_kinetic,Kinetic Runic Girdle,18212,recipe: thaumaturgicconcilium:infusion/runic_girdle_kinetic
-thaumaturgicconcilium:runic_legs_windings,Runic Legs Windings,12893,recipe: thaumaturgicconcilium:infusion/runic_legs_windings
+thaumaturgicconcilium:runic_legs_windings,Runic Legs Windings,12864,recipe: thaumaturgicconcilium:infusion/runic_legs_windings
 thaumaturgicconcilium:runic_ring,Runic Ring,13992,recipe: thaumaturgicconcilium:infusion/runic_ring
 thaumaturgicconcilium:runic_ring_charged,Charged Runic Ring,16858,recipe: thaumaturgicconcilium:infusion/runic_ring_charged
 thaumaturgicconcilium:runic_ring_regen,Revitalising Runic Ring,20826,recipe: thaumaturgicconcilium:infusion/runic_ring_regen
-thaumaturgicconcilium:sanitation_scribing_tools,Scribing Tools of Sanitation,4910,recipe: thaumaturgicconcilium:arcane/sanitation_scribing_tools
+thaumaturgicconcilium:sanitation_scribing_tools,Scribing Tools of Sanitation,4881,recipe: thaumaturgicconcilium:arcane/sanitation_scribing_tools
 thaumaturgicconcilium:sanitizing_soap_alpha,Trosma Sláintíochta Soap,4773,recipe: thaumaturgicconcilium:crucible/sanitizing_soap_alpha
 thaumaturgicconcilium:sanitizing_soap_beta,Alastor's Soap,6053,recipe: thaumaturgicconcilium:crucible/sanitizing_soap_beta
 thaumaturgicconcilium:silverwood_shard_mill,Silverwood Shard Mill,9240,recipe: thaumaturgicconcilium:infusion/silverwood_shard_mill
 thaumaturgicconcilium:solid_void,Solid Void,2048,judgement (raw material)
 thaumaturgicconcilium:staff_rod_crimson_cult,Crimson Cult Staff Core,27510,recipe: thaumaturgicconcilium:arcane/staff_rod_crimson_cult
-thaumaturgicconcilium:technomancer_scribing_tools,Technomancer's Scribing Tools,1089,recipe: thaumaturgicconcilium:arcane/technomancer_scribing_tools
+thaumaturgicconcilium:technomancer_scribing_tools,Technomancer's Scribing Tools,1060,recipe: thaumaturgicconcilium:arcane/technomancer_scribing_tools
 thaumaturgicconcilium:terra_cast_gem,Terra-Cast Gem,32768,judgement (rarity fallback)
 thaumaturgicconcilium:terra_cast_gem_inert,Inert Terra-Cast Gem,8192,judgement (raw material)
 thaumaturgicconcilium:thaumaturge_drum,Thaumaturge Drum,2469,recipe: thaumaturgicconcilium:infusion/thaumaturge_drum
@@ -24491,7 +24495,7 @@ thaumaturgicexploration:staff_rod_necromancer,Necromancer's Staff Core,21654,rec
 thaumaturgicexploration:staff_rod_transmutative,Transmutative Staff Core,17181,recipe: thaumaturgicexploration:arcane/staff_rod_transmutative
 thaumaturgicexploration:talisman_food,Talisman of Nourishment,8452,recipe: thaumaturgicexploration:infusion/talisman_food
 thaumaturgicexploration:tentacle_ring,Ring of the Taintacle,1558,recipe: thaumaturgicexploration:infusion/tentacle_ring
-thaumaturgicexploration:think_tank,Think Tank,51472,recipe: thaumaturgicexploration:infusion/think_tank
+thaumaturgicexploration:think_tank,Think Tank,51443,recipe: thaumaturgicexploration:infusion/think_tank
 thaumaturgicexploration:trash_jar,Jar of Oblivion,1636,recipe: thaumaturgicexploration:infusion/trash_jar
 thaumaturgicexploration:wand_cap_mechanist,Mechanist's Cap,2008,recipe: thaumaturgicexploration:infusion/wand_cap_mechanist
 thaumaturgicexploration:wand_cap_mechanist_inert,Inert Mechanist's Cap,1080,recipe: thaumaturgicexploration:arcane/wand_cap_mechanist_inert
@@ -24500,11 +24504,11 @@ thaumaturgicexploration:wand_cap_sojourner_inert,Inert Sojourner's Cap,11876,rec
 thaumaturgicexploration:wand_rod_amber,Amber Wand Core,1088,recipe: thaumaturgicexploration:infusion/wand_rod_amber
 thaumaturgicexploration:wand_rod_bread,Baguette Wand Core,424,recipe: thaumaturgicexploration:infusion/wand_rod_bread
 thaumaturgicexploration:wand_rod_transmutative,Transmutative Wand Core,6145,recipe: thaumaturgicexploration:infusion/wand_rod_transmutative
-thaumaturgicinfusion:essentia_block,Essentia Block,188,recipe: thaumaturgicinfusion:essentia/mortuus_essentia_block
-thaumaturgicinfusion:essentia_bricks,Essentia Bricks,206,recipe: thaumaturgicinfusion:essentia/praemunio_essentia_bricks
-thaumaturgicinfusion:essentia_chiseled,Chiseled Essentia Block,224,recipe: thaumaturgicinfusion:essentia/permutatio_essentia_chiseled
+thaumaturgicinfusion:essentia_block,Essentia Block,73,recipe: thaumaturgicinfusion:essentia/vitium_essentia_block
+thaumaturgicinfusion:essentia_bricks,Essentia Bricks,91,recipe: thaumaturgicinfusion:essentia/lux_essentia_bricks
+thaumaturgicinfusion:essentia_chiseled,Chiseled Essentia Block,109,recipe: thaumaturgicinfusion:essentia/aversio_essentia_chiseled
 thaumaturgicinfusion:infusion_core,Infusion Core,2200,recipe: thaumaturgicinfusion:infusion/infusion_core
-thaumaturgicinfusion:infusion_sigil,Infusion Sigil,94,recipe: thaumaturgicinfusion:infusion/praecantatio
+thaumaturgicinfusion:infusion_sigil,Infusion Sigil,65,recipe: thaumaturgicinfusion:infusion/praecantatio
 thaumaturgictinkerer:animation_tablet,Dynamism Tablet,7205,recipe: thaumaturgictinkerer:arcane/animation_tablet
 thaumaturgictinkerer:aspect_analyzer,Aspect Analyzer,10213,recipe: thaumaturgictinkerer:arcane/aspect_analyzer
 thaumaturgictinkerer:augment_eye,Aided Eye,3992,recipe: thaumaturgictinkerer:arcane/augment_eye
@@ -24539,10 +24543,10 @@ thaumaturgictinkerer:fire_ignis,Imbued Fire (Ignis),300,recipe: thaumaturgictink
 thaumaturgictinkerer:fire_ordo,Imbued Fire (Ordo),300,recipe: thaumaturgictinkerer:crucible/fire_ordo
 thaumaturgictinkerer:fire_perditio,Imbued Fire (Perditio),300,recipe: thaumaturgictinkerer:crucible/fire_perditio
 thaumaturgictinkerer:fire_terra,Imbued Fire (Terra),300,recipe: thaumaturgictinkerer:crucible/fire_terra
-thaumaturgictinkerer:gas_remover,Fume Dissipator,3354,recipe: thaumaturgictinkerer:arcane/gas_remover
-thaumaturgictinkerer:gaseous_light,Gaseous Light,573,recipe: thaumaturgictinkerer:crucible/gaseous_light
-thaumaturgictinkerer:gaseous_shadow,Gaseous Shadow,573,recipe: thaumaturgictinkerer:crucible/gaseous_shadow
-thaumaturgictinkerer:glyph_tablet,Reconstructed Tablet,79140,recipe: thaumaturgictinkerer:infusion/glyph_tablet
+thaumaturgictinkerer:gas_remover,Fume Dissipator,3296,recipe: thaumaturgictinkerer:arcane/gas_remover
+thaumaturgictinkerer:gaseous_light,Gaseous Light,544,recipe: thaumaturgictinkerer:crucible/gaseous_light
+thaumaturgictinkerer:gaseous_shadow,Gaseous Shadow,544,recipe: thaumaturgictinkerer:crucible/gaseous_shadow
+thaumaturgictinkerer:glyph_tablet,Reconstructed Tablet,79083,recipe: thaumaturgictinkerer:infusion/glyph_tablet
 thaumaturgictinkerer:ichor,Ichor,19008,recipe: thaumaturgictinkerer:infusion/ichor
 thaumaturgictinkerer:ichor_cloth,Ichorcloth,27476,recipe: thaumaturgictinkerer:arcane/ichor_cloth
 thaumaturgictinkerer:ichor_pouch,Ichor Pouch,81172,recipe: thaumaturgictinkerer:infusion/ichor_pouch
@@ -24565,7 +24569,7 @@ thaumaturgictinkerer:infused_grain_aer,Imbued Grain (Aer),64,judgement (rarity f
 thaumaturgictinkerer:infused_grain_aqua,Imbued Grain (Aqua),64,judgement (rarity fallback)
 thaumaturgictinkerer:infused_grain_ignis,Imbued Grain (Ignis),64,judgement (rarity fallback)
 thaumaturgictinkerer:infused_grain_terra,Imbued Grain (Terra),64,judgement (rarity fallback)
-thaumaturgictinkerer:infused_inkwell,Infused Scribing Tools,885,recipe: thaumaturgictinkerer:infusion/infused_inkwell
+thaumaturgictinkerer:infused_inkwell,Infused Scribing Tools,856,recipe: thaumaturgictinkerer:infusion/infused_inkwell
 thaumaturgictinkerer:infused_potion_aer,Potion of Aer,224,recipe: thaumaturgictinkerer:crucible/infused_potion_aer
 thaumaturgictinkerer:infused_potion_aqua,Potion of Aqua,224,recipe: thaumaturgictinkerer:crucible/infused_potion_aqua
 thaumaturgictinkerer:infused_potion_ignis,Potion of Ignis,224,recipe: thaumaturgictinkerer:crucible/infused_potion_ignis
@@ -24579,7 +24583,7 @@ thaumaturgictinkerer:persistence_seal,Seal of Persistence,33730,recipe: thaumatu
 thaumaturgictinkerer:placement_mirror,Worldshaper's Mirror,101394,recipe: thaumaturgictinkerer:infusion/placement_mirror
 thaumaturgictinkerer:protoclay,Protoclay,1578,recipe: thaumaturgictinkerer:infusion/protoclay
 thaumaturgictinkerer:pure_shard,Pure Shard,496,recipe: thaumaturgictinkerer:crucible/pure_shard
-thaumaturgictinkerer:reinforced_phial,Reinforced Phial,2793,recipe: thaumaturgictinkerer:arcane/reinforced_phial
+thaumaturgictinkerer:reinforced_phial,Reinforced Phial,2764,recipe: thaumaturgictinkerer:arcane/reinforced_phial
 thaumaturgictinkerer:reinforced_phial_end,Reinforced Phial: End Portal,1024,judgement (rarity fallback)
 thaumaturgictinkerer:reinforced_phial_nether,Reinforced Phial: Nether Portal,1024,judgement (rarity fallback)
 thaumaturgictinkerer:remote_placer,Remote Placer,1692,recipe: thaumaturgictinkerer:arcane/remote_placer
@@ -26314,7 +26318,7 @@ valhelsia_structures:bone_pile,Bone Pile,144,recipe: valhelsia_structures:bone_p
 valhelsia_structures:bone_pile_block,Bone Pile Block,1296,recipe: valhelsia_structures:bone_pile_block_from_bone
 valhelsia_structures:brazier,Brazier,970,recipe: valhelsia_structures:brazier
 valhelsia_structures:brown_glazed_jar,Brown Glazed Jar,96,recipe: valhelsia_structures:brown_glazed_jar
-valhelsia_structures:brown_metal_framed_glass,Brown Metal Framed Glass,33,recipe: pack:pseudo/colour/valhelsia_structures:brown_metal_framed_glass
+valhelsia_structures:brown_metal_framed_glass,Brown Metal Framed Glass,33,recipe: valhelsia_structures:brown_metal_framed_glass
 valhelsia_structures:brown_metal_framed_glass_pane,Brown Metal Framed Glass Pane,12,recipe: pack:pseudo/colour/valhelsia_structures:brown_metal_framed_glass_pane
 valhelsia_structures:brown_sleeping_bag,Brown Sleeping Bag,144,recipe: valhelsia_structures:brown_sleeping_bag
 valhelsia_structures:bundled_acacia_posts,Bundled Acacia Posts,64,recipe: valhelsia_structures:bundled_acacia_posts
@@ -26377,8 +26381,8 @@ valhelsia_structures:green_sleeping_bag,Green Sleeping Bag,144,recipe: valhelsia
 valhelsia_structures:hanging_vines,Hanging Vines,8,judgement (raw material)
 valhelsia_structures:jungle_post,Jungle Post,16,recipe: valhelsia_structures:jungle_post
 valhelsia_structures:light_blue_glazed_jar,Light Blue Glazed Jar,96,recipe: valhelsia_structures:light_blue_glazed_jar
-valhelsia_structures:light_blue_metal_framed_glass,Light Blue Metal Framed Glass,33,recipe: pack:pseudo/colour/valhelsia_structures:light_blue_metal_framed_glass
-valhelsia_structures:light_blue_metal_framed_glass_pane,Light Blue Metal Framed Glass Pane,12,recipe: pack:pseudo/colour/valhelsia_structures:light_blue_metal_framed_glass_pane
+valhelsia_structures:light_blue_metal_framed_glass,Light Blue Metal Framed Glass,33,recipe: valhelsia_structures:light_blue_metal_framed_glass
+valhelsia_structures:light_blue_metal_framed_glass_pane,Light Blue Metal Framed Glass Pane,12,recipe: valhelsia_structures:light_blue_metal_framed_glass_pane
 valhelsia_structures:light_blue_sleeping_bag,Light Blue Sleeping Bag,144,recipe: valhelsia_structures:light_blue_sleeping_bag
 valhelsia_structures:light_gray_glazed_jar,Light Gray Glazed Jar,96,recipe: valhelsia_structures:light_gray_glazed_jar
 valhelsia_structures:light_gray_metal_framed_glass,Light Gray Metal Framed Glass,33,recipe: pack:pseudo/colour/valhelsia_structures:light_gray_metal_framed_glass
@@ -26389,8 +26393,8 @@ valhelsia_structures:lime_metal_framed_glass,Lime Metal Framed Glass,33,recipe: 
 valhelsia_structures:lime_metal_framed_glass_pane,Lime Metal Framed Glass Pane,12,recipe: pack:pseudo/colour/valhelsia_structures:lime_metal_framed_glass_pane
 valhelsia_structures:lime_sleeping_bag,Lime Sleeping Bag,144,recipe: valhelsia_structures:lime_sleeping_bag
 valhelsia_structures:magenta_glazed_jar,Magenta Glazed Jar,96,recipe: valhelsia_structures:magenta_glazed_jar
-valhelsia_structures:magenta_metal_framed_glass,Magenta Metal Framed Glass,33,recipe: pack:pseudo/colour/valhelsia_structures:magenta_metal_framed_glass
-valhelsia_structures:magenta_metal_framed_glass_pane,Magenta Metal Framed Glass Pane,12,recipe: pack:pseudo/colour/valhelsia_structures:magenta_metal_framed_glass_pane
+valhelsia_structures:magenta_metal_framed_glass,Magenta Metal Framed Glass,33,recipe: valhelsia_structures:magenta_metal_framed_glass
+valhelsia_structures:magenta_metal_framed_glass_pane,Magenta Metal Framed Glass Pane,12,recipe: valhelsia_structures:magenta_metal_framed_glass_pane
 valhelsia_structures:magenta_sleeping_bag,Magenta Sleeping Bag,144,recipe: valhelsia_structures:magenta_sleeping_bag
 valhelsia_structures:mangrove_post,Mangrove Post,16,recipe: valhelsia_structures:mangrove_post
 valhelsia_structures:metal_framed_glass,Metal Framed Glass,33,recipe: valhelsia_structures:metal_framed_glass
@@ -26406,8 +26410,8 @@ valhelsia_structures:pink_metal_framed_glass,Pink Metal Framed Glass,33,recipe: 
 valhelsia_structures:pink_metal_framed_glass_pane,Pink Metal Framed Glass Pane,12,recipe: pack:pseudo/colour/valhelsia_structures:pink_metal_framed_glass_pane
 valhelsia_structures:pink_sleeping_bag,Pink Sleeping Bag,144,recipe: valhelsia_structures:pink_sleeping_bag
 valhelsia_structures:purple_glazed_jar,Purple Glazed Jar,96,recipe: valhelsia_structures:purple_glazed_jar
-valhelsia_structures:purple_metal_framed_glass,Purple Metal Framed Glass,33,recipe: pack:pseudo/colour/valhelsia_structures:purple_metal_framed_glass
-valhelsia_structures:purple_metal_framed_glass_pane,Purple Metal Framed Glass Pane,12,recipe: pack:pseudo/colour/valhelsia_structures:purple_metal_framed_glass_pane
+valhelsia_structures:purple_metal_framed_glass,Purple Metal Framed Glass,33,recipe: valhelsia_structures:purple_metal_framed_glass
+valhelsia_structures:purple_metal_framed_glass_pane,Purple Metal Framed Glass Pane,12,recipe: valhelsia_structures:purple_metal_framed_glass_pane
 valhelsia_structures:purple_sleeping_bag,Purple Sleeping Bag,144,recipe: valhelsia_structures:purple_sleeping_bag
 valhelsia_structures:red_glazed_jar,Red Glazed Jar,96,recipe: valhelsia_structures:red_glazed_jar
 valhelsia_structures:red_metal_framed_glass,Red Metal Framed Glass,33,recipe: pack:pseudo/colour/valhelsia_structures:red_metal_framed_glass
@@ -26428,7 +26432,7 @@ valhelsia_structures:unlit_lantern,Unlit Lantern,16,judgement (rarity fallback)
 valhelsia_structures:unlit_soul_lantern,Unlit Soul Lantern,16,judgement (rarity fallback)
 valhelsia_structures:warped_post,Warped Post,16,recipe: valhelsia_structures:warped_post
 valhelsia_structures:white_glazed_jar,White Glazed Jar,96,recipe: valhelsia_structures:white_glazed_jar
-valhelsia_structures:white_metal_framed_glass,White Metal Framed Glass,33,recipe: pack:pseudo/colour/valhelsia_structures:white_metal_framed_glass
+valhelsia_structures:white_metal_framed_glass,White Metal Framed Glass,33,recipe: valhelsia_structures:white_metal_framed_glass
 valhelsia_structures:white_metal_framed_glass_pane,White Metal Framed Glass Pane,12,recipe: pack:pseudo/colour/valhelsia_structures:white_metal_framed_glass_pane
 valhelsia_structures:white_sleeping_bag,White Sleeping Bag,144,recipe: valhelsia_structures:white_sleeping_bag
 valhelsia_structures:yellow_glazed_jar,Yellow Glazed Jar,96,recipe: valhelsia_structures:yellow_glazed_jar
