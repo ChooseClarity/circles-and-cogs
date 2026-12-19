@@ -178,7 +178,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "55a2cbad02cf389b9e568355ca6b0874d5a07f234826895ebfa6c70eb72ad2f4"
+hash = "f8dc62c743e1d65914d6e455116cefb21174535a61ffd9906ed47928d990896b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -246,151 +246,151 @@ hash = "a0f6eb2b061daedd4b92a0c2d35809b7ca0dfa390340fb38d09d47b13a815150"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_almanac.png"
-hash = "20665ce08adf8691830292a5eac864decaa31580f098099428f938b644ca3512"
+hash = "8ccf78dba0d20ce492f9ed2a55b2dcec3e4ebd0312054b11d047959158edad29"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_c1_hotmetal.png"
-hash = "cd0ac11f0259bba76126da960e0f6457e54fdd45a3ad62dd3c469b89a2f0ebf1"
+hash = "ae492074001abf12cc446287947e4be4d7a716af4485322c24acc7a96241e9b0"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_c3_moving.png"
-hash = "a83858792cd42a9504c27a606c5a30d11d56d7371577a9a2f2469cd0ebe7778f"
+hash = "2ccfb076c8ddfdcdd161791d0fde1626ef21846ac61f1cb4d9f9678396e3359b"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_c6_industry.png"
-hash = "d8303274feb61c82ee19e43587be201b39a23fd3c3fed979088325ee3bc4c809"
+hash = "d7783290dd0a19866bf4e059d9eb47153814b6617352a7cb4b06c0831ef268c1"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_c7_infusion.png"
-hash = "dfb4ba0de2e9e0e53ab29c4f4ffa582ce2078db66cb6a2b3c30ac1483c98e1a5"
+hash = "2fd1205077c787d2521c9c66e2b927ee9f3f75e12bc467cff4ff25bceebd54ba"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_c9_flesh.png"
-hash = "46e5d7912e12992db57157e9cc112b9505f819d969af0c791e4bbeaa14df1d6c"
+hash = "5e376d69729bde9d36bb492e3c94c6f25c3c0c6f899ea27eb186d44f6553763b"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s10_builders.png"
-hash = "1c4d47ad7e36c070eeee1cdd6286248dfd0dd8a244816f45b067a5e717911ad4"
+hash = "ae42ee99223b2bbc6e1b79ca7e96d1b4618f9d487d58f35d0e6384c04f61e8fd"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s11_factory.png"
-hash = "890238b68aef13944319061b3e8b0292a662053a69c08f0c5e5b5f78e4e744de"
+hash = "6bf642a7e9b61a1b4e037c5a3316c2c3f32b7ead1cd5ac76de3e9dac92617707"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s12_annex.png"
-hash = "0b0b6180b2351a3e40a4558845ac0b4579674bdfdba5549342bfb567ac4c1a54"
+hash = "4d519023939b3ab4c78d28ef3e094fe1dc26ad2c661f76ac943db4f6fde19ac6"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s13_ruins.png"
-hash = "d9a87f62fd447a568bd8a48f76def1c5fcb3fc0db5c784403a278102c60894dd"
+hash = "41b1f9546a17543718089329a6208331b56862b8305aed4aaaf44aa6fcc19900"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s14_stable.png"
-hash = "55b3b56b77bf875c402c2b8f29949f10f35255433e11eba4e1e362309feef8a3"
+hash = "bca9c351d8e921b51136f60ced7b5f604f4ed2c2ddc6ee3b5636d71357127531"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s15_bench.png"
-hash = "d3bb7ae750141a2d7a5ffcd03ae619e3b71a695e358c6a4b5fb6a547f8c3be76"
+hash = "5f22714d6c703446e7865d7683fe17651bd60b3fc792830d337f7049707a05c1"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s16_auromancy.png"
-hash = "d72b8eebfd491e5f6f831685a9355e8751e2b159eebb75e4246b6357c67d78fe"
+hash = "e8a2470670b2400e37394dae316039d2fe12bf9e9c12a99f72c1e08b2002da74"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s17_golems.png"
-hash = "cd25dded27da2989736552cf002a106dcfee9cae90150e88ea49bbbe9ee470f2"
+hash = "311c53741f7aa24b3365ae3d11c31c0cc1a89ecc06f1e5d9a8cc87b4e3a343a4"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s18_essentia.png"
-hash = "6a783314dfd67158f4be63fb3234c12d36053380313b8c65f76a89bd1d11525a"
+hash = "8d674e2fa1936c8915b02c8c5fbc3b92075cce6008bbe2d48d79e5cfb131afd1"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s19_arcane_eng.png"
-hash = "d7a63a01eaa11a5b5a3188378b7073d259520d207c62eb0757b4467a3bb33b10"
+hash = "1f8a1a4c92e519f18e5629d1e79d2f7f6e8461d79492c6b0d9ed55f5004d8133"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s1_hearth.png"
-hash = "7e011dec56b52dc64daa494c1120569d02c00d8c926821d3d130f35dd8f50f3c"
+hash = "46c4327f3023ec43179f19b6ded4680372ad875fa548a07bbec67b8d9b782d0d"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s20_mining.png"
-hash = "139ec9226d7a09d2cb6022c712c961b6ca3ab40ec67505c1ff20b611905ad534"
+hash = "86b9ebac99d0124de25eca0fefdb039aa7d5d9c33b371866c399de8cd307d823"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s21_artillery.png"
-hash = "5fa2c8d5ee0778f9aedacf206a708595428c239aa9405417f9b0ae5090e1d071"
+hash = "d2fa7cc24be1d53bf49f691f4a868f4c72e17aee99d22c848a3105bdee27cf20"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s22_motion.png"
-hash = "7ba389fbe3559a2181c09fd3e986bc25802341f5ceefd0de994e392dfd1b5967"
+hash = "2802fc18bfff8ed016a18f6ddf63a6a86991cb6b2255377a37c754abb9e67f11"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s23_blood.png"
-hash = "d985a1fb5a93dc05587578f9863d9d789783aafe57d31c45886af60b22a3d19e"
+hash = "d1976c52af5262d2bb17d9488da0a69ef0e3ff806e70f600036c355ffce0ff04"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s24_flesh.png"
-hash = "bfe595ec6fd040ab85f146a91d6af085457f27842921cd6ed3e57af71463442d"
+hash = "80e830183fed30b802a3d6e3140f0020b0b56f6e7b55bc6e21cbee22af8b2858"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s2_horizons.png"
-hash = "4944d29914a26c327efd11c8fe9c23cdd6beebfdf10660d6471cb68f5036155a"
+hash = "472b9a3f71740110fbda336dfd9da15c15ec583ea9e6ce06b03b4ddeff273d20"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s3_worlds.png"
-hash = "3e24a738959cb7c68f9201e6cf7c134693a2338cd2de60068a2d387e36b2926f"
+hash = "1a0e745f654da495c6cbb698d38755e7dc3d1486a5e9efb52313e6ef2a9366af"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s4_bestiary.png"
-hash = "368125058450e7f73db8af5c02424d322de508015ec39ffa880b4c1213a31467"
+hash = "d641dc9028943003370035aff43b4c6c2d04da79fc39b4e7a6833089038d8acf"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s5_rails.png"
-hash = "23813f2a0dd324d85083c0368bc3ff40f93b1212cbaf27f69baf21340ef205cd"
+hash = "d3abf11e8a8569b299523f7efcc7733d88d7773b5c3ac8bc5b5d668468519125"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s6_workshop.png"
-hash = "577e2c38ec8e063a29275eda1834b351a1e9689b6493162ac991f62af823686d"
+hash = "3aca6c8ca094c5645853d9635db29e26cc4f3a43555ed32d381b1f82d3d1fe89"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s7_arcana.png"
-hash = "214928c368dd2d0f3fc9ec3c5a35ba137174cc4a684fe6b5cd9faba2efc53820"
+hash = "bd54a7409b79b48223fb372a43718bac86fa47dd17b1806d132fe18349fe51f0"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s8_garden.png"
-hash = "a40278eea0b6fdbe1a302bd0bc1746c4458ae067a79e2698a341e66085b4e040"
+hash = "9ad880ff09f6e87616c05699e047ddab0d6cb85c4409c28bc9427f6fb4a6ad20"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s9_journal.png"
-hash = "2855f9fcd8d8f8b9b833d57deeed30866785d047c39669acb34fb96cb6dc620f"
+hash = "e1cb24e8dfaf77542131bf4f165e03afaa65e78fa9b24a8381a95366e60444c6"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t0_homestead.png"
-hash = "d091262f4004aac8146502e93fa59997cf389022048babaa9b6dbe71b7484bc5"
+hash = "62527890d9c50801435252c72b065ee57ffedfc602f09f362f431c9d1ec716ca"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t1_spark.png"
-hash = "2b15f9c1554891f796ad4ee758f109c2de1c48825be55c4affd6ac4137c4a0fb"
+hash = "cce0201fea1aa5c92ec3a18ee2258110b6f04ffdaf3d28106aa886492e2230cf"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t2_brass_runes.png"
-hash = "aa62ab5d9b685ff7874547c000235283a21c436e47e9457b31cbf9e8a90b7f17"
+hash = "1958ab3ef06133ab573e157e49e125f430b12dd0ef97984ce77a1efd4d907b46"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t3_steel_sky.png"
-hash = "ab9548ea9ae5adbff3f41f4d5c157aaaaeb0480b569c85e615545f4ce04740f0"
+hash = "27b7861ccbb85dafa33cb6e58f70a5b4036d26ee5fbb7029b9d991a1cd24138c"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t4_alfheim.png"
-hash = "3de3aab0912bed95889cd1a2d5af41391eecc2834aec4e449aa64d612cdc2b12"
+hash = "25ca9fcce714bf3b7cb38a158510f5dd82e81e391efafed6078caa342ff1d607"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t5_void_atom.png"
-hash = "0d6ba1783b27397ea2645fcad15e538f444a2cd952b26e62017db87ca2c7bac4"
+hash = "5a7dbbd95e71a09e4b528d3bb90cacff952802e443d9c96ec0e73d8065891f06"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t6_capstone.png"
-hash = "f178cf3f3f2ba890120154cc425223acc0e458c53a6cf84f488b9cb8ef2747de"
+hash = "d764ea7a3364619e3f97005c3c2153e5ab35da71df251ec82478ee49a9730e12"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/blank.png"
@@ -502,7 +502,7 @@ hash = "39fd7efa9bdd63a507ff78468971b32d590b56c5c287470e8e5adb001b0e8e1d"
 
 [[files]]
 file = "kubejs/circles_cogs/emc_values.csv"
-hash = "a982a3bee751d53e42335175a6ea699d841bf87ed973e47f0882a23c9f3217a4"
+hash = "652dc015bb790a06c73c104abe5ac46716adc9fe255ad63f3cf882e8c0a2d200"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/aether_gate_info.js"
@@ -682,7 +682,7 @@ hash = "69799dcc6d0dfb4d65e07b9a349f5dab67d3b3e1741e114c4db902e4d48b9adc"
 
 [[files]]
 file = "kubejs/data/projecte/pe_custom_conversions/zz_circles_cogs_emc.json"
-hash = "0e6c35f3adf87fc7367e81bb8bace0a1cbdb4c95fb686f48c05b0668476b9151"
+hash = "2cc6a9f6b8c9e96b3efe13431ce2e103e28dc4afd04fb328f6abd7462f7d754c"
 
 [[files]]
 file = "kubejs/data/thaumaturge/data_maps/item/base_aspects.json"
@@ -794,11 +794,11 @@ hash = "50c7765519ee3bb13df966ada0612f95f546229c4e24b1dacbf3b8dde75a75d3"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_foundry.js"
-hash = "c93b8b9f8d3bf725fbf29ad616be5102acc797618df6e9b1dd8942df47c3d785"
+hash = "50f5d96097881586cf8fa728e0d29f8d78932f6d30a8024c25e1ed2598046903"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_handmade.js"
-hash = "95746d5f3cd910ed2f05fb8982a7b932e710b24941ab36a8ca5d15d6bf5fae61"
+hash = "547aea4db4c52daeaf4883171f2d79712f87df400e0a895995cfe243302c9b5b"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_kitchen.js"
@@ -810,7 +810,7 @@ hash = "9b10fdafb07468417b8fb3dd4ec1e97beab469a325f022c8dfa62487d3127ece"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_storage.js"
-hash = "7ff79b30c94cbe9570cfcda3dc612c841c69ef99f6c7e9973464b804b24cbf7b"
+hash = "ea41585eab934c8e91338d5bbcee08ecd6f281628ce6db62a5756f1d4bc1a317"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_vanilla.js"
@@ -846,7 +846,7 @@ hash = "3098ef5a4be0b39bb5a11d857a9965afc53a9c3b89aab6c01eb6a0d1927a2fb2"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zz_audit.js"
-hash = "ab102c719d1c8c8a87236383df5e9a2fd0b65593f8518546fabd1f02f00b0acf"
+hash = "f6d0f36d4f8e7f460781475ba903da49d4da8993f67fbf8bc8c2ebc970ff3ccf"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
@@ -862,7 +862,7 @@ hash = "fee7b02e65e11e42577d561399311ecd909bf7011bc76c693e49cfddbf53634e"
 
 [[files]]
 file = "kubejs/startup_scripts/circles_cogs/overhaul_fluids.js"
-hash = "d908c7625006a502e155ed909b9c2286dfbeceb263b472ddffd7d43ca905044a"
+hash = "5f07f22b5bd19fe6262cadd9596e636d6aac57067c0628301654fd3445d97fac"
 
 [[files]]
 file = "kubejs/startup_scripts/circles_cogs/workshop_parts.js"

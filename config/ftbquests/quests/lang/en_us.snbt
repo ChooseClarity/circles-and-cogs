@@ -3353,7 +3353,7 @@
 	quest.7604065E5E378E5A.quest_desc: ["Mining trips end when the backpack fills, the torches run out, or the dark gets the better of you. Each of these has an answer somewhere in the pack.", "Several of them are brewed or cooked in the hearth, so the farm pays for itself underground.", "", "&8Hearth path"]
 	quest.65E021ABB5E6CD92.title: "&6Backpack Upgrades"
 	quest.65E021ABB5E6CD92.quest_subtitle: "Keep the good stuff"
-	quest.65E021ABB5E6CD92.quest_desc: ["A magnet upgrade pulls loose items into the backpack, and a void upgrade deletes the cobblestone and dirt you filter into it. A compacting upgrade packs nuggets and dust into blocks.", "All three are built on mechanical crafters around an upgrade base.", "", "&8Hammer path"]
+	quest.65E021ABB5E6CD92.quest_desc: ["A magnet upgrade pulls loose items into the backpack, and a void upgrade deletes the cobblestone and dirt you filter into it. A compacting upgrade packs nuggets and dust into blocks.", "The void and compacting upgrades are put together on a belt around an upgrade base. The magnet upgrade starts as the storage version, and a deployer stitches leather onto it.", "", "&8Hammer path"]
 	quest.6E9A2C5D581039EA.title: "&dLight That Lasts"
 	quest.6E9A2C5D581039EA.quest_subtitle: "Nitor and lanterns"
 	quest.6E9A2C5D581039EA.quest_desc: ["A piece of nitor placed in a tunnel glows forever and never needs replacing. It is the best light underground once the crucible is running.", "Night vision from jabuticaba jam lets you see without any light at all, for a while.", "", "&8Candle path"]
