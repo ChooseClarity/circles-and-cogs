@@ -1251,7 +1251,7 @@ blazinghot:blaze_apple,Blaze Apple,13011,recipe: blazinghot:filling/blaze_apple
 blazinghot:blaze_arrow,Blaze Arrow,252,recipe: circles_cogs:ov/handmade/handmade_blaze_arrow
 blazinghot:blaze_carrot,Blaze Carrot,1495,recipe: blazinghot:filling/blaze_carrot
 blazinghot:blaze_casing,Blaze Casing,2291,recipe: blazinghot:item_application/blaze_casing_from_copper
-blazinghot:blaze_gold_block,Blaze Gold Block,19324,recipe: circles_cogs:ov/foundry/pack/blazinghot_blaze_gold_block
+blazinghot:blaze_gold_block,Blaze Gold Block,19324,recipe: circles_cogs:ov/foundry/cast_block/blaze_gold
 blazinghot:blaze_gold_ingot,Blaze Gold Ingot,2147,recipe: circles_cogs:ov/foundry/pack/blazinghot_blaze_gold_ingot
 blazinghot:blaze_gold_nugget,Blaze Gold Nugget,238,recipe: blazinghot:casting/porcelain/nugget/blaze_gold
 blazinghot:blaze_gold_rod,Blaze Gold Rod,1073,recipe: blazinghot:cutting/blaze_gold_sheet
@@ -9834,8 +9834,8 @@ create:empty_blaze_burner,Empty Blaze Burner,86,recipe: circles_cogs:ov/handmade
 create:empty_schematic,Empty Schematic,8,recipe: create:crafting/schematics/empty_schematic
 create:encased_chain_drive,Encased Chain Drive,71,recipe: circles_cogs:ov/create/clockwork/create_encased_chain_drive
 create:encased_fan,Encased Fan,1094,recipe: circles_cogs:ov/create/clockwork/create_encased_fan
-create:experience_block,Block of Experience,8192,recipe: create:crafting/materials/experience_block
-create:experience_nugget,Nugget of Experience,910,ProjectE default
+create:experience_block,Block of Experience,108,recipe: create_enchantment_industry:compacting/experience_block
+create:experience_nugget,Nugget of Experience,12,recipe: create:crafting/materials/experience_nugget_from_block
 create:exposed_copper_shingle_slab,Exposed Copper Shingle Slab,32,recipe: pack:pseudo/create:exposed_copper_shingle_slab
 create:exposed_copper_shingle_stairs,Exposed Copper Shingle Stairs,64,recipe: create:exposed_copper_shingle_stairs_from_exposed_copper_shingles_stonecutting
 create:exposed_copper_shingles,Exposed Copper Shingles,64,recipe: pack:pseudo/create:exposed_copper_shingles
@@ -10246,7 +10246,7 @@ create:yellow_seat,Yellow Seat,49,recipe: pack:pseudo/colour/create:yellow_seat
 create:yellow_table_cloth,Yellow Table Cloth,37,recipe: pack:pseudo/colour/create:yellow_table_cloth
 create:yellow_toolbox,Yellow Toolbox,4136,recipe: pack:pseudo/colour/create:yellow_toolbox
 create:yellow_valve_handle,Yellow Valve Handle,16,recipe: create:crafting/kinetics/yellow_valve_handle_from_other_valve_handle
-create:zinc_block,Block of Zinc,1728,recipe: circles_cogs:ov/foundry/pack/create_zinc_block
+create:zinc_block,Block of Zinc,1728,recipe: circles_cogs:ov/foundry/cast_block/zinc
 create:zinc_ingot,Zinc Ingot,192,ProjectE default
 create:zinc_nugget,Zinc Nugget,21,ProjectE default
 create_connected:andesite_encased_cross_connector,Andesite Encased Cross Connector,145,recipe: pack:pseudo/create_connected:andesite_encased_cross_connector
@@ -10370,13 +10370,13 @@ create_enchantment_industry:blaze_enchanter,Blaze Enchanter,17105,recipe: circle
 create_enchantment_industry:blaze_forger,Blaze Forger,18180,recipe: create_enchantment_industry:smithing/blaze_forger
 create_enchantment_industry:blazes_enchanting_handbook,Blaze's Enchanting Handbook,64,judgement (rarity fallback)
 create_enchantment_industry:classic_blaze_enchanter,Classic Blaze Enchanter,16,judgement (rarity fallback)
-create_enchantment_industry:enchanting_template,Enchanting Template,8192,recipe: create_enchantment_industry:pressing/enchanting_template
-create_enchantment_industry:experience_bucket,Bucket o' Enchanting,4096,judgement (loop with no entry)
-create_enchantment_industry:experience_cake,Cake o' Enchanting,8192,judgement (loop with no entry)
+create_enchantment_industry:enchanting_template,Enchanting Template,108,recipe: create_enchantment_industry:pressing/enchanting_template
+create_enchantment_industry:experience_bucket,Bucket o' Enchanting,4256,recipe: pack:pseudo/create_enchantment_industry:experience_bucket
+create_enchantment_industry:experience_cake,Cake o' Enchanting,4911,recipe: create_enchantment_industry:filling/experience_cake
 create_enchantment_industry:experience_cake_base,Cake Base o' Enchanting,911,recipe: create_enchantment_industry:compacting/experience_cake_base
-create_enchantment_industry:experience_cake_slice,Cake Slice o' Enchanting,2048,recipe: create_enchantment_industry:cutting/experience_cake_slice
-create_enchantment_industry:experience_hatch,Experience Hatch,8549,recipe: create_enchantment_industry:item_application/experience_hatch
-create_enchantment_industry:experience_lantern,Experience Lantern,8484,recipe: circles_cogs:crossmod/experience_lantern_cauldron
+create_enchantment_industry:experience_cake_slice,Cake Slice o' Enchanting,1227,recipe: create_enchantment_industry:cutting/experience_cake_slice
+create_enchantment_industry:experience_hatch,Experience Hatch,465,recipe: create_enchantment_industry:item_application/experience_hatch
+create_enchantment_industry:experience_lantern,Experience Lantern,400,recipe: circles_cogs:crossmod/experience_lantern_cauldron
 create_enchantment_industry:grindstone_drain,Grindstone Drain,16,judgement (rarity fallback)
 create_enchantment_industry:mechanical_grindstone,Mechanical Grindstone,115,recipe: circles_cogs:wrapped/grindstone_assembly
 create_enchantment_industry:printer,Printer,2691,recipe: circles_cogs:wrapped/printer_alchemy_table
@@ -10507,14 +10507,14 @@ create_sa:copper_shovel,Copper Shovel,136,recipe: create_sa:copper_shovel_recipe
 create_sa:copper_sword,Copper Sword,260,recipe: create_sa:copper_sword_recipe
 create_sa:curios_jetpack,Back Jetpack,10996,recipe: create_sa:curios_jetpack_recipe
 create_sa:drone_controller,Drone Controller,3467,recipe: circles_cogs:ov/create/clockwork/create_sa_drone_controller
-create_sa:experience_axe,§eExperience Axe,11306,recipe: create_sa:experience_axe_recipe
-create_sa:experience_pickaxe,§eExperience Pickaxe,11306,recipe: create_sa:experience_pickaxe_recipe
-create_sa:experience_shovel,§eExperience Shovel,4024,recipe: create_sa:experience_shovel_recipe
-create_sa:experience_sword,§eExperience Sword,7473,recipe: create_sa:experience_sword_recipe
+create_sa:experience_axe,§eExperience Axe,528,recipe: create_sa:experience_axe_recipe
+create_sa:experience_pickaxe,§eExperience Pickaxe,528,recipe: create_sa:experience_pickaxe_recipe
+create_sa:experience_shovel,§eExperience Shovel,432,recipe: create_sa:experience_shovel_recipe
+create_sa:experience_sword,§eExperience Sword,288,recipe: create_sa:experience_sword_recipe
 create_sa:fan_component,Fan Component,2136,recipe: circles_cogs:ov/create/clockwork/create_sa_fan_component
 create_sa:flamethrower,Flamethrower,2674,recipe: create_sa:flamethrower_recipe
 create_sa:grapplin_whisk,§eGrapplin Whisk,898,recipe: create_sa:grapplin_whisk_recipe
-create_sa:heap_of_experience,§eHeap of Experience,3640,recipe: create_sa:heap_of_experience_recipe
+create_sa:heap_of_experience,§eHeap of Experience,48,recipe: create_sa:heap_of_experience_recipe
 create_sa:heat_engine,Heat Engine,256,recipe: create_sa:heat_engine_recipe
 create_sa:hydraulic_engine,Hydraulic Engine,140,recipe: create_sa:hydraulic_engine_recipe
 create_sa:large_filling_tank,Large Filling Tank,11564,recipe: circles_cogs:ov/create/clockwork/create_sa_large_filling_tank
@@ -10764,7 +10764,7 @@ create_things_and_misc:crushed_magma,Crushed Magma,64,recipe: create_things_and_
 create_things_and_misc:dark_oak_sail,Dark Oak Sail,21,recipe: create_things_and_misc:dark_oak_craft
 create_things_and_misc:empty_card,Empty Card,136,recipe: create_things_and_misc:card_craft
 create_things_and_misc:empty_ticket,Empty Ticket,8,recipe: create_things_and_misc:ticket_craft
-create_things_and_misc:experience_sheet,Experience Sheet,910,recipe: create_things_and_misc:experiencesheetcraft
+create_things_and_misc:experience_sheet,Experience Sheet,12,recipe: create_things_and_misc:experiencesheetcraft
 create_things_and_misc:glue_packaging,Glue Packaging,284,recipe: create_things_and_misc:gluepackagingcraft
 create_things_and_misc:green_sing,Train Sign,128,recipe: create_things_and_misc:green_1
 create_things_and_misc:green_sing_1,Train Sign,128,recipe: create_things_and_misc:green_2
@@ -10777,7 +10777,7 @@ create_things_and_misc:jaboticaba_sail,Jaboticaba Sail,16,judgement (rarity fall
 create_things_and_misc:jungle_sail,Jungle Sail,21,recipe: create_things_and_misc:jungle_sail_craft
 create_things_and_misc:magnifying_glass,Magnifying Glass,164,recipe: create_things_and_misc:magnifyingglass_craft
 create_things_and_misc:mangrove_sail,Mangrove Sail,21,recipe: create_things_and_misc:mangrove_sail_craft
-create_things_and_misc:mending_rune,Mending Rune,21874,recipe: create_things_and_misc:mendingrunecraft
+create_things_and_misc:mending_rune,Mending Rune,3012,recipe: create_things_and_misc:mendingrunecraft
 create_things_and_misc:neon_tube,Neon Tube,438,recipe: create_things_and_misc:neon_tube_craft
 create_things_and_misc:neon_tube_block,Neon Tube Block,16,judgement (rarity fallback)
 create_things_and_misc:netherite_portable_whistle,Netherite Portable Whistle,34960,recipe: create_things_and_misc:netheriteportablewithlecraft
@@ -10845,7 +10845,7 @@ createbigcannons:bronze_autocannon_barrel,Bronze Autocannon Barrel,480,recipe: p
 createbigcannons:bronze_autocannon_breech,Bronze Autocannon Breech,1440,recipe: pack:pseudo/createbigcannons:bronze_autocannon_breech
 createbigcannons:bronze_autocannon_breech_extractor,Bronze Autocannon Breech Extractor,160,recipe: createbigcannons:sequenced_assembly/bronze_autocannon_breech_extractor
 createbigcannons:bronze_autocannon_recoil_spring,Bronze Autocannon Recoil Spring,960,recipe: pack:pseudo/createbigcannons:bronze_autocannon_recoil_spring
-createbigcannons:bronze_block,Block of Bronze,1440,recipe: circles_cogs:ov/foundry/pack/createbigcannons_bronze_block
+createbigcannons:bronze_block,Block of Bronze,1440,recipe: circles_cogs:ov/foundry/cast_block/bronze
 createbigcannons:bronze_cannon_barrel,Bronze Cannon Barrel,1440,recipe: pack:pseudo/createbigcannons:bronze_cannon_barrel
 createbigcannons:bronze_cannon_chamber,Bronze Cannon Chamber,1440,recipe: pack:pseudo/createbigcannons:bronze_cannon_chamber
 createbigcannons:bronze_cannon_end,Bronze Cannon End,960,recipe: pack:pseudo/createbigcannons:bronze_cannon_end
@@ -13561,7 +13561,7 @@ estrogen:dormant_dream_block,,1088,recipe: createestrogen:item_application/dorma
 estrogen:dream_bottle,Bottle of Dreams,32768,judgement (rarity fallback)
 estrogen:dreamcatcher,Dreamcatcher,184,recipe: estrogen:dreamcatcher
 estrogen:estrogen_chip_cookie,Estrogen Chip Cookie,137,recipe: createestrogen:estrogen_pill
-estrogen:estrogen_patch,Estrogen Patch,1024,judgement (loop with no entry)
+estrogen:estrogen_patch,Estrogen Patch,160,recipe: createestrogen:sequenced_assembly/estrogen_patch
 estrogen:estrogen_pill,Estrogen Pill,14,recipe: createestrogen:filling/estrogen_pill
 estrogen:estrogen_pill_block,Estrogen Pill Box,126,recipe: estrogen:estrogen_pill_block
 estrogen:filtrated_horse_urine_bucket,Bucket of Filtrated Horse Urine,256,recipe: pack:pseudo/estrogen:filtrated_horse_urine_bucket
@@ -13572,7 +13572,7 @@ estrogen:horse_urine_bottle,Horse Urine Bottle,64,judgement (loop with no entry)
 estrogen:horse_urine_bucket,Bucket of Horse Urine,256,recipe: pack:pseudo/estrogen:horse_urine_bucket
 estrogen:liquid_estrogen_bucket,Bucket of Liquid Estrogen,256,recipe: pack:pseudo/estrogen:liquid_estrogen_bucket
 estrogen:molten_amethyst_bucket,Bucket of Molten Amethyst,400,recipe: pack:pseudo/estrogen:molten_amethyst_bucket
-estrogen:molten_slime_bucket,Bucket of Molten Slime,1024,judgement (loop with no entry)
+estrogen:molten_slime_bucket,Bucket of Molten Slime,320,recipe: pack:pseudo/estrogen:molten_slime_bucket
 estrogen:moth_bed,Rosy Maple Bed,150,recipe: estrogen:moth_bed
 estrogen:moth_elytra,Rosy Maple Elytra,50572,recipe: createestrogen:deploying/moth_elytra
 estrogen:moth_fuzz,Moth Fuzz,12,recipe: estrogen:moth_fuzz
@@ -15529,7 +15529,7 @@ minecraft:glow_lichen,Glow Lichen,8,ProjectE default
 minecraft:glowstone,Glowstone,1536,recipe: minecraft:glowstone
 minecraft:glowstone_dust,Glowstone Dust,384,ProjectE default
 minecraft:goat_horn,Goat Horn,192,ProjectE default
-minecraft:gold_block,Block of Gold,18432,recipe: minecraft:gold_block
+minecraft:gold_block,Block of Gold,18432,recipe: circles_cogs:ov/foundry/cast_block/gold
 minecraft:gold_ingot,Gold Ingot,2048,ProjectE default
 minecraft:gold_nugget,Gold Nugget,227,ProjectE default
 minecraft:golden_apple,Golden Apple,12416,recipe: blazinghot:filling/golden_apple
@@ -15605,7 +15605,7 @@ minecraft:infested_stone_bricks,Infested Stone Bricks,1,recipe: pack:pseudo/mine
 minecraft:ink_sac,Ink Sac,16,ProjectE default
 minecraft:iron_axe,Iron Axe,776,recipe: minecraft:iron_axe
 minecraft:iron_bars,Iron Bars,85,recipe: circles_cogs:ov/handmade/handmade_iron_bars
-minecraft:iron_block,Block of Iron,2304,recipe: minecraft:iron_block
+minecraft:iron_block,Block of Iron,2304,recipe: circles_cogs:ov/foundry/cast_block/iron
 minecraft:iron_boots,Iron Boots,1024,recipe: minecraft:iron_boots
 minecraft:iron_chestplate,Iron Chestplate,2048,recipe: minecraft:iron_chestplate
 minecraft:iron_door,Iron Door,768,recipe: circles_cogs:ov/handmade/handmade_iron_door
@@ -22480,7 +22480,7 @@ sophisticatedbackpacks:upgrade_base,Upgrade Base,267,recipe: circles_cogs:ov/han
 sophisticatedbackpacks:void_upgrade,Void Upgrade,1611,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_void_upgrade
 sophisticatedbackpacks:xp_pump_upgrade,Experience Pump Upgrade,27522,recipe: circles_cogs:ov/storage/storage/sophisticatedbackpacks_xp_pump_upgrade
 sophisticatedcore:ender_linker,,8415,recipe: circles_cogs:ov/storage/storage/sophisticatedcore_ender_linker
-sophisticatedcore:xp_bucket,,1024,judgement (loop with no entry)
+sophisticatedcore:xp_bucket,,456,recipe: pack:pseudo/sophisticatedcore:xp_bucket
 sophisticatedstorage:acacia_storage_connector,,8,recipe: sawmill:sophisticatedstorage_acacia_storage_connector_1
 sophisticatedstorage:advanced_alchemy_upgrade,Advanced Alchemy Upgrade,21592,recipe: sophisticatedstorage:advanced_alchemy_upgrade
 sophisticatedstorage:advanced_compacting_upgrade,Advanced Compacting Upgrade,15159,recipe: sophisticatedstorage:advanced_compacting_upgrade
@@ -23257,7 +23257,7 @@ tfmg:concrete_slab,Concrete Slab,2,recipe: tfmg:concrete_slab_from_concrete_ston
 tfmg:concrete_smokestack,Concrete Smokestack,12,recipe: tfmg:crafting/materials/concrete_smokestack
 tfmg:concrete_stairs,Concrete Stairs,4,recipe: tfmg:concrete_stairs_from_concrete_stonecutting
 tfmg:concrete_wall,Concrete Wall,4,recipe: tfmg:concrete_wall_from_concrete_stonecutting
-tfmg:constantan_block,Block of Constantan,5202,recipe: circles_cogs:ov/foundry/pack/tfmg_constantan_block
+tfmg:constantan_block,Block of Constantan,5202,recipe: circles_cogs:ov/foundry/cast_block/constantan
 tfmg:constantan_frame,Constantan Frame,128,recipe: tfmg:crafting/materials/constantan_frame
 tfmg:constantan_ingot,Constantan Ingot,578,recipe: circles_cogs:ov/foundry/pack/tfmg_constantan_ingot
 tfmg:constantan_ladder,Constantan Ladder,289,recipe: tfmg:constantan_ladder_from_ingots_constantan_stonecutting
@@ -23409,7 +23409,7 @@ tfmg:layered_bauxite,Layered Bauxite,16,recipe: tfmg:layered_bauxite_from_stone_
 tfmg:layered_galena,Layered Galena,16,recipe: tfmg:layered_galena_from_stone_types_galena_stonecutting
 tfmg:lead_axe,Lead Axe,4519,recipe: circles_cogs:ov/create/warfare/tfmg_lead_axe
 tfmg:lead_bars,Lead Bars,128,recipe: tfmg:lead_bars_from_ingots_lead_stonecutting
-tfmg:lead_block,Block of Lead,4608,recipe: circles_cogs:ov/foundry/pack/tfmg_lead_block
+tfmg:lead_block,Block of Lead,4608,recipe: circles_cogs:ov/foundry/cast_block/lead
 tfmg:lead_flywheel,Lead Flywheel,7076,recipe: circles_cogs:ov/handmade/handmade_lead_flywheel
 tfmg:lead_frame,Lead Frame,113,recipe: tfmg:crafting/materials/lead_frame
 tfmg:lead_hoe,Lead Hoe,4007,recipe: circles_cogs:ov/create/warfare/tfmg_lead_hoe

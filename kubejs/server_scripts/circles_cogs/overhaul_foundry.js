@@ -1895,4 +1895,69 @@ ServerEvents.recipes(event => {
   event.custom({"type": "create:mixing", "ingredients": [{"item": "tfmg:zinc_electrode"}], "results": [{"id": "blazinghot:molten_zinc", "amount": 810}], "heat_requirement": "heated", "processing_time": 400}).id("circles_cogs:ov/foundry/melt_down/tfmg_zinc_electrode")
   event.custom({"type": "create:mixing", "ingredients": [{"item": "tfmg:zinc_frame"}], "results": [{"id": "blazinghot:molten_zinc", "amount": 20}], "heat_requirement": "heated", "processing_time": 40}).id("circles_cogs:ov/foundry/melt_down/tfmg_zinc_frame")
   event.custom({"type": "create:mixing", "ingredients": [{"item": "tfmg:zinc_truss"}], "results": [{"id": "blazinghot:molten_zinc", "amount": 10}], "heat_requirement": "heated", "processing_time": 40}).id("circles_cogs:ov/foundry/melt_down/tfmg_zinc_truss")
+  // tfmg:aluminum_block: a block of aluminum is pressed out of 810 mB of molten aluminum in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "kubejs:molten_aluminum", "amount": 810}], "results": [{"id": "tfmg:aluminum_block"}]}).id("circles_cogs:ov/foundry/cast_block/aluminum")
+  // create:andesite_alloy_block: a block of andesite_alloy is pressed out of 810 mB of molten andesite_alloy in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "blazinghot:molten_andesite", "amount": 810}], "results": [{"id": "create:andesite_alloy_block"}]}).id("circles_cogs:ov/foundry/cast_block/andesite_alloy")
+  // blazinghot:blaze_gold_block: a block of blaze_gold is pressed out of 810 mB of molten blaze_gold in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "blazinghot:molten_blaze_gold", "amount": 810}], "results": [{"id": "blazinghot:blaze_gold_block"}]}).id("circles_cogs:ov/foundry/cast_block/blaze_gold")
+  // create:brass_block: a block of brass is pressed out of 810 mB of molten brass in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "blazinghot:molten_brass", "amount": 810}], "results": [{"id": "create:brass_block"}]}).id("circles_cogs:ov/foundry/cast_block/brass")
+  // createbigcannons:bronze_block: a block of bronze is pressed out of 810 mB of molten bronze in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "createbigcannons:molten_bronze", "amount": 810}], "results": [{"id": "createbigcannons:bronze_block"}]}).id("circles_cogs:ov/foundry/cast_block/bronze")
+  // tfmg:cast_iron_block: a block of cast_iron is pressed out of 810 mB of molten cast_iron in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "createbigcannons:molten_cast_iron", "amount": 810}], "results": [{"id": "tfmg:cast_iron_block"}]}).id("circles_cogs:ov/foundry/cast_block/cast_iron")
+  // tfmg:constantan_block: a block of constantan is pressed out of 810 mB of molten constantan in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "kubejs:molten_constantan", "amount": 810}], "results": [{"id": "tfmg:constantan_block"}]}).id("circles_cogs:ov/foundry/cast_block/constantan")
+  // minecraft:copper_block: a block of copper is pressed out of 810 mB of molten copper in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "blazinghot:molten_copper", "amount": 810}], "results": [{"id": "minecraft:copper_block"}]}).id("circles_cogs:ov/foundry/cast_block/copper")
+  // minecraft:gold_block: a block of gold is pressed out of 810 mB of molten gold in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "blazinghot:molten_gold", "amount": 810}], "results": [{"id": "minecraft:gold_block"}]}).id("circles_cogs:ov/foundry/cast_block/gold")
+  // minecraft:iron_block: a block of iron is pressed out of 810 mB of molten iron in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "blazinghot:molten_iron", "amount": 810}], "results": [{"id": "minecraft:iron_block"}]}).id("circles_cogs:ov/foundry/cast_block/iron")
+  // tfmg:lead_block: a block of lead is pressed out of 810 mB of molten lead in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "kubejs:molten_lead", "amount": 810}], "results": [{"id": "tfmg:lead_block"}]}).id("circles_cogs:ov/foundry/cast_block/lead")
+  // tfmg:lithium_block: a block of lithium is pressed out of 810 mB of molten lithium in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "kubejs:molten_lithium", "amount": 810}], "results": [{"id": "tfmg:lithium_block"}]}).id("circles_cogs:ov/foundry/cast_block/lithium")
+  // minecraft:netherite_block: a block of netherite is pressed out of 810 mB of molten netherite in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "blazinghot:molten_netherite", "amount": 810}], "results": [{"id": "minecraft:netherite_block"}]}).id("circles_cogs:ov/foundry/cast_block/netherite")
+  // createbigcannons:nethersteel_block: a block of nethersteel is pressed out of 810 mB of molten nethersteel in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "createbigcannons:molten_nethersteel", "amount": 810}], "results": [{"id": "createbigcannons:nethersteel_block"}]}).id("circles_cogs:ov/foundry/cast_block/nethersteel")
+  // tfmg:nickel_block: a block of nickel is pressed out of 810 mB of molten nickel in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "kubejs:molten_nickel", "amount": 810}], "results": [{"id": "tfmg:nickel_block"}]}).id("circles_cogs:ov/foundry/cast_block/nickel")
+  // createpropulsion:platinum_block: a block of platinum is pressed out of 810 mB of molten platinum in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "kubejs:molten_platinum", "amount": 810}], "results": [{"id": "createpropulsion:platinum_block"}]}).id("circles_cogs:ov/foundry/cast_block/platinum")
+  // tfmg:steel_block: a block of steel is pressed out of 810 mB of molten steel in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "tfmg:molten_steel", "amount": 810}], "results": [{"id": "tfmg:steel_block"}]}).id("circles_cogs:ov/foundry/cast_block/steel")
+  // create:zinc_block: a block of zinc is pressed out of 810 mB of molten zinc in a compactor
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "blazinghot:molten_zinc", "amount": 810}], "results": [{"id": "create:zinc_block"}]}).id("circles_cogs:ov/foundry/cast_block/zinc")
+  // createdeco:netherite_nugget: netherite nuggets are cast like every other metal
+  event.custom({"type": "create:casting", "cooling_duration": 36, "ingredients": [{"item": "blazinghot:porcelain_nugget_mold"}, {"type": "neoforge:single", "fluid": "blazinghot:molten_netherite", "amount": 10}], "processing_time": 12, "results": [{"id": "createdeco:netherite_nugget"}]}).id("circles_cogs:ov/foundry/cast/porcelain_nugget_netherite")
+  event.custom({"type": "create:casting", "cooling_duration": 36, "ingredients": [{"item": "blazinghot:sturdy_nugget_mold"}, {"type": "neoforge:single", "fluid": "blazinghot:molten_netherite", "amount": 10}], "processing_time": 12, "results": [{"id": "createdeco:netherite_nugget"}], "keep_mold": true}).id("circles_cogs:ov/foundry/cast/sturdy_nugget_netherite")
+  // fluid:blazinghot:molten_iron: iron dust melts to one ingot of molten iron (an ore gives two dusts, so this stays under the ore melt)
+  event.custom({"type": "create:mixing", "ingredients": [{"item": "neovitae:iron_dust"}], "results": [{"id": "blazinghot:molten_iron", "amount": 90}], "heat_requirement": "heated", "processing_time": 80}).id("circles_cogs:ov/foundry/melt/dust_iron")
+  // fluid:blazinghot:molten_gold: gold dust melts to one ingot of molten gold (an ore gives two dusts, so this stays under the ore melt)
+  event.custom({"type": "create:mixing", "ingredients": [{"item": "neovitae:gold_dust"}], "results": [{"id": "blazinghot:molten_gold", "amount": 90}], "heat_requirement": "heated", "processing_time": 80}).id("circles_cogs:ov/foundry/melt/dust_gold")
+  // fluid:blazinghot:molten_copper: copper dust melts to one ingot of molten copper (an ore gives two dusts, so this stays under the ore melt)
+  event.custom({"type": "create:mixing", "ingredients": [{"item": "neovitae:copper_dust"}], "results": [{"id": "blazinghot:molten_copper", "amount": 90}], "heat_requirement": "heated", "processing_time": 80}).id("circles_cogs:ov/foundry/melt/dust_copper")
+  // fluid:create_thaumaturgy:liquid_quicksilver: the two liquid quicksilvers are the same thing
+  event.custom({"type": "create:mixing", "ingredients": [{"type": "neoforge:single", "fluid": "thaumaturgicwonders:quicksilver", "amount": 100}], "results": [{"id": "create_thaumaturgy:liquid_quicksilver", "amount": 100}], "processing_time": 40}).id("circles_cogs:ov/foundry/convert/quicksilver_to_thaumaturgy")
+  // fluid:thaumaturgicwonders:quicksilver: the two liquid quicksilvers are the same thing
+  event.custom({"type": "create:mixing", "ingredients": [{"type": "neoforge:single", "fluid": "create_thaumaturgy:liquid_quicksilver", "amount": 100}], "results": [{"id": "thaumaturgicwonders:quicksilver", "amount": 100}], "processing_time": 40}).id("circles_cogs:ov/foundry/convert/quicksilver_to_wonders")
+  // fluid:mechanical_botany:blood: the two bloods are the same thing
+  event.custom({"type": "create:mixing", "ingredients": [{"type": "neoforge:single", "fluid": "biomesoplenty:blood", "amount": 100}], "results": [{"id": "mechanical_botany:blood", "amount": 100}], "processing_time": 40}).id("circles_cogs:ov/foundry/convert/blood_to_botany")
+  // fluid:biomesoplenty:blood: the two bloods are the same thing
+  event.custom({"type": "create:mixing", "ingredients": [{"type": "neoforge:single", "fluid": "mechanical_botany:blood", "amount": 100}], "results": [{"id": "biomesoplenty:blood", "amount": 100}], "processing_time": 40}).id("circles_cogs:ov/foundry/convert/blood_to_bop")
+  // fluid:estrogen:molten_slime: both slimes hold one slimeball per 100 and 500 mB
+  event.custom({"type": "create:mixing", "ingredients": [{"type": "neoforge:single", "fluid": "create_things_and_misc:slime", "amount": 100}], "results": [{"id": "estrogen:molten_slime", "amount": 500}], "processing_time": 40}).id("circles_cogs:ov/foundry/convert/slime_to_estrogen")
+  // fluid:create_things_and_misc:slime: both slimes hold one slimeball per 100 and 500 mB
+  event.custom({"type": "create:mixing", "ingredients": [{"type": "neoforge:single", "fluid": "estrogen:molten_slime", "amount": 500}], "results": [{"id": "create_things_and_misc:slime", "amount": 100}], "processing_time": 40}).id("circles_cogs:ov/foundry/convert/slime_to_things")
+  // fluid:sophisticatedcore:xp_still: liquid experience: 1 mB per point here, 20 mB per point in the c:experience fluids
+  event.custom({"type": "create:mixing", "ingredients": [{"type": "neoforge:single", "fluid": "create_enchantment_industry:experience", "amount": 50}], "results": [{"id": "sophisticatedcore:xp_still", "amount": 1000}], "processing_time": 40}).id("circles_cogs:ov/foundry/convert/experience_to_c")
+  // fluid:create_enchantment_industry:experience: liquid experience: 1 mB per point here, 20 mB per point in the c:experience fluids
+  event.custom({"type": "create:mixing", "ingredients": [{"type": "neoforge:tag", "tag": "c:experience", "amount": 1000}], "results": [{"id": "create_enchantment_industry:experience", "amount": 50}], "processing_time": 40}).id("circles_cogs:ov/foundry/convert/experience_to_cei")
+  // thaumaturge:quicksilver: liquid quicksilver presses back into quicksilver
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "create_thaumaturgy:liquid_quicksilver", "amount": 100}], "results": [{"id": "thaumaturge:quicksilver"}]}).id("circles_cogs:ov/foundry/cast/quicksilver")
+  // minecraft:slime_ball: liquid slime presses back into a slimeball
+  event.custom({"type": "create:compacting", "ingredients": [{"type": "neoforge:single", "fluid": "create_things_and_misc:slime", "amount": 100}], "results": [{"id": "minecraft:slime_ball"}]}).id("circles_cogs:ov/foundry/cast/slime_ball_things")
 })
