@@ -12,7 +12,7 @@
 		{
 			id: "12F01390B9391F2B"
 			x: 0.0d
-			y: -4.1160000000000005d
+			y: -3.0d
 			width: 7.82d
 			height: 1.6150000000000002d
 			rotation: 0.0d
@@ -32,7 +32,7 @@
 		{
 			id: "18561208B9B73E6F"
 			x: 0.0d
-			y: -4.1160000000000005d
+			y: -3.0d
 			width: 4.42d
 			height: 0.765d
 			rotation: 0.0d
@@ -52,7 +52,7 @@
 		{
 			id: "09BD076B8E1A4FFC"
 			x: 0.0d
-			y: -2.8585000000000003d
+			y: -1.7425d
 			width: 8.25d
 			height: 0.45d
 			rotation: 0.0d
@@ -71,7 +71,7 @@
 		}
 		{
 			id: "7EC0A949D389D0F6"
-			x: -5.483128d
+			x: -2.741564d
 			y: 5.553693d
 			width: 1.65d
 			height: 1.65d
@@ -91,8 +91,8 @@
 		}
 		{
 			id: "41F9296B9FB7ED54"
-			x: -7.527585d
-			y: 9.738337d
+			x: -3.7637924999999997d
+			y: 7.646015d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -111,8 +111,8 @@
 		}
 		{
 			id: "35D805946ACBA342"
-			x: 1.800309d
-			y: 4.07691d
+			x: 0.9001544999999997d
+			y: 4.8153015d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -131,8 +131,8 @@
 		}
 		{
 			id: "7FE54A0D53BAEEF9"
-			x: -0.621708d
-			y: 1.376734d
+			x: -0.31085399999999996d
+			y: 3.4652135d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -151,8 +151,8 @@
 		}
 		{
 			id: "2A90BC71155B1BD2"
-			x: 5.924731d
-			y: 8.845539d
+			x: 2.9623655d
+			y: 7.199616000000001d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -171,8 +171,8 @@
 		}
 		{
 			id: "2F583F95481B7E68"
-			x: 4.03736d
-			y: 12.553744d
+			x: 2.0186800000000003d
+			y: 9.0537185d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -191,8 +191,8 @@
 		}
 		{
 			id: "035C68D82F08FE3A"
-			x: 9.94958d
-			y: 8.210443d
+			x: 4.974789999999999d
+			y: 6.882068d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -211,8 +211,8 @@
 		}
 		{
 			id: "364D78B1C2C1D8CC"
-			x: 8.561393d
-			y: 12.295355d
+			x: 4.2806964999999995d
+			y: 8.924524d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -231,8 +231,8 @@
 		}
 		{
 			id: "1008F88587A46C86"
-			x: 2.664108d
-			y: -0.160345d
+			x: 1.3320539999999998d
+			y: 2.696674d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -251,8 +251,8 @@
 		}
 		{
 			id: "6C2A419281CEE89B"
-			x: -6.226542d
-			y: 1.447903d
+			x: -3.1132709999999997d
+			y: 3.500798d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -271,8 +271,8 @@
 		}
 		{
 			id: "49EC4299107E61C5"
-			x: -3.582852d
-			y: 8.970169d
+			x: -1.791426d
+			y: 7.261931000000001d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -291,8 +291,8 @@
 		}
 		{
 			id: "40075D785A4942BA"
-			x: -9.557602d
-			y: 2.944923d
+			x: -4.778801d
+			y: 4.249308d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -311,8 +311,8 @@
 		}
 		{
 			id: "25D3FF35A20077C7"
-			x: -9.94958d
-			y: 6.685731d
+			x: -4.974789999999999d
+			y: 6.119712d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -331,8 +331,8 @@
 		}
 		{
 			id: "250F5BBCF53B1D1A"
-			x: 6.406397d
-			y: 1.819566d
+			x: 3.2031984999999996d
+			y: 3.6866295d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -351,8 +351,8 @@
 		}
 		{
 			id: "0BAA4992D59245F1"
-			x: 9.687466d
-			y: -0.575d
+			x: 4.843733d
+			y: 2.4893465d
 			width: 1.85d
 			height: 1.85d
 			rotation: 0.0d
@@ -375,7 +375,7 @@
 	quests: [
 		{
 			id: "1E699F82593F3B46"
-			x: -5.483128d
+			x: -2.741564d
 			y: 5.553693d
 			shape: "rsquare"
 			size: 1.15d
@@ -405,8 +405,8 @@
 		}
 		{
 			id: "00E9E39D7575BB2B"
-			x: -7.527585d
-			y: 9.738337d
+			x: -3.7637924999999997d
+			y: 7.646015d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["1E699F82593F3B46"]
@@ -440,8 +440,8 @@
 		}
 		{
 			id: "59E14F8DAAE8AFB8"
-			x: 1.800309d
-			y: 4.07691d
+			x: 0.9001544999999997d
+			y: 4.8153015d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["1E699F82593F3B46"]
@@ -467,8 +467,8 @@
 		}
 		{
 			id: "73C8B52C39DD0D65"
-			x: -0.621708d
-			y: 1.376734d
+			x: -0.31085399999999996d
+			y: 3.4652135d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["59E14F8DAAE8AFB8", "6E97D432B9EF30C7"]
@@ -502,8 +502,8 @@
 		}
 		{
 			id: "39C28ECF0CBEF360"
-			x: 5.924731d
-			y: 8.845539d
+			x: 2.9623655d
+			y: 7.199616000000001d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["59E14F8DAAE8AFB8", "6E97D432B9EF30C7"]
@@ -537,8 +537,8 @@
 		}
 		{
 			id: "19CAC6E88ED6AEAB"
-			x: 4.03736d
-			y: 12.553744d
+			x: 2.0186800000000003d
+			y: 9.0537185d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["39C28ECF0CBEF360"]
@@ -581,8 +581,8 @@
 		}
 		{
 			id: "59DAA8385110944D"
-			x: 9.94958d
-			y: 8.210443d
+			x: 4.974789999999999d
+			y: 6.882068d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["39C28ECF0CBEF360"]
@@ -616,8 +616,8 @@
 		}
 		{
 			id: "5C49C911CF42FA16"
-			x: 8.561393d
-			y: 12.295355d
+			x: 4.2806964999999995d
+			y: 8.924524d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["39C28ECF0CBEF360"]
@@ -651,8 +651,8 @@
 		}
 		{
 			id: "0026D9C610477C85"
-			x: 2.664108d
-			y: -0.160345d
+			x: 1.3320539999999998d
+			y: 2.696674d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["59E14F8DAAE8AFB8"]
@@ -678,8 +678,8 @@
 		}
 		{
 			id: "52CE3FF2F5B694A4"
-			x: -6.226542d
-			y: 1.447903d
+			x: -3.1132709999999997d
+			y: 3.500798d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["1E699F82593F3B46"]
@@ -713,8 +713,8 @@
 		}
 		{
 			id: "342FA59B413B53A9"
-			x: -3.582852d
-			y: 8.970169d
+			x: -1.791426d
+			y: 7.261931000000001d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["1E699F82593F3B46"]
@@ -774,8 +774,8 @@
 		}
 		{
 			id: "0B91AF2E08C60E25"
-			x: -9.557602d
-			y: 2.944923d
+			x: -4.778801d
+			y: 4.249308d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["1E699F82593F3B46"]
@@ -835,8 +835,8 @@
 		}
 		{
 			id: "73E4439ADB3794EE"
-			x: -9.94958d
-			y: 6.685731d
+			x: -4.974789999999999d
+			y: 6.119712d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["1E699F82593F3B46"]
@@ -896,8 +896,8 @@
 		}
 		{
 			id: "2307F7548082E6D9"
-			x: 6.406397d
-			y: 1.819566d
+			x: 3.2031984999999996d
+			y: 3.6866295d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["59E14F8DAAE8AFB8"]
@@ -928,8 +928,8 @@
 		}
 		{
 			id: "6F0D377610D7DB51"
-			x: 9.687466d
-			y: -0.575d
+			x: 4.843733d
+			y: 2.4893465d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["2307F7548082E6D9"]
