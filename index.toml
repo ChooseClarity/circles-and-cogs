@@ -21,6 +21,10 @@ file = "config/create-server.toml"
 hash = "0533ae17aaa61cc894811cea33e8da781f9df162e1e6f0993091e87604eeab94"
 
 [[files]]
+file = "config/easy_villagers-client.toml"
+hash = "c76d718bd989d9ff3266229eb6708a1e16788584a1d64b5dbaa8c64233e09d8e"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "7c12f48117cf7237616a2d5e0785cdf8db69cacad2150fdb0930fc0823a54e51"
 
