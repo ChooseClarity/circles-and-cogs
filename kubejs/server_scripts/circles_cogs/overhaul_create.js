@@ -87,11 +87,9 @@ ServerEvents.recipes(event => {
   // create:speedometer: Speedometer: pressed into a casing by hand
   event.remove({ id: 'create:crafting/kinetics/speedometer' })
   event.remove({ id: 'create:crafting/kinetics/speedometer_from_conversion' })
-  event.remove({ id: 'dndesires:crafting/multimeter_speed' })
   event.custom({"type": "create:item_application", "ingredients": [{"item": "create:andesite_casing"}, {"item": "minecraft:compass"}], "results": [{"id": "create:speedometer"}]}).id("circles_cogs:ov/create/clockwork/create_speedometer")
   // create:stressometer: Stressometer: a deployer rewires a speedometer
   event.remove({ id: 'create:crafting/kinetics/stressometer_from_conversion' })
-  event.remove({ id: 'dndesires:crafting/multimeter_stress' })
   event.custom({"type": "create:deploying", "ingredients": [{"item": "create:speedometer"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "create:stressometer"}]}).id("circles_cogs:ov/create/clockwork/create_stressometer")
   // create:cuckoo_clock: Cuckoo Clock: built on an assembly line: andesite casing on the belt, deployers fit clock, plank, then trimmed on a saw
   event.remove({ id: 'create:crafting/kinetics/cuckoo_clock' })

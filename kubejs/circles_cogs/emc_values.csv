@@ -444,7 +444,7 @@ automagia:under_rune,Runed Depthrock,16,judgement (rarity fallback)
 automagia:under_rune_beast,Runed Depthrock (Beast),16,judgement (rarity fallback)
 automagia:under_rune_rock,Runed Depthrock (Rock),1,judgement (raw material)
 automagia:undermind,Undermind,16,judgement (rarity fallback)
-automagia:unseen_scribe,Unseen Scribe,392,recipe: automagia:arcane/unseen_scribe
+automagia:unseen_scribe,Unseen Scribe,392,recipe: circles_cogs:ov/fixes/scribing/automagia_arcane_unseen_scribe
 automagia:vis_reader,Vis Reader,881,recipe: automagia:arcane/vis_reader
 automagia:vishroom_soup_bucket,Bucket of Vishroom Soup,1024,judgement (loop with no entry)
 automagia:vishroom_stew,Vishroom Stew,138,recipe: automagia:arcane/vishroom_stew
@@ -24308,7 +24308,7 @@ thaumaturgicbases:ukulele_buffing,Ukulele of Buffing,4601,recipe: thaumaturgicba
 thaumaturgicbases:ukulele_calming,Ukulele of Calming,8556,recipe: thaumaturgicbases:infusion/ukulele_calming
 thaumaturgicbases:ukulele_confusion,Ukulele of Confusion,10803,recipe: thaumaturgicbases:infusion/ukulele_confusion
 thaumaturgicbases:ukulele_growth,Ukulele of Growth,17732,recipe: thaumaturgicbases:infusion/ukulele_growth
-thaumaturgicbases:ukulele_knowledge,Ukulele of Knowledge,3162,recipe: thaumaturgicbases:infusion/ukulele_knowledge
+thaumaturgicbases:ukulele_knowledge,Ukulele of Knowledge,3162,recipe: circles_cogs:ov/fixes/scribing/thaumaturgicbases_infusion_ukulele_knowledge
 thaumaturgicbases:ukulele_lightning,Ukulele of Lightning,7929,recipe: thaumaturgicbases:infusion/ukulele_lightning
 thaumaturgicbases:ukulele_love,Ukulele of Love,22456,recipe: thaumaturgicbases:infusion/ukulele_love
 thaumaturgicbases:ukulele_resistance,Ukulele of Resistance,78345,recipe: thaumaturgicbases:infusion/ukulele_resistance
@@ -24495,7 +24495,7 @@ thaumaturgicexploration:staff_rod_necromancer,Necromancer's Staff Core,21654,rec
 thaumaturgicexploration:staff_rod_transmutative,Transmutative Staff Core,17181,recipe: thaumaturgicexploration:arcane/staff_rod_transmutative
 thaumaturgicexploration:talisman_food,Talisman of Nourishment,8452,recipe: thaumaturgicexploration:infusion/talisman_food
 thaumaturgicexploration:tentacle_ring,Ring of the Taintacle,1558,recipe: thaumaturgicexploration:infusion/tentacle_ring
-thaumaturgicexploration:think_tank,Think Tank,51443,recipe: thaumaturgicexploration:infusion/think_tank
+thaumaturgicexploration:think_tank,Think Tank,51443,recipe: circles_cogs:ov/fixes/scribing/thaumaturgicexploration_infusion_think_tank
 thaumaturgicexploration:trash_jar,Jar of Oblivion,1636,recipe: thaumaturgicexploration:infusion/trash_jar
 thaumaturgicexploration:wand_cap_mechanist,Mechanist's Cap,2008,recipe: thaumaturgicexploration:infusion/wand_cap_mechanist
 thaumaturgicexploration:wand_cap_mechanist_inert,Inert Mechanist's Cap,1080,recipe: thaumaturgicexploration:arcane/wand_cap_mechanist_inert
@@ -24546,7 +24546,7 @@ thaumaturgictinkerer:fire_terra,Imbued Fire (Terra),300,recipe: thaumaturgictink
 thaumaturgictinkerer:gas_remover,Fume Dissipator,3296,recipe: thaumaturgictinkerer:arcane/gas_remover
 thaumaturgictinkerer:gaseous_light,Gaseous Light,544,recipe: thaumaturgictinkerer:crucible/gaseous_light
 thaumaturgictinkerer:gaseous_shadow,Gaseous Shadow,544,recipe: thaumaturgictinkerer:crucible/gaseous_shadow
-thaumaturgictinkerer:glyph_tablet,Reconstructed Tablet,79083,recipe: thaumaturgictinkerer:infusion/glyph_tablet
+thaumaturgictinkerer:glyph_tablet,Reconstructed Tablet,79083,recipe: circles_cogs:ov/fixes/scribing/thaumaturgictinkerer_infusion_glyph_tablet
 thaumaturgictinkerer:ichor,Ichor,19008,recipe: thaumaturgictinkerer:infusion/ichor
 thaumaturgictinkerer:ichor_cloth,Ichorcloth,27476,recipe: thaumaturgictinkerer:arcane/ichor_cloth
 thaumaturgictinkerer:ichor_pouch,Ichor Pouch,81172,recipe: thaumaturgictinkerer:infusion/ichor_pouch

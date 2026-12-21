@@ -178,7 +178,6 @@ ServerEvents.recipes(event => {
   // thaumaturge:scribing_tools: Scribing Tools: made at the arcane workbench
   event.remove({ id: 'thaumaturge:scribing_tools' })
   event.remove({ id: 'thaumaturge:scribing_tools_alt' })
-  event.remove({ id: 'thaumaturge:scribing_tools_refill' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:ordo", "amount": 1}, {"aspect": "thaumaturge:ignis", "amount": 1}, {"aspect": "thaumaturge:aer", "amount": 1}], "key": {"A": {"item": "thaumaturge:phial"}, "B": {"tag": "c:dyes/black"}, "C": {"tag": "c:feathers"}}, "pattern": ["AB", "C "], "research": {"entry": "thaumaturge:research"}, "result": {"id": "thaumaturge:scribing_tools", "count": 1}, "vis": 15}).id("circles_cogs:ov/magic/arcana/thaumaturge_scribing_tools")
   // thaumaturge:phial: Phial: made at the arcane workbench
   event.remove({ id: 'thaumaturge:phial' })
@@ -238,7 +237,6 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'thaumaturgicbases:eldritch_ark' })
   event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:praecantatio", "amount": 20}, {"aspect": "thaumaturge:cognitio", "amount": 10}, {"aspect": "thaumaturge:ordo", "amount": 10}], "catalyst": {"item": "thaumaturge:crystal_ordo"}, "components": [{"tag": "c:nuggets/gold"}, {"tag": "c:nuggets/gold"}, {"tag": "c:nuggets/gold"}, {"tag": "c:nuggets/gold"}, {"tag": "c:obsidians"}, {"tag": "c:obsidians"}, {"tag": "c:obsidians"}, {"tag": "c:obsidians"}], "instability": 5, "research": {"entry": "circles_cogs:ov_arcana_inf"}, "result": {"id": "thaumaturgicbases:eldritch_ark", "count": 4}}).id("circles_cogs:ov/magic/arcana/thaumaturgicbases_eldritch_ark")
   // thaumaturgictinkerer:infused_inkwell: Infused Scribing Tools: infused on the infusion altar
-  event.remove({ id: 'thaumaturgictinkerer:infused_inkwell_refill' })
   event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:praecantatio", "amount": 20}, {"aspect": "thaumaturge:cognitio", "amount": 10}, {"aspect": "thaumaturge:ordo", "amount": 10}], "catalyst": {"item": "thaumaturgictinkerer:infused_inkwell"}, "components": [{"item": "minecraft:ink_sac"}, {"item": "minecraft:ink_sac"}, {"item": "minecraft:ink_sac"}, {"item": "minecraft:ink_sac"}, {"item": "minecraft:ink_sac"}, {"item": "minecraft:ink_sac"}, {"item": "minecraft:ink_sac"}, {"item": "minecraft:ink_sac"}], "instability": 5, "research": {"entry": "circles_cogs:ov_arcana_inf"}, "result": {"id": "thaumaturgictinkerer:infused_inkwell", "count": 1}}).id("circles_cogs:ov/magic/arcana/thaumaturgictinkerer_infused_inkwell")
   // thaumaturgictinkerer:dark_quartz: Smokey Quartz: infused on the infusion altar
   event.remove({ id: 'thaumaturgictinkerer:dark_quartz' })
@@ -747,14 +745,6 @@ ServerEvents.recipes(event => {
   event.custom({"type": "botania:elven_trade", "ingredients": [{"tag": "botania:terrasteel_ingots"}, {"item": "botania:aura_ring"}], "output": [{"id": "botania:aura_ring_greater", "count": 1}]}).id("circles_cogs:ov/magic/botany/botania_aura_ring_greater")
   // botania:flight_tiara: Flügel Tiara: fused on the terrestrial agglomeration plate
   event.remove({ id: 'botania:flighttiara_0' })
-  event.remove({ id: 'botania:flighttiara_1' })
-  event.remove({ id: 'botania:flighttiara_2' })
-  event.remove({ id: 'botania:flighttiara_3' })
-  event.remove({ id: 'botania:flighttiara_4' })
-  event.remove({ id: 'botania:flighttiara_5' })
-  event.remove({ id: 'botania:flighttiara_6' })
-  event.remove({ id: 'botania:flighttiara_7' })
-  event.remove({ id: 'botania:flighttiara_8' })
   event.custom({"type": "botania:terra_plate", "ingredients": [{"item": "botania:life_essence"}, {"item": "botania:life_essence"}, {"item": "botania:life_essence"}, {"item": "botania:life_essence"}, {"tag": "botania:elementium_ingots"}, {"tag": "botania:elementium_ingots"}, {"item": "minecraft:feather"}, {"item": "minecraft:feather"}, {"tag": "botania:ender_essence_or_air"}], "mana": 150000, "result": {"id": "botania:flight_tiara", "count": 1}}).id("circles_cogs:ov/magic/botany/botania_flight_tiara")
   // botania:super_travel_belt: Globetrotter's Sash: traded through the elven gateway
   event.remove({ id: 'botania:super_travel_belt' })
@@ -962,10 +952,6 @@ ServerEvents.recipes(event => {
   event.custom({"type": "botania:terra_plate", "ingredients": [{"tag": "botania:petals/yellow"}, {"tag": "botania:petals/yellow"}, {"tag": "botania:petals/yellow"}, {"tag": "botania:petals/yellow"}, {"tag": "botania:petals/yellow"}, {"tag": "botania:petals/yellow"}, {"tag": "botania:petals/yellow"}, {"tag": "botania:petals/yellow"}, {"item": "extrabotany:spirit_fragment"}], "mana": 150000, "result": {"id": "extrabotany:super_crown", "count": 1}}).id("circles_cogs:ov/magic/botany/extrabotany_super_crown")
   // extrabotany:core_of_the_void: Core of The Void: fused on the terrestrial agglomeration plate
   event.remove({ id: 'extrabotany:core_of_the_void' })
-  event.remove({ id: 'extrabotany:core_of_the_void_flandre' })
-  event.remove({ id: 'extrabotany:core_of_the_void_jim' })
-  event.remove({ id: 'extrabotany:core_of_the_void_rainbow' })
-  event.remove({ id: 'extrabotany:core_of_the_void_steampunk' })
   event.custom({"type": "botania:terra_plate", "ingredients": [{"item": "botania:sunny_quartz"}, {"item": "botania:sunny_quartz"}, {"item": "botania:sunny_quartz"}, {"item": "botania:sunny_quartz"}, {"item": "botania:sunny_quartz"}, {"item": "botania:sunny_quartz"}, {"item": "botania:sunny_quartz"}, {"tag": "extrabotany:orichalcos_ingots"}, {"item": "extrabotany:empty_core_of_the_void"}], "mana": 150000, "result": {"id": "extrabotany:core_of_the_void", "count": 1}}).id("circles_cogs:ov/magic/botany/extrabotany_core_of_the_void")
   // extrabotany:dimension_catalyst: Dimension Catalyst: fused on the terrestrial agglomeration plate
   event.remove({ id: 'extrabotany:dimension_catalyst' })
@@ -1165,7 +1151,6 @@ ServerEvents.recipes(event => {
   // witchery:eternal_catalyst: the eternal catalyst is bound in a full chalk circle with a nether star and attuned stones
   event.remove({ id: 'witchery:eternal_catalyst' })
   event.remove({ id: 'witchery:eternal_catalyst_1' })
-  event.remove({ id: 'witchery:eternal_catalyst_2' })
   event.custom({"type": "witchery:ritual", "altar_power": 6000, "block_mapping": {"G": "witchery:golden_ritual_chalk", "M": "witchery:ritual_chalk"}, "pattern": ["___MMMMM___", "__M_____M__", "_M_______M_", "M_________M", "M_________M", "M____G____M", "M_________M", "M_________M", "_M_______M_", "__M_____M__", "___MMMMM___"], "ritual_events": [{"type": "witchery:consume_items", "items": [{"item": {"item": "minecraft:nether_star"}}, {"item": {"item": "witchery:attuned_stone"}}, {"item": {"item": "witchery:attuned_stone"}}, {"item": {"item": "witchery:attuned_stone"}}, {"item": {"item": "witchery:attuned_stone"}}]}, {"type": "witchery:particle_sphere_inward", "particle": {"type": "minecraft:dust", "color": [0.8, 0.3, 0.9], "scale": 1.0}, "time": 80}, {"type": "witchery:play_sound", "pitch": 0.9, "sound": "minecraft:block.enchantment_table.use"}, {"type": "witchery:summon_item", "items": [{"count": 1, "id": "witchery:eternal_catalyst"}]}]}).id("circles_cogs:ov/magic/witchcraft/eternal_catalyst_ritual")
   // masterfulbotany:mana_infuser: the mana infuser is woven in a rune ritual of the four seasons around a mana pool
   event.remove({ id: 'masterfulbotany:mana_infuser' })

@@ -123,7 +123,6 @@ ServerEvents.recipes(event => {
   event.custom({"type": "create:deploying", "ingredients": [{"item": "create_connected:inventory_access_port"}, {"item": "create_connected:inventory_access_port"}], "results": [{"id": "create_connected:inventory_bridge"}]}).id("circles_cogs:ov/handmade/handmade_inventory_bridge")
   // create_connected:kinetic_battery: Kinetic Battery: a brass casing on the belt; deployers fit a precision mechanism, iron sheet and redstone
   event.remove({ id: 'create_connected:crafting/kinetics/kinetic_battery' })
-  event.remove({ id: 'create_connected:crafting/kinetics/kinetic_battery_discharge' })
   event.remove({ id: 'create_connected:crafting/kinetics/kinetic_battery_from_charged' })
   event.custom({"type": "create:sequenced_assembly", "ingredient": {"item": "create:brass_casing"}, "loops": 1, "results": [{"id": "create_connected:kinetic_battery", "count": 8}], "sequence": [{"type": "create:deploying", "ingredients": [{"item": "create:brass_casing"}, {"tag": "c:dusts/redstone"}], "results": [{"id": "create:brass_casing"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:brass_casing"}, {"item": "create:precision_mechanism"}], "results": [{"id": "create:brass_casing"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:brass_casing"}, {"tag": "c:plates/iron"}], "results": [{"id": "create:brass_casing"}]}, {"type": "create:deploying", "ingredients": [{"item": "create:brass_casing"}, {"tag": "c:plates/iron"}], "results": [{"id": "create:brass_casing"}]}, {"type": "create:pressing", "ingredients": [{"item": "create:brass_casing"}], "results": [{"id": "create:brass_casing"}]}], "transitional_item": {"id": "create:brass_casing"}}).id("circles_cogs:ov/handmade/handmade_kinetic_battery")
   // create_pattern_schematics:empty_pattern_schematic: Empty Pattern Schematic: a deployer inks an empty schematic pink
@@ -1274,6 +1273,10 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'sophisticatedstorage:stack_upgrade_tier_3' })
   event.remove({ id: 'sophisticatedstorage:storage_stack_upgrade_tier_3_from_backpack_stack_upgrade_tier_2' })
   event.custom({"type": "create:compacting", "ingredients": [{"tag": "c:plates/gold"}, {"tag": "c:plates/gold"}, {"tag": "c:plates/gold"}, {"tag": "c:plates/gold"}, {"tag": "c:plates/gold"}, {"tag": "c:plates/gold"}, {"item": "sophisticatedstorage:stack_upgrade_tier_2"}, {"item": "kubejs:mana_gear"}, {"item": "kubejs:mana_gear"}, {"item": "create:precision_mechanism"}], "results": [{"id": "sophisticatedstorage:stack_upgrade_tier_3"}]}).id("circles_cogs:ov/handmade/handmade_stack_upgrade_tier_3")
+  // chipped:brown_mushroom_cluster: Brown Mushroom Cluster: three brown mushrooms pressed into a cluster
+  event.custom({"type": "minecraft:crafting_shapeless", "ingredients": [{"item": "minecraft:brown_mushroom"}, {"item": "minecraft:brown_mushroom"}, {"item": "minecraft:brown_mushroom"}], "result": {"id": "chipped:brown_mushroom_cluster", "count": 1}}).id("circles_cogs:ov/handmade/handmade_brown_mushroom_cluster")
+  // chipped:red_mushroom_cluster: Red Mushroom Cluster: three red mushrooms pressed into a cluster
+  event.custom({"type": "minecraft:crafting_shapeless", "ingredients": [{"item": "minecraft:red_mushroom"}, {"item": "minecraft:red_mushroom"}, {"item": "minecraft:red_mushroom"}], "result": {"id": "chipped:red_mushroom_cluster", "count": 1}}).id("circles_cogs:ov/handmade/handmade_red_mushroom_cluster")
   // thaumaturge:plate_thaumium: Thaumium Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)
   event.remove({ id: 'thaumaturge:plate_thaumium' })
   // thaumaturge:plate_void: Void Metal Plate: pressed from an ingot in the mechanical press only (no more 3-ingot crafting)
