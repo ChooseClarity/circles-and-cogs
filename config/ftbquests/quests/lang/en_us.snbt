@@ -136,6 +136,9 @@
 	quest.7B13204011EF26DF.title: "&c&lBlaze Rods"
 	quest.7B13204011EF26DF.quest_subtitle: "Kill a few, catch one later"
 	quest.7B13204011EF26DF.quest_desc: ["Blazes drop their rods when they die. Rods are used for brewing, for blaze powder, and for a good deal of later work.", "Bring back a few rods, and remember where the spawner is. &lThe dead stir&r when you come home with them, so have your walls ready.", "", "&8Shield path"]
+	quest.49EF801F708C6408.title: "&6Order: Cobblestone"
+	quest.49EF801F708C6408.quest_subtitle: "The endless hole"
+	quest.49EF801F708C6408.quest_desc: ["Lava and water make cobblestone where they meet, and they never run out. Leave a one block gap between the two, and stone fills it every time you clear it.", "A &emechanical drill&r clears it for you. Three andesite alloy and an iron ingot compacted in a basin make the drill head, and the head goes on a placed andesite casing. Point the drill at the gap, turn it with your water wheel, and run a belt underneath to carry the stone away.", "Hand the cobblestone in whenever you like. The order keeps count, and it is used up.", "&7This order is an extra, but keep the drill. Several later orders start with cobblestone.", "", "&8Hammer path"]
 	chapter.189DA44C5719A9D9.title: "&cI&r - Hot Metal"
 	chapter.189DA44C5719A9D9.chapter_subtitle: ["Six nuggets are not enough. Somewhere there is a better way."]
 	image.181C7295329A61FA.title: "&cI&r - Hot Metal"
@@ -179,6 +182,9 @@
 	quest.2EA51298F9624C12.quest_desc: ["Raw gold melts the same way as iron. Gold goes into the thaumometer, the wrench, and the finer mechanisms of the engineers, so start a supply now.", "&7Red sand washed by a fan sometimes gives gold nuggets.", "", "&8Hammer path"]
 	quest.090F6CE071D42231.quest_subtitle: "Half of brass"
 	quest.090F6CE071D42231.quest_desc: ["Zinc ore sits deep in the stone of the overworld, often in large veins. Mine it, melt the raw zinc, and cast it like any other metal.", "Copper and zinc together become brass, and brass is where the engineers go next.", "", "&8Hammer path"]
+	quest.26B83CCD2A4E363A.title: "&6Order: Washed Iron"
+	quest.26B83CCD2A4E363A.quest_subtitle: "Iron out of gravel"
+	quest.26B83CCD2A4E363A.quest_desc: ["Gravel has a little iron in it. Grind cobblestone into gravel in a millstone, then drop the gravel in the wind of a fan that blows through water. About one piece in eight leaves an iron nugget behind, and one in four leaves flint.", "A fan washes everything in its wind at the same time, so let the gravel pile up. The millstone is the slow part, and a second one doubles the rate.", "Hand the nuggets in as you get them. They are used up.", "&7Nobody can tell washed iron from the other kind. You would know, though.", "&7This order is an extra. The same machine makes andesite in Chapter III.", "", "&8Hammer path"]
 	chapter.6CC61508DABEEEB6.title: "&eII&r - The Spark"
 	chapter.6CC61508DABEEEB6.chapter_subtitle: ["Learn to see what things are made of, and teach a cog something new."]
 	image.39CEC13C4443D709.title: "&eII&r - The Spark"
@@ -277,6 +283,9 @@
 	quest.503A71163D7B23D3.title: "&e&lThe Arcane Cog"
 	quest.503A71163D7B23D3.quest_subtitle: "Opens Chapter III"
 	quest.503A71163D7B23D3.quest_desc: ["Research &dThe Arcane Cog&r. Two cogwheels and a pinch of salis mundus make two arcane cogs at the workbench, and four cogwheels and a pinch of salis make four in a &lheated mixer&r.", "{image:kubejs:textures/item/arcane_cog.png width:40 height:40 align:center}", "Arcane cogs are the two crafts joined in one part, and the machines of the next chapters ask for them again and again.", "&lChapter III opens&r, and the dead stir again.", "", "&8Braid path"]
+	quest.33E31AB6AE51D960.title: "&6Order: Andesite Casing"
+	quest.33E31AB6AE51D960.quest_subtitle: "Your hands are free"
+	quest.33E31AB6AE51D960.quest_desc: ["You have been pressing alloy onto logs by hand since the prologue. A deployer does the same thing, and it does not get bored.", "Run a belt past a saw and then under a deployer. The saw strips each log, and a deployer holding andesite alloy turns the stripped log into casing as it passes. Hand the deployer a stack of alloy and it uses them one at a time. Each log also sheds a strip of bark, which rides off the end with the casing.", "Almost everything built by applying a part to a casing can be made on a line like this one.", "&7This order is an extra. Hand the casing in as you go, and it is used up.", "", "&8Hammer path"]
 	chapter.414A3816CDB37221.title: "&bIII&r - Moving Parts"
 	chapter.414A3816CDB37221.chapter_subtitle: ["Hands, belts, and blocks that move. Teach the base to run without you."]
 	image.02678985AB3E59BD.title: "&bIII&r - Moving Parts"
@@ -348,6 +357,9 @@
 	quest.7F9D239C6511E2E7.title: "&6&lOrder: Andesite Alloy"
 	quest.7F9D239C6511E2E7.quest_subtitle: "Nine cobblestone to an alloy"
 	quest.7F9D239C6511E2E7.quest_desc: ["Andesite alloy can be made from cobblestone and lava alone, with no mining. Each step feeds the next:", "&61.&r A drill facing a cobblestone generator. &62.&r A millstone, to grind the cobblestone into gravel. &63.&r A fan blowing through water, to wash the gravel into flint and iron nuggets.", "&64.&r A press over a basin, which packs two flint, one unwashed gravel, and 100 mB of lava into andesite. &65.&r A mixer, for one andesite and one iron nugget.", "About nine cobblestone make one alloy. Send eight pieces of gravel in nine to the fan and keep the last for the press. Milling is the slow step, so run two or three millstones side by side.", "Set a filter on each funnel, so flint and nuggets go where they belong. Keep the line when the order is done. Nearly every machine you build from here on needs its alloy.", "", "&8Hammer path"]
+	quest.4855B9E1BC87B00D.title: "&eOrder: Iron from Wheat"
+	quest.4855B9E1BC87B00D.quest_subtitle: "A field that rusts"
+	quest.4855B9E1BC87B00D.quest_desc: ["Research &dMetalleat&r in the Thaumaturgic Bases tab. Wheat seeds in a crucible of metallum, ordo, and victus come out as seeds that grow iron.", "Metalleat grows on farmland like wheat, and a ripe plant gives about two iron nuggets. Put a row of harvesters on a gantry, a piston, or a bearing, and sweep the field. A harvester replants what it cuts.", "Unload the nuggets through a portable storage interface and send them to the Task Screen. Lazullia, Lucrite, and Redlon grow lapis, gold, and redstone the same way.", "&7This order is an extra.", "", "&8Braid path"]
 	chapter.4852E0662ED79999.title: "&aIV&r - Brass and Runes"
 	chapter.4852E0662ED79999.chapter_subtitle: ["Finer gears, carved runes, a wand of your own, and a door that leads up."]
 	image.284A3CC8355BA765.title: "&aIV&r - Brass and Runes"
@@ -429,6 +441,9 @@
 	quest.292F88B4B968C5EF.title: "&e&lOrder: Alumentum"
 	quest.292F88B4B968C5EF.quest_subtitle: "The crucible stirs itself"
 	quest.292F88B4B968C5EF.quest_desc: ["A &dPressure Crucible&r brews one crucible recipe over and over. Write the recipe onto an Arcane Formula at your own crucible, then right click the vat with the formula.", "Alumentum suits it well. Coal or charcoal in the smeltery gives ignis and potentia, and the last order left you most of the perditio. A little more cobblestone makes up the rest. Pipe water in, run tubes from the three jars, light burners underneath, and let a funnel drop in the coal.", "The vat makes flux goo as it works, and it bursts if the goo has nowhere to go. A Relief Valve or a pump keeps it safe.", "Alumentum also superheats a blaze burner for two minutes, and Chapter V needs a great deal of superheat.", "&7Hold W over the Pressure Crucible in JEI. Its scenes show the formula, the vat, and the goo.", "", "&8Braid path"]
+	quest.161F55E56B598090.title: "&6&lOrder: Precision Mechanisms"
+	quest.161F55E56B598090.quest_subtitle: "A line that feeds itself"
+	quest.161F55E56B598090.quest_desc: ["One mechanism is easy. Sixteen need about a hundred cogwheels, a hundred large cogwheels, and as much mana powder and iron, which is the point.", "Make the parts on lines of their own. A deployer holding planks turns shafts into cogwheels, and a second one turns cogwheels into large cogwheels. Funnels then keep each deployer on the main line stocked from a chest.", "Send unfinished mechanisms round in a loop, and use a filter to let only the finished ones and the scrap out. Set another filter on the Task Screen's funnel, so the scrap goes back to a chest.", "&7Most of the good machines from here on need these. Leave the line running.", "", "&8Hammer path"]
 	chapter.28ADAC296A80D5B9.title: "&bV&r - Steel and Sky"
 	chapter.28ADAC296A80D5B9.chapter_subtitle: ["A hotter fire, harder metal, and somewhere to go that is not on any map."]
 	image.57AFE38C3228E66C.title: "&bV&r - Steel and Sky"
@@ -479,6 +494,9 @@
 	quest.19D40E27EB440236.title: "&bThe Dream World"
 	quest.19D40E27EB440236.quest_subtitle: "Sleep, differently"
 	quest.19D40E27EB440236.quest_desc: ["Sleep with the right charms and you wake up somewhere else. The witches know which charms. Bring something back with you.", "", "&8Compass path"]
+	quest.49FA2AD0D7CB7041.title: "&6&lOrder: Steel by Parcel"
+	quest.49FA2AD0D7CB7041.quest_subtitle: "The frogs have it"
+	quest.49FA2AD0D7CB7041.quest_desc: ["Steel is hot, loud work, so build the foundry away from the house and have the steel sent over.", "A &epackager&r on the foundry's vault boxes the ingots up. A &efrogport&r beside it throws each parcel onto a chain conveyor, and a frogport at home catches the ones with its address. A second packager opens them into a chest, and a funnel feeds the Task Screen.", "Superheat is the costly part. Alumentum from your Pressure Crucible keeps a burner blue for two minutes, and a funnel can feed it to the burner.", "Chain conveyors take as many stops as you like. Give each workshop its own address and the whole base can share one line.", "", "&8Hammer path"]
 	chapter.4636AF899AA1C3D9.title: "&7VI&r - Artillery and Industry"
 	chapter.4636AF899AA1C3D9.chapter_subtitle: ["Bigger guns, bigger engines, and power that travels down a wire."]
 	image.39D9314C3E8E2DA6.title: "&7VI&r - Artillery and Industry"
