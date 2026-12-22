@@ -548,6 +548,14 @@
 	quest.0692615C409DF7CE.title: "&6Easier Roads IV"
 	quest.0692615C409DF7CE.quest_subtitle: "Put the sandpaper down"
 	quest.0692615C409DF7CE.quest_desc: ["An energiser polishes rose quartz. Run a belt of it underneath, and nobody has to rub a stone with paper again.", "", "&8Hammer path"]
+	quest.428108F7CCBA82EF.title: "&6Better Magnets"
+	quest.428108F7CCBA82EF.quest_subtitle: "Twice the power, not twice the work"
+	quest.428108F7CCBA82EF.quest_desc: ["Magnetite is the weakest magnet there is. Swap the blocks around a generator for redstone magnets and the output doubles. Layered magnets double it again.", "Four coils ringed by 48 blocks at 64 RPM give about 175 FE a tick with magnetite, 360 with redstone magnets, and 720 with layered ones. The layered set only takes twice the stress of the magnetite, for four times the power.", "", "&8Hammer path"]
+	quest.52CDAB4850D4687E.quest_subtitle: "A generator worth its boiler"
+	quest.52CDAB4850D4687E.quest_desc: ["Overcharged gold and an overcharged diamond around magnetite, with a precision mechanism underneath, make two blocks of fluxuated magnetite.", "The same generator now gives about 1,440 FE a tick and takes 30,720 stress. That is eight times the power of plain magnetite for a little over three times the stress. &eTwo Million Volts&r takes just over a minute at that rate.", "", "&8Hammer path"]
+	quest.6EA66E67BDCE2290.title: "&6A Bigger Boiler"
+	quest.6EA66E67BDCE2290.quest_subtitle: "Every engine on one shaft"
+	quest.6EA66E67BDCE2290.quest_desc: ["One boiler can carry many engines. Make it wider and taller, put more burners underneath, and pump in more water. Look at the tank through goggles and it tells you which of the three is holding it back.", "Alumentum in the burners superheats them, which counts for double. The Pressure Crucible that made your alumentum order can keep them fed.", "", "&8Hammer path"]
 	chapter.4B2324CAE6860BFF.title: "&dVII&r - Infusion and Blood"
 	chapter.4B2324CAE6860BFF.chapter_subtitle: ["Join many things into one, pay in blood, and build a mind that obeys."]
 	image.79452DE7933BFAEC.title: "&dVII&r - Infusion and Blood"
@@ -645,7 +653,19 @@
 	quest.0DFC7B4780C56E19.quest_desc: ["The portal can be walked through as well as traded through. Alfheim has elementium ore of its own, and things worth taking home.", "", "&8Compass path"]
 	quest.066DFCB212525585.title: "&d&lOrder: Elementium"
 	quest.066DFCB212525585.quest_subtitle: "Trade by the crate"
-	quest.066DFCB212525585.quest_desc: ["The elves take anything that falls through the portal, and they do not mind who drops it. Two manasteel buy one elementium.", "Start with a pool that feeds itself. A belt drops iron into the mana, and a &aHopperhock&r beside the pool carries the manasteel to a chest. An item frame on the chest tells the flower what to pick up.", "Send the manasteel to a dropper or the end of a belt facing the portal. What the elves send back lands in front of it, where another Hopperhock can find it.", "The iron needs about two hundred thousand mana, so look at your flowers first.", "", "&8Candle path"]
+	quest.066DFCB212525585.quest_desc: ["The elves take anything that falls through the portal, and they do not mind who drops it. Two manasteel buy one elementium.", "Start with a pool that feeds itself. A belt drops iron into the mana, and a &aHopperhock&r beside the pool carries the manasteel to a chest. An item frame on the chest tells the flower what to pick up.", "Send the manasteel to a dropper or the end of a belt facing the portal. What the elves send back lands at the foot of the portal, where another Hopperhock can find it.", "Opening the portal takes two hundred thousand mana, and the iron needs about as much again, so look at your flowers first.", "", "&8Candle path"]
+	quest.280BB47369EC29E1.title: "&dA Flower with a Menu"
+	quest.280BB47369EC29E1.quest_subtitle: "Mana from the kitchen"
+	quest.280BB47369EC29E1.quest_desc: ["The &dGourmaryllis&r eats food that lands beside it. A loaf of bread and a steak, taking turns, bring in about 3,000 mana apiece.", "It gets bored. Fed nothing but bread, it is down to scraps after ten loaves. Any two foods that alternate keep it happy, so run two farms onto one belt and let them merge.", "It chews one thing at a time and wastes whatever arrives while it does. Leave five seconds between meals, and plant a second flower when one cannot keep up.", "", "&8Candle path"]
+	quest.4AB39E280C8714F5.title: "&dLet Them Eat Cake"
+	quest.4AB39E280C8714F5.quest_subtitle: "Placed, not dropped"
+	quest.4AB39E280C8714F5.quest_desc: ["The &dKekimurus&r eats cakes that have been placed near it, a slice at a time. A whole cake is worth 12,600 mana, so forty of them pay for one ingot of terrasteel.", "A deployer holding cakes puts the next one down as soon as the space is empty.", "", "&8Candle path"]
+	quest.7D42B1509104C060.title: "&dFireworks Indoors"
+	quest.7D42B1509104C060.quest_subtitle: "6,500 mana a bang"
+	quest.7D42B1509104C060.quest_desc: ["The &dEntropinnyum&r swallows explosions. Light a block of TNT within twelve blocks and the blast becomes 6,500 mana, with no hole in the floor. A dispenser on a slow clock can do the lighting.", "The flower has to be empty when the TNT goes off. If it still holds mana from the last one, the explosion is real. Give it a spreader that can keep up, and build it away from anything you love until you trust it.", "", "&8Candle path"]
+	quest.753DE77EF1EF2C2A.title: "&d&lThe Plate on a Belt"
+	quest.753DE77EF1EF2C2A.quest_subtitle: "Terrasteel while you are out"
+	quest.753DE77EF1EF2C2A.quest_desc: ["A belt can feed the terrestrial plate. End it one block above and beside the plate, with a block of glass on the far side so nothing slides past.", "The plate wants &6exactly one&r manasteel ingot, one mana pearl, and one mana diamond. A second set on top jams it, so send the next one only after the ingot is gone.", "Plant a &dHopperhock&r two blocks from the plate with a chest beside it. Hang a terrasteel ingot in an item frame on the chest, and the flower takes the finished ingot and leaves the rest alone.", "", "&8Candle path"]
 	chapter.52EF44378C6A8CF9.title: "&cIX&r - Flesh and the End"
 	chapter.52EF44378C6A8CF9.chapter_subtitle: ["Grow what you cannot build, and go to the edge of the world."]
 	image.17CB5B87231F4A34.title: "&cIX&r - Flesh and the End"
@@ -706,7 +726,7 @@
 	quest.5A440961B9CBA561.quest_desc: ["Send an engineer's copper circuit through the portal with a mana pearl, and the elves send back something better.", "&lChapter X opens&r, and the dead stir again.", "", "&8Braid path"]
 	quest.1B845D622807DD0E.title: "&e&lOrder: Vital Gel"
 	quest.1B845D622807DD0E.quest_subtitle: "Try not to think about it"
-	quest.1B845D622807DD0E.quest_desc: ["Blood from the altar, bile and flesh from the decomposer, and a little mana powder. Four crafts meet in one basin.", "Pump the blood out of the altar and pipe it to a heated mixer. Funnels bring the rest, and mana powder comes off the same kind of pool line that made your manasteel.", "Each batch makes two gel and drinks 250 mB of blood. A tank beside the altar keeps the mixer from waiting.", "", "&8Braid path"]
+	quest.1B845D622807DD0E.quest_desc: ["Blood from the altar, bile and flesh from the decomposer, and a little mana powder. Four crafts meet in one basin.", "Pump the blood out of the altar and pipe it to a mixer. It needs no heat. Funnels bring the rest, and mana powder comes off the same kind of pool line that made your manasteel.", "Each batch makes two gel and drinks 250 mB of blood. A tank beside the altar keeps the mixer from waiting.", "", "&8Braid path"]
 	quest.2FE746EC412852B8.title: "&eEasier Roads VI"
 	quest.2FE746EC412852B8.quest_subtitle: "Metal that heals"
 	quest.2FE746EC412852B8.quest_desc: ["Stir one vital gel into eight crushed iron, copper, gold, or zinc, and twelve come out. The metal grows back a little more than it lost.", "", "&8Braid path"]
@@ -812,13 +832,16 @@
 	quest.4E988BBE678C8F74.quest_desc: ["Stone slabs, a void laced core, and a box of infinite books make the transfinite altar. It writes new worlds.", "Write a world name in a book and throw it in. Each book makes a new world, and the Atlas of Worlds chapter tracks the multiverse.", "", "&8Compass path"]
 	quest.45CA03097CD51C5D.title: "&d&lOrder: Void Metal"
 	quest.45CA03097CD51C5D.quest_subtitle: "A garden of nothing"
-	quest.45CA03097CD51C5D.quest_desc: ["Hunting flux rifts for void seeds gets old. Research &dVoid Seeds&r in the Thaumaturgic Bases tab and infuse one seed with every kind of plant life. It wakes up, and it grows more of its own kind on farmland.", "It is slow, so plant a field of them and let harvesters sweep it.", "A Pressure Crucible turns the seeds into void metal with metallum and vitium. Smelted iron gives the metallum, and nether wart gives the vitium.", "", "&8Candle path"]
+	quest.45CA03097CD51C5D.quest_desc: ["Hunting flux rifts for void seeds gets old. Research &dVoid Seeds&r in the Thaumaturgic Bases tab and infuse one seed with every kind of plant life. It wakes up, and it grows more of its own kind on farmland.", "Each plant wants light and wet farmland and takes about 25 minutes to ripen, so plant a field of them and let harvesters sweep it. Sixteen plants fill this order in one harvest.", "A Pressure Crucible turns the seeds into void metal with metallum and vitium. Smelted iron gives the metallum, and nether wart gives the vitium.", "", "&8Candle path"]
 	quest.1012B2860CD36506.title: "&6&lOrder: Forty Million"
 	quest.1012B2860CD36506.quest_subtitle: "The whole output of a star"
 	quest.1012B2860CD36506.quest_desc: ["The engineers' last order for power. Forty million FE is a long wait for a steam room and a short one for a reactor.", "A reactor makes heat, not current. Carry the heat from its vents to a boiler, let the boiler turn the coils, and use the strongest magnets you can make.", "Wall it in with reactor casing and give the heat somewhere to go at all times. Build it a good walk from the house.", "", "&8Hammer path"]
 	quest.5AC5DE464DC395DA.title: "&6Easier Roads VII"
 	quest.5AC5DE464DC395DA.quest_subtitle: "Cold steel"
 	quest.5AC5DE464DC395DA.quest_desc: ["Seven iron ingots, one piece of coal, and a void metal nugget in a superheated basin melt into 900 mB of steel, which is ten ingots.", "", "&8Hammer path"]
+	quest.5F70866C357E9477.title: "&6Netherite Magnets"
+	quest.5F70866C357E9477.quest_subtitle: "Nothing pulls harder"
+	quest.5F70866C357E9477.quest_desc: ["Netherite scrap and overcharged diamonds make the strongest magnet in the pack. The generator from Chapter VI, with 48 of these around it, gives about 4,300 FE a tick at 64 RPM.", "It wants close to 80,000 stress to turn, so bring several engines. Even so, it fills a large order in the time magnetite would need to warm up.", "", "&8Hammer path"]
 	chapter.1D63EBE826E1973E.title: "&6&lCapstone&r - The Philosopher's Stone"
 	chapter.1D63EBE826E1973E.chapter_subtitle: ["Every road you walked, in one stone."]
 	image.7C0971EA1ED9FA17.title: "&6&lCapstone&r - The Philosopher's Stone"
