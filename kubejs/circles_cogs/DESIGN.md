@@ -597,3 +597,12 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - Only brass funnels filter. Funnels cannot move items from a chest straight into a deployer; chutes and hoppers can.
 - Precision loop: 30 blocks of belt ran 28 sheets cleanly and locked up for good when a chest poured in 64.
 - Parcels: the frogport must stand on the packager at both ends. The packager needs a redstone signal and a sign.
+
+## Infusion trigger and reactor (0.3.8, full pack on a test server)
+- Infusion trigger: refuses with no matrix awake or an incomplete altar, starts on a redstone pulse when ready, about 20 seconds
+  a run for infused seeds. Pedestals were filled by command, so loading them by mechanical arm is not covered.
+- Altar stability: a bare symmetrical altar finished one run, then lost crystals in the second and stayed stuck "infusing".
+  Twelve candles (three colours, four each, mirrored through the centre) held stability at 25 for 8 of 8 back to back.
+- Reactor: 3 rods in a row, acceptor and vent on the ends. 9 heaters under a 3x3x4 boiler gave heat 12 to 13, 9 engines at
+  64 RPM, rods stayed under 600 heat. 3 heaters with no boiler: rods levelled off near 16,000, below the 26,000 limit.
+  No vent: rods became corium after 1,800 to 2,000 ticks. A rod loads 12 fuel, 28,800 ticks each.
