@@ -1660,8 +1660,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.0.jar"
-hash = "9f91eb6d44182c723e16c9ce0a0e19ffc9f48b9251d221874fd236d5b91b855e"
+file = "mods/circles_cogs_compat-0.1.1.jar"
+hash = "d39897f6f6dad1ed8e729f6053347a4e4856a97ab71ac5e8f1b9ca0eb875cdb3"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
