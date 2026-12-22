@@ -1,0 +1,53 @@
+{
+  "category": "create_thaumaturgy:arcane_engineering",
+  "name": "research.create_thaumaturgy.pressure_crucible.title",
+  "parents": [
+    "create_thaumaturgy:ventilation",
+    "~create_thaumaturgy:essentia_liquefaction",
+    "~create_thaumaturgy:arcane_formula"
+  ],
+  "column": 0,
+  "row": 6,
+  "icons": [
+    "create_thaumaturgy:pressure_crucible"
+  ],
+  "stages": [
+    {
+      "text": "research.create_thaumaturgy.pressure_crucible.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "create_thaumaturgy:arcane_engineering",
+          "amount": 1
+        },
+        {
+          "type": "theory",
+          "category": "create_thaumaturgy:arcane_engineering",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "text": "research.create_thaumaturgy.pressure_crucible.stage_1",
+      "recipes": [
+        "create_thaumaturgy:arcane_workbench/pressure_crucible",
+        "create_thaumaturgy:arcane_workbench/relief_valve"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:alkimia",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:vitium",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 2
+    }
+  ],
+  "complexity": 2
+}

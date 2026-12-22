@@ -71,8 +71,8 @@
 		}
 		{
 			id: "7836009C0447B171"
-			x: 2.2847099779498192d
-			y: 4.876283336494694d
+			x: -0.09402962573210788d
+			y: 5.429763826571309d
 			width: 1.65d
 			height: 1.65d
 			rotation: 0.0d
@@ -91,7 +91,7 @@
 		}
 		{
 			id: "041CAB4E66FE3F7A"
-			x: 1.9921733938210022d
+			x: -0.1446765659359729d
 			y: -0.05d
 			width: 2.9d
 			height: 2.9d
@@ -111,8 +111,8 @@
 		}
 		{
 			id: "10E12C0955EA317C"
-			x: -1.9964173305523656d
-			y: 5.642583408753089d
+			x: -0.1479621994717112d
+			y: 8.133330697136632d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -131,8 +131,8 @@
 		}
 		{
 			id: "706E4305D85F3E19"
-			x: 2.0748127222846637d
-			y: 9.006678746050124d
+			x: -5.564031396153512d
+			y: 8.433295331502425d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -151,8 +151,8 @@
 		}
 		{
 			id: "504B9B8C72215EEA"
-			x: 5.059402153910048d
-			y: 8.334030626613954d
+			x: 4.851075918415344d
+			y: 9.325987286501976d
 			width: 1.85d
 			height: 1.85d
 			rotation: 0.0d
@@ -171,8 +171,8 @@
 		}
 		{
 			id: "5054C1453EDB1EB1"
-			x: 5.610347186339685d
-			y: 11.244979117963373d
+			x: 6.573499723847614d
+			y: 12.362550969798919d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -191,8 +191,8 @@
 		}
 		{
 			id: "122811AAEF1EF577"
-			x: 7.656617023881142d
-			y: 9.877673159338924d
+			x: 8.204344628941058d
+			y: 10.613333951324057d
 			width: 1.4d
 			height: 1.4d
 			rotation: 0.0d
@@ -211,8 +211,8 @@
 		}
 		{
 			id: "2CF0A8B30ECBF5F9"
-			x: -3.354416262809386d
-			y: 6.811751420472225d
+			x: 1.0063467681465577d
+			y: 10.365517153391686d
 			width: 1.4d
 			height: 1.4d
 			rotation: 0.0d
@@ -231,8 +231,8 @@
 		}
 		{
 			id: "558199E55773881A"
-			x: -6.460275911541424d
-			y: 7.114718939811643d
+			x: -2.2873575463021667d
+			y: 11.212935072079254d
 			width: 1.85d
 			height: 1.85d
 			rotation: 0.0d
@@ -251,8 +251,8 @@
 		}
 		{
 			id: "54713B3667C95313"
-			x: 6.434434419671136d
-			y: 5.528963795078613d
+			x: 4.325146095245298d
+			y: 5.562451222348851d
 			width: 1.85d
 			height: 1.85d
 			rotation: 0.0d
@@ -271,8 +271,8 @@
 		}
 		{
 			id: "733996236F810025"
-			x: 10.043364595762881d
-			y: 6.612984550483687d
+			x: 8.315437949445368d
+			y: 6.631985860218847d
 			width: 1.85d
 			height: 1.85d
 			rotation: 0.0d
@@ -291,8 +291,8 @@
 		}
 		{
 			id: "50E7197D8E2A6661"
-			x: 8.090770651531386d
-			y: 6.838690292537118d
+			x: 6.250430425844709d
+			y: 6.7593681970447745d
 			width: 1.4d
 			height: 1.4d
 			rotation: 0.0d
@@ -311,8 +311,8 @@
 		}
 		{
 			id: "6033FC3156805F1F"
-			x: -10.043364595762881d
-			y: 8.051270173004148d
+			x: -5.737425063795334d
+			y: 11.733017769070866d
 			width: 1.4d
 			height: 1.4d
 			rotation: 0.0d
@@ -331,8 +331,8 @@
 		}
 		{
 			id: "4F2CBCE2D6370A37"
-			x: -8.224955791211304d
-			y: 8.50335199076762d
+			x: -3.774916014439781d
+			y: 12.5900225931952d
 			width: 1.4d
 			height: 1.4d
 			rotation: 0.0d
@@ -351,8 +351,8 @@
 		}
 		{
 			id: "6901CBCAD4021F2C"
-			x: -5.936250339970408d
-			y: 11.327108578742278d
+			x: -4.299077023095749d
+			y: 14.951119282022784d
 			width: 1.85d
 			height: 1.85d
 			rotation: 0.0d
@@ -371,8 +371,8 @@
 		}
 		{
 			id: "0FD186CE572D08B5"
-			x: -9.085062458901895d
-			y: 12.57831999489251d
+			x: -7.845012902661295d
+			y: 16.775158885181394d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -391,8 +391,8 @@
 		}
 		{
 			id: "4313F9A6C9D56CF7"
-			x: -7.668749027801417d
-			y: 13.97201678252476d
+			x: -6.030943736540549d
+			y: 18.119493222940974d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -411,8 +411,8 @@
 		}
 		{
 			id: "5973E08DDD4003E5"
-			x: 0.11411136423337931d
-			y: 7.970613375741114d
+			x: -3.3663454766143266d
+			y: 8.728326669497447d
 			width: 1.5d
 			height: 1.5d
 			rotation: 0.0d
@@ -431,8 +431,8 @@
 		}
 		{
 			id: "418FB8A4275A381E"
-			x: -5.296843264235586d
-			y: 8.648358230904215d
+			x: -0.4569031348118786d
+			y: 13.69720424995973d
 			width: 1.4d
 			height: 1.4d
 			rotation: 0.0d
@@ -451,8 +451,8 @@
 		}
 		{
 			id: "69140C903F42CB52"
-			x: -1.7202081590595077d
-			y: 11.698798238688225d
+			x: -6.070884329793257d
+			y: 13.733252758986158d
 			width: 1.85d
 			height: 1.85d
 			rotation: 0.0d
@@ -471,8 +471,8 @@
 		}
 		{
 			id: "2023003AFA1E251D"
-			x: 0.9826502599287181d
-			y: 12.658076112184506d
+			x: -8.315437949445368d
+			y: 13.532831882487356d
 			width: 1.4d
 			height: 1.4d
 			rotation: 0.0d
@@ -491,8 +491,8 @@
 		}
 		{
 			id: "214ADD09BB087344"
-			x: -5.755773355571972d
-			y: 14.957483608483608d
+			x: -3.778833021297178d
+			y: 18.64056728681484d
 			width: 1.4d
 			height: 1.4d
 			rotation: 0.0d
@@ -511,13 +511,53 @@
 		}
 		{
 			id: "1B6DD03E2B519ADC"
-			x: -4.282161925796505d
-			y: 13.3664576742074d
+			x: -2.01676077123253d
+			y: 17.17932227107079d
 			width: 1.4d
 			height: 1.4d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/halo.png"
 			color: 5294320
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "2AED288A0F48A084"
+			x: 2.453974335165788d
+			y: 9.32699042240448d
+			width: 1.4d
+			height: 1.4d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 15913834
+			alpha: 150
+			order: -10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: false
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "3813A20B4A52C751"
+			x: 3.387119181946586d
+			y: 11.653590035992739d
+			width: 1.85d
+			height: 1.85d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/halo.png"
+			color: 14721072
 			alpha: 150
 			order: -10
 			dev: false
@@ -535,7 +575,7 @@
 		{
 			id: "1BC76AC70A841341"
 			linked_quest: "503A71163D7B23D3"
-			x: 1.9921733938210022d
+			x: -0.1446765659359729d
 			y: -0.05d
 			shape: "gear"
 			size: 1.9d
@@ -544,8 +584,8 @@
 	quests: [
 		{
 			id: "498210CAAF49ED59"
-			x: 2.2847099779498192d
-			y: 4.876283336494694d
+			x: -0.09402962573210788d
+			y: 5.429763826571309d
 			shape: "rsquare"
 			size: 1.15d
 			dependencies: ["503A71163D7B23D3"]
@@ -570,8 +610,8 @@
 		}
 		{
 			id: "40013FD553DB4B68"
-			x: -1.9964173305523656d
-			y: 5.642583408753089d
+			x: -0.1479621994717112d
+			y: 8.133330697136632d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["498210CAAF49ED59"]
@@ -600,8 +640,8 @@
 		}
 		{
 			id: "29068B0B1060BADD"
-			x: 2.0748127222846637d
-			y: 9.006678746050124d
+			x: -5.564031396153512d
+			y: 8.433295331502425d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["498210CAAF49ED59"]
@@ -630,8 +670,8 @@
 		}
 		{
 			id: "4C9FE96A5790F75F"
-			x: 5.059402153910048d
-			y: 8.334030626613954d
+			x: 4.851075918415344d
+			y: 9.325987286501976d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["498210CAAF49ED59"]
@@ -669,8 +709,8 @@
 		}
 		{
 			id: "0D9C0646ED36B5AE"
-			x: 5.610347186339685d
-			y: 11.244979117963373d
+			x: 6.573499723847614d
+			y: 12.362550969798919d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["4C9FE96A5790F75F"]
@@ -699,8 +739,8 @@
 		}
 		{
 			id: "3798A01FA2FB12B3"
-			x: 7.656617023881142d
-			y: 9.877673159338924d
+			x: 8.204344628941058d
+			y: 10.613333951324057d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["4C9FE96A5790F75F"]
@@ -729,8 +769,8 @@
 		}
 		{
 			id: "7AF3CE292FD6C9BA"
-			x: -3.354416262809386d
-			y: 6.811751420472225d
+			x: 1.0063467681465577d
+			y: 10.365517153391686d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["40013FD553DB4B68"]
@@ -759,8 +799,8 @@
 		}
 		{
 			id: "57108B4CD2F2E490"
-			x: -6.460275911541424d
-			y: 7.114718939811643d
+			x: -2.2873575463021667d
+			y: 11.212935072079254d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["40013FD553DB4B68", "1BB8BE52AE028A53"]
@@ -789,8 +829,8 @@
 		}
 		{
 			id: "52BF09D7F88224C3"
-			x: 6.434434419671136d
-			y: 5.528963795078613d
+			x: 4.325146095245298d
+			y: 5.562451222348851d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["498210CAAF49ED59"]
@@ -819,8 +859,8 @@
 		}
 		{
 			id: "1FC5BBE50ECEF544"
-			x: 10.043364595762881d
-			y: 6.612984550483687d
+			x: 8.315437949445368d
+			y: 6.631985860218847d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["52BF09D7F88224C3"]
@@ -858,8 +898,8 @@
 		}
 		{
 			id: "6089D4B5A59FA51D"
-			x: 8.090770651531386d
-			y: 6.838690292537118d
+			x: 6.250430425844709d
+			y: 6.7593681970447745d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["52BF09D7F88224C3"]
@@ -888,8 +928,8 @@
 		}
 		{
 			id: "1BFD06EBB0681AC7"
-			x: -10.043364595762881d
-			y: 8.051270173004148d
+			x: -5.737425063795334d
+			y: 11.733017769070866d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["57108B4CD2F2E490"]
@@ -927,8 +967,8 @@
 		}
 		{
 			id: "4C575DDDAC95DD46"
-			x: -8.224955791211304d
-			y: 8.50335199076762d
+			x: -3.774916014439781d
+			y: 12.5900225931952d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["57108B4CD2F2E490"]
@@ -957,8 +997,8 @@
 		}
 		{
 			id: "1ECB589EAC321F01"
-			x: -5.936250339970408d
-			y: 11.327108578742278d
+			x: -4.299077023095749d
+			y: 14.951119282022784d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["57108B4CD2F2E490"]
@@ -987,8 +1027,8 @@
 		}
 		{
 			id: "3E98515F55058158"
-			x: -9.085062458901895d
-			y: 12.57831999489251d
+			x: -7.845012902661295d
+			y: 16.775158885181394d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["1ECB589EAC321F01"]
@@ -1017,8 +1057,8 @@
 		}
 		{
 			id: "65557E3578544620"
-			x: -7.668749027801417d
-			y: 13.97201678252476d
+			x: -6.030943736540549d
+			y: 18.119493222940974d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["1ECB589EAC321F01"]
@@ -1056,8 +1096,8 @@
 		}
 		{
 			id: "461DDEC6525DDCDC"
-			x: 0.11411136423337931d
-			y: 7.970613375741114d
+			x: -3.3663454766143266d
+			y: 8.728326669497447d
 			shape: "circle"
 			size: 1.0d
 			dependencies: ["498210CAAF49ED59"]
@@ -1095,8 +1135,8 @@
 		}
 		{
 			id: "4934248692B14617"
-			x: -5.296843264235586d
-			y: 8.648358230904215d
+			x: -0.4569031348118786d
+			y: 13.69720424995973d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["57108B4CD2F2E490"]
@@ -1134,8 +1174,8 @@
 		}
 		{
 			id: "5910F210C463EB04"
-			x: -1.7202081590595077d
-			y: 11.698798238688225d
+			x: -6.070884329793257d
+			y: 13.733252758986158d
 			shape: "hexagon"
 			size: 1.35d
 			dependencies: ["461DDEC6525DDCDC", "1ECB589EAC321F01"]
@@ -1164,8 +1204,8 @@
 		}
 		{
 			id: "5FC1F46EBE1B17B7"
-			x: 0.9826502599287181d
-			y: 12.658076112184506d
+			x: -8.315437949445368d
+			y: 13.532831882487356d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["29068B0B1060BADD", "5910F210C463EB04"]
@@ -1194,8 +1234,8 @@
 		}
 		{
 			id: "525AE0D99D95C050"
-			x: -5.755773355571972d
-			y: 14.957483608483608d
+			x: -3.778833021297178d
+			y: 18.64056728681484d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["1ECB589EAC321F01"]
@@ -1233,8 +1273,8 @@
 		}
 		{
 			id: "7C90D2F551635B14"
-			x: -4.282161925796505d
-			y: 13.3664576742074d
+			x: -2.01676077123253d
+			y: 17.17932227107079d
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["1ECB589EAC321F01"]
@@ -1258,6 +1298,82 @@
 					}
 					count: 8
 					id: "04794106F2808EC5"
+				}
+			]
+		}
+		{
+			id: "790983C947E30D94"
+			x: 2.453974335165788d
+			y: 9.32699042240448d
+			shape: "rsquare"
+			size: 0.9d
+			dependencies: ["40013FD553DB4B68"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "ftbquests:screen_1"
+					}
+					count: 1L
+					id: "724CC8EC6298D608"
+				}
+			]
+			rewards: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "minecraft:iron_ingot"
+					}
+					count: 4
+					id: "1C1DFCEB61C6F0A0"
+				}
+			]
+		}
+		{
+			id: "7F9D239C6511E2E7"
+			x: 3.387119181946586d
+			y: 11.653590035992739d
+			shape: "hexagon"
+			size: 1.35d
+			dependencies: ["790983C947E30D94", "4C9FE96A5790F75F", "7AF3CE292FD6C9BA", "68B62E573E84625B", "4495919F1D53CA51"]
+			tasks: [
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					count: 256L
+					consume_items: true
+					task_screen_only: true
+					id: "4FAB8EAB397C080A"
+				}
+			]
+			rewards: [
+				{
+					type: "xp_levels"
+					xp_levels: 5
+					id: "096D87C89E00E0B8"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "create:brass_sheet"
+					}
+					count: 16
+					id: "26B47E1D1F6DF992"
+				}
+				{
+					type: "item"
+					item: {
+						count: 1
+						id: "thaumaturge:quicksilver"
+					}
+					count: 8
+					id: "3F05FD6C3A1EC2A4"
 				}
 			]
 		}
