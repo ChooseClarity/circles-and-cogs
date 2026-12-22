@@ -606,3 +606,12 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - Reactor: 3 rods in a row, acceptor and vent on the ends. 9 heaters under a 3x3x4 boiler gave heat 12 to 13, 9 engines at
   64 RPM, rods stayed under 600 heat. 3 heaters with no boiler: rods levelled off near 16,000, below the 26,000 limit.
   No vent: rods became corium after 1,800 to 2,000 ticks. A rod loads 12 fuel, 28,800 ticks each.
+
+## Recipe clashes (0.3.9)
+- All 35,637 loaded recipes were dumped from the server and compared per machine for overlapping inputs. Fixes are in
+  `zx_recipe_clashes.js`. Scripts: project files, "factory line tests" (zz_dump.js, clash.py, all.py, sub.py).
+- Precision mechanism: gold sheets always worked. Brass sheets on the same line became incomplete steam engines (Create Stuff
+  and Additions), because that recipe also began with a cogwheel and a large cogwheel. It now begins with the propeller.
+- Left alone on purpose: crafting grid clashes (Polymorph offers the choice), recipes told apart by mould, will, chalk, biome, or
+  aspects, and basin alloys whose metals can melt early (a basin filter solves it, tested with brass).
+- When adding a sequenced assembly, compare its start item and first step with every other recipe on that machine.

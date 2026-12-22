@@ -225,7 +225,7 @@
 	quest.584F92DAA547A14A.quest_desc: ["Greatwood and silverwood trees grow in forests where magic runs strong. Vis crystals cluster there too, and the aura is richer.", "Greatwood logs make sturdier tables and wand cores. Silverwood is rarer and worth more.", "", "&8Compass path"]
 	quest.71E7136C072CCCF1.title: "&e&lBrass"
 	quest.71E7136C072CCCF1.quest_subtitle: "Copper, zinc, and a pinch of salt"
-	quest.71E7136C072CCCF1.quest_desc: ["Four copper ingots, four zinc ingots, and a pinch of salis mundus melt together in a heated basin into 720 mB of molten brass. Cast it at the foundry like any other metal.", "Molten copper and molten zinc, with the same pinch of salis, mix into brass as well, if you would rather melt them first.", "The crucible makes brass too, one copper ingot at a time, with instrumentum.", "", "&8Braid path"]
+	quest.71E7136C072CCCF1.quest_desc: ["Four copper ingots, four zinc ingots, and a pinch of salis mundus melt together in a heated basin into 720 mB of molten brass. Cast it at the foundry like any other metal.", "Molten copper and molten zinc, with the same pinch of salis, mix into brass as well, if you would rather melt them first.", "If funnels feed the basin, put a bucket of molten brass in its filter slot. Without it, the copper or zinc that arrives first melts on its own.", "The crucible makes brass too, one copper ingot at a time, with instrumentum.", "", "&8Braid path"]
 	quest.423EE0118B184BE9.quest_subtitle: "The finer box"
 	quest.423EE0118B184BE9.quest_desc: ["Use a brass ingot on a placed stripped log to make brass casing. The precise machines of the engineers are built on it.", "", "&8Hammer path"]
 	quest.7BD644C6062D920D.title: "&6Brass Sheets"
@@ -378,7 +378,7 @@
 	quest.2886962BFAE1AB84.quest_desc: ["An ender pearl dropped into a pool with 6,000 mana comes out as a mana pearl. The runic altar is built around one.", "Endermen are the easy source of pearls. A deployer holding a sword in a dark room is the engineer's way of farming them.", "", "&8Candle path"]
 	quest.590BFAB9F5F6ED8C.title: "&e&lPrecision Mechanism"
 	quest.590BFAB9F5F6ED8C.quest_subtitle: "Five times round"
-	quest.590BFAB9F5F6ED8C.quest_desc: ["A gold sheet on a belt goes past a deployer with a cogwheel, one with a large cogwheel, one with mana powder, and one with an iron nugget. It goes round that loop &efive times&r.", "About one in five comes off the line as scrap instead of a mechanism, so feed it more gold than you need.", "The finer machines of the engineers, and a fair number of the thaumaturge's, need precision mechanisms.", "", "&8Braid path"]
+	quest.590BFAB9F5F6ED8C.quest_desc: ["A gold sheet on a belt goes past a deployer with a cogwheel, one with a large cogwheel, one with mana powder, and one with an iron nugget. It goes round that loop &efive times&r.", "Use gold sheets, not brass ones. They look alike, but a brass sheet never becomes a mechanism.", "About one in five comes off the line as scrap instead of a mechanism, so feed it more gold than you need.", "The finer machines of the engineers, and a fair number of the thaumaturge's, need precision mechanisms.", "", "&8Braid path"]
 	quest.4418C86616BF1FA6.title: "&e&lGlyphed Plate"
 	quest.4418C86616BF1FA6.quest_subtitle: "Order, pressed in"
 	quest.4418C86616BF1FA6.quest_desc: ["A brass sheet on a belt is dusted with mana powder, given an ordo vis crystal, and pressed. Each pass makes two glyphed plates.", "The runic altar is braced with one, and the door to the sky needs another.", "", "&8Braid path"]
@@ -3489,7 +3489,7 @@
 	quest.389EB9DABA4FAE04.quest_desc: ["A ram rod pushes powder and shot down the barrel, and a worm pulls them back out. Both are a head on a stick, deployed or crafted from a piston pole.", "They are the tools for a small gun, and for clearing a squib from a big one.", "", "&8Shield path"]
 	quest.0D64459C0382CB86.title: "&6&lCannon Loader"
 	quest.0D64459C0382CB86.quest_subtitle: "Loading by machine"
-	quest.0D64459C0382CB86.quest_desc: ["Send andesite casing down a deployer belt to make the cannon loader. The deployers fit a piston pole and then gunpowder. With ram heads and worm heads on its pole, it loads a gun like a piston.", "Feed it from a deployer or a belt, and a big gun loads itself between shots.", "", "&8Hammer path"]
+	quest.0D64459C0382CB86.quest_desc: ["Send andesite casing down a deployer belt to make the cannon loader. The deployers add gunpowder first and then a piston pole. With ram heads and worm heads on its pole, it loads a gun like a piston.", "Feed it from a deployer or a belt, and a big gun loads itself between shots.", "", "&8Hammer path"]
 	quest.1548EAA1268364E5.title: "&cBetter Powder"
 	quest.1548EAA1268364E5.quest_subtitle: "Nitro and guncotton"
 	quest.1548EAA1268364E5.quest_desc: ["Congealed nitro is mixed from blaze powder, magma cream, and gunpowder, baked hard, and milled into nitropowder. Guncotton is mixed from cotton or paper with gunpowder and an acid, then packed.", "Stronger powders push a shot further, and some shells need them for their filling.", "", "&8Shield path"]

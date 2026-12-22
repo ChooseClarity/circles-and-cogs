@@ -182,7 +182,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "eb0f35dd7904835e7d8ef3cd8a528d6acb59a469b2afc425d889fe24fa7cf3c9"
+hash = "a0be81e936624285195cb31fecf852ca38efbe3b8c82a8a6993a7948e03e9874"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -974,7 +974,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "14637cdc3ffff4a21b3b17ec98161bd1f5053726f15cfca46bfb1df5e7af049d"
+hash = "151dc517925a56ea7b4db401a7bed6cc6b3503cb9a1ca3d461c11fa497ae0211"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1331,6 +1331,10 @@ hash = "55cf6e1cca243f25b04f9c04ac191b3b771b7009f0292167ed986d127595b440"
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/tier5_gates.js"
 hash = "8e37d58bf5f25c9a8c07b0522633338833b27bac9f9ba99db19b1e98b8e3e53f"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/zx_recipe_clashes.js"
+hash = "7438278957250d7a05dc5dad2d538c0855d47d562572a5843bcab3374c6d7cd2"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zy_saw_unique.js"
