@@ -1,0 +1,8 @@
+{
+ "render_type": "minecraft:cutout",
+ "parent": "minecraft:block/stem_fruit",
+ "textures": {
+  "stem": "thaumaturgicbases:block/redlon_stem",
+  "upperstem": "thaumaturgicbases:block/redlon_stem_attached"
+ }
+}

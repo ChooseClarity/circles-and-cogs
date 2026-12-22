@@ -1,0 +1,7 @@
+{
+ "render_type": "minecraft:cutout",
+ "parent": "minecraft:block/stem_growth2",
+ "textures": {
+  "stem": "thaumaturgicbases:block/redlon_stem"
+ }
+}

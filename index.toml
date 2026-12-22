@@ -182,7 +182,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "46be460eb5eb2b7ddc302278a89eef076889ec01d7c1c713810962cac0c7d811"
+hash = "8eb8eaa1db1a0cf31cd034e943cafdf30bff4ff8657c2ccfe804b875ba74905f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -245,156 +245,180 @@ file = "kubejs/assets/circles_cogs/lang/en_us.json"
 hash = "b3772b6468c570430da206defcca0cbb6f6be806f59d29e4c7b47141aab1504f"
 
 [[files]]
+file = "kubejs/assets/circles_cogs/ponder/alloy.nbt"
+hash = "2b287c5eddadc38b96fcf82378b867d0158ee7347c2b6429df86cb47f34f98f2"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/ponder/cobble.nbt"
+hash = "1f87b466e203071a5180d3e7a051c53944ec08aee2a5879e58be0fdcf8f13eac"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/ponder/essentia.nbt"
+hash = "5862a14ceabb1746b915d3b27f13ed959e995ea47eab2a704f78c94e501b9edc"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/ponder/field.nbt"
+hash = "379293d751ac6486ba4eb8c4b00a6e3f4df396404147f6b037fbb06a4fd90f46"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/ponder/order.nbt"
+hash = "5ec04681d1909a5214fc97e010a3a23229fd9f370b428e2969100c246649900c"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/ponder/wash.nbt"
+hash = "4933ba7661ff12a9ca3923e33bec2f52675dde4e651e6d8d51f1cf6ffab00e22"
+
+[[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner.png"
 hash = "a0f6eb2b061daedd4b92a0c2d35809b7ca0dfa390340fb38d09d47b13a815150"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_almanac.png"
-hash = "330ea99f986038acca0950407273665b7223f4659babd6117053148d434d5746"
+hash = "11270b3240456413b9bcb064a5c5c1c4c8cd7b06f21c7f3df5abbb96847ff800"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_c1_hotmetal.png"
-hash = "1171541ce9744df43e3a8de0c245a2deaf8f1b35c07f3592da1df2631f3cca91"
+hash = "2b60eca43604e44da9e401bcde7b0df8a2d772233595720c28ae2839b795f889"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_c3_moving.png"
-hash = "50538b57f61aab0b404b7f09b203adaf4cbbd90ccd82bc33350f49f35212d568"
+hash = "8bcb34749e611bf58e7c941ed5ed0cf7ca4a0644f5abce0d33bb816167bfad2a"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_c6_industry.png"
-hash = "575a6de693eeea9d0599974282f9986a1459007fc665897fa254354641459974"
+hash = "8946c343a5ec45826aae959a6257f0d241a37903bb9ec70bc41bc1570b3d5336"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_c7_infusion.png"
-hash = "858e764e28374b60be134c1781a43f4837b9a8c050f9d3baf12df259fb47cd1f"
+hash = "a6db577e29d87d915aac254bc410baeacd504412b3ca8a70ccf52d265566e428"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_c9_flesh.png"
-hash = "380412ecd34304c661f6c375135b74f5342693f101e4f7e63bfb177d0807086b"
+hash = "dff1b35ba849d3e80fc5e813379f65f686c4eed52e01b693c4ad895beee2d2c3"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s10_builders.png"
-hash = "ef8c7746d05fa2545248d920a106987c26135e41a39bde9845b4efc9ec8d726c"
+hash = "72fa9659220bfeed8afdc459c286bd77dbfcd8460494f689380b531631b0fd27"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s11_factory.png"
-hash = "d84d64029f0125694e389ca6a91568ccfbd3387b103c626bad7c628c209756dd"
+hash = "93cdefb3b2cf39e9c468fea31065d6f3e8b1fe5336acf8958153782a0c02d12e"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s12_annex.png"
-hash = "f379d1df2310f31608990515a969a79a0ad6591d257ba5c3d1e4402412fb9e5a"
+hash = "833197778a9af76d3c669c75217dad1d3be8f2cb37f867cfcbdaa768911d587a"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s13_ruins.png"
-hash = "25b5c4ede36ab80ef81a9199f9fea79b71cdf13da77e82ca427b8ba1cc2661f1"
+hash = "b4b3d29ca8d7ba8ae56e3d2d6396bf99a938d82ddac6f5031ddeb6739a963973"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s14_stable.png"
-hash = "28209f77220f1e0bd345449c25bfb4f34c37ec406786b4e785558fd024fa6775"
+hash = "d06eef312713baca0474e02b2b2db9de871fe428ee457c2f2620226aad0b6433"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s15_bench.png"
-hash = "748026a3f508905adac8172d0dd422f2a901f78d304f33729cb2f530d25da9fe"
+hash = "74524316a0665e055fe6df0ec97267efe896589524f46718d34954901e8e2e72"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s16_auromancy.png"
-hash = "1b555e05faad88c9091b29233b1b454c5fb03b9773cc5a6e5c790ddb6008302a"
+hash = "2d18f4952e52cc837059edf681fa4cb0bdaa25f07c99ef256dfcb73be996ad83"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s17_golems.png"
-hash = "b40b2f2c906eecbdc91a59d0d4f31681a7aa7708a36e20f54408c2d3163ad86a"
+hash = "3477706ba819aa3e902e2afa9284113499107279eadaeb458754fa21ea5f0d91"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s18_essentia.png"
-hash = "d148eb5bccbba92300fae8bc41459d57395c7e94c30907f39b737470a3c87595"
+hash = "ab385dfbbdc355114c331a01fc46ed31060d82c55f68d5091ecfe509ad74db74"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s19_arcane_eng.png"
-hash = "f6f0fd3150afaa7a6f10cef86047a3e295939c8c5923a7c4811c40680f170d2a"
+hash = "1e4c0dd72bfb36c6aaacbb67f655c21215479d2eb183b243359d9a1d185e62b7"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s1_hearth.png"
-hash = "f6e91c2790618ed7aa9abe148426ec88334aea68a33bd0c7bf30c7cbb5bd144e"
+hash = "740926dfd321d1a8d3c5cb55e926dfc34c0a2e9a2d1d177b01c67c1486be3581"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s20_mining.png"
-hash = "3080d3ae86fa07a846d606799cbbafc30d07f754952f281ff532901197643d20"
+hash = "0bd068d87b39425c3b54a4909fb885e6e1f04ea808eeed72a80949b297f7ce24"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s21_artillery.png"
-hash = "9484b9ddce80d5eb39783ef26d84ab4f75d8e2c5e28c41c59b7fff432a92acb4"
+hash = "6ac4bcd6b3930bb13f24981b2887eb31d823f1a31ea6738ba19003eff7e61335"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s22_motion.png"
-hash = "98213518342a387e8e9ab24235a209d0beed495c00e6b71a8fafcbe8ba65efb3"
+hash = "5e1a28bd3d3f7966ed3b29a82e7ef1a34cafbc05a631c0c49912f3abac5c1ab1"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s23_blood.png"
-hash = "bdfe4e3804180d96543c45303469e64e3cf7f93e2e392fc8ca5092fe8e2a7394"
+hash = "77b8796076e052dd44beae28da3893ddcfe28b2d2b6ed6d26772fbecae011262"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s24_flesh.png"
-hash = "c58cad0eba7a3abfdd8ae1ab77d461085eb8add892c21cafcd643a478594032c"
+hash = "8f6e17e83ab72ba4d906046ac2d0fe921805491269c6b833835fb5da66be3488"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s2_horizons.png"
-hash = "7a8430c2f518f29f371d59807746f79f95663c0ac22ba150b393ab8a6941eed3"
+hash = "f4bb952a407d64aa2296d78dc059dceaafb9a944d2d5371027b4d4031f170548"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s3_worlds.png"
-hash = "63679feff170ccb3f43b57fe40ea28e9f20429e16086bac2a9c119b06ee6d6cf"
+hash = "f349d124db530a65b48c76a67e00ad011a38a2cfceee71b2cccb6bc62fd9deb5"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s4_bestiary.png"
-hash = "d12796bb48aa96d45761fc42d5767d2b4189a512546543826a69fcefafd9226c"
+hash = "952ae9cc5308fcb37398d6e1960ff0382a44ae2182b32cbd7314827a79639f92"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s5_rails.png"
-hash = "d5c9958fed79ca48f2eb0f3fa2cb434344c5282aca80d0039a449893bd651449"
+hash = "42084c9d85dfe99ba5f4edc0ed847d7f813d30b29faab466be47dcdbbfd0d735"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s6_workshop.png"
-hash = "ebe85436d261584b193f8095c77c4477d4fd737b18b4f958bfa724c2716f112c"
+hash = "b9d21bc0fba62b2fd71ae52d491799562c74a55b3c30c9891a4148610e4479cf"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s7_arcana.png"
-hash = "17222a15b504958c1e884a2ae679fe514508c64f761f75aed2cf68663b99c80b"
+hash = "7244692ae6dffb4f75ba21027780b6f07e6d066d9609676db9396aa11f72c2ae"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s8_garden.png"
-hash = "621593ad27896b29599e42353a380a211f7c46f94075719dc49896a7032acd65"
+hash = "c534bf99cb97e465cbba11ce69337c69e4f0380d0c7ac2baa90c75463974eef4"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_s9_journal.png"
-hash = "8f1969c858820170711db5931187131f12b9c12354522bcea1d186bbc0097ff5"
+hash = "effe0d9422f61fcf6d23bb2b65fc7f9be2b6a31357e070fcf0652be8cb6a5f03"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t0_homestead.png"
-hash = "59e980716b5a970821dfd604a96285537d28fc3e5f4bd468ddb5924b2f48643e"
+hash = "ee666fc193dce5c2a247b14e69c5d3ee5bfacd08daffd803f7e7815dbfa35ce4"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t1_spark.png"
-hash = "29d7dc4568c0acc4ccaeceb50afdba977b183db0cae95571e23295c43dbc6894"
+hash = "1089e3516296455a37895e3d01e28480247cb2b7572401b9c69ea8e530fe0dd7"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t2_brass_runes.png"
-hash = "fbbd800e7f60ee08891f9a29729f7210ea6feadbd662815647cad3346cdcb734"
+hash = "b83a8490f0837006c14ffd12f9ed071d5edac130e5568cd4bc79df307c6c98d9"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t3_steel_sky.png"
-hash = "058aa13cbc63aa774a29bf420acc40173dbc36431e46d1be7031534bb0eb1ac3"
+hash = "369db4c1c717824587a4ea45e99aa405d544f3575439c358d2f4cdacb788c746"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t4_alfheim.png"
-hash = "21ac524795bfd4e8e9979daac2ed1b47f10e8d6e1d0c90102654699fc68bd70f"
+hash = "db106053fe0f9d53ee5ef3b08aeaf8633ed1362c449b8bbfe985402e76776326"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t5_void_atom.png"
-hash = "bdc16846fda073096f7b894e13a53fa1c7d0fafc2e9c5a95f876c963c3a4a196"
+hash = "28dedc4694ce662bed7e23cc75d476db85e4d15b786bcd3a93dec8080a6d2b8f"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner_t6_capstone.png"
-hash = "2c505c79c1e8e9a6b604b5c947bc3c6f2e601acbec434a4f69e34a457d854063"
+hash = "38219e14c78037a308e6aa01958ceb756c139281aba11ea56d9f5024c4a267da"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/blank.png"
@@ -497,6 +521,450 @@ file = "kubejs/assets/kubejs/textures/item/void_core.png"
 hash = "a60aff91687b2303a4701e3510da87b542a696a3a55336be62fae700f3471172"
 
 [[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/ashroom_stage0.json"
+hash = "8f31f4da9e7c855d0ba71eb61b3535e2d1a5a89ea7dce5986df0a8bc946d6568"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/ashroom_stage1.json"
+hash = "649a6dc464f9e4bbe6c9afbc25dbf1398df39d4bd3d976b905000e690c934d61"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/ashroom_stage2.json"
+hash = "7ab3edff727953c31ea9730fff0ea8d2503e88882d629df21959f9884652fe17"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/ashroom_stage3.json"
+hash = "748df7f6be8ddf9bbeaf6262ae1bdc50527bdaaa06d5b3699d629c1aadde409a"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/attached_redlon_stem.json"
+hash = "5d0fd8515d315eac22b8b873531eb4b710d86de678d58625150f428c73a2721a"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/aurelia_closed.json"
+hash = "c50e31d1bf6e36ca12749910ee5f84f2eb4d9284a949158e6f4e169bed3743ca"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/aurelia_open.json"
+hash = "383c5c87619d51802467bb85bc22e6c01e6af54e9b851cfdc70a945d6262cb68"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage0_bot.json"
+hash = "5db63b5f1e837cb8a9d9be16d6af35472e6f38d0f1132d56a2061f6bff789da3"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage0_top.json"
+hash = "d90ed9b7dd513f67107308f1ee67249f8995c761579d9f97aec0b3a04386e8a3"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage1_bot.json"
+hash = "9934be75ff00a3a49934fa4bbcf994d1bfb17d8be51052393ffc6d154687eef0"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage1_top.json"
+hash = "05160f10804879ee3c9fae84350dc4ef55ac9a9cdfa844dccd7e67e8ae7ed9fa"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage2_bot.json"
+hash = "e65e21f54f188764cf7781b247b07f34e38314208d421da52d44b6ce666ed082"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage2_top.json"
+hash = "fa7c807cb75e2b355cc8b3807fb71f2ef0ac3a22ac785a08081fda1b14c9686e"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage3_bot.json"
+hash = "9a522b07aae22d864988334f3bd92cc5394c18951211485d21f565c38f8f7bb3"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage3_top.json"
+hash = "b41af63203dfafe9bd4ae6fec07aaebae228f141ef4e11930a202a0e9ff62eca"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage4_bot.json"
+hash = "6fbbef9f15fdac6d0385db590cfabaf164d6d824c31499f4d55982c11e44a19b"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage4_top.json"
+hash = "bb0c356d5889bd2b465da97ec105e0ef6685f11b39f3930b04b6038470e647f7"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage5_bot.json"
+hash = "2c990dd15f4d9c376d25fcd9ea479a3d6a05e3c362defcd434933213e8113166"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage5_top.json"
+hash = "e6284baf16add3f1c2fc50c3aa0735624b1c4356b9a1fbd260faeaef94754728"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage6_bot.json"
+hash = "d3d75a4a25f1adde1545df10b3ad4a6468164dfb55079593fd4be7d46086a525"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage6_top.json"
+hash = "77591043465d97423512ff8f1c5497f42f832747a4fbda0cf103a57b3b536e24"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage7_bot.json"
+hash = "aad0c5a6cb0ed1638e09e81066773082bd1a4335ff6264bf89074c33fae849c6"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/briar_stage7_top.json"
+hash = "4dd57cf9b92d614bdd6b54265a9a9277ce683b58cac5912189a32b640e5a087a"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/ender_sapling.json"
+hash = "cf6ebc9a9871181f8891dff516fafcbdca5f78d90e7e4790a1f7f2e9be613162"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/fallen_aurelia_petal.json"
+hash = "c739eddd69b15a328bd4e134c0bef963bf9647b89771f20ec17288013ece3029"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/fluxium.json"
+hash = "00716388c716a5d0ad162a5f99fe4b86b206ea2a009fbe0d70042129d3e449ad"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/glieonia_stage0.json"
+hash = "93b4d4efcafcf0df8152c49d40ff404303adea49d3ef7296549b7060b6cfaba0"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/glieonia_stage1.json"
+hash = "1cbfbe888cf07568392f59dfe3ce7e8a2ecb9a57a375b4ab61b10e334c1257c4"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/glieonia_stage2.json"
+hash = "48b6fd11a38a6dab5a023d232286dc41c60c4a02fe401d0e7f9b102c5a5e3fc5"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/glieonia_stage3.json"
+hash = "8f090858a109f9497e1da391e4a7a7a38654877ddc5f9a01285cba31930a6bb1"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/golden_oak_sapling.json"
+hash = "42d1e152e4f9f638ad153893c070150710688c2129527cdf5f198246cd66d40b"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/iron_spike.json"
+hash = "b0eea48cbaeb5d437ab6d6d4b6de155a8efd63200074b4ff1cf3e9ccf1ad4c03"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/iron_spike_bloody.json"
+hash = "ad40f7f67ed98b3537d5b447789b668ab69645ca0302859a77126f6d070af851"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/knose_stage0.json"
+hash = "4befaa815450d1faaf543c157c59c3c49cffad92b74808951b5fc6233b56a3f0"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/knose_stage1.json"
+hash = "9773c072254bdbb691945af633db888f2d4dcdf2a3f0a1949b6f86847b0d5dc4"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/knose_stage2.json"
+hash = "fa697b8e67afda3389c9920b360ce5585f724ba1be0b2b52acf5cab8d71e2eb2"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/knose_stage3.json"
+hash = "9545aebbbf91794bcac25447429e3f2fe3607da1911df4b3cbc8cbdb95e30011"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lazullia_stage0.json"
+hash = "860503f767eb5cfbfade58e488645d81f723f16aa2833c4d11b37bb79f7e9416"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lazullia_stage1.json"
+hash = "b3e72c8894c4639688421a937023b32356ad24dc9edd1d8ab3eeac64bd0bdd82"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lazullia_stage2.json"
+hash = "117e65587301286b56e9c706ffaec69587e4285099470a6fde556cfa8086821b"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lazullia_stage3.json"
+hash = "e161c6ae2d772ef094ca0d9a65b9f9ed96f01bbd094668879b307d7ea5c4bafa"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lazullia_stage4.json"
+hash = "6834c8a2eeb79af7ff7090bb67670612be656d22505973d01732e8020d7777c6"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lazullia_stage5.json"
+hash = "08b40cc12dfa70f2519a141bd554420ea19006d40cf91c1994f0774cfee58bed"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lazullia_stage6.json"
+hash = "fd2fbdd2eddbc08a41fa6ea3e8aeffab810b77f8f95ce34788cb75d2f10854fe"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lazullia_stage7.json"
+hash = "efc3252a3a22cf7634ebe9ca7bb0c15a969fc7c8d3dd44226ca6eaafecc2b157"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lucrite_stage0.json"
+hash = "04f04ef7c579db46a6ebb42f0843e7a087f4ee5e05dedfa1f177e892c7ca1ae6"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lucrite_stage1.json"
+hash = "587ae53dc3425c25fb740f9f104ccc3cd6904413fc9b87a11650181a0fa0279f"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lucrite_stage2.json"
+hash = "fe768e69a34041ab45233b77b83f6e75686d9d2e979fdc9ecb2040dc9f9972ca"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lucrite_stage3.json"
+hash = "a43c9c45c7ac0d26bb2a62b3a6e815599d91f7dd39745868219b80db3890a6d9"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lucrite_stage4.json"
+hash = "c97021c0e4046cc17a1c4b3f3ecb3aa51b658248e10ddfff900941081fbfc9d1"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lucrite_stage5.json"
+hash = "34a6dd87bce320b187e36a73a4a5afef035340784a850b8e121bea6ef777d0e7"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lucrite_stage6.json"
+hash = "f7a1c5bd7089716d884298c70438506222fded361ac6de97079f6308fee0dc0f"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/lucrite_stage7.json"
+hash = "15ae5b0a25612b3948e7d1d7f0a7244047880793f5f02d27b8355c6719de2c05"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/metalleat_stage0.json"
+hash = "8b8d74e5b0e5a1732a35869e499556a9e62b39621e3f66e946ba77fb046a5c8d"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/metalleat_stage1.json"
+hash = "8d617ca32b5bc6f6ccabf8d76fd0fcbc80b1f458878d28375e83e58919e2d1c0"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/metalleat_stage2.json"
+hash = "a102740ae55f5f1170abb5e51668728bfa1ea9f041605e98aa9bc2f2ed2d2e5f"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/metalleat_stage3.json"
+hash = "5b8aaf11e3e467c430525cd4e47c8dfa6178f92ba4357da3029a322c09d36889"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/metalleat_stage4.json"
+hash = "e02b58cb9893900a0554c5a81923cfd2c4cd006bec9af33f5428741afc539177"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/metalleat_stage5.json"
+hash = "d55911b15c0b3ecf60a5b8e672e002e7ae30f8ee2c6fa2a96edeeb18a245f8ca"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/metalleat_stage6.json"
+hash = "3bcf13c09c5f0a370776582c6e3523d0cae03f249745cdc67875dcb73867c995"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/metalleat_stage7.json"
+hash = "d0b7809b2df2835e48410a44b84619533eafd6a9741118590a37215250e1ab10"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/nether_sapling.json"
+hash = "1d190dc2a42189f9daf58183e34c3ad1aeac23e2025b4f244838dba30459284f"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/peaceful_sapling.json"
+hash = "ccde1777277e48439cebc843d1a73838d0125cf488268d7b819a7ce29bf4bebf"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/plax_stage0.json"
+hash = "d58832b37b06c5ecb5dfc74cf8c341cb19d7921e9f37af5cfb8996de4c893319"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/plax_stage1.json"
+hash = "4e557a2bfe2227eade02788c7c2498fb09b855ce1f8b80d0bb81c88fe8fc8f36"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/plax_stage2.json"
+hash = "9cad83ecdacf8a08e7ddf715409f8a992846d4a12c44e07cb8ff98a8261329a1"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/plax_stage3.json"
+hash = "48f27a245bdd7e7bf7c838f51cf55d9e1a9cb70f653033a9d00bc6a13915b224"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/plax_stage4.json"
+hash = "042007f60ff4c402f9f67d7503f5c9128d0be21d0d8da73e4e23294f1fb9a530"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/plax_stage5.json"
+hash = "808b22ed8f8811a3f7e3c03d479454a002be8f05a4f45252127c4a68fd47b034"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/plax_stage6.json"
+hash = "79d64b4606cad37b6c95e086536fd12ac2b2da2b5455e489319f1e33d6e32cd4"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/plax_stage7.json"
+hash = "ee80ba003e4353bd934401f4bf36bde9b26c3b250c576dfd688a6a84314803b8"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/redlon_stem_stage0.json"
+hash = "a310d7686b7d66208da998861cfbab3371a63584744371831565a9dcfd848233"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/redlon_stem_stage1.json"
+hash = "d95f42ce2f2e7321dfd3001cf988b95e62e7374dee8e52eef907d2b9819e4a6f"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/redlon_stem_stage2.json"
+hash = "d628f2de292116ce9085d1ff1ea92169fc66105a5f67a8776c7f90dc32123f1e"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/redlon_stem_stage3.json"
+hash = "daa7d10ac8e69ad6c71bd4118285c7d815dfac2670f7d8685c0c8f4e9c545aec"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/redlon_stem_stage4.json"
+hash = "21a5be30bbe5c3afe75f81416d40319a4d8b15831f284e5b8e0c95f220fd234c"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/redlon_stem_stage5.json"
+hash = "c87dc4ed32df869a10ce61437b5899fda5f5d821409921147075696a59efc73c"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/redlon_stem_stage6.json"
+hash = "08da70dc0de937fcdb6f99d977e2f1f04918d5775057f90712d109e8be1e0757"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/redlon_stem_stage7.json"
+hash = "7f338d988bec5c044fe68cb843a53aea279ee9adee8f0b44342a76ad30d53170"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/sweed_stage0.json"
+hash = "4b24948adcaba5a401a62d01d9ffb2d019e091df2141f68891bdcb3ac2d50e6c"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/sweed_stage1.json"
+hash = "96ceecd0fa19c957d9cb52d3d00447834e5d825898d1fe8aea9406b9c4b9cbf5"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/sweed_stage2.json"
+hash = "8c92d0afa3300e9b64f1cc89c9d34e10631ae60cff266ed0a0c84e7e00acb0a2"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/sweed_stage3.json"
+hash = "e7f3b880d01edf04ceeedc7222fc7599232d356fd8e068de5d125392b14601fb"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/thaumic_spike.json"
+hash = "759cfef525cd0b27810e4c604ecefe515129f706dce6d20b8be094ee824bf139"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/thaumic_spike_bloody.json"
+hash = "482b43310d555482ceef4db64c733ba0a51e4fe8d3bee2a2908b5095e117dc53"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/tobacco_stage0.json"
+hash = "c3c3454ae577aaa4783b07b53361c9e37138bf16d9cf23c8dccabc8fb56d6723"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/tobacco_stage1.json"
+hash = "9bbff9b89172b911455f3249057f59daed94bfabb54cc6302523b692ddf156c3"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/tobacco_stage2.json"
+hash = "f41ba715a0b4b48f5bf8d21f81ff825c8e3dc7c234d8efa64fa1f7fa0bd7ef28"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/tobacco_stage3.json"
+hash = "018ac12bf6d8fd3be9045870d2126e32aafac322d39c75f0cb7890f6a3bd1c9f"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/tobacco_stage4.json"
+hash = "c7c463d579052ac4fb32110f1eb669b9ac1e15c5cac22b1361ee9aa6d18ab60a"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/tobacco_stage5.json"
+hash = "29614bac04d6d53019e3fa0f9943f173728d701c99c9317c9662ac1957e22bfb"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/tobacco_stage6.json"
+hash = "29a64d62ff991fb8cc58fb9f785445d3a4818bcee97096e88cb9407e3b1156ab"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/tobacco_stage7.json"
+hash = "1930b34199bf7a98df5cba078a8623dc413bc69afc36c4f5a71d3f380a5bf325"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/void_plant_stage0.json"
+hash = "61691d37e49d04a353f77984d7cb71df0e5527a660d7a629e1e11a460f6fc549"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/void_plant_stage1.json"
+hash = "b839ab8e6b374768f88965e44981ad904bd1e5416d81f39aea2412296beddd73"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/void_plant_stage2.json"
+hash = "aa1fb1ea2e346ae76896c078e6f1f0f4a85e122bce8f19f1b89be740edf49c1b"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/void_plant_stage3.json"
+hash = "40e71e6c6c8d083cb2cc95cb7e16409cbc6d3abca0afce374a2d242fdfa024ad"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/void_spike.json"
+hash = "0c1f37995a9d3f3f1cb29c0fe907e41d771fcd103b9d782b9beca6bb7474ecf8"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicbases/models/block/void_spike_bloody.json"
+hash = "94e12c7bd257ae8d92b3afad1ca158e2ef8b336b183b0f72355ca1a97040da96"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicwonders/models/block/cinderpearl_crop_stage0.json"
+hash = "7ac141d761597323441ae7cdea02aa90b59754c7db9b3061ab85a614d74e8c04"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicwonders/models/block/cinderpearl_crop_stage1.json"
+hash = "45ca91454ba86500304b21baa93eebd832e93a7ec8900519aa121ec1206d8e9a"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicwonders/models/block/cinderpearl_crop_stage2.json"
+hash = "5e295cea3c416fea33da9c451947c372ce22e3fef110df738bf2c21a41393add"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicwonders/models/block/cinderpearl_crop_stage3.json"
+hash = "60ac7b5cf76357077daf3d79fb4572e119cd8e6b832f146a3dd42ca76b305912"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicwonders/models/block/shimmerleaf_crop_stage0.json"
+hash = "c9ec50f8d93645ad8730bbc4a86bb3eaab33fb4ed7cd926055cb0a349a71981c"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicwonders/models/block/shimmerleaf_crop_stage1.json"
+hash = "1211dbab6e018fa09478becc2212dda553bf147056094681fccd96eab822bb83"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicwonders/models/block/shimmerleaf_crop_stage2.json"
+hash = "e5925b431ae99a7b8c6fdf16de28fed7c8d95c92f7b6cead7e6a1c64e8377f52"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicwonders/models/block/shimmerleaf_crop_stage3.json"
+hash = "f2445e54149f7e3eb54d5ed042c17665480d3b47f835fb016f73fcc5960d0c8d"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicwonders/models/block/vishroom_crop_stage0.json"
+hash = "a49da4b37306a09a3773a26989475596abdf137c74362ddb0585f7d9330d3688"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicwonders/models/block/vishroom_crop_stage1.json"
+hash = "9fddb4fcf6255886590cd67490d08f776ccacd3375df969e23e1464522a7fd0d"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicwonders/models/block/vishroom_crop_stage2.json"
+hash = "f25fc971992ad901a104ef2edbd36d29034fd3c91db0fe67dea350e28b247635"
+
+[[files]]
+file = "kubejs/assets/thaumaturgicwonders/models/block/vishroom_crop_stage3.json"
+hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
+
+[[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
 hash = "3e5d9fe70f0d9ddcd7f6fc15411fbaa0789186b3de3569d4b28b9605e383905c"
 
@@ -531,6 +999,10 @@ hash = "4dfffd26e1712ebc086a6d57f603b0961f242ccace746e6e4f7312b8e8c869b5"
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/overhaul_info.js"
 hash = "e48ed1dc1765fae0baecc645fd06039351a2902624323e55bbd5e5a3d96efa1b"
+
+[[files]]
+file = "kubejs/client_scripts/circles_cogs/ponder_scenes.js"
+hash = "5313177f1435efa07e35d66526b097270b96ca76151d8a1e4565f6492b6e8d3a"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/projecte_info.js"
