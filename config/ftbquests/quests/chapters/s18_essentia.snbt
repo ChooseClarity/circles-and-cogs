@@ -569,6 +569,7 @@
 			text_inset: 0
 			text_h_align: "middle"
 			text_v_align: "middle"
+			dependency: "27A38ED6882322CC"
 		}
 		{
 			id: "28CBE22C1D25DDDD"
@@ -601,6 +602,7 @@
 			shape: "rsquare"
 			size: 1.15d
 			dependencies: ["3DA289FB7CA67BE3"]
+			hide_until_deps_complete: true
 			hide_lock_icon: true
 			tasks: [
 				{
@@ -1319,6 +1321,7 @@
 			shape: "rsquare"
 			size: 0.9d
 			dependencies: ["27A38ED6882322CC"]
+			hide_until_deps_complete: true
 			tasks: [
 				{
 					type: "item"
@@ -1373,4 +1376,5 @@
 			]
 		}
 	]
+	hide_quest_until_deps_visible: true
 }

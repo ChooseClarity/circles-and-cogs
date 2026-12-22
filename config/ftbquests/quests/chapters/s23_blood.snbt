@@ -942,6 +942,7 @@
 			shape: "gear"
 			size: 1.9d
 			dependencies: ["0D5C673247AC09D0"]
+			hide_until_deps_complete: true
 			min_width: 300
 			tasks: [
 				{
@@ -2330,4 +2331,5 @@
 			]
 		}
 	]
+	hide_quest_until_deps_visible: true
 }

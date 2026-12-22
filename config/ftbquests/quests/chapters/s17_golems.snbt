@@ -801,6 +801,7 @@
 			shape: "rsquare"
 			size: 1.15d
 			dependencies: ["0E6037BE8F747D3B"]
+			hide_until_deps_complete: true
 			hide_lock_icon: true
 			tasks: [
 				{
@@ -1950,4 +1951,5 @@
 			]
 		}
 	]
+	hide_quest_until_deps_visible: true
 }

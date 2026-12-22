@@ -36,7 +36,7 @@
 	quest.6C6AFDE589872B67.quest_desc: ["&7&oThe engineers say the world is a machine. The magicians say it is a spell. They are both right, and neither of them can finish anything without the other.", "This book follows the argument between them, from your first wooden cog to the philosopher's stone. Each chapter is read from the top down, and the lines between quests show what each one waits on.", "Side branches are marked with a smaller ring. They never block a chapter, but they usually make the next step easier.", "{\"text\": \"\\u00bb New here? Read the Almanac first.\", \"color\": \"yellow\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"70FED5F8F4B4FB7B\"}}", "", "&8Braid path"]
 	quest.2A8AF21AD7C13058.title: "&6Raw Ore"
 	quest.2A8AF21AD7C13058.quest_subtitle: "Keep more than you smelt"
-	quest.2A8AF21AD7C13058.quest_desc: ["Iron and copper come out of the ground as raw ore. A furnace only gets &esix nuggets&r out of each piece, which is two thirds of an ingot.", "Smelt what you need for your first tools and machines, and put the rest of your raw ore in a chest. A heated basin melts the same piece into more than a whole ingot, and you will have one before long.", "&7If you find a pickaxe with Silk Touch, ore mined as whole blocks melts into twice as much again.", "", "&8Hammer path"]
+	quest.2A8AF21AD7C13058.quest_desc: ["Iron and copper come out of the ground as raw ore. A furnace only gets &esix nuggets&r out of each piece, which is two thirds of an ingot.", "Smelt what you need for your first tools and machines, and put the rest of your raw ore in a chest. A heated basin melts the same piece into more than a whole ingot, and you will have one before long.", "&7If you find a pickaxe with Silk Touch, ore mined as whole blocks melts into twice as much again.", "&7Opens a side chapter: &rMining Through the Ages&7.", "", "&8Hammer path"]
 	quest.3D0B6CAB13C8BC5E.title: "&aThe Woodcutter"
 	quest.3D0B6CAB13C8BC5E.quest_subtitle: "Bowls, tables, and trim"
 	quest.3D0B6CAB13C8BC5E.quest_desc: ["The woodcutter turns a single log into planks, slabs, stairs, bowls, and the wooden tables of the thaumaturge, without wasting a splinter.", "Bowls only come from the woodcutter, and the first thing the thaumaturge will ask you for is a bowl. Silverwood and greatwood logs cut into their own furniture here too.", "", "&8Hearth path"]
@@ -211,7 +211,7 @@
 	quest.11488E27C1FAAC27.quest_desc: ["Research &dDiscovering Alchemy&r, then sprinkle salis mundus on a placed &ebasin&r. The engineer's basin becomes the thaumaturge's crucible.", "Fill it with water and put a heat source under it. A campfire, fire, lava, magma, or nitor all work. The water starts to boil when it is ready.", "{image:create:textures/item/andesite_alloy.png width:24 height:24 align:center}", "", "&8Braid path"]
 	quest.3DA289FB7CA67BE3.title: "&dBoiling It Down"
 	quest.3DA289FB7CA67BE3.quest_subtitle: "Everything has a price"
-	quest.3DA289FB7CA67BE3.quest_desc: ["Throw items into the boiling crucible and they dissolve into &eessentia&r, the aspects they are made of. A recipe in the crucible needs a catalyst item and enough of the right essentia.", "Hold the catalyst and drop it in. If the crucible holds the essentia the recipe wants, the result pops out.", "Essentia left over in the crucible spills out as flux when you empty it, and flux is bad for the area. Only throw in what you need.", "", "&8Candle path"]
+	quest.3DA289FB7CA67BE3.quest_desc: ["Throw items into the boiling crucible and they dissolve into &eessentia&r, the aspects they are made of. A recipe in the crucible needs a catalyst item and enough of the right essentia.", "Hold the catalyst and drop it in. If the crucible holds the essentia the recipe wants, the result pops out.", "Essentia left over in the crucible spills out as flux when you empty it, and flux is bad for the area. Only throw in what you need.", "&7Opens a side chapter: &rEssentia Works&7.", "", "&8Candle path"]
 	quest.43744B404A45436A.title: "&d&lNitor"
 	quest.43744B404A45436A.quest_subtitle: "A captive flame"
 	quest.43744B404A45436A.quest_desc: ["Glowstone dust dropped into a crucible holding potentia, ignis, and lux comes out as nitor. Making one finishes &dDiscovering Alchemy&r.", "Nitor is a light that never needs fuel, and it heats a crucible as well as any fire does. The brighter recipes of the thaumaturge ask for it too.", "", "&8Candle path"]
@@ -329,7 +329,7 @@
 	quest.4C575DDDAC95DD46.quest_desc: ["A deployer pressing an arcane cog onto a depot makes a weighted ejector. It throws whatever lands on it to a spot you choose, which saves a lot of belt.", "", "&8Hammer path"]
 	quest.1ECB589EAC321F01.title: "&6&lThe Mechanical Bearing"
 	quest.1ECB589EAC321F01.quest_subtitle: "Turn a whole structure"
-	quest.1ECB589EAC321F01.quest_desc: ["An andesite casing on a belt is cut by a saw, then deployers add a shaft and a wooden slab. That is a mechanical bearing.", "Blocks attached to the face of a bearing become a &econtraption&r when it turns. The whole group spins as one, and drills, saws, and harvesters on it keep working as they move.", "Blocks only join a contraption if they touch something already in it, or are stuck to it with super glue.", "", "&8Hammer path"]
+	quest.1ECB589EAC321F01.quest_desc: ["An andesite casing on a belt is cut by a saw, then deployers add a shaft and a wooden slab. That is a mechanical bearing.", "Blocks attached to the face of a bearing become a &econtraption&r when it turns. The whole group spins as one, and drills, saws, and harvesters on it keep working as they move.", "Blocks only join a contraption if they touch something already in it, or are stuck to it with super glue.", "&7Opens a side chapter: &rContraptions and Flight&7.", "", "&8Hammer path"]
 	quest.3E98515F55058158.quest_subtitle: "Stick it together"
 	quest.3E98515F55058158.quest_desc: ["Two slime balls, an iron sheet, and an iron nugget stirred together in a basin make super glue. Select an area with the glue to stick everything in it together, so the contraption moves as one piece.", "", "&8Hammer path"]
 	quest.65557E3578544620.title: "&6Windmills"
@@ -360,6 +360,9 @@
 	quest.4855B9E1BC87B00D.title: "&eOrder: Iron from Wheat"
 	quest.4855B9E1BC87B00D.quest_subtitle: "A field that rusts"
 	quest.4855B9E1BC87B00D.quest_desc: ["Research &dMetalleat&r in the Thaumaturgic Bases tab. Wheat seeds in a crucible of metallum, ordo, and victus come out as seeds that grow iron.", "Metalleat grows on farmland like wheat, and a ripe plant gives about two iron nuggets. Put a row of harvesters on a gantry, a piston, or a bearing, and sweep the field. A harvester replants what it cuts.", "Unload the nuggets through a portable storage interface and send them to the Task Screen. Lazullia, Lucrite, and Redlon grow lapis, gold, and redstone the same way.", "&7Hold W over the seeds in JEI to see the harvest. This order is an extra.", "", "&8Braid path"]
+	quest.51578FDFA81A4F15.title: "&6Easier Roads I"
+	quest.51578FDFA81A4F15.quest_subtitle: "Wheels instead of stones"
+	quest.51578FDFA81A4F15.quest_desc: ["Crushing wheels grind cobblestone into gravel faster than a millstone, and half the time an extra piece falls out. If your andesite line is waiting on gravel, this is the cure.", "", "&8Hammer path"]
 	chapter.4852E0662ED79999.title: "&aIV&r - Brass and Runes"
 	chapter.4852E0662ED79999.chapter_subtitle: ["Finer gears, carved runes, a wand of your own, and a door that leads up."]
 	image.284A3CC8355BA765.title: "&aIV&r - Brass and Runes"
@@ -367,7 +370,7 @@
 	quest.360A6624E4B83A5E.quest_subtitle: "Dust with a glow"
 	quest.360A6624E4B83A5E.quest_desc: ["Gunpowder, redstone, glowstone, or sugar dropped into a full pool comes out as mana powder. Each one costs 500 mana.", "The flower mages dust half of their recipes with it, and the engineers have started to as well.", "", "&8Candle path"]
 	quest.07490469786C0BBF.quest_subtitle: "Iron, soaked"
-	quest.07490469786C0BBF.quest_desc: ["An iron ingot dropped into a pool with 3,000 mana comes out as manasteel. Manasteel tools mend themselves from the mana you carry.", "Foundry iron goes a long way here, so keep the molds busy.", "", "&8Candle path"]
+	quest.07490469786C0BBF.quest_desc: ["An iron ingot dropped into a pool with 3,000 mana comes out as manasteel. Manasteel tools mend themselves from the mana you carry.", "Foundry iron goes a long way here, so keep the molds busy.", "&7Hold W over manasteel in JEI to see a pool that feeds itself.", "", "&8Candle path"]
 	quest.604EF1C2E6DB34DC.title: "&e&lMana-Tempered Gear"
 	quest.604EF1C2E6DB34DC.quest_subtitle: "A cog that drinks"
 	quest.604EF1C2E6DB34DC.quest_desc: ["An arcane cog left in a pool with 1,500 mana comes out as a mana gear. The machines that touch mana are built around it, and so are the electric motors of a later chapter.", "", "&8Braid path"]
@@ -389,7 +392,7 @@
 	quest.745F13139AA6D1C8.quest_desc: ["Research &dRunes of the Crucible&r. Each elemental rune is brewed in the crucible from a plain object and the right essence:", "&6Water&r: a fishing rod", "&6Fire&r: nether brick", "&6Earth&r: mud", "&6Air&r: a feather", "The higher runes are carved on the runic altar from these four.", "", "&8Candle path"]
 	quest.2D7FAD2A0993E1E8.title: "&d&lThe Runic Altar"
 	quest.2D7FAD2A0993E1E8.quest_subtitle: "Carve the rest"
-	quest.2D7FAD2A0993E1E8.quest_desc: ["Four livingrock, a glyphed plate, and a mana pearl make the runic altar. Point a spreader at it from a full pool.", "Drop the ingredients on the altar and wait for the mana to fill it. Then drop a block of livingrock on top and use a wand of the forest on the altar to finish the carving.", "", "&8Candle path"]
+	quest.2D7FAD2A0993E1E8.quest_desc: ["Four livingrock, a glyphed plate, and a mana pearl make the runic altar. Point a spreader at it from a full pool.", "Drop the ingredients on the altar and wait for the mana to fill it. Then drop a block of livingrock on top and use a wand of the forest on the altar to finish the carving.", "&7Hold W over the altar in JEI. The second scene runs it with nobody there.", "", "&8Candle path"]
 	quest.07409FC4B1392B3D.title: "&dRune of Mana"
 	quest.07409FC4B1392B3D.quest_subtitle: "The first carved rune"
 	quest.07409FC4B1392B3D.quest_desc: ["Five manasteel ingots and a mana pearl make a rune of mana on the altar. It goes into mana tablets, pylons, and the better spreaders.", "", "&8Candle path"]
@@ -423,7 +426,7 @@
 	quest.781754381394BF8A.quest_desc: ["Five iron nuggets make an iron wand cap at the arcane workbench, once &dOld Tools, New Ink&r is researched. A wand needs two.", "", "&8Candle path"]
 	quest.500B4B13EE262E79.title: "&d&lYour First Wand"
 	quest.500B4B13EE262E79.quest_subtitle: "Iron and wood"
-	quest.500B4B13EE262E79.quest_desc: ["Two iron caps at the ends of a stick make a plain wand at a crafting table. Crafting it finishes the second stage of &dDiscovering Auromancy&r.", "A wand holds vis and casts whatever focus is fitted to it. Better caps and cores hold more vis and cast for less, and the auromancy tab is full of them.", "", "&8Candle path"]
+	quest.500B4B13EE262E79.quest_desc: ["Two iron caps at the ends of a stick make a plain wand at a crafting table. Crafting it finishes the second stage of &dDiscovering Auromancy&r.", "A wand holds vis and casts whatever focus is fitted to it. Better caps and cores hold more vis and cast for less, and the auromancy tab is full of them.", "&7Opens a side chapter: &rAuromancy&7.", "", "&8Candle path"]
 	quest.12A5ABDF4000D169.title: "&dA Lesser Focus"
 	quest.12A5ABDF4000D169.quest_subtitle: "Something to cast"
 	quest.12A5ABDF4000D169.quest_desc: ["A vis crystal dropped into the crucible comes out as a blank lesser focus. Making one is the first stage of &dBasic Auromancy&r.", "A blank focus does nothing alone. The focal manipulator writes spells into it.", "", "&8Candle path"]
@@ -444,6 +447,9 @@
 	quest.161F55E56B598090.title: "&6&lOrder: Precision Mechanisms"
 	quest.161F55E56B598090.quest_subtitle: "A line that feeds itself"
 	quest.161F55E56B598090.quest_desc: ["One mechanism is easy. Sixteen need about a hundred cogwheels, a hundred large cogwheels, and as much mana powder and iron, which is the point.", "Make the parts on lines of their own. A deployer holding planks turns shafts into cogwheels, and a second one turns cogwheels into large cogwheels. Funnels then keep each deployer on the main line stocked from a chest.", "Send unfinished mechanisms round in a loop, and use a filter to let only the finished ones and the scrap out. Set another filter on the Task Screen's funnel, so the scrap goes back to a chest.", "&7Most of the good machines from here on need these. Leave the line running.", "", "&8Hammer path"]
+	quest.085CFCAF89886BC2.title: "&dEasier Roads II"
+	quest.085CFCAF89886BC2.quest_subtitle: "Stone by the basin"
+	quest.085CFCAF89886BC2.quest_desc: ["Arcane stone no longer needs the crucible. Eight stone and a pinch of salis mundus in a heated basin come out as eight arcane stone.", "", "&8Candle path"]
 	chapter.28ADAC296A80D5B9.title: "&bV&r - Steel and Sky"
 	chapter.28ADAC296A80D5B9.chapter_subtitle: ["A hotter fire, harder metal, and somewhere to go that is not on any map."]
 	image.57AFE38C3228E66C.title: "&bV&r - Steel and Sky"
@@ -457,9 +463,9 @@
 	quest.3518E245AB79ED04.title: "&6The Blast Furnace"
 	quest.3518E245AB79ED04.quest_subtitle: "Steel by the bucket"
 	quest.3518E245AB79ED04.quest_desc: ["The blast furnace output is built from fireproof bricks, cast iron pipes, a block of cast iron, and a thaumium plate to ward it. Fireproof bricks are fired from fireclay.", "Stack fireproof bricks around the output as the Factory chapter shows, feed it raw iron or crushed iron with limesand as flux, and coal coke as fuel. Steel pours out of the bottom in bulk, with slag beside it.", "{\"text\": \"\\u00bb The Factory Must Grow covers the coke oven and the rest of the steel works.\", \"color\": \"gray\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"269CCC43B1B1DB73\"}}", "", "&8Hammer path"]
-	quest.14CCCF5E1EDF13C7.title: "&6Easier Roads I"
+	quest.14CCCF5E1EDF13C7.title: "&6Easier Roads III"
 	quest.14CCCF5E1EDF13C7.quest_subtitle: "Now that it is hot"
-	quest.14CCCF5E1EDF13C7.quest_desc: ["With a superheated burner, a basin mixes brass from copper and zinc alone, without the salis.", "Mana powder also bulks out livingrock and livingwood in a basin, eight blocks at a time.", "", "&8Hammer path"]
+	quest.14CCCF5E1EDF13C7.quest_desc: ["With a superheated burner, a basin mixes brass from copper and zinc alone, without the salis.", "Mana powder also bulks out livingrock and livingwood in a basin, eight blocks at a time.", "And a single steel nugget stirred into eight andesite makes twelve andesite alloy.", "", "&8Hammer path"]
 	quest.206F2C5330252AD8.title: "&bThrough the Glow"
 	quest.206F2C5330252AD8.quest_subtitle: "Up is a direction"
 	quest.206F2C5330252AD8.quest_desc: ["Build a frame of glowstone four wide and five tall, and pour Skyborn Water inside it. The portal opens onto the Aether, a realm of floating islands.", "Bring a way to slow your fall. The islands have edges, and the drop is long.", "", "&8Compass path"]
@@ -508,7 +514,7 @@
 	quest.2C28A470773127F6.quest_desc: ["An iron ingot and a piece of coal melt together in a heated basin into molten cast iron. Cast it into ingots, or pour it straight into a cannon mould.", "Cast iron is the cheap metal of artillery and of the factory floor.", "", "&8Hammer path"]
 	quest.03323B06AA6DCD01.title: "&c&lBig Guns"
 	quest.03323B06AA6DCD01.quest_subtitle: "A mount to aim with"
-	quest.03323B06AA6DCD01.quest_desc: ["Two hexwrought plates, four shafts, andesite casing, and gunpowder make a cannon mount. The mount turns and tilts whatever cannon sits on it.", "A cannon is built on the mount from a breech, a chamber, and barrels, and it fires as one contraption.", "", "&8Shield path"]
+	quest.03323B06AA6DCD01.quest_desc: ["Two hexwrought plates, four shafts, andesite casing, and gunpowder make a cannon mount. The mount turns and tilts whatever cannon sits on it.", "A cannon is built on the mount from a breech, a chamber, and barrels, and it fires as one contraption.", "&7Opens a side chapter: &rThe Gun Foundry&7.", "", "&8Shield path"]
 	quest.6A4A069F80D57410.title: "&cCasting a Cannon"
 	quest.6A4A069F80D57410.quest_subtitle: "Mould, pour, bore"
 	quest.6A4A069F80D57410.quest_desc: ["Cannon parts are cast in place. Cut cast moulds from logs at the woodcutter, stack them into the shape of the part, and fill the cast with molten cast iron through pipes or a spout.", "When it sets, the part is solid and has to be bored. A cannon drill, built on the mechanical crafters, bores it out on the end of a piston.", "&7The Create: Big Cannons ponders in JEI show each step.", "", "&8Shield path"]
@@ -539,6 +545,9 @@
 	quest.55859C2FFB0930C7.title: "&6&lOrder: Two Million Volts"
 	quest.55859C2FFB0930C7.quest_subtitle: "Send the lightning somewhere"
 	quest.55859C2FFB0930C7.quest_desc: ["This order wants electricity. Build a generator, set a Task Screen against the end of it, and let it run.", "Put generator coils in a row on a shaft, ring them with magnets, and end the row with &ecarbon brushes&r. The brushes push power straight into anything touching them, the screen included.", "Four coils ringed with magnetite and turning at 64 RPM make about 175 FE a tick, which fills this order in some ten minutes. Faster shafts, more coils, and better magnets all make more.", "Generators are heavy to turn. A steam boiler has the strength for it, and wheels and windmills mostly do not.", "&7Strictly speaking it is not measured in volts. The engineers liked the sound of it.", "", "&8Hammer path"]
+	quest.0692615C409DF7CE.title: "&6Easier Roads IV"
+	quest.0692615C409DF7CE.quest_subtitle: "Put the sandpaper down"
+	quest.0692615C409DF7CE.quest_desc: ["An energiser polishes rose quartz. Run a belt of it underneath, and nobody has to rub a stone with paper again.", "", "&8Hammer path"]
 	chapter.4B2324CAE6860BFF.title: "&dVII&r - Infusion and Blood"
 	chapter.4B2324CAE6860BFF.chapter_subtitle: ["Join many things into one, pay in blood, and build a mind that obeys."]
 	image.79452DE7933BFAEC.title: "&dVII&r - Infusion and Blood"
@@ -557,7 +566,7 @@
 	quest.46A149CEA2CFC32D.quest_desc: ["Research &dCrystal Farming&r. A vis crystal, wheat seeds, and salis infused together make a crystal cluster of the same aspect that you can place and grow.", "Grown clusters drop more vis crystals when broken, which keeps the workbench and the assembly lines supplied.", "", "&8Candle path"]
 	quest.0D5C673247AC09D0.title: "&d&lThe Blood Altar"
 	quest.0D5C673247AC09D0.quest_subtitle: "An altar of life"
-	quest.0D5C673247AC09D0.quest_desc: ["Four deepslate, a furnace, two gold ingots, and a thaumium or steel ingot make the Ara Vitae. On its own it is a tier 0 altar.", "Put a diamond on it and stand within four blocks. The altar draws life from you, half a heart at a time, until the diamond becomes your first orb. Keep your health up while it works.", "", "&8Candle path"]
+	quest.0D5C673247AC09D0.quest_desc: ["Four deepslate, a furnace, two gold ingots, and a thaumium or steel ingot make the Ara Vitae. On its own it is a tier 0 altar.", "Put a diamond on it and stand within four blocks. The altar draws life from you, half a heart at a time, until the diamond becomes your first orb. Keep your health up while it works.", "&7Opens a side chapter: &rBlood and Will&7.", "", "&8Candle path"]
 	quest.476670CECBF672F2.title: "&dA Weak Blood Orb"
 	quest.476670CECBF672F2.quest_subtitle: "Bound to you"
 	quest.476670CECBF672F2.quest_desc: ["Use the new orb once to bind it to yourself. Using it again bleeds you into a nearby altar, or into the orb if there is no altar with room.", "Kill creatures with the orb in your off hand and their life fills it too.", "", "&8Candle path"]
@@ -575,7 +584,7 @@
 	quest.491F7440F9678D1F.quest_desc: ["Research &dClockwork Minds&r. Glass panes, a simple arcane mechanism, brass sheets, and a comparator make a clockwork mind at the workbench.", "It is just enough of a mind to follow orders.", "", "&8Candle path"]
 	quest.0E6037BE8F747D3B.title: "&d&lThe Golem Press"
 	quest.0E6037BE8F747D3B.quest_subtitle: "Build a body"
-	quest.0E6037BE8F747D3B.quest_desc: ["With &dClockwork Minds&r researched, the Thaumonomicon shows how to build the golem press and wake it with salis mundus.", "The press combines a material, a head, arms, legs, and a mind into a golem. Wood is cheap, iron is sturdy, and the better materials come later.", "", "&8Candle path"]
+	quest.0E6037BE8F747D3B.quest_desc: ["With &dClockwork Minds&r researched, the Thaumonomicon shows how to build the golem press and wake it with salis mundus.", "The press combines a material, a head, arms, legs, and a mind into a golem. Wood is cheap, iron is sturdy, and the better materials come later.", "&7Opens a side chapter: &rGolemancy and Automagy&7.", "", "&8Candle path"]
 	quest.53128AA85966F986.title: "&dControl Seals"
 	quest.53128AA85966F986.quest_subtitle: "Tell it what to do"
 	quest.53128AA85966F986.quest_desc: ["Research &dControl Seals&r. Clay, magic tallow, red dye, and nitor make three blank seals, which are then written into seals that give orders.", "Place a seal on a block and a golem nearby obeys it. Collect, empty, provide, and guard are the first orders worth learning. A golemancer's bell picks seals up again.", "{\"text\": \"\\u00bb Golemancy goes much further. The Golemancy and Automagy chapter has the rest.\", \"color\": \"gold\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"73348A5D4027A5B3\"}}", "", "&8Candle path"]
@@ -609,9 +618,9 @@
 	quest.4DEBF64E5AD0140C.title: "&e&lTerrasteel"
 	quest.4DEBF64E5AD0140C.quest_subtitle: "Three metals, one beam"
 	quest.4DEBF64E5AD0140C.quest_desc: ["Drop a manasteel ingot, a mana pearl, and a mana diamond on the plate and let the mana pour in. What is left is terrasteel.", "You will need more mana than you have ever made. Build more generating flowers first. The lexicon lists the better ones, and many of them eat things you have plenty of.", "", "&8Braid path"]
-	quest.50916CFC859EB5C1.title: "&6Easier Roads II"
+	quest.50916CFC859EB5C1.title: "&6Easier Roads V"
 	quest.50916CFC859EB5C1.quest_subtitle: "Thaumium by the four"
-	quest.50916CFC859EB5C1.quest_desc: ["A superheated basin with four iron ingots, an earth and an order vis crystal, and a drop of quicksilver makes four thaumium at once.", "", "&8Hammer path"]
+	quest.50916CFC859EB5C1.quest_desc: ["A superheated basin with four iron ingots, an earth and an order vis crystal, and a drop of quicksilver makes four thaumium at once.", "Elementium does even better by the precision mechanism. Put an elementium nugget on a gold sheet first, then a cogwheel and a large cogwheel, and it is done in a single pass with no scrap.", "", "&8Hammer path"]
 	quest.0CD9D2C0F23F6A58.title: "&cTerrasteel Armour"
 	quest.0CD9D2C0F23F6A58.quest_subtitle: "The best of the flowers"
 	quest.0CD9D2C0F23F6A58.quest_desc: ["Terrasteel armour is the best a flower mage can wear. The terra blade that goes with it is infused from two terrasteel ingots and a livingwood twig, once &dBorrowed Infusions&r is researched.", "", "&8Shield path"]
@@ -646,7 +655,7 @@
 	quest.6FCE239442871446.quest_desc: ["A block of redstone on a blood altar of tier 1 or more becomes the apprentice orb. It holds far more life essence, for a bigger altar and bigger rituals.", "Add the second ring of runes to reach tier 2, with blood stained glass on the four pillars.", "", "&8Candle path"]
 	quest.4079248D33F24FAE.title: "&d&lThe Decomposer"
 	quest.4079248D33F24FAE.quest_subtitle: "Break it down"
-	quest.4079248D33F24FAE.quest_desc: ["Research &dBorrowed Infusions&r. Living flesh, fangs, raw meat, and a bile gland infused together make the biomancer's decomposer.", "Feed it meat, flesh, and organic scraps and it breaks them into flesh bits, bile, and stranger parts. Living flesh comes from the flesh blobs that roam dark places.", "", "&8Candle path"]
+	quest.4079248D33F24FAE.quest_desc: ["Research &dBorrowed Infusions&r. Living flesh, fangs, raw meat, and a bile gland infused together make the biomancer's decomposer.", "Feed it meat, flesh, and organic scraps and it breaks them into flesh bits, bile, and stranger parts. Living flesh comes from the flesh blobs that roam dark places.", "&7Opens a side chapter: &rThe Flesh Workshop&7.", "", "&8Candle path"]
 	quest.3ED1C2F8409311D0.title: "&e&lVital Gel"
 	quest.3ED1C2F8409311D0.quest_subtitle: "Stirred life"
 	quest.3ED1C2F8409311D0.quest_desc: ["Two flesh bits, bile, mana powder, and 250 mB of essentia vitae from the blood altar stir together in a basin into two vital gel.", "Pipe the essentia vitae out of the altar with a pump, or carry it in a bucket.", "", "&8Braid path"]
@@ -698,6 +707,9 @@
 	quest.1B845D622807DD0E.title: "&e&lOrder: Vital Gel"
 	quest.1B845D622807DD0E.quest_subtitle: "Try not to think about it"
 	quest.1B845D622807DD0E.quest_desc: ["Blood from the altar, bile and flesh from the decomposer, and a little mana powder. Four crafts meet in one basin.", "Pump the blood out of the altar and pipe it to a heated mixer. Funnels bring the rest, and mana powder comes off the same kind of pool line that made your manasteel.", "Each batch makes two gel and drinks 250 mB of blood. A tank beside the altar keeps the mixer from waiting.", "", "&8Braid path"]
+	quest.2FE746EC412852B8.title: "&eEasier Roads VI"
+	quest.2FE746EC412852B8.quest_subtitle: "Metal that heals"
+	quest.2FE746EC412852B8.quest_desc: ["Stir one vital gel into eight crushed iron, copper, gold, or zinc, and twelve come out. The metal grows back a little more than it lost.", "", "&8Braid path"]
 	chapter.40F6DBF6DD00581D.title: "&5X&r - Void and Atom"
 	chapter.40F6DBF6DD00581D.chapter_subtitle: ["Nothing held still, the atom split, and the deepest places opened."]
 	image.5D3303633D2DADE1.title: "&5X&r - Void and Atom"
@@ -804,6 +816,9 @@
 	quest.1012B2860CD36506.title: "&6&lOrder: Forty Million"
 	quest.1012B2860CD36506.quest_subtitle: "The whole output of a star"
 	quest.1012B2860CD36506.quest_desc: ["The engineers' last order for power. Forty million FE is a long wait for a steam room and a short one for a reactor.", "A reactor makes heat, not current. Carry the heat from its vents to a boiler, let the boiler turn the coils, and use the strongest magnets you can make.", "Wall it in with reactor casing and give the heat somewhere to go at all times. Build it a good walk from the house.", "", "&8Hammer path"]
+	quest.5AC5DE464DC395DA.title: "&6Easier Roads VII"
+	quest.5AC5DE464DC395DA.quest_subtitle: "Cold steel"
+	quest.5AC5DE464DC395DA.quest_desc: ["Seven iron ingots, one piece of coal, and a void metal nugget in a superheated basin melt into 900 mB of steel, which is ten ingots.", "", "&8Hammer path"]
 	chapter.1D63EBE826E1973E.title: "&6&lCapstone&r - The Philosopher's Stone"
 	chapter.1D63EBE826E1973E.chapter_subtitle: ["Every road you walked, in one stone."]
 	image.7C0971EA1ED9FA17.title: "&6&lCapstone&r - The Philosopher's Stone"
