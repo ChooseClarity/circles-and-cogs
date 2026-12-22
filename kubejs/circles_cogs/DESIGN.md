@@ -311,7 +311,7 @@ gates (including every wrapped and crossmod3 output, so any leftover recipe for 
 markers, wraps (exists, original removed, contains its component and output) and exists.
 Custom types that hide ingredients/results are read through the recipe codec (Recipe.CODEC to JSON) instead of being skipped.
 
-## Circles & Cogs Compat mod (compat/ project, mods/circles_cogs_compat-0.1.0.jar)
+## Circles & Cogs Compat mod (mods/circles_cogs_compat-0.1.1.jar)
 Small NeoForge mod (ModDevGradle 2.0.150, NeoForge 21.1.268) built in the workspace; patches apply only when their target mod is installed.
 - The Deep Void soul forge: mixin on SoulForgeGUIWhileThisGUIIsOpenTickProcedure; crafting now reads the mod's own
   the_deep_void:soul_forge_jei_type recipes (slot 0 + slot 1 -> slot 2, whole stacks at once, like the original), so new
@@ -588,3 +588,12 @@ Generated, do not hand-edit. Every item with a price is listed as a fixed Projec
 ## Version numbers
 The pack is numbered 0.x until it has been played through. Builds 1.0.1 to 1.0.25 were renumbered: 1.0.25 is 0.2.0.
 Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the next deliberate milestone.
+
+## Factory lines run end to end (0.3.7, full pack on a test server)
+- Andesite alloy from cobblestone and lava: three drills and three millstones at 64 RPM made 801 alloy in 168,000 ticks
+  with no jam (about 45 minutes per 256, 100 mB of lava each). Wash on a 14 block belt at 32 RPM under a 128 RPM fan.
+- A flat one block gap between water and lava turns the lava source to obsidian when the gap opens. A hole beside the
+  water prevents it. A Create drill over a belt never opens the gap, so primed flat builds keep running.
+- Only brass funnels filter. Funnels cannot move items from a chest straight into a deployer; chutes and hoppers can.
+- Precision loop: 30 blocks of belt ran 28 sheets cleanly and locked up for good when a chest poured in 64.
+- Parcels: the frogport must stand on the packager at both ends. The packager needs a redstone signal and a sign.

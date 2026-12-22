@@ -48,15 +48,15 @@ Ponder.registry(event => {
     s.idle(10)
     w.showSection(sel.fromTo(0, 2, 1, 4, 2, 2).add(sel.position(1, 2, 3)).add(sel.position(3, 2, 3)), Dir.DOWN)
     s.idle(15)
-    say(s, 60, 'Leave a one block gap between lava and water', at.centerOf(gap))
+    say(s, 90, 'Place the lava first and let it flow into the gap. Then place the water', at.centerOf(gap))
     w.setBlock(gap, 'minecraft:cobblestone', false)
     s.idle(10)
-    say(s, 60, 'Cobblestone fills it, every time you clear it', at.centerOf(gap))
+    say(s, 100, 'Cobblestone fills the gap. Do not break it by hand, or the water turns the lava to obsidian', at.centerOf(gap))
     w.showSection(sel.fromTo(2, 2, 3, 2, 2, 4), Dir.NORTH)
     s.idle(10)
     w.setKineticSpeed(sel.fromTo(2, 2, 3, 2, 2, 4), 64)
     w.setKineticSpeed(sel.fromTo(0, 1, 2, 4, 1, 4), 32)
-    o.showText(110).text('A drill clears it for you, and a belt underneath carries the stone away').placeNearTarget().attachKeyFrame().pointAt(at.blockSurface(part(util, 'grid').at(2, 2, 3), Dir.UP))
+    o.showText(110).text('A drill over a belt takes the stone without ever opening the gap').placeNearTarget().attachKeyFrame().pointAt(at.blockSurface(part(util, 'grid').at(2, 2, 3), Dir.UP))
     for (let i = 0; i < 4; i++) {
       for (let k = 0; k < 9; k++) { w.incrementBlockBreakingProgress(gap); s.idle(2) }
       w.setBlock(gap, 'minecraft:air', true)
