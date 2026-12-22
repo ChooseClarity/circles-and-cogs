@@ -536,6 +536,9 @@
 	quest.0552376BF5FF3D83.title: "&b&lOre Veins"
 	quest.0552376BF5FF3D83.quest_subtitle: "Mining, at scale"
 	quest.0552376BF5FF3D83.quest_desc: ["Ore veins lie deep under the surface, and each one holds a single ore that never runs out. An ore vein finder, an eye of ender brewed in the crucible, points to the nearest one.", "A drilling machine on top of a vein mines it forever, as long as it has power. It is a large build on the mechanical crafters, with a drill, precision mechanisms, and plenty of brass.", "", "&8Compass path"]
+	quest.55859C2FFB0930C7.title: "&6&lOrder: Two Million Volts"
+	quest.55859C2FFB0930C7.quest_subtitle: "Send the lightning somewhere"
+	quest.55859C2FFB0930C7.quest_desc: ["This order wants electricity. Build a generator, set a Task Screen against the end of it, and let it run.", "Put generator coils in a row on a shaft, ring them with magnets, and end the row with &ecarbon brushes&r. The brushes push power straight into anything touching them, the screen included.", "Four coils ringed with magnetite and turning at 64 RPM make about 175 FE a tick, which fills this order in some ten minutes. Faster shafts, more coils, and better magnets all make more.", "Generators are heavy to turn. A steam boiler has the strength for it, and wheels and windmills mostly do not.", "&7Strictly speaking it is not measured in volts. The engineers liked the sound of it.", "", "&8Hammer path"]
 	chapter.4B2324CAE6860BFF.title: "&dVII&r - Infusion and Blood"
 	chapter.4B2324CAE6860BFF.chapter_subtitle: ["Join many things into one, pay in blood, and build a mind that obeys."]
 	image.79452DE7933BFAEC.title: "&dVII&r - Infusion and Blood"
@@ -588,6 +591,12 @@
 	quest.5771878C469DC9A3.title: "&e&lSkyforged Frame"
 	quest.5771878C469DC9A3.quest_subtitle: "Opens Chapter VIII"
 	quest.5771878C469DC9A3.quest_desc: ["Sky gems, levitite, and a gyroscope assembled by mechanical crafters make the skyforged frame. It is the bones of flight, and of bigger things.", "&lChapter VIII opens&r, and the dead stir again.", "", "&8Braid path"]
+	quest.19A95319ADDDC90C.title: "&d&lOrder: Four Aspects"
+	quest.19A95319ADDDC90C.quest_subtitle: "A cellar full of glass"
+	quest.19A95319ADDDC90C.quest_desc: ["Fill &e256&r phials, sixty four of each: ignis, herba, aqua, and aer. Four Task Screens can take them side by side.", "Sugar cane gives herba, aqua, and aer all at once, and it farms itself with a few harvesters. Coal or charcoal gives the ignis, with potentia to spare.", "One smeltery hands over a single point at a time, so a second smeltery halves the wait. The thaumium one is faster and leaks less flux.", "Label every alembic and every jar, and send the leftovers to a void jar. The altar in this chapter drinks from the same shelf.", "", "&8Candle path"]
+	quest.3CC5D00F34DF54FC.title: "&d&lOrder: Infused Seeds"
+	quest.3CC5D00F34DF54FC.quest_subtitle: "The altar works alone"
+	quest.3CC5D00F34DF54FC.quest_desc: ["Research &dInfused Crops&r. Wheat seeds infused with four primal crystals come out as seeds that grow an aspect. Any aspect will do for this order.", "Write the infusion onto an Arcane Formula at the matrix, then give the formula to an &dInfusion Trigger&r under the centre pedestal. A redstone signal starts the infusion once everything is laid out.", "A mechanical arm can set the pedestals and take the seeds away. Eight seeds is eight runs of the same recipe, so build it once and watch.", "Keep the altar steady. Nobody is standing there to notice when it is not.", "&7Hold W over the Infusion Trigger in JEI to see it work.", "", "&8Candle path"]
 	chapter.2A093B2E3585597D.title: "&dVIII&r - Bark and Alfheim"
 	chapter.2A093B2E3585597D.chapter_subtitle: ["The flower mages finish their great work, and someone on the other side answers."]
 	image.7CA191FB230EFAC4.title: "&dVIII&r - Bark and Alfheim"
@@ -625,6 +634,9 @@
 	quest.0DFC7B4780C56E19.title: "&bAlfheim"
 	quest.0DFC7B4780C56E19.quest_subtitle: "They were not expecting guests"
 	quest.0DFC7B4780C56E19.quest_desc: ["The portal can be walked through as well as traded through. Alfheim has elementium ore of its own, and things worth taking home.", "", "&8Compass path"]
+	quest.066DFCB212525585.title: "&d&lOrder: Elementium"
+	quest.066DFCB212525585.quest_subtitle: "Trade by the crate"
+	quest.066DFCB212525585.quest_desc: ["The elves take anything that falls through the portal, and they do not mind who drops it. Two manasteel buy one elementium.", "Start with a pool that feeds itself. A belt drops iron into the mana, and a &aHopperhock&r beside the pool carries the manasteel to a chest. An item frame on the chest tells the flower what to pick up.", "Send the manasteel to a dropper or the end of a belt facing the portal. What the elves send back lands in front of it, where another Hopperhock can find it.", "The iron needs about two hundred thousand mana, so look at your flowers first.", "", "&8Candle path"]
 	chapter.52EF44378C6A8CF9.title: "&cIX&r - Flesh and the End"
 	chapter.52EF44378C6A8CF9.chapter_subtitle: ["Grow what you cannot build, and go to the edge of the world."]
 	image.17CB5B87231F4A34.title: "&cIX&r - Flesh and the End"
@@ -683,6 +695,9 @@
 	quest.5A440961B9CBA561.title: "&e&lElven Circuitry"
 	quest.5A440961B9CBA561.quest_subtitle: "Opens Chapter X"
 	quest.5A440961B9CBA561.quest_desc: ["Send an engineer's copper circuit through the portal with a mana pearl, and the elves send back something better.", "&lChapter X opens&r, and the dead stir again.", "", "&8Braid path"]
+	quest.1B845D622807DD0E.title: "&e&lOrder: Vital Gel"
+	quest.1B845D622807DD0E.quest_subtitle: "Try not to think about it"
+	quest.1B845D622807DD0E.quest_desc: ["Blood from the altar, bile and flesh from the decomposer, and a little mana powder. Four crafts meet in one basin.", "Pump the blood out of the altar and pipe it to a heated mixer. Funnels bring the rest, and mana powder comes off the same kind of pool line that made your manasteel.", "Each batch makes two gel and drinks 250 mB of blood. A tank beside the altar keeps the mixer from waiting.", "", "&8Braid path"]
 	chapter.40F6DBF6DD00581D.title: "&5X&r - Void and Atom"
 	chapter.40F6DBF6DD00581D.chapter_subtitle: ["Nothing held still, the atom split, and the deepest places opened."]
 	image.5D3303633D2DADE1.title: "&5X&r - Void and Atom"
@@ -783,6 +798,12 @@
 	quest.4E988BBE678C8F74.title: "&bDoors Without End"
 	quest.4E988BBE678C8F74.quest_subtitle: "Write a world"
 	quest.4E988BBE678C8F74.quest_desc: ["Stone slabs, a void laced core, and a box of infinite books make the transfinite altar. It writes new worlds.", "Write a world name in a book and throw it in. Each book makes a new world, and the Atlas of Worlds chapter tracks the multiverse.", "", "&8Compass path"]
+	quest.45CA03097CD51C5D.title: "&d&lOrder: Void Metal"
+	quest.45CA03097CD51C5D.quest_subtitle: "A garden of nothing"
+	quest.45CA03097CD51C5D.quest_desc: ["Hunting flux rifts for void seeds gets old. Research &dVoid Seeds&r in the Thaumaturgic Bases tab and infuse one seed with every kind of plant life. It wakes up, and it grows more of its own kind on farmland.", "It is slow, so plant a field of them and let harvesters sweep it.", "A Pressure Crucible turns the seeds into void metal with metallum and vitium. Smelted iron gives the metallum, and nether wart gives the vitium.", "", "&8Candle path"]
+	quest.1012B2860CD36506.title: "&6&lOrder: Forty Million"
+	quest.1012B2860CD36506.quest_subtitle: "The whole output of a star"
+	quest.1012B2860CD36506.quest_desc: ["The engineers' last order for power. Forty million FE is a long wait for a steam room and a short one for a reactor.", "A reactor makes heat, not current. Carry the heat from its vents to a boiler, let the boiler turn the coils, and use the strongest magnets you can make.", "Wall it in with reactor casing and give the heat somewhere to go at all times. Build it a good walk from the house.", "", "&8Hammer path"]
 	chapter.1D63EBE826E1973E.title: "&6&lCapstone&r - The Philosopher's Stone"
 	chapter.1D63EBE826E1973E.chapter_subtitle: ["Every road you walked, in one stone."]
 	image.7C0971EA1ED9FA17.title: "&6&lCapstone&r - The Philosopher's Stone"
@@ -838,6 +859,9 @@
 	quest.00306201CE05BA3A.quest_desc: ["Gem armour is red matter armour crowned with artifacts. Everything you have learned, in one suit.", "Wear the whole set, and there is little left in the world that can touch you.", "", "&8Braid path"]
 	quest.51DC9AFBD82ADB5D.quest_subtitle: "Block anything"
 	quest.51DC9AFBD82ADB5D.quest_desc: ["The shields and tridents of dark and red matter are built on mechanical crafters, like the rest of the arsenal.", "", "&8Shield path"]
+	quest.6C90355BBCB8CA7B.title: "&e&lThe Grand Order"
+	quest.6C90355BBCB8CA7B.quest_subtitle: "Everything you built, all at once"
+	quest.6C90355BBCB8CA7B.quest_desc: ["&7&oOne last order. It has no address on it, only a shape drawn in gold ink.", "Everything you have automated since the first drill, in amounts that would have been silly in Chapter IV. Each line of the order takes its own Task Screen, and they can all fill at the same time.", "Put the screens in one hall, and let frogports bring the goods from every corner of the base. If one line lags behind, that is the factory telling you where to build next.", "When the last crate goes in, the stone can be made.", "", "&8Braid path"]
 	chapter.3D33F28E1C86DBC3.title: "&2Hearth and Harvest"
 	chapter.3D33F28E1C86DBC3.chapter_subtitle: ["Fields, kitchens, cellars, cheese, tea, villagers, and pottery."]
 	image.12A68F30BBD89D4C.title: "&2Hearth and Harvest"
