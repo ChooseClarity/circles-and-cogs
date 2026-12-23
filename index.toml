@@ -866,7 +866,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "0f2df82036845a91e892b700628f6678ca12d65a732970777d9929803e52994d"
+hash = "8eb93279888e78d53a8d26ecc94c264786073c5033b874370d4bcd0ee79632ca"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1289,10 +1289,6 @@ file = "kubejs/server_scripts/circles_cogs/projecte.js"
 hash = "b19e0654324229b7f24009b4ff8fdf59e4308d5f75273f287ffaec33c643a7cd"
 
 [[files]]
-file = "kubejs/server_scripts/circles_cogs/split_quests.js"
-hash = "b5c4f3d589d623f7ec19cf4b6dfcd7d0832cba4b82930ec81b1392ce47950989"
-
-[[files]]
 file = "kubejs/server_scripts/circles_cogs/tier1_gates.js"
 hash = "9235612ae4440b779127c8e67e29a7a32195669148f6bf4bec2dcf83ac6baee1"
 
@@ -1653,8 +1649,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.11.jar"
-hash = "8286e15a26052928b6871cf0aa8f8c969258eb51cb65270f223c70249a8eb1e9"
+file = "mods/circles_cogs_compat-0.1.12.jar"
+hash = "f725a7b55f207f539f48abab7599d5eba4393acfc6dd1f4be56fe1fca8b5ddab"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"

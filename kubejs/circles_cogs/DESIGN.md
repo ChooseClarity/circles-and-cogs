@@ -708,12 +708,15 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - 18 recipes were redrawn with the same ingredients: diamond, gold, brass and dark matter boots (now 2x2), dark and red matter shears,
   the TFMG steel, aluminum and lead swords, shovels and hoes, steel and aluminum pipes, and the pumpjack head.
 
-## Separate quest progress (0.3.23)
-- `/split_quests` (split_quests.js): a party member leaves the FTB party with a copy of its quest progress. The owner stays and keeps it.
-  Plain `/ftbteams party leave` only gives back the progress from before joining. Rejoining merges both for good.
-- Each player's rewards were already separate, and claimed ones stay claimed. Hordes still come once per world.
-- `config/xaero/lib/common.cfg` has everyone_tracks_everyone on, because Xaero's maps otherwise show only party members.
-- Tested on a server with two fake players, across a restart. Not tested: the map markers in real play.
+## Separate quest progress (0.3.34, compat mod 0.1.12)
+- Quest progress belongs to each player, also inside one FTB party (questsplit, QuestSplit*Mixin). FTB Quests keys progress by team id and a
+  personal team has the player's own id, so lookups by player go there. Joining or leaving a party changes nobody's quests.
+- At their first login a player who is in a party copies what the party had finished (flag `circlescogs_own_quests` in player data).
+- Rewards were already per player. Hordes still come once per world.
+- Replaces `/split_quests` (0.3.23), which made a player leave the party.
+- `config/xaero/lib/common.cfg` has everyone_tracks_everyone on, so players see each other on the map outside a party too.
+- Tested on a server with fake players (joining, leaving, rejoining, items, rewards, restart) and with a real client in a party.
+  Not tested: two real clients at once, task screens shared by a party, repeatable quests (the pack has none).
 
 ## Quest search (0.3.25, compat mod 0.1.8)
 - Magnifying glass on the right of the quest page, or Ctrl+F. It replaces FTB Quests' own Ctrl+F list, which is a separate screen and only knows titles.
