@@ -311,7 +311,7 @@ gates (including every wrapped and crossmod3 output, so any leftover recipe for 
 markers, wraps (exists, original removed, contains its component and output) and exists.
 Custom types that hide ingredients/results are read through the recipe codec (Recipe.CODEC to JSON) instead of being skipped.
 
-## Circles & Cogs Compat mod (mods/circles_cogs_compat-0.1.3.jar)
+## Circles & Cogs Compat mod (mods/circles_cogs_compat-0.1.4.jar)
 Small NeoForge mod (ModDevGradle 2.0.150, NeoForge 21.1.268) built in the workspace; patches apply only when their target mod is installed.
 - The Deep Void soul forge: mixin on SoulForgeGUIWhileThisGUIIsOpenTickProcedure; crafting now reads the mod's own
   the_deep_void:soul_forge_jei_type recipes (slot 0 + slot 1 -> slot 2, whole stacks at once, like the original), so new
@@ -634,3 +634,11 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - Polymorph and JEI 19.76: the + button picks the recipe that was clicked again. Polymorph still logs that its own JEI module is off.
 - Estrogen: its recipes show in JEI again (wrong recipe class, and a crash on a mod's cauldron without interactions).
 - Tested in a full client without Sodium, Iris, Colorwheel and Entity Culling.
+
+## Composters take dropped items (0.3.12, compat mod 0.1.4)
+- `ComposterDropMixin`: compostable items lying in a composter go in, one every four ticks. While it is full the rest wait on top.
+  Same fill chances as by hand. Anything that can't be composted just lies there.
+- Items rest 5 pixels up in the bin instead of 2. Any lower and a chute under the composter swallowed them uncomposted.
+- Works: thrown items, a chute above (touching or with a gap), a belt ending in a chute. Bone meal comes out through a hopper,
+  chute or extracting andesite funnel underneath, not through the sides. An open belt end throws items over the composter.
+- Tested on the full-pack server: composter.py and composter_belt.py (project files, "factory line tests").
