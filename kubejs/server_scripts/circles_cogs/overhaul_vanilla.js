@@ -140,7 +140,7 @@ ServerEvents.recipes(event => {
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"X": {"tag": "c:gems/diamond"}}, "pattern": ["XXX", "X X", "X X"], "result": {"id": "minecraft:diamond_leggings", "count": 1}}).id("circles_cogs:ov/vanilla/warfare/minecraft_diamond_leggings")
   // minecraft:diamond_boots: Diamond Boots: built on mechanical crafters
   event.remove({ id: 'minecraft:diamond_boots' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"X": {"tag": "c:gems/diamond"}}, "pattern": ["X X", "X X"], "result": {"id": "minecraft:diamond_boots", "count": 1}}).id("circles_cogs:ov/vanilla/warfare/minecraft_diamond_boots")
+  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"X": {"tag": "c:gems/diamond"}}, "pattern": ["XX", "XX"], "result": {"id": "minecraft:diamond_boots", "count": 1}}).id("circles_cogs:ov/vanilla/warfare/minecraft_diamond_boots")
   // minecraft:golden_pickaxe: Golden Pickaxe: built on mechanical crafters
   event.remove({ id: 'minecraft:golden_pickaxe' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"#": {"tag": "c:rods/wooden"}, "X": {"tag": "c:plates/gold"}}, "pattern": ["XXX", " # ", " # "], "result": {"id": "minecraft:golden_pickaxe", "count": 1}}).id("circles_cogs:ov/vanilla/warfare/minecraft_golden_pickaxe")
@@ -167,7 +167,7 @@ ServerEvents.recipes(event => {
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"X": {"tag": "c:plates/gold"}}, "pattern": ["XXX", "X X", "X X"], "result": {"id": "minecraft:golden_leggings", "count": 1}}).id("circles_cogs:ov/vanilla/warfare/minecraft_golden_leggings")
   // minecraft:golden_boots: Golden Boots: built on mechanical crafters
   event.remove({ id: 'minecraft:golden_boots' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"X": {"tag": "c:plates/gold"}}, "pattern": ["X X", "X X"], "result": {"id": "minecraft:golden_boots", "count": 1}}).id("circles_cogs:ov/vanilla/warfare/minecraft_golden_boots")
+  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"X": {"tag": "c:plates/gold"}}, "pattern": ["XX", "XX"], "result": {"id": "minecraft:golden_boots", "count": 1}}).id("circles_cogs:ov/vanilla/warfare/minecraft_golden_boots")
   // minecraft:crossbow: Crossbow: built on mechanical crafters
   event.remove({ id: 'minecraft:crossbow' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"#": {"tag": "c:rods/wooden"}, "$": {"item": "minecraft:tripwire_hook"}, "&": {"tag": "c:ingots/iron"}, "~": {"tag": "c:strings"}}, "pattern": ["#&#", "~$~", " # "], "result": {"id": "minecraft:crossbow", "count": 1}}).id("circles_cogs:ov/vanilla/warfare/minecraft_crossbow")

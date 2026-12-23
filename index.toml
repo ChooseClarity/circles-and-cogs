@@ -854,7 +854,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "ed7afe646c0a853a3a5a4679a6f52179a61b69921af82c50d7b50be42022f2f9"
+hash = "92620b798e006a791fa5b1c7602db5505bf7ee592f20779a0bd9d4ec4b0fd6bf"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1178,7 +1178,7 @@ hash = "417a36f7d8b864d9b3f175581b30f1e015dfc83130d760accaf218a4ff998561"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_create.js"
-hash = "43fc69807c5e7dcc298c0aa3f8097f0e1d288b7db778fda5b7ccf02241e59f06"
+hash = "8a735eee624ec5edf3f63cfdc84133f33e7c4d2432f984276f825dce3961b2c8"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_fixes.js"
@@ -1206,11 +1206,11 @@ hash = "ea41585eab934c8e91338d5bbcee08ecd6f281628ce6db62a5756f1d4bc1a317"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_vanilla.js"
-hash = "5ddbc4152ec1534909e152b1fe67a14fe6fd35d5d4c33d4e11024581e9da806f"
+hash = "b3ec71e3e70dc6728aa0f8d987cee62ac170294e37b9ad192e94a700488d5c10"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/projecte.js"
-hash = "9bb73e0ef89720fb31c11aaaf9331145c7476d68b43a531d512036ea552eb173"
+hash = "b19e0654324229b7f24009b4ff8fdf59e4308d5f75273f287ffaec33c643a7cd"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/tier1_gates.js"

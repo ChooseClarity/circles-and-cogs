@@ -77,7 +77,7 @@ ServerEvents.recipes(event => {
 
   // projecte:dm_shears: forged by Create mechanical crafters
   event.remove({ id: 'projecte:dm_shears' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": true, "category": "misc", "key": {"D": {"tag": "c:gems/diamond"}, "M": {"item": "projecte:dark_matter"}}, "pattern": [" M", "D "], "result": {"count": 1, "id": "projecte:dm_shears"}}).id("circles_cogs:projecte/dm_shears")
+  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": true, "category": "misc", "key": {"D": {"tag": "c:gems/diamond"}, "M": {"item": "projecte:dark_matter"}}, "pattern": ["M", "D"], "result": {"count": 1, "id": "projecte:dm_shears"}}).id("circles_cogs:projecte/dm_shears")
 
   // projecte:dm_hammer: forged by Create mechanical crafters
   event.remove({ id: 'projecte:dm_hammer' })
@@ -97,7 +97,7 @@ ServerEvents.recipes(event => {
 
   // projecte:dm_boots: forged by Create mechanical crafters
   event.remove({ id: 'projecte:dm_boots' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": true, "category": "misc", "key": {"M": {"item": "projecte:dark_matter"}}, "pattern": ["M M", "M M"], "result": {"count": 1, "id": "projecte:dm_boots"}}).id("circles_cogs:projecte/dm_boots")
+  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": true, "category": "misc", "key": {"M": {"item": "projecte:dark_matter"}}, "pattern": ["MM", "MM"], "result": {"count": 1, "id": "projecte:dm_boots"}}).id("circles_cogs:projecte/dm_boots")
 
   // projecte:rm_sword: forged by Create mechanical crafters
   event.remove({ id: 'projecte:rm_sword' })
@@ -121,7 +121,7 @@ ServerEvents.recipes(event => {
 
   // projecte:rm_shears: forged by Create mechanical crafters
   event.remove({ id: 'projecte:rm_shears' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": true, "category": "misc", "key": {"R": {"item": "projecte:red_matter"}, "S": {"item": "projecte:dm_shears"}}, "pattern": [" R", "S "], "result": {"count": 1, "id": "projecte:rm_shears"}}).id("circles_cogs:projecte/rm_shears")
+  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": true, "category": "misc", "key": {"R": {"item": "projecte:red_matter"}, "S": {"item": "projecte:dm_shears"}}, "pattern": ["R", "S"], "result": {"count": 1, "id": "projecte:rm_shears"}}).id("circles_cogs:projecte/rm_shears")
 
   // projecte:rm_hammer: forged by Create mechanical crafters
   event.remove({ id: 'projecte:rm_hammer' })

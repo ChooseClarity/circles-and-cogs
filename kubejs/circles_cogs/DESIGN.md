@@ -695,3 +695,10 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - Bundles do not go into bundles, since a vanilla bundle weighs the same full or empty in a Bundle API one.
 - `BundleContentEqualityMixin`: two copies of the same filled bundle now count as equal, for filters, memory slots and client sync.
 - Not tested: storage on moving Create contraptions. Its menu shares the code of the normal one; the sneak-click does not cover it.
+
+## Crafter recipes without gaps (0.3.22)
+- Mechanical crafters only pass items to a crafter they touch. Diamond boots ("X X", "X X") therefore fell into two halves when built as
+  drawn; they only worked with two extra crafters under slot covers in the empty column, which the recipe viewer doesn't show.
+- Every mechanical crafting recipe must have its ingredients touching side to side in one piece, diagonals don't count.
+- 18 recipes were redrawn with the same ingredients: diamond, gold, brass and dark matter boots (now 2x2), dark and red matter shears,
+  the TFMG steel, aluminum and lead swords, shovels and hoes, steel and aluminum pipes, and the pumpjack head.
