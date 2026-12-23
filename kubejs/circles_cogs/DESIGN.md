@@ -341,7 +341,7 @@ Note: Parchment mappings are skipped (its maven redirects to ldtteam.jfrog.io), 
 (plugins-artifacts.gradle.org); neither is needed to build.
 
 ## One-page quest book (0.3.17, Dec 23)
-The whole book is one chapter, `config/ftbquests/quests/chapters/one_page.snbt`, 994 quests. It replaces the chapter files that the sections below describe.
+The whole book is one chapter, `config/ftbquests/quests/chapters/one_page.snbt`, 1,007 quests (0.3.19 added thirteen cross-area orders; `orders.js` holds the fertilizer recipe for one of them). It replaces the chapter files that the sections below describe.
 - No chapter locks: recipes decide the order. Each dimension gates the quests that need its materials, and boss drops gate what is made from them.
 - Quest, task and reward ids are kept, so finished quests stay finished. 237 quests were cut (headings, sightseeing, decoration) and 24 doubles merged.
 - Size follows how many quests build on a quest or use the words it teaches, with landmarks set by hand. Links between distant quests show on hover (`dep_line_visibility`).

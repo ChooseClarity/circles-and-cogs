@@ -757,10 +757,23 @@
 	reward_table.28F78F05C4BD9C55.title: "Travel Aids (pick one)"
 	reward_table.7C1624C34E8A9069.title: "Engineer's Kit (pick one)"
 	reward_table.4620912EF7B76DF5.title: "Warden's Cache"
-	quest.1D6C0E870A75EE44.title: "Shatterbone Pickaxe"
-	quest.1F2AB09F9D649212.title: "Sentient Breastplate"
-	quest.10D919AD25015277.title: "Wildfire Crown"
-	quest.18D9FC421FE2B899.title: "Soul Elytra"
+	quest.1D6C0E870A75EE44.title: "&cShatterbone Pickaxe"
+	quest.1F2AB09F9D649212.title: "&cSentient Breastplate"
+	quest.10D919AD25015277.title: "&cWildfire Crown"
+	quest.18D9FC421FE2B899.title: "&cSoul Elytra"
+	quest.332807A5AAECF795.title: "&6Order: Hot Meals"
+	quest.2187A846A696317B.title: "&6Order: Live Shells"
+	quest.313A0276ED91BDE7.title: "&6Order: Bio-Alchemical Fertilizer"
+	quest.1B60ACFABBA3E345.title: "&6Order: Demon's Blood"
+	quest.2F814E09DF29B22D.title: "&6Order: Thaumic Mechanisms"
+	quest.26FA57CE9369AE53.title: "&6Order: Tabulae"
+	quest.235F4212BBEFAF2F.title: "&6Order: Gunpowder from Gravel"
+	quest.2E61475F658CFF60.title: "&6Order: Hexwrought Plate"
+	quest.20192F6648713BFF.title: "&6Order: Elven Circuitry"
+	quest.1EEB0D5DDD3E8881.title: "&6Order: Sanguine Ingots"
+	quest.19C974989243F4C2.title: "&6Order: Biodiesel"
+	quest.2961DC9953164A99.title: "&6Order: Skyforged Frames"
+	quest.3670840510D47480.title: "&6Order: Train Track"
 	quest.70FED5F8F4B4FB7B.quest_subtitle: "You are here"
 	quest.70FED5F8F4B4FB7B.quest_desc: ["Gray lines are hidden until you hover over a quest. Underlined words can be hovered for a meaning, or clicked to open the quest that teaches them.", "", "Large quests are milestones, and several of them bring a horde."]
 	quest.3ED7E262565BAC8A.quest_subtitle: "The wiki is lying to you"
@@ -2500,7 +2513,7 @@
 	quest.2D77D90149B8A5B1.quest_subtitle: "Mind the gap"
 	quest.2D77D90149B8A5B1.quest_desc: ["[\"\", {\"text\": \"A turning saw hurts anything that touches it. A \"}, {\"text\": \"deployer\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A deployer uses its held item on whatever is two blocks in front of it, the same way you would.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6E97D432B9EF30C7\"}}, {\"text\": \" holding a sword does too, and it swings at whatever steps in front.\"}]"]
 	quest.503A71163D7B23D3.quest_subtitle: "Two crafts, one gear"
-	quest.503A71163D7B23D3.quest_desc: ["[\"\", {\"text\": \"The arcane cog is a cogwheel treated with \"}, {\"text\": \"salis mundus\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Salis mundus changes certain blocks when you sprinkle it on them.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0D8F2E31C462D327\"}}, {\"text\": \". Machines and altars both use it, and it opens the next stretch of either.\"}]"]
+	quest.503A71163D7B23D3.quest_desc: ["[\"\", {\"text\": \"The arcane cog is a cogwheel treated with \"}, {\"text\": \"salis mundus\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Salis mundus changes certain blocks when you sprinkle it on them.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0D8F2E31C462D327\"}}, {\"text\": \". Most devices that join machines and magic are built around one.\"}]"]
 	quest.33E31AB6AE51D960.quest_subtitle: "Your hands are free"
 	quest.33E31AB6AE51D960.quest_desc: ["[\"\", {\"text\": \"A \"}, {\"text\": \"deployer\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A deployer uses its held item on whatever is two blocks in front of it, the same way you would.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6E97D432B9EF30C7\"}}, {\"text\": \" can press alloy onto stripped logs as they pass on a belt. A saw strips the logs.\"}]"]
 	quest.360A6624E4B83A5E.quest_subtitle: "Glitter with a purpose"
@@ -2749,6 +2762,32 @@
 	quest.10D919AD25015277.quest_desc: ["The crown takes five fragments, and a wildfire drops at most that many."]
 	quest.18D9FC421FE2B899.quest_subtitle: "Second wind"
 	quest.18D9FC421FE2B899.quest_desc: ["These wings can boost you in midair without a rocket. The boost has a cooldown."]
+	quest.332807A5AAECF795.quest_subtitle: "Table for sixty-four"
+	quest.332807A5AAECF795.quest_desc: ["[\"\", {\"text\": \"Both meals \"}, {\"text\": \"mix\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A mixer over a basin mixes its contents.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2AF705C8CE368639\"}}, {\"text\": \" in a \"}, {\"text\": \"heated\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A blaze burner makes the basin above it heated while it has fuel.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3E1790236E5C65C0\"}}, {\"text\": \" basin. Rice and a bowl that arrive first turn into plain cooked rice.\"}]"]
+	quest.2187A846A696317B.quest_subtitle: "Handle with tongs"
+	quest.2187A846A696317B.quest_desc: ["[\"\", {\"text\": \"HE shells with timed \"}, {\"text\": \"fuzes\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Shells need a fuze, and do their damage when it goes off.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"5F11BF0E9ECB09A4\"}}, {\"text\": \" fitted. A fuze only goes on a shell that has been placed as a block, on the end facing whoever placed it. A broken shell keeps its fuze.\"}]"]
+	quest.313A0276ED91BDE7.quest_subtitle: "Farm to flesh to farm"
+	quest.313A0276ED91BDE7.quest_desc: ["The bio-forge only works by hand, but mechanical crafters can make the fertilizer too. Each one takes six hormone secretions, and an egg decomposes into one about half the time."]
+	quest.1B60ACFABBA3E345.quest_subtitle: "Villagers not included"
+	quest.1B60ACFABBA3E345.quest_desc: ["A demon heart distills into demon's blood and the refined evil that summons the next demon. Each summoning takes a villager. Demons are immune to fire and too wide for crushing wheels."]
+	quest.2F814E09DF29B22D.quest_subtitle: "Some assembly, some sorcery"
+	quest.2F814E09DF29B22D.quest_desc: ["[\"\", {\"text\": \"Each one goes around twice and uses 200 mB each of potentia and machina \"}, {\"text\": \"essentia\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Items dropped into a boiling crucible dissolve into essentia, which is aspects in liquid form.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3DA289FB7CA67BE3\"}}, {\"text\": \".\"}]"]
+	quest.26FA57CE9369AE53.quest_subtitle: "Written in someone else"
+	quest.26FA57CE9369AE53.quest_desc: ["[\"\", {\"text\": \"Deepslate filled with 500 mB of \"}, {\"text\": \"life essence\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The Ara Vitae runs on life essence, and for now the only source is you.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0D5C673247AC09D0\"}}, {\"text\": \" is a blank \"}, {\"text\": \"tabula\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A tabula is stone soaked in life essence.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"12BDAC434E19FBFE\"}}, {\"text\": \". Every grade after that is the one before it, put back on the altar. The whole \"}, {\"text\": \"order\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A quest titled Order wants a lot of something, and the items are used up.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"790983C947E30D94\"}}, {\"text\": \" takes about 70,000 life essence.\"}]"]
+	quest.235F4212BBEFAF2F.quest_subtitle: "No creepers were harmed"
+	quest.235F4212BBEFAF2F.quest_desc: ["[\"\", {\"text\": \"Gravel mills into flint. Over an alchemy catalyst, a \"}, {\"text\": \"mana pool\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A mana pool stores mana, and items thrown into one can be changed by it.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0061B70C1F10A2D3\"}}, {\"text\": \" turns flint into gunpowder and throws it out onto the ground.\"}]"]
+	quest.2E61475F658CFF60.quest_subtitle: "It grows on trees"
+	quest.2E61475F658CFF60.quest_desc: ["[\"\", {\"text\": \"Logs burned in the witch's oven leave wood ash, and foul \"}, {\"text\": \"fume\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Each kind of sapling or log gives a different fume.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4D62634E3163C88D\"}}, {\"text\": \" about half the time. Without a jar in the oven, there is no fume.\"}]"]
+	quest.20192F6648713BFF.quest_subtitle: "International shipping"
+	quest.20192F6648713BFF.quest_desc: ["[\"\", {\"text\": \"Copper circuits and \"}, {\"text\": \"mana\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The endoflame is a generating flower, which means it makes mana.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7ACDE44D282168CF\"}}, {\"text\": \" pearls go through the portal as dropped items, and so does what comes back. Each pearl takes 6,000 mana.\"}]"]
+	quest.1EEB0D5DDD3E8881.quest_subtitle: "High in iron"
+	quest.1EEB0D5DDD3E8881.quest_desc: ["[\"\", {\"text\": \"The altar holds one ingot at a time and takes 2,000 \"}, {\"text\": \"life essence\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The Ara Vitae runs on life essence, and for now the only source is you.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0D5C673247AC09D0\"}}, {\"text\": \" for each. A hopper under it pulls the \"}, {\"text\": \"steel\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Steel is iron and coal mixed in a superheated basin.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6BF850A721AEF147\"}}, {\"text\": \" straight back out.\"}]"]
+	quest.19C974989243F4C2.quest_subtitle: "Runs on salad"
+	quest.19C974989243F4C2.quest_desc: ["Biodiesel takes equal parts plant oil and ethanol, so one farm has to grow both seeds and something to ferment. The Task Screen takes fluid from a pipe."]
+	quest.2961DC9953164A99.quest_subtitle: "Some of it is lighter than air"
+	quest.2961DC9953164A99.quest_desc: ["[\"\", {\"text\": \"A \"}, {\"text\": \"levitite\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Levitite holds a structure up without any engine.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"439406969B70A07A\"}}, {\"text\": \" block breaks into nothing. \"}, {\"text\": \"Compact\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Over a basin, it compacts the contents into one item instead.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7E041A387FB11FC2\"}}, {\"text\": \" the blend in a \"}, {\"text\": \"heated\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A blaze burner makes the basin above it heated while it has fuel.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3E1790236E5C65C0\"}}, {\"text\": \" basin instead, and it comes out as an item. The zanite and quicksoil have to come from the \"}, {\"text\": \"Aether\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Skyborn water lights the portal to the Aether.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"16C21FAD171ABEB1\"}}, {\"text\": \".\"}]"]
+	quest.3670840510D47480.quest_subtitle: "Are we there yet"
+	quest.3670840510D47480.quest_desc: ["Each piece takes a stone or andesite slab and two iron or zinc nuggets."]
 	chapter.00460E953B9CE0DC.title: "&e&lCircles and Cogs"
 	image.0007A2A20CF34824.title: "&#FFFFFF&lStart here"
 	image.0B10DA4623D9B124.title: "&#EAC178&lHot Metal"
