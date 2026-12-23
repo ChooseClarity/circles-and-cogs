@@ -753,3 +753,4 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
   the old one back, and a bundle that is too full refuses a smaller one. Alone in a crafting grid the bundle gives the upgrade back.
 - A bundle keeps one entry per kind of item, so `BundleBigStacksMixin` lifts the limit of 99 per saved stack. At most 256 kinds.
 - A slot with two or more equal bundles (stack-upgraded storage) ignores clicks into the bundle. Before this, items put in were copied.
+- 0.3.38 (compat mod 0.1.14): the tooltip explains nothing about controls, by Sophie's taste. It names the entry that comes out next.
