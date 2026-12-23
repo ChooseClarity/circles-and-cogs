@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "89ea1c9110f442aea7dacad950654adcd04eab69a112a6375613e5a42ad095ca"
+hash = "fbd9eb1ba7e398086d0b3950a74d7b82c00346b1f4f33ee720ba49df6b9ee2a4"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -311,6 +311,10 @@ hash = "6ae4d529b4f1c20b23da297c5a949db9d87f54f36f8c859e6704bb572982c0f8"
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/halo.png"
 hash = "af5ceff1a62247dba8a679f71df74a0386f28a6a61c426a1539053cf8dde0a14"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/line.png"
+hash = "bee319bdc73186e6c30c7316a18640602f51f5ff4d8b8290bf618325f27b223c"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/panel.png"
@@ -858,7 +862,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "7a840ec77f3299000ea44dbc3229ac4e6eb44354143d7fa6db75ec5744ca4f86"
+hash = "d5a072ee18ee13d84e9c3461c0097d239eab9db9e273a0e065ab2883c0a3db48"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
