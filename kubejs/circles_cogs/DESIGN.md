@@ -759,3 +759,9 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - The bio-forge keeps the recipe selected when its screen closes. It takes that recipe's ingredients (enough for two crafts) and nutrient fuel from any side, crafts every 2 seconds, and only gives out results. A recipe change pushes the old ingredients to the output.
 - The screen opens on that forge's own recipe. Before, it opened on the last one picked at any bio-forge, so looking into a second forge would have changed it.
 - Tested on the full pack server: hoppers, Create funnels, one ingredient flooding the forge, a recipe change, breaking the block, a restart. Screen checked in the real client.
+
+## Dyed bundles (0.3.41, compat mod 0.1.16)
+
+- Any of the six bundles plus one dye, in any grid, gives that color. Dyeing again changes it. Contents, stack upgrade and name stay, and the color stays when the bundle goes up a tier.
+- The color is the vanilla `base_color` component. The game recolors the vanilla bundle pictures from palettes in the compat mod; the clasp keeps its tier look.
+- Bundles inside bundles stay blocked (Sophie, 2026-12-23).
