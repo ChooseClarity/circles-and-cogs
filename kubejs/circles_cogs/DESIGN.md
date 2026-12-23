@@ -696,8 +696,7 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - Sneak and right-click any block of the Sophisticated mods with a filled bundle (vanilla ones too) to empty it in. It goes through the
   block's item handler, so controllers sort across the network and filters apply. The click always ends there, because a bundle's
   own use throws everything on the floor.
-- In a menu: right-click a stack-upgraded slot to fill the bundle to the brim (Bundle API alone takes 64 at a time), and right-click a
-  backpack or Sophisticated shulker box item to pour the bundle into it.
+- In a menu: with the bundle on the cursor, right-click a backpack or Sophisticated shulker box item to pour it in.
 - Bundles do not go into bundles, since a vanilla bundle weighs the same full or empty in a Bundle API one.
 - `BundleContentEqualityMixin`: two copies of the same filled bundle now count as equal, for filters, memory slots and client sync.
 - Not tested: storage on moving Create contraptions. Its menu shares the code of the normal one; the sneak-click does not cover it.
@@ -743,3 +742,14 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
   Its `fights` lists quests that ask for one of our kill advancements, so they keep their Fight and mod tags (0.3.31). Its `defaults` can hold settings copied from the graph, which then become everyone's starting look.
 - Each player's changes go to `config/circles_cogs_quest_graph.json`, which is not part of the pack. The search text is not kept.
 - `GraphSim` is the physics: links pull, quests push, areas hold together. A quest that needs any one of several counts its steps from the nearest.
+
+## Bundle controls, tiers and stack upgrades (0.3.37, compat mod 0.1.13)
+- Controls follow the vanilla bundle of 1.21.2 and later: left-click in, right-click out, scroll over a bundle to pick the entry, tap use to
+  drop one stack, hold for the rest. `PackBundleItem` does this itself instead of using Bundle API's click code. The scroll pick is sent to the server
+  (`SelectEntryPayload`) and is cleared when the mouse leaves the slot. The scroll is taken before Mouse Tweaks and Sophisticated see it.
+- Stitched costs one string and one leather, as in vanilla. New tiers: Gold 12 stacks, Diamond 18, Netherite 27. Brass stands where iron is in
+  Sophisticated's own line.
+- One stack upgrade (storage or backpack) per bundle multiplies its size, up to 4096 stacks. Right-click the bundle with it. Swapping hands
+  the old one back, and a bundle that is too full refuses a smaller one. Alone in a crafting grid the bundle gives the upgrade back.
+- A bundle keeps one entry per kind of item, so `BundleBigStacksMixin` lifts the limit of 99 per saved stack. At most 256 kinds.
+- A slot with two or more equal bundles (stack-upgraded storage) ignores clicks into the bundle. Before this, items put in were copied.
