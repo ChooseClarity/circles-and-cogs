@@ -4663,6 +4663,7 @@
 		}
 		{
 			id: "297A31F65F7B151C"
+			icon: { count: 1, id: "minecraft:ender_dragon_spawn_egg" }
 			x: 8.316d
 			y: 19.871d
 			size: 2.4d
@@ -8634,6 +8635,7 @@
 		}
 		{
 			id: "5E6931E4DBBA8FF6"
+			icon: { count: 1, id: "thaumaturgicconcilium:crimson_paladin_spawn_egg" }
 			x: -26.937d
 			y: 3.285d
 			size: 1.0d
@@ -8735,6 +8737,7 @@
 		}
 		{
 			id: "70FB88239EDF6944"
+			icon: { count: 1, id: "thaumaturgicconcilium:crimson_king_spawn_egg" }
 			x: -26.823d
 			y: 6.754d
 			size: 1.0d
@@ -9164,6 +9167,7 @@
 		}
 		{
 			id: "6FF00E1F28E3E831"
+			icon: { count: 1, id: "thaumaturgicwonders:corruption_avatar_spawn_egg" }
 			x: -24.662d
 			y: 6.693d
 			size: 1.0d
@@ -22855,6 +22859,7 @@
 		}
 		{
 			id: "3D3C01250FB80443"
+			icon: { count: 1, id: "kubejs:wardens_shackle" }
 			x: -16.104d
 			y: -11.982d
 			size: 1.0d
@@ -23283,6 +23288,7 @@
 		}
 		{
 			id: "2A8849DA24760B9B"
+			icon: { count: 1, id: "friendsandfoes:wildfire_spawn_egg" }
 			x: 3.135d
 			y: -16.846d
 			size: 1.0d
@@ -32147,6 +32153,7 @@
 		}
 		{
 			id: "5A6F17B83024FDC0"
+			icon: { count: 1, id: "aether:valkyrie_queen_spawn_egg" }
 			x: 40.366d
 			y: 36.017d
 			size: 2.4d
@@ -32696,6 +32703,7 @@
 		}
 		{
 			id: "2B99C0213B072934"
+			icon: { count: 1, id: "thaumaturge:eldritch_warden_spawn_egg" }
 			x: -34.192d
 			y: 9.746d
 			size: 2.4d
@@ -32801,6 +32809,7 @@
 		}
 		{
 			id: "2A4B38A66B654454"
+			icon: { count: 1, id: "botania:gaia_head" }
 			x: 18.770d
 			y: 40.487d
 			size: 2.4d
@@ -32987,6 +32996,7 @@
 		}
 		{
 			id: "649B464FF0B8D6D8"
+			icon: { count: 1, id: "minecraft:warden_spawn_egg" }
 			x: -10.022d
 			y: 18.560d
 			size: 2.4d
@@ -33198,6 +33208,7 @@
 		}
 		{
 			id: "5221BDE2732FD4AB"
+			icon: { count: 1, id: "the_deep_void:gravekeeper_spawn_egg" }
 			x: -1.855d
 			y: -11.485d
 			size: 2.8d
@@ -33360,6 +33371,7 @@
 		}
 		{
 			id: "44760377CF1C9112"
+			icon: { count: 1, id: "minecraft:wither_spawn_egg" }
 			x: -2.316d
 			y: -6.120d
 			size: 2.4d
