@@ -736,6 +736,6 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
   switches to FTB's page and back, and the choice is remembered. Editing always happens on FTB's page.
 - Search words: free text, `area:`, `mod:`, `kind:`, `is:`, `step:`, and `-` in front to leave something out. Color groups take the same words. Right click a quest for its local graph.
 - Areas, their colors and mod families come from `kubejs/assets/circles_cogs/quest_graph.json`. Regenerate it when quests are added or change area.
-  Its `defaults` can hold settings copied from the graph, which then become everyone's starting look.
+  Its `fights` lists quests that ask for one of our kill advancements, so they keep their Fight and mod tags (0.3.31). Its `defaults` can hold settings copied from the graph, which then become everyone's starting look.
 - Each player's changes go to `config/circles_cogs_quest_graph.json`, which is not part of the pack. The search text is not kept.
 - `GraphSim` is the physics: links pull, quests push, areas hold together. A quest that needs any one of several counts its steps from the nearest.

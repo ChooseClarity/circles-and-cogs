@@ -146,7 +146,7 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "b9b0b0b0a33288b1880c98b7e885af38942d469be628182b2ebe9801b31a3f0b"
+hash = "3641d87d287b6b25f84b43ee8453924069e87f312a95211e1e390411a9fa2d31"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner.png"
@@ -866,7 +866,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "cb1cb7d0d5ade934330ae893d5b1d96d57fae5fe02397e690d39093a4fa82a44"
+hash = "0f2df82036845a91e892b700628f6678ca12d65a732970777d9929803e52994d"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1653,8 +1653,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.10.jar"
-hash = "457425adb68b718c7f6c4ed398a5e6714aa47ce66871ee37d5883b84f355008e"
+file = "mods/circles_cogs_compat-0.1.11.jar"
+hash = "8286e15a26052928b6871cf0aa8f8c969258eb51cb65270f223c70249a8eb1e9"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
