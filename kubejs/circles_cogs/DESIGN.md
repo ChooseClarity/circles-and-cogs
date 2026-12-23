@@ -340,6 +340,14 @@ Next: Thaumaturgic Wonders coalescence matrix and flux distiller, NeoVitae maste
 Note: Parchment mappings are skipped (its maven redirects to ldtteam.jfrog.io), and the IntelliJ idea-ext plugin is excluded
 (plugins-artifacts.gradle.org); neither is needed to build.
 
+## One-page quest book (0.3.17, Dec 23)
+The whole book is one chapter, `config/ftbquests/quests/chapters/one_page.snbt`, 994 quests. It replaces the chapter files that the sections below describe.
+- No chapter locks: recipes decide the order. Each dimension gates the quests that need its materials, and boss drops gate what is made from them.
+- Quest, task and reward ids are kept, so finished quests stay finished. 237 quests were cut (headings, sightseeing, decoration) and 24 doubles merged.
+- Size follows how many quests build on a quest or use the words it teaches, with landmarks set by hand. Links between distant quests show on hover (`dep_line_visibility`).
+- All text was rewritten: a term is taught once in bold, later uses are underlined, explain themselves on hover and open the quest that teaches them. Jokes stay in subtitles.
+- Line colors: `kubejs/assets/ftbquests/ftb_quests_theme.txt`. The pack's own Thaumonomicon entries were rewritten in the same style (`kubejs/assets/circles_cogs/lang/en_us.json`).
+
 ## Quest book: coverage pass (gen/quests_cov.py, cov/)
 Goal: every installed content mod has a place in the book. Method: cov/index.py reads registries (items, entities, structures,
 biomes), lang, Ponder text and guidebooks straight from the jars; cov/adv.py indexes every mod advancement; quest tasks use real
