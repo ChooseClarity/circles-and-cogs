@@ -765,3 +765,7 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - Any of the six bundles plus one dye, in any grid, gives that color. Dyeing again changes it. Contents, stack upgrade and name stay, and the color stays when the bundle goes up a tier.
 - The color is the vanilla `base_color` component. The game recolors the vanilla bundle pictures from palettes in the compat mod; the clasp keeps its tier look.
 - Bundles inside bundles stay blocked (Sophie, 2026-12-23).
+
+## Thaumostatic Spire and curio slots (0.3.43, compat mod 0.1.17)
+- The spire only refueled a harness in the armor and hand slots, so one worn in a curio slot ran dry next to it. An empty harness still shows
+  its gauge but won't switch on. `SpireCurioHarnessMixin` gives the spire the harness the player flies with, wherever it is worn.
