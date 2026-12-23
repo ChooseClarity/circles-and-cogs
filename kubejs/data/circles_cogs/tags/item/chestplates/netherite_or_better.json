@@ -1,0 +1,101 @@
+{
+  "values": [
+    {
+      "id": "aether:obsidian_chestplate",
+      "required": false
+    },
+    {
+      "id": "botania:terrasteel_chestplate",
+      "required": false
+    },
+    {
+      "id": "create:netherite_backtank",
+      "required": false
+    },
+    {
+      "id": "create_deep_dark:echo_armor_chestplate",
+      "required": false
+    },
+    {
+      "id": "create_jetpack:netherite_jetpack",
+      "required": false
+    },
+    {
+      "id": "create_sa:netherite_exoskeleton_chestplate",
+      "required": false
+    },
+    {
+      "id": "create_sa:netherite_jetpack_chestplate",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:warden_chestplate",
+      "required": false
+    },
+    {
+      "id": "extrabotany:pleiades_combat_maid_suit",
+      "required": false
+    },
+    {
+      "id": "extrabotany:sanguine_pleiades_combat_maid_suit",
+      "required": false
+    },
+    {
+      "id": "extrabotany:silentsages_chest",
+      "required": false
+    },
+    {
+      "id": "masterfulbotany:alfsteel_chestplate",
+      "required": false
+    },
+    "minecraft:netherite_chestplate",
+    {
+      "id": "projecte:dm_chestplate",
+      "required": false
+    },
+    {
+      "id": "projecte:gem_chestplate",
+      "required": false
+    },
+    {
+      "id": "projecte:rm_chestplate",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:void_robe_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:awakened_ichorcloth_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:ichorcloth_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturgicwonders:void_fortress_chest",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:bismuth_netherite_chestplate",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:dark_steel_bismuth_netherite_chestplate",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:sacred_voidrium_chestplate",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:voidrium_chestplate",
+      "required": false
+    }
+  ]
+}

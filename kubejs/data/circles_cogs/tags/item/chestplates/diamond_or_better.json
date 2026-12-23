@@ -1,0 +1,110 @@
+{
+  "values": [
+    "minecraft:diamond_chestplate",
+    {
+      "id": "aether:gravitite_chestplate",
+      "required": false
+    },
+    {
+      "id": "aether:phoenix_chestplate",
+      "required": false
+    },
+    {
+      "id": "aether:valkyrie_chestplate",
+      "required": false
+    },
+    {
+      "id": "biomancy:warrior_armor_chestplate",
+      "required": false
+    },
+    {
+      "id": "create_sa:andesite_exoskeleton_chestplate",
+      "required": false
+    },
+    {
+      "id": "create_sa:brass_chestplate",
+      "required": false
+    },
+    {
+      "id": "create_sa:brass_exoskeleton_chestplate",
+      "required": false
+    },
+    {
+      "id": "creategoggles:diamond_backtank",
+      "required": false
+    },
+    {
+      "id": "deeperdarker:resonarium_chestplate",
+      "required": false
+    },
+    {
+      "id": "extrabotany:shootingguardian_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:crimson_praetor_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:fortress_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:thaumium_chest",
+      "required": false
+    },
+    {
+      "id": "thaumaturgicbases:thauminite_chestplate",
+      "required": false
+    },
+    {
+      "id": "thaumaturgicconcilium:crimson_paladin_chestplate",
+      "required": false
+    },
+    {
+      "id": "thaumaturgicconcilium:crimson_ranger_chestplate",
+      "required": false
+    },
+    {
+      "id": "thaumaturgicconcilium:pontifex_robe_chest",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:crawler_royalty_chestplate",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:dark_steel_chainmail_armor_chestplate",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:dark_steel_onyx_chestplate",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:grim_crawler_chestplate",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:grim_lavendite_chestplate",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:hunters_chestplate",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:onyx_armor_chestplate",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:plague_doctor_chestplate",
+      "required": false
+    },
+    {
+      "id": "the_deep_void:sentient_chestplate",
+      "required": false
+    },
+    "#circles_cogs:chestplates/netherite_or_better"
+  ]
+}

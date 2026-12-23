@@ -351,6 +351,7 @@ The whole book is one chapter, `config/ftbquests/quests/chapters/one_page.snbt`,
 - The Deep Void is its own area (0.3.28) and needs Iron Hide, not The End: abductors take players there from the first night. Its bosses open with Onyx OR Dark Steel (`min_required_dependencies: 1`; never add an easy prerequisite to such a quest).
 - FTB counts a kill only while the quest is open. The Apostle, the Warden of the Pit and the Gravekeeper therefore use advancements (two of them ours, `kubejs/data/circles_cogs/advancement/deep_void/`), so a boss killed early completes its quest once that opens.
 - A place sits with its boss: The End beside the Ender Dragon, the Wither beside Fire Below, Echoes from Below and the Sculk Snapper in The Otherside's area.
+- Gear before fights (0.3.30): Diamond or Better and Netherite or Better complete with any chestplate in the item tags `circles_cogs:chestplates/*` (chosen by armor value: 7 or more plus thaumium, then netherite's 8 armor and 3 toughness plus late-game sets). Big bosses wait for one of them. Boss kills are advancements (`advancement/boss/`), so early kills count.
 - Line colors: `kubejs/assets/ftbquests/ftb_quests_theme.txt`. The pack's own Thaumonomicon entries were rewritten in the same style (`kubejs/assets/circles_cogs/lang/en_us.json`).
 
 ## Quest book: coverage pass (gen/quests_cov.py, cov/)

@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "617517777b0d550e856c4df0248096ac0775299675e3db3f67f6be7c3a745fa4"
+hash = "1eb3378b72728c66850ded46edae9d8d80b311381097db9cea9d37ec7c3f7bc7"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -42,7 +42,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "0153fbc2589ba507faa432b6ebdcb613c18c5d9102b2d2744d1bebdfd8dcb3c4"
+hash = "96e82fb98876b63cdc936475ea82ea73939bcf07d9f141505f519e21d96d4f76"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -143,6 +143,10 @@ hash = "f2902f5987e3d54eb6202e107fd806f0ae60ca6cca301b6376a40516c65bb9b9"
 [[files]]
 file = "kubejs/assets/circles_cogs/ponder/wash.nbt"
 hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/quest_graph.json"
+hash = "b9b0b0b0a33288b1880c98b7e885af38942d469be628182b2ebe9801b31a3f0b"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner.png"
@@ -862,7 +866,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "cae909c65488829ac2be2535c3f5027cd76204dd778d8111b7e1485a1d641062"
+hash = "cb1cb7d0d5ade934330ae893d5b1d96d57fae5fe02397e690d39093a4fa82a44"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -929,12 +933,68 @@ file = "kubejs/data/aether/loot_table/entities/sun_spirit.json"
 hash = "c579a18d299b9076f24cd0e76f8cdbd4b7cb952d524b42197806c268a54ade99"
 
 [[files]]
+file = "kubejs/data/circles_cogs/advancement/armor/diamond_or_better.json"
+hash = "88c93365dfe702e1cef084eb00cf7f06e2ca6984a7e0fad4c091996f3e5f4fcf"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/armor/netherite_or_better.json"
+hash = "d25a9d077af984a6c1e02002ea8a96011ca3c046e658d5e8208c5233dc08f760"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/boss/avatar_of_corruption.json"
+hash = "215cf486a5585d476d1dc7f8a17d680f215a1d347ce3741f3eda904b0802e3e8"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/boss/crimson_king.json"
+hash = "aeac8794209c06c873313727de500b8e19a6970339d8319bda987411af22eaa7"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/boss/crimson_paladin.json"
+hash = "70a276701f0794e64fdbf8ae7a705f966538c78869656ba30d9b385eff7280f9"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/boss/eldritch_warden.json"
+hash = "bbd260efa015dc4a43ec5cacfef1806a7c72eec36974828a6f7db373f3f10242"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/boss/ender_dragon.json"
+hash = "8660d25462b07c6debca17bd46e05fc57613c576987358ea58a9e8d186807878"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/boss/guardian_of_gaia.json"
+hash = "9aa1290c80143144632a9846657e75541680073be747776a575b241b8886d58e"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/boss/valkyrie_queen.json"
+hash = "0c5ec220809f33c962320662c96b47e0eace1c3718542118d2ed11783e9ad21b"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/boss/warden.json"
+hash = "e7678b33a570e11156f474371af15eb9ba5732225be4644e5a37774f29fcedd2"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/boss/wildfire.json"
+hash = "5b8d51ad6aaad638292fc91c1893694c73ba332499cd9a88ce063caf3c05062b"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/boss/wither.json"
+hash = "6c377b799d4a93a1c291cb7d0620c2da8cb22df37404139790674835c253af00"
+
+[[files]]
 file = "kubejs/data/circles_cogs/advancement/deep_void/gravekeeper.json"
 hash = "1614e6b11e6595f5134bd43632f1df3e5102b8fcd8a19a818368baeeaea8077c"
 
 [[files]]
 file = "kubejs/data/circles_cogs/advancement/deep_void/warden_of_the_pit.json"
 hash = "9a9084372804ab6da0a112c7010aac9713213eb8695c30a82ef31b3dd560e442"
+
+[[files]]
+file = "kubejs/data/circles_cogs/tags/item/chestplates/diamond_or_better.json"
+hash = "8746919fd9935b1611d4fd883ff39ff5505cc660c7be5665a6c022f4147bfbcf"
+
+[[files]]
+file = "kubejs/data/circles_cogs/tags/item/chestplates/netherite_or_better.json"
+hash = "7061a4b7eaa9305f76c5de8e986f158b4c69765bd93226add686af7be17985d8"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_category/circles_cogs.json"
@@ -2559,7 +2619,3 @@ metafile = true
 file = "mods/yukamis-sophisticated-backpack-tab.pw.toml"
 hash = "6bc4bea448345ce04be8ede2470f9c32b8e6382ec0436cf480f92886168b3649"
 metafile = true
-
-[[files]]
-file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "5bbc86c61e1b9fd9ff55bc0c8aa6f1388faa3c177941fb451168ba74b4cd5992"

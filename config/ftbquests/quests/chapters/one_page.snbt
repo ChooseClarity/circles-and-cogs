@@ -27,6 +27,8 @@
 		{ id: "0D8C65B4608C40A5", x: 19.392d, y: -8.170d, width: 50.113d, height: 0.16d, rotation: -57.587d, image: "circles_cogs:textures/quests/line.png", color: 15915402, alpha: 110, order: -20, dev: false, corner: false, position_locked: true }
 		{ id: "0BD85B1F5B45A447", x: 26.049d, y: 2.195d, width: 45.548d, height: 0.16d, rotation: -25.393d, image: "circles_cogs:textures/quests/line.png", color: 15915402, alpha: 110, order: -20, dev: false, corner: false, position_locked: true }
 		{ id: "0B1CBAD0B0825F27", x: 3.661d, y: 9.450d, width: 5.590d, height: 0.16d, rotation: -153.137d, image: "circles_cogs:textures/quests/line.png", color: 15915402, alpha: 110, order: -20, dev: false, corner: false, position_locked: true }
+		{ id: "03D684C75697D988", x: -7.577d, y: 2.608d, width: 2.4000000000000004d, height: 2.4000000000000004d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14700624, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "0CEE4C45C3D7F7DF", x: -7.127d, y: 4.708d, width: 2.4000000000000004d, height: 2.4000000000000004d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14700624, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "009254BD628277BA", x: 64.495d, y: 11.790d, width: 2.955555555555555d, height: 2.955555555555555d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 15913834, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "00010733739166A5", x: 42.194d, y: 28.093d, width: 2.955555555555555d, height: 2.955555555555555d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 15913834, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "09ECBE197A3D4228", x: 27.294d, y: -15.988d, width: 2.955555555555555d, height: 2.955555555555555d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 8109882, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
@@ -4664,13 +4666,14 @@
 			x: 8.316d
 			y: 19.871d
 			size: 2.4d
-			dependencies: ["464E69D570FFC763"]
+			dependencies: ["464E69D570FFC763", "11681A8B409D412C"]
+			dep_line_visibility: {"11681A8B409D412C": false}
 			shape: "octagon"
 			tasks: [
 				{
-					type: "kill"
-					entity: "minecraft:ender_dragon"
-					value: 1L
+					type: "advancement"
+					advancement: "circles_cogs:boss/ender_dragon"
+					criterion: ""
 					id: "047B5A8838671F20"
 				}
 			]
@@ -8634,13 +8637,14 @@
 			x: -26.937d
 			y: 3.285d
 			size: 1.0d
-			dependencies: ["1746AAC06BC40BDD"]
+			dependencies: ["1746AAC06BC40BDD", "11681A8B409D412C"]
+			dep_line_visibility: {"11681A8B409D412C": false}
 			shape: "circle"
 			tasks: [
 				{
-					type: "kill"
-					entity: "thaumaturgicconcilium:crimson_paladin"
-					value: 1L
+					type: "advancement"
+					advancement: "circles_cogs:boss/crimson_paladin"
+					criterion: ""
 					id: "6A21DEE001C50695"
 				}
 			]
@@ -8734,13 +8738,14 @@
 			x: -26.823d
 			y: 6.754d
 			size: 1.0d
-			dependencies: ["72DA3AE7E4717060"]
+			dependencies: ["72DA3AE7E4717060", "1ABC8F06BC2DA1B2"]
+			dep_line_visibility: {"1ABC8F06BC2DA1B2": false}
 			shape: "octagon"
 			tasks: [
 				{
-					type: "kill"
-					entity: "thaumaturgicconcilium:crimson_king"
-					value: 1L
+					type: "advancement"
+					advancement: "circles_cogs:boss/crimson_king"
+					criterion: ""
 					id: "03C5F776BBF476B7"
 				}
 			]
@@ -9162,13 +9167,14 @@
 			x: -24.662d
 			y: 6.693d
 			size: 1.0d
-			dependencies: ["00207AD4A4CCBD9D"]
+			dependencies: ["00207AD4A4CCBD9D", "11681A8B409D412C"]
+			dep_line_visibility: {"11681A8B409D412C": false}
 			shape: "octagon"
 			tasks: [
 				{
-					type: "kill"
-					entity: "thaumaturgicwonders:corruption_avatar"
-					value: 1L
+					type: "advancement"
+					advancement: "circles_cogs:boss/avatar_of_corruption"
+					criterion: ""
 					id: "1B9822190FC85F3E"
 				}
 			]
@@ -22994,7 +23000,8 @@
 			x: -37.571d
 			y: -12.289d
 			size: 1.0d
-			dependencies: ["7E65B699F17D86A2"]
+			dependencies: ["7E65B699F17D86A2", "11681A8B409D412C"]
+			dep_line_visibility: {"11681A8B409D412C": false}
 			shape: "octagon"
 			tasks: [
 				{
@@ -23279,13 +23286,14 @@
 			x: 3.135d
 			y: -16.846d
 			size: 1.0d
-			dependencies: ["58426CEC7E8C0392"]
+			dependencies: ["58426CEC7E8C0392", "782DDA3DF02A6EFC"]
+			dep_line_visibility: {"782DDA3DF02A6EFC": false}
 			shape: "circle"
 			tasks: [
 				{
-					type: "kill"
-					entity: "friendsandfoes:wildfire"
-					value: 1L
+					type: "advancement"
+					advancement: "circles_cogs:boss/wildfire"
+					criterion: ""
 					id: "76D9A3429A97CD7C"
 				}
 			]
@@ -27837,7 +27845,8 @@
 			x: 22.281d
 			y: 44.574d
 			size: 1.0d
-			dependencies: ["1506958C40219A8D"]
+			dependencies: ["1506958C40219A8D", "1ABC8F06BC2DA1B2"]
+			dep_line_visibility: {"1ABC8F06BC2DA1B2": false}
 			shape: "octagon"
 			tasks: [
 				{
@@ -32141,7 +32150,8 @@
 			x: 40.366d
 			y: 36.017d
 			size: 2.4d
-			dependencies: ["2F2D5B0D88A817F6"]
+			dependencies: ["2F2D5B0D88A817F6", "11681A8B409D412C"]
+			dep_line_visibility: {"11681A8B409D412C": false}
 			shape: "octagon"
 			tasks: [
 				{
@@ -32150,9 +32160,9 @@
 					id: "1539B2C175C5929B"
 				}
 				{
-					type: "kill"
-					entity: "aether:valkyrie_queen"
-					value: 1L
+					type: "advancement"
+					advancement: "circles_cogs:boss/valkyrie_queen"
+					criterion: ""
 					id: "4CE0440A69B88784"
 				}
 			]
@@ -32689,13 +32699,14 @@
 			x: -34.192d
 			y: 9.746d
 			size: 2.4d
-			dependencies: ["375547BF5858C6A7"]
+			dependencies: ["375547BF5858C6A7", "11681A8B409D412C"]
+			dep_line_visibility: {"11681A8B409D412C": false}
 			shape: "octagon"
 			tasks: [
 				{
-					type: "kill"
-					entity: "thaumaturge:eldritch_warden"
-					value: 1L
+					type: "advancement"
+					advancement: "circles_cogs:boss/eldritch_warden"
+					criterion: ""
 					id: "2E2A144065793495"
 				}
 			]
@@ -32793,13 +32804,14 @@
 			x: 18.770d
 			y: 40.487d
 			size: 2.4d
-			dependencies: ["4DEBF64E5AD0140C"]
+			dependencies: ["4DEBF64E5AD0140C", "1ABC8F06BC2DA1B2"]
+			dep_line_visibility: {"1ABC8F06BC2DA1B2": false}
 			shape: "octagon"
 			tasks: [
 				{
-					type: "kill"
-					entity: "botania:doppleganger"
-					value: 1L
+					type: "advancement"
+					advancement: "circles_cogs:boss/guardian_of_gaia"
+					criterion: ""
 					id: "2BEDB04A08C61602"
 				}
 			]
@@ -32978,13 +32990,14 @@
 			x: -10.022d
 			y: 18.560d
 			size: 2.4d
-			dependencies: ["2F4B72E5EC56DE4B"]
+			dependencies: ["2F4B72E5EC56DE4B", "11681A8B409D412C"]
+			dep_line_visibility: {"11681A8B409D412C": false}
 			shape: "octagon"
 			tasks: [
 				{
-					type: "kill"
-					entity: "minecraft:warden"
-					value: 1L
+					type: "advancement"
+					advancement: "circles_cogs:boss/warden"
+					criterion: ""
 					id: "182C7496DA1D311A"
 				}
 			]
@@ -33350,13 +33363,14 @@
 			x: -2.316d
 			y: -6.120d
 			size: 2.4d
-			dependencies: ["42B0F8D5EBA5743A"]
+			dependencies: ["42B0F8D5EBA5743A", "11681A8B409D412C"]
+			dep_line_visibility: {"11681A8B409D412C": false}
 			shape: "octagon"
 			tasks: [
 				{
-					type: "kill"
-					entity: "minecraft:wither"
-					value: 1L
+					type: "advancement"
+					advancement: "circles_cogs:boss/wither"
+					criterion: ""
 					id: "2CF6AA9FDBCF12EA"
 				}
 			]
@@ -34648,6 +34662,28 @@
 			rewards: [{"id": "2A0C9E082946A1DD", "type": "xp_levels", "xp_levels": 8}, {"id": "3070A3A0E5770EBE", "type": "item", "item": {"id": "create:railway_casing", "count": 1}, "count": 8}, {"id": "18DA07AED8CA6A1B", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "travel_aids"}}, "count": 1}]
 			shape: "gear"
 			tasks: [{"id": "3AB86D2C7FE925F1", "type": "item", "item": {"id": "create:track", "count": 1}, "count": 256, "consume_items": true, "task_screen_only": true}]
+		}
+		{
+			id: "11681A8B409D412C"
+			icon: { count: 1, id: "minecraft:diamond_chestplate" }
+			x: -7.127d
+			y: 4.708d
+			size: 1.6d
+			dependencies: ["782DDA3DF02A6EFC"]
+			rewards: [{"type": "xp", "xp": 100, "id": "13FB0FC614C8CCC5"}]
+			shape: "circle"
+			tasks: [{"type": "advancement", "advancement": "circles_cogs:armor/diamond_or_better", "criterion": "", "id": "171559CAD3DC3556"}]
+		}
+		{
+			id: "1ABC8F06BC2DA1B2"
+			icon: { count: 1, id: "minecraft:netherite_chestplate" }
+			x: -7.577d
+			y: 2.608d
+			size: 1.6d
+			dependencies: ["11681A8B409D412C"]
+			rewards: [{"type": "xp", "xp": 100, "id": "1E4C746A5753A3D0"}]
+			shape: "circle"
+			tasks: [{"type": "advancement", "advancement": "circles_cogs:armor/netherite_or_better", "criterion": "", "id": "137830740BB8CD9E"}]
 		}
 	]
 }

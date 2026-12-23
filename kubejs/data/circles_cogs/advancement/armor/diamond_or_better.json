@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [ { "items": "#circles_cogs:chestplates/diamond_or_better" } ] }
+    }
+  }
+}
