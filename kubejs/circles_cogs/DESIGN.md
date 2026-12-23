@@ -174,23 +174,29 @@ A "Circles & Cogs" category (unlocked after First Steps) holds 20 entries. Every
 
 Entries: The Braid > Arcane Cog, Brewed Circuits > Runes of the Crucible > Flower-Mage Wands; Clockwork Sight > Sympathetic Links, Arcane Blueprints > Lodestone Lore, Skyward Engineering; Borrowed Infusions > Nothing, Held Still > Equivalent Exchange > Covalence and Fuel, Tables of Exchange, Dark Matter > Artifacts, Klein Stars > Condensation, Gem Armour.
 
-## Horde escalation (Undead Nights)
+## Hordes, one per finale (Undead Nights)
 
-Hordes come when you finish a chapter, not on a timer (server_scripts/circles_cogs/hordes_by_chapter.js, hand-written). Undead Nights' own horde nights are off: chanceForHordeNight 0 on every level, automatic progression off, lure effects no longer spawn hordes.
+Finishing a finale quest brings that finale's own horde at the next sundown (server_scripts/circles_cogs/hordes_by_finale.js, hand-written). Finales can be finished in any order, each horde comes once per world, and if several are waiting one comes per night. Beds refuse to work while one is waiting or under way. The state is in server persistentData (cc_horde_*), so a restart mid-horde carries on. Undead Nights' own horde nights are off, and its horde list (undeadnights_horde_mobs_config.json) is not used: the script spawns mobs itself through the mod, because spawn_horde ignored default_horde and picked at random from the level's listOfPossibleHordes.
 
-Finishing a chapter's closing Braid quest queues a horde for the next sundown (overworld time 12000-22500, after a 20 s warning). Beds refuse to work while one is queued. Each step fires once per world (server persistentData cc_horde_step), so two FTB teams cannot double it. The script sets the Undead Nights level, picks the horde, spawns it on every overworld player, then sends a second wave 90 s later.
-
-| Closing quest | Level | Wave 1 | Wave 2 |
+| Finale | Usual level | Horde | Leader in the last wave |
 |---|---|---|---|
-| Prologue: The Road Ahead | I | 1 Restless Dead | 1 |
-| I: The Arcane Cog | II | 2 Rot and Bone | 1 |
-| II: The Sky Door | III | 3 Brainy Shamble | 2 |
-| III: Skyforged Frame | IV | 4 Crimson Procession | 3 |
-| IV: Elven Circuitry | V | 5 Echoes from Below | 8 Taint Tide |
-| V: Void-Laced Core | V | 9 BOSS The Pit Opens | 6 Hollow Congregation |
-| Capstone: the Philosopher's Stone | V | 7 BOSS Crimson Leader | 8 |
+| 1 Blaze Rods | I | The Ashen March: horde zombies, ashen, zombified piglins | wither skeleton |
+| 2 The Arcane Cog | II | The Night Shift: zombies with goggles and wrenches, brainy zombies | mad thaumaturge |
+| 3 The Sky Door | II | What Fell Through: swets, cockatrices, phantoms, brainy zombies | valkyrie |
+| 4 Skyforged Frame | III | The Crimson Procession: crimson shades, knights, rangers, phantoms | crimson paladin |
+| 5 Elven Circuitry | IV | The Wild Hunt: hounds, pech, ents, shattered | horned huntsman |
+| 6 Void-Laced Core | V | The Pit Opens: corpses, cultists, bone crawlers, gravekeepers, hollowed | executioner |
+| 7 The Philosopher's Stone | V | The Failed Exchanges: taint crawlers, overanimated, quicksilver, dissolved | eldritch golem |
 
-Thaumaturgic Concilium mobs no longer spawn naturally (its nine biome modifiers are overridden with neoforge:none in kubejs/data; the tainted-lands spawns stay). They join the hordes instead: mad thaumaturges and the dissolved in 3, a thaumaturge and paranoid warriors in 4 and 7, burned witches and sloppy alchemists in 6, overanimated and quicksilver elementals in 8, a vengeful golem in 9.
+Defence sets the crowd, read from finished quests. By hand: 9 to 17 mobs a wave, 2 or 3 waves, from one side. Sentries (turrets, spud sentry, guard seal, small cannon): 12 to 20, from two sides. Guns (cannon and ammunition, autocannon, machine gun, mortar): 20 to 45, 3 or 4 waves, from three sides, and the fodder has 40% less health.
+
+Gear moves the level one down or up to two up from the usual one. It is the better of armour worn (armour plus toughness) and armour quests finished. A hand wave is sized to about a minute to a minute and a half of killing at that level. Melee hits are capped per level (CC_HIT_CAP), because Thaumaturge champions can roll triple damage.
+
+Players within 96 blocks share one horde, 60% bigger per extra player. A new wave waits while more than 60 horde mobs are up. Quests need these kinds, so keep them in: horde zombie (15 in horde 1), elite and demolition zombie, brainy zombie, cultist knight, shattered, rotten corpse, gravekeeper, taint crawler.
+
+Test with /cc_horde <1-7> [hand|sentries|guns <level>].
+
+Thaumaturgic Concilium mobs no longer spawn naturally (its nine biome modifiers are overridden with neoforge:none in kubejs/data; the tainted-lands spawns stay). Some join the hordes instead (2, 4, 5 and 7).
 
 Loot crates: FTB Quests' own mob drops count every dying mob as a boss (its check is whether the entity can use a portal, which a corpse cannot), so all crate drop weights are 0. server_scripts/circles_cogs/mob_crates.js drops them instead: Horde Spoils 5% from Undead Nights mobs and 1.5% from other monsters killed by a player, a Relic Coffer from bosses (a named list, or 250+ max health), nothing from passive mobs.
 
@@ -220,13 +226,12 @@ All scripts are generated by the build pipeline (recipes, components, cross-mod,
 - `kubejs/server_scripts/circles_cogs/projecte.js` (+ `client_scripts/.../projecte_info.js`): ProjectE recipes
 - `kubejs/data/circles_cogs/thaumaturge/`: research category and entries
 - `config/ftbquests/quests/`: quest book (text in `lang/en_us.snbt`)
-- `config/undeadnights_*.json`, `undeadnights-server.toml`: hordes
+- `kubejs/server_scripts/circles_cogs/hordes_by_finale.js`: hordes (levels in `config/undeadnights_difficulty_config.json`)
 
 ## Known risks to watch
 
-- Modded mobs in hordes are spawned outside their home biome or dimension. If one behaves badly (stands still, despawns, crashes), remove it from `undeadnights_horde_mobs_config.json`.
+- Modded mobs in hordes are spawned outside their home biome or dimension. If one behaves badly (stands still, despawns, crashes), remove it from `hordes_by_finale.js`.
 - The capstone needs a nether star, so the Wither is mandatory.
-- The Deep Void executioner may be very strong for a horde boss. Swap it for `the_deep_void:penitent` if level V feels unfair.
 
 ## Quest book v3 (top-down, paths)
 Generator: `gen/quests_v3.py` (15 chapters, ~300 quests). Main chapters read top to bottom; every quest walks a path, shown as a tinted ring and name colour:
