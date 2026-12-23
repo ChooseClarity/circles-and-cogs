@@ -1,7 +1,7 @@
 // Circles & Cogs - recipe that lets the cross-area orders run without anyone standing at a machine
 
 ServerEvents.recipes(event => {
-  // The bio-forge only works by hand. Same ingredients as there: six nutrient paste decompose into the 30 nutrients it asks for.
+  // A second way to make it, beside the bio-forge. Same ingredients as there: six nutrient paste decompose into the 30 nutrients it asks for.
   event.custom({
     type: 'create:mechanical_crafting',
     category: 'misc',

@@ -42,7 +42,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "4f43ffbe47fc9f5a8db0a38bd504865595be76d220fd521ca372146e6e1408d8"
+hash = "0a2c170ab446cc8e3666b9901d23a69b6f0e7bd284fb2d3154f46f731c819f2f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -871,7 +871,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "04a7b0ea4dce95e659d6bf2de916ab69f9f940367a8ce2586b52f462bde2e87f"
+hash = "af6ed476948764695b721a451cf50cf8cdb3e783bbe02902ea9efe2e4218f416"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1251,7 +1251,7 @@ hash = "bd2c336c231abf0717f465483d7c779a79becbc414a9eb611afe8c07b574d9ab"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/orders.js"
-hash = "a0747ef80c075beeaeb50e55223b61c68e97a67e60931bf8d58febf4a5aae856"
+hash = "5bf489f398b1bec85dde9512d496299b6c5581945ac32c30d778bb28d3b6ac04"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_consistency.js"
@@ -1654,8 +1654,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.14.jar"
-hash = "ee368500fd2420f32ca3f4ef3bb8109b1736aaab86c6b4b141bd463afeef06e0"
+file = "mods/circles_cogs_compat-0.1.15.jar"
+hash = "da9b0de04b8d64c0e2470f28c01d1c4336a89de5bb8ebcba0c8415c29b25caa2"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"

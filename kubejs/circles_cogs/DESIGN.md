@@ -754,3 +754,8 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - A bundle keeps one entry per kind of item, so `BundleBigStacksMixin` lifts the limit of 99 per saved stack. At most 256 kinds.
 - A slot with two or more equal bundles (stack-upgraded storage) ignores clicks into the bundle. Before this, items put in were copied.
 - 0.3.38 (compat mod 0.1.14): the tooltip explains nothing about controls, by Sophie's taste. It names the entry that comes out next.
+
+## Bio-forge automation (0.3.39, compat mod 0.1.15)
+- The bio-forge keeps the recipe selected when its screen closes. It takes that recipe's ingredients (enough for two crafts) and nutrient fuel from any side, crafts every 2 seconds, and only gives out results. A recipe change pushes the old ingredients to the output.
+- The screen opens on that forge's own recipe. Before, it opened on the last one picked at any bio-forge, so looking into a second forge would have changed it.
+- Tested on the full pack server: hoppers, Create funnels, one ingredient flooding the forge, a recipe change, breaking the block, a restart. Screen checked in the real client.

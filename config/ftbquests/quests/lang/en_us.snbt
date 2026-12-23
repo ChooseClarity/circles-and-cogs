@@ -961,7 +961,7 @@
 	quest.33D9C4483CB4A3FD.quest_subtitle: "Double, double"
 	quest.33D9C4483CB4A3FD.quest_desc: ["[\"\", {\"text\": \"The cauldron is where witches brew. It needs fire below and \"}, {\"text\": \"altar power\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"It draws altar power, so it needs a witch's altar nearby.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7153F756BC237B4C\"}}, {\"text\": \" nearby, and ingredients go in one at a time, in order.\"}]"]
 	quest.4E4436F0EC50DC12.quest_subtitle: "It breathes"
-	quest.4E4436F0EC50DC12.quest_desc: ["The bio-forge builds living tools and organs from flesh and bile. It needs nutrients to work."]
+	quest.4E4436F0EC50DC12.quest_desc: ["The bio-forge builds living tools and organs from flesh and bile. It needs nutrients to work, and it keeps crafting the last recipe you picked as long as ingredients arrive."]
 	quest.542C4AE22F8153F4.quest_subtitle: "Don't name it"
 	quest.542C4AE22F8153F4.quest_desc: ["[\"\", {\"text\": \"The primordial core is living flesh and a blood shard joined in an \"}, {\"text\": \"alchemy array\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"An alchemy array is drawn on the ground with a scribe tool.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"30523842191362F9\"}}, {\"text\": \". It beats.\"}]"]
 	quest.18B98B854154EBD1.quest_subtitle: "Feed me"
@@ -2781,7 +2781,7 @@
 	quest.2187A846A696317B.quest_subtitle: "Handle with tongs"
 	quest.2187A846A696317B.quest_desc: ["[\"\", {\"text\": \"HE shells with timed \"}, {\"text\": \"fuzes\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Shells need a fuze, and do their damage when it goes off.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"5F11BF0E9ECB09A4\"}}, {\"text\": \" fitted. A fuze only goes on a shell that has been placed as a block, on the end facing whoever placed it. A broken shell keeps its fuze.\"}]"]
 	quest.313A0276ED91BDE7.quest_subtitle: "Farm to flesh to farm"
-	quest.313A0276ED91BDE7.quest_desc: ["The bio-forge only works by hand, but mechanical crafters can make the fertilizer too. Each one takes six hormone secretions, and an egg decomposes into one about half the time."]
+	quest.313A0276ED91BDE7.quest_desc: ["Each fertilizer takes six hormone secretions. An egg decomposes into one about half the time."]
 	quest.1B60ACFABBA3E345.quest_subtitle: "Villagers not included"
 	quest.1B60ACFABBA3E345.quest_desc: ["A demon heart distills into demon's blood and the refined evil that summons the next demon. Each summoning takes a villager. Demons are immune to fire and too wide for crushing wheels."]
 	quest.2F814E09DF29B22D.quest_subtitle: "Some assembly, some sorcery"
