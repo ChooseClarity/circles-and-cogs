@@ -85,6 +85,11 @@ file = "config/ftbquests/quests/reward_tables/wardens_cache.snbt"
 hash = "4d97c63ed6dc697b5b7ab657a670c40f49462b07125fb025ef33bcd64c19fed3"
 
 [[files]]
+file = "config/lithium.properties"
+hash = "fc27e6d312d9db751d7b9656af1c0ee598eeecb91257bfc29ce131f365b2ad67"
+preserve = true
+
+[[files]]
 file = "config/sophisticatedbackpacks-server.toml"
 hash = "376afd7c8f4e02a2f078586984648bb246d529fae6f21534834f12d83747983f"
 
