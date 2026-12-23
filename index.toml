@@ -846,7 +846,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "6df656a39c6467c632f8fc3558370991353b3a8b01408f20ca4956122899cccc"
+hash = "899fc6cf4042e25abe3b0bd34372ced5b73628afb9d843c57f091a88e3a16057"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1519,6 +1519,11 @@ hash = "f4734367723c03b9011d6518908ab5b689ecd37aff47d55524dd61473003f36e"
 metafile = true
 
 [[files]]
+file = "mods/bundle-api.pw.toml"
+hash = "6ba13de15147a3668b8b9272807da65e081dc1516f5581ce050c4aae8c2c109f"
+metafile = true
+
+[[files]]
 file = "mods/bushier-flowers-continued.pw.toml"
 hash = "cbbe605cc635e0dfbd120be72abf12825040a4ff238f5ae4a368b79b320e2e9f"
 metafile = true
@@ -1544,8 +1549,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.6.jar"
-hash = "c5adf173e628355bb6b9c00cd0bf1c63d4d1cb48b26fb46db372198782b3a0b2"
+file = "mods/circles_cogs_compat-0.1.7.jar"
+hash = "fdad41d2c08bfb0470e00202bd6c74cd5b24042412e2f8a8b7c61e47c96bed63"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"

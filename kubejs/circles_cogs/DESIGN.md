@@ -682,3 +682,15 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - The Pit (biome `the_gaol`) is black without stars or aurora, like the void under bedrock.
 - The colours are matched by name in Complementary's code (`endSkyColor`, `endLightColor`, `endOrangeCol`, `DrawEnderBeams`). A shader
   pack without those names shows its ordinary End in the Deep Void.
+
+## Bundles and Sophisticated Storage (0.3.20, compat mod 0.1.7)
+- Bundle API is only a library and adds no items, so the compat mod adds three bundles on top of it: Stitched (2 stacks),
+  Copper-Clasped (4) and Brass-Clasped (8). `bundle_upgrade` is a shaped recipe that keeps the contents and works out the new size.
+- Sneak and right-click any block of the Sophisticated mods with a filled bundle (vanilla ones too) to empty it in. It goes through the
+  block's item handler, so controllers sort across the network and filters apply. The click always ends there, because a bundle's
+  own use throws everything on the floor.
+- In a menu: right-click a stack-upgraded slot to fill the bundle to the brim (Bundle API alone takes 64 at a time), and right-click a
+  backpack or Sophisticated shulker box item to pour the bundle into it.
+- Bundles do not go into bundles, since a vanilla bundle weighs the same full or empty in a Bundle API one.
+- `BundleContentEqualityMixin`: two copies of the same filled bundle now count as equal, for filters, memory slots and client sync.
+- Not tested: storage on moving Create contraptions. Its menu shares the code of the normal one; the sneak-click does not cover it.
