@@ -5,7 +5,7 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "72635119b4bcc49b050c50d6cbb1abb02bb3982a"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/JmybsfWs/versions/bqMxf6Ua/DnDesires-1.21.1-2.3a-BETA.jar"
 
 [update]
 [update.curseforge]

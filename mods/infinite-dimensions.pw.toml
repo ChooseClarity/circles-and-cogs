@@ -5,7 +5,7 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "89b6db656a7a46c75cdc5f7f16dc5ddb9369656d"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/KgKqTqPj/versions/xYRChlab/infinity-2.7.3%2B1.21.1-neoforge.jar"
 
 [update]
 [update.curseforge]

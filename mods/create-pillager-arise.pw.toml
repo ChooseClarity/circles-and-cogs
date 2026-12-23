@@ -5,7 +5,7 @@ side = "both"
 [download]
 hash-format = "sha1"
 hash = "ffc083a957c3e527d9aabf3fb851b780ef443b5a"
-mode = "metadata:curseforge"
+url = "https://cdn.modrinth.com/data/VT2rW2wr/versions/dSpuz2DS/create_pillagers_arise%20NeoForge%201.21.1-132.36.jar"
 
 [update]
 [update.curseforge]
