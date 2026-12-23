@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "25bc774227ab8a368c8ef4a991aa53257fb658e76e7e2cb21091c912224e0a5b"
+hash = "949d846963a81d46672400b444242fcaefd826010d4b1e3a677a1984400eae6f"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"

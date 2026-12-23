@@ -34581,8 +34581,8 @@
 			x: -24.517d
 			y: -32.048d
 			size: 1.9d
-			dependencies: ["699BA7020A2F4754", "52BF09D7F88224C3", "790983C947E30D94"]
-			dep_line_visibility: {"52BF09D7F88224C3": false, "790983C947E30D94": false}
+			dependencies: ["699BA7020A2F4754", "790983C947E30D94"]
+			dep_line_visibility: {"790983C947E30D94": false}
 			rewards: [{"id": "12079A5288A452DE", "type": "xp_levels", "xp_levels": 12}, {"id": "22950B49A215C0FE", "type": "item", "item": {"id": "biomancy:nutrient_paste", "count": 1}, "count": 32}, {"id": "3DB77FD11309BFF7", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "alchemists_pouch"}}, "count": 1}]
 			shape: "gear"
 			tasks: [{"id": "30FF4BA9DD14690D", "type": "item", "item": {"id": "biomancy:fertilizer", "count": 1}, "count": 64, "consume_items": true, "task_screen_only": true}]
