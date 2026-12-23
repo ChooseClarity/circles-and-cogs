@@ -311,7 +311,7 @@ gates (including every wrapped and crossmod3 output, so any leftover recipe for 
 markers, wraps (exists, original removed, contains its component and output) and exists.
 Custom types that hide ingredients/results are read through the recipe codec (Recipe.CODEC to JSON) instead of being skipped.
 
-## Circles & Cogs Compat mod (mods/circles_cogs_compat-0.1.4.jar)
+## Circles & Cogs Compat mod (mods/circles_cogs_compat-0.1.5.jar)
 Small NeoForge mod (ModDevGradle 2.0.150, NeoForge 21.1.268) built in the workspace; patches apply only when their target mod is installed.
 - The Deep Void soul forge: mixin on SoulForgeGUIWhileThisGUIIsOpenTickProcedure; crafting now reads the mod's own
   the_deep_void:soul_forge_jei_type recipes (slot 0 + slot 1 -> slot 2, whole stacks at once, like the original), so new
@@ -642,3 +642,11 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - Works: thrown items, a chute above (touching or with a gap), a belt ending in a chute. Bone meal comes out through a hopper,
   chute or extracting andesite funnel underneath, not through the sides. An open belt end throws items over the composter.
 - Tested on the full-pack server: composter.py and composter_belt.py (project files, "factory line tests").
+
+## Deep Void sky with shaders (0.3.14, compat mod 0.1.5)
+- Complementary draws every dimension it doesn't know as the Overworld, so the Deep Void had a night sky with clouds and stars.
+- `DeepVoidShaderSkyMixin` (Iris `ShaderPack.getProgramSet`): the Deep Void and the Pit use the shader pack's End, because falling
+  out of the End leads to the Deep Void. That covers sky, fog and light, and works for any shader pack that has an End.
+  A shader pack that lists the Deep Void in its own `dimension.properties` is left alone.
+- Without shaders nothing changes: the sky stays the mod's own plain black.
+- Tested in a client with Sodium, Iris, Colorwheel and Create on Complementary r5.10.1, Reimagined and Unbound styles.
