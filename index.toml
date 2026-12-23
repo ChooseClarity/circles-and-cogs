@@ -101,6 +101,10 @@ file = "config/undeadnights_horde_mobs_config.json"
 hash = "4bddcdffdf4f4679bf9c0c6bb65503c8758df2127441cb6e7f695576d9716c06"
 
 [[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "d46dfe4bfd416bfcdd2b757d33744b4e4595f489b6507eae3c62f5389b11a7c1"
+
+[[files]]
 file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
@@ -854,7 +858,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "92620b798e006a791fa5b1c7602db5505bf7ee592f20779a0bd9d4ec4b0fd6bf"
+hash = "25e8ff36489261815e0c56e7d97573b03d5652b8cc7a025a15632af5d56487c5"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1211,6 +1215,10 @@ hash = "b3ec71e3e70dc6728aa0f8d987cee62ac170294e37b9ad192e94a700488d5c10"
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/projecte.js"
 hash = "b19e0654324229b7f24009b4ff8fdf59e4308d5f75273f287ffaec33c643a7cd"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/split_quests.js"
+hash = "b5c4f3d589d623f7ec19cf4b6dfcd7d0832cba4b82930ec81b1392ce47950989"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/tier1_gates.js"

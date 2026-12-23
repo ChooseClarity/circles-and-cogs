@@ -702,3 +702,10 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - Every mechanical crafting recipe must have its ingredients touching side to side in one piece, diagonals don't count.
 - 18 recipes were redrawn with the same ingredients: diamond, gold, brass and dark matter boots (now 2x2), dark and red matter shears,
   the TFMG steel, aluminum and lead swords, shovels and hoes, steel and aluminum pipes, and the pumpjack head.
+
+## Separate quest progress (0.3.23)
+- `/split_quests` (split_quests.js): a party member leaves the FTB party with a copy of its quest progress. The owner stays and keeps it.
+  Plain `/ftbteams party leave` only gives back the progress from before joining. Rejoining merges both for good.
+- Each player's rewards were already separate, and claimed ones stay claimed. Hordes still come once per world.
+- `config/xaero/lib/common.cfg` has everyone_tracks_everyone on, because Xaero's maps otherwise show only party members.
+- Tested on a server with two fake players, across a restart. Not tested: the map markers in real play.
