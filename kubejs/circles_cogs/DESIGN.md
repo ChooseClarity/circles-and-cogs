@@ -709,3 +709,10 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - Each player's rewards were already separate, and claimed ones stay claimed. Hordes still come once per world.
 - `config/xaero/lib/common.cfg` has everyone_tracks_everyone on, because Xaero's maps otherwise show only party members.
 - Tested on a server with two fake players, across a restart. Not tested: the map markers in real play.
+
+## Quest search (0.3.25, compat mod 0.1.8)
+- Magnifying glass on the right of the quest page, or Ctrl+F. It replaces FTB Quests' own Ctrl+F list, which is a separate screen and only knows titles.
+- `QuestSearchIndex` looks through titles, required items, rewards, subtitles and descriptions. Every typed word has to match. Whole words come before
+  word starts, titles before items before rewards before running text. Hidden quests stay hidden.
+- First Enter or click moves the map to the quest and rings it, the second opens it. Up and Down step through the results. Results on screen get a white ring.
+- The panel is an ordinary panel, because the library darkens everything behind a modal one.
