@@ -862,7 +862,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "76e4a32171a2e4afae11a5fe358abe668a8232698fe7956b8e8073824048828d"
+hash = "cae909c65488829ac2be2535c3f5027cd76204dd778d8111b7e1485a1d641062"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1593,8 +1593,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.9.jar"
-hash = "ae48ce37331358f7a3846d219c95ead1b2af4644390ea8e48000ac9ff765afef"
+file = "mods/circles_cogs_compat-0.1.10.jar"
+hash = "457425adb68b718c7f6c4ed398a5e6714aa47ce66871ee37d5883b84f355008e"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
@@ -2559,3 +2559,7 @@ metafile = true
 file = "mods/yukamis-sophisticated-backpack-tab.pw.toml"
 hash = "6bc4bea448345ce04be8ede2470f9c32b8e6382ec0436cf480f92886168b3649"
 metafile = true
+
+[[files]]
+file = "kubejs/assets/circles_cogs/quest_graph.json"
+hash = "5bbc86c61e1b9fd9ff55bc0c8aa6f1388faa3c177941fb451168ba74b4cd5992"

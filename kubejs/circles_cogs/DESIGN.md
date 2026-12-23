@@ -729,3 +729,12 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - Items with their own renderer (heads, some machines) are still drawn one at a time. Edit mode draws images as before.
 - `QuestPerf.enabled = false` switches back to the original drawing, for comparing.
 - Software rendering, one screen: normal zoom 23 ms to 7 ms and 1,450 draw calls to about 60; fully zoomed out 129 ms to 44 ms and 5,800 to 264.
+
+## Quest graph (0.3.29, compat mod 0.1.10)
+- The quest key opens our own live graph (`questgraph`) over FTB Quests' data: same quests, rewards and progress. The book button on the right
+  switches to FTB's page and back, and the choice is remembered. Editing always happens on FTB's page.
+- Search words: free text, `area:`, `mod:`, `kind:`, `is:`, `step:`, and `-` in front to leave something out. Color groups take the same words. Right click a quest for its local graph.
+- Areas, their colors and mod families come from `kubejs/assets/circles_cogs/quest_graph.json`. Regenerate it when quests are added or change area.
+  Its `defaults` can hold settings copied from the graph, which then become everyone's starting look.
+- Each player's changes go to `config/circles_cogs_quest_graph.json`, which is not part of the pack. The search text is not kept.
+- `GraphSim` is the physics: links pull, quests push, areas hold together. A quest that needs any one of several counts its steps from the nearest.
