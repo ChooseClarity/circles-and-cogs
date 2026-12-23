@@ -717,3 +717,12 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
   word starts, titles before items before rewards before running text. Hidden quests stay hidden.
 - First Enter or click moves the map to the quest and rings it, the second opens it. Up and Down step through the results. Results on screen get a white ring.
 - The panel is an ordinary panel, because the library darkens everything behind a modal one.
+
+## Quest page speed (0.3.27, compat mod 0.1.9)
+- FTB Quests sent every dependency line (about 1,700, on screen or not), halo, shape and item to the graphics card on its own, and worked
+  out each quest's visibility many times a frame by walking back through its prerequisites. One page for the whole pack made that slow.
+- `questperf` collects them into a few batches and keeps each quest's visibility for one frame. Lines outside the panel are skipped.
+  The picture is the same: quests that overlap go to separate layers, so what covers what does not change.
+- Items with their own renderer (heads, some machines) are still drawn one at a time. Edit mode draws images as before.
+- `QuestPerf.enabled = false` switches back to the original drawing, for comparing.
+- Software rendering, one screen: normal zoom 23 ms to 7 ms and 1,450 draw calls to about 60; fully zoomed out 129 ms to 44 ms and 5,800 to 264.
