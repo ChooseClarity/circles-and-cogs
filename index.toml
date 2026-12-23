@@ -982,7 +982,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "f6ec9a5ef70546e963643b30fe3bc4beb391a9c29c3ff64e3b7210bc34300157"
+hash = "8293346c490d4ca8a832856453089e11a73488a4f8e7999196b00440bed48845"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1273,8 +1273,8 @@ file = "kubejs/server_scripts/circles_cogs/easing.js"
 hash = "2a3b410d60d65232957c53864d605254c4331fd3062e8002c91b59c454895763"
 
 [[files]]
-file = "kubejs/server_scripts/circles_cogs/hordes_by_chapter.js"
-hash = "f63716957cc98d11934c84773a186fd7b8fd512f630152607e7e890f83b8aa13"
+file = "kubejs/server_scripts/circles_cogs/hordes_by_finale.js"
+hash = "4241441fdd18da54df0895c04ce4fa8a143a5a8df77d7b0153d17ca808b2b8c5"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/mob_crates.js"

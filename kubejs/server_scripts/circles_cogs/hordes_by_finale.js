@@ -1,13 +1,14 @@
-// Circles & Cogs: every finale quest wakes its own horde, themed after what the finale is about.
-// The horde arrives at the next sundown (or soon, if it is already dark). Finales can be finished in any order:
-// each horde comes once per world, and if several are waiting, one comes per night.
+// Circles & Cogs: seventeen milestone quests (the seven finales and ten of the biggest others) each wake their own horde,
+// themed after what the quest is about.
+// The horde arrives at the next sundown (or soon, if it is already dark). Milestones can be finished in any order:
+// each horde comes once per world, with two quiet nights between hordes (one if three or more are waiting).
 //
 // Two things about the players shape it:
 //   Defence: guns bring crowds of weak mobs, sentries bring a middle number, hand fighting brings few.
-//   Gear:    the finale sets the expected level (1 to 5), and the players' gear moves it one down or up to two up.
+//   Gear:    the quest sets the expected level (1 to 5), and the players' gear moves it one down or up to two up.
 // The level is an Undead Nights difficulty level (config/undeadnights_difficulty_config.json): health, damage, armour, block breaking.
 // Undead Nights' own horde nights and its horde list are not used.
-// Hand-written, not generated. Test with: /cc_horde <finale 1-7> <hand|sentries|guns> <level 1-5>
+// Hand-written, not generated. Test with: /cc_horde <horde 1-17> <hand|sentries|guns> <level 1-5>
 
 let $CCSpawn = Java.loadClass('net.petemc.undeadnights.util.SpawnProcess')
 let $CCFinder = Java.loadClass('net.petemc.undeadnights.util.SpawnLocationFinder')
@@ -23,11 +24,17 @@ let $CCBlockPos = Java.loadClass('net.minecraft.core.BlockPos')
 let CC_ENGINEER = '{ArmorItems:[{},{},{},{id:"create:goggles",count:1}],HandItems:[{id:"create:wrench",count:1},{}],ArmorDropChances:[0f,0f,0f,0f],HandDropChances:[0f,0f]}'
 
 // mobs: [id, by hand, with sentries, with guns, options], counts are per wave for one player.
-// options: last = only in the last wave, nbt = extra data. The first mob in each list is the fodder.
+// options: last = only in the last wave, nbt = extra data, exact = no random spread, grow = each wave brings more.
+// dry on a horde = the sky clears when it starts, because rain kills endermen. The first mob in each list is the fodder.
 // Every mob here was tried on a server: it walks to a player 45 blocks away and fights. Left out because they do not, or
 // because they burn or break bases: cultist clerics, crimson alchemists and rangers, blazes, brass drones, aether sentries,
 // spectres, banshees, witch hunters, vengeful golems, the brass colossus (150 damage a shot),
-// the Crimson Praetor (a blast that does 50 through warden armour).
+// the Crimson Praetor (a blast that does 50 through warden armour), nightmares, shulkers, eldritch wardens,
+// Lilith (survives /kill), corruption avatars (eat blocks).
+// a head block and nothing that drops
+let ccHead = block => '{ArmorItems:[{},{},{},{id:"' + block + '",count:1}],ArmorDropChances:[0f,0f,0f,0f]}'
+let ccBigger = (scale, health) => '{attributes:[{id:"minecraft:generic.scale",base:' + scale + 'd},{id:"minecraft:generic.max_health",base:' + health + 'd}]}'
+
 let CC_HORDES = {
   '7B13204011EF26DF': { n: 1, level: 1, name: 'The Ashen March', line: 'You carried their fire out of the Nether. They are coming for it', waves: [3, 3, 3], mobs: [ // Blaze Rods
     ['undeadnights:horde_zombie', 6, 7, 12],
@@ -81,6 +88,72 @@ let CC_HORDES = {
     ['thaumaturgicconcilium:dissolved', 2, 3, 4],
     ['thaumaturgicconcilium:paranoid_warrior', 0, 0, 2], // two hits kill, but shells ignore his armour
     ['thaumaturge:eldritch_golem', 1, 1, 1, { last: true }]
+  ] },
+  '11488E27C1FAAC27': { n: 8, level: 1, name: 'What Boiled Over', line: 'Something in the crucible did not dissolve', waves: [2, 3, 3], mobs: [ // The Crucible
+    ['minecraft:zombie_villager', 4, 6, 13],
+    ['thaumaturge:brainy_zombie', 2, 3, 6],
+    ['minecraft:slime', 2, 3, 6, { nbt: '{Size:1}' }],
+    ['thaumaturge:thaumic_slime', 2, 3, 5, { nbt: '{Size:2}' }],
+    ['minecraft:witch', 1, 1, 2],
+    ['thaumaturge:giant_brainy_zombie', 1, 1, 2, { last: true }]
+  ] },
+  '6EA312692806736D': { n: 9, level: 2, name: 'Instability', line: 'The matrix is stable. The world around it is not', waves: [2, 3, 3], mobs: [ // The Infusion Matrix
+    ['thaumaturge:mind_spider', 5, 8, 20],
+    ['thaumaturge:inhabited_zombie', 4, 5, 10],
+    ['thaumaturge:wisp', 1, 2, 4],
+    ['thaumaturgicconcilium:thaum_gib', 2, 3, 6],
+    ['thaumaturge:eldritch_guardian', 1, 1, 2, { last: true }]
+  ] },
+  '52BF09D7F88224C3': { n: 10, level: 2, name: 'Nine by Nine', line: 'You laid out the grid. Something is filling it in', waves: [2, 3, 3], mobs: [ // Mechanical Crafters
+    ['minecraft:husk', 9, 18, 36, { exact: true, nbt: ccHead('create:mechanical_crafter') }],
+    ['undeadnights:elite_zombie', 2, 3, 5, { last: true, nbt: ccHead('create:mechanical_crafter') }]
+  ] },
+  '57108B4CD2F2E490': { n: 11, level: 2, name: 'Mass Production', line: 'Your line is not the only one running', waves: [3, 4, 5], mobs: [ // The Assembly Line
+    ['undeadnights:horde_zombie', 7, 10, 22, { grow: true, nbt: ccHead('create:andesite_casing') }],
+    ['thaumaturge:brainy_zombie', 1, 2, 5, { grow: true, nbt: ccHead('create:brass_casing') }],
+    ['friendsandfoes:illusioner', 1, 1, 2, { last: true }]
+  ] },
+  '0D5C673247AC09D0': { n: 12, level: 3, name: 'The Price', line: 'The altar has been fed. Now others are hungry', waves: [2, 3, 3], mobs: [ // The Blood Altar
+    ['witchery:imp', 5, 7, 18],
+    ['witchery:vampire', 5, 6, 11],
+    ['neovitae:daemonium_cruoris', 2, 3, 5],
+    ['neovitae:daemonium_voraxis', 2, 2, 4],
+    ['undeadnights:elite_zombie', 1, 2, 3], // thralls
+    ['neovitae:daemonium_corrodis', 1, 1, 2, { last: true }]
+  ] },
+  '4E4436F0EC50DC12': { n: 13, level: 3, name: 'Rejected Drafts', line: 'The forge remembers what you threw away', waves: [2, 3, 3], mobs: [ // Bio-Forge
+    ['the_deep_void:small_flesh_cube', 6, 9, 22],
+    ['the_deep_void:flesh_cube', 4, 5, 9],
+    ['biomancy:primordial_hungry_flesh_blob', 2, 3, 5],
+    ['the_deep_void:flesh_lamprey', 3, 4, 7],
+    ['the_deep_void:gore_expectorator', 2, 3, 5],
+    ['the_deep_void:amalgam', 1, 1, 1, { last: true }]
+  ] },
+  '7311EADC8C89B553': { n: 14, level: 2, name: 'The Great Train Robbery', line: 'Word of your train has spread', waves: [2, 3, 3], mobs: [ // Building a Train
+    ['minecraft:pillager', 5, 7, 18, { nbt: '{HandItems:[{id:"minecraft:crossbow",count:1},{}]}' }],
+    ['supplementaries:plunderer', 2, 3, 6],
+    ['minecraft:vindicator', 1, 2, 4],
+    ['minecraft:ravager', 1, 1, 2, { last: true }]
+  ] },
+  '19D40E27EB440236': { n: 15, level: 2, name: 'What You Dreamt', line: 'You woke up. They did not stay behind', waves: [2, 3, 3], mobs: [ // The Dream World
+    ['witchery:insanity', 5, 7, 16], // harmless, gone in one hit
+    ['witchery:poltergeist', 3, 4, 8],
+    ['the_deep_void:scarecrow', 2, 3, 6],
+    ['minecraft:vex', 1, 2, 4],
+    ['the_deep_void:masked_hunter', 1, 1, 1, { last: true }]
+  ] },
+  '297A31F65F7B151C': { n: 16, level: 4, dry: true, name: 'The Empty Throne', line: 'The End has no ruler. Its subjects are on your side now', waves: [2, 3, 3], mobs: [ // The Ender Dragon
+    ['minecraft:endermite', 6, 9, 24],
+    ['minecraft:enderman', 6, 7, 10],
+    ['minecraft:phantom', 2, 3, 6],
+    ['minecraft:enderman', 1, 1, 2, { last: true, nbt: ccBigger(1.6, 120) }]
+  ] },
+  '375547BF5858C6A7': { n: 17, level: 4, name: 'The Door Left Open', line: 'You looked into the Outer Lands. They looked back', waves: [2, 3, 3], mobs: [ // The Outer Lands
+    ['thaumaturge:eldritch_crab', 5, 8, 20],
+    ['thaumaturge:inhabited_zombie', 4, 6, 11],
+    ['thaumaturge:mind_spider', 3, 4, 8],
+    ['thaumaturge:eldritch_guardian', 2, 3, 4],
+    ['thaumaturge:eldritch_guardian', 1, 1, 1, { last: true, nbt: ccBigger(1.5, 160) }]
   ] }
 }
 
@@ -109,6 +182,7 @@ let CC_GEAR_QUESTS = [
 // Hardest melee hit a horde mob may land, by level. In that level's armour (iron, thaumium, diamond, terrasteel, void) it takes
 // two or three of them to kill a full-health player. Needed because Thaumaturge's champion mobs can roll triple damage.
 let CC_HIT_CAP = [0, 10, 13, 18, 20, 25]
+let CC_QUIET_NIGHTS = 2  // nights off after a horde, before the next one that is waiting (one night off if three or more are waiting)
 let CC_WAVE_GAP = 1800   // ticks between waves (90 s)
 let CC_CROWD_LIMIT = 60  // a new wave waits while more than this many horde mobs are still up
 let CC_GROUP_RANGE = 96  // players this close share one horde, 60% bigger for each extra player
@@ -179,7 +253,7 @@ function ccGround(level, player, angle) {
 }
 
 // one wave for one group of players; false if there was nowhere to put it
-function ccSpawnWave(server, info, style, hordeLevel, last, group) {
+function ccSpawnWave(server, info, style, hordeLevel, wave, last, group) {
   let level = server.overworld()
   let size = 1 + 0.6 * (group.length - 1)
   // crowds come from several sides, so one shell cannot end the wave
@@ -199,7 +273,9 @@ function ccSpawnWave(server, info, style, hordeLevel, last, group) {
     let opt = m[4] || {}
     if (opt.last && !last) return
     let count = m[1 + style]
-    if (count > 0 && !opt.last) count = Math.max(1, Math.round(count * size * (0.85 + Math.random() * 0.3)))
+    let spread = opt.exact ? 1 : 0.85 + Math.random() * 0.3
+    if (opt.grow) spread *= 0.6 + 0.3 * wave
+    if (count > 0 && !opt.last) count = Math.max(1, Math.round(count * size * spread))
     for (let i = 0; i < count; i++) {
       $CCSpawn.spawnHordeMob(level, random, spots[turn % spots.length], group[turn % group.length],
         new $CCMob(m[0], 100, 1, 1, 128.0, m[0] == 'undeadnights:demolition_zombie' ? 'tnt:3' : 'none', opt.nbt || ''))
@@ -230,7 +306,13 @@ function ccQueue(data) {
   return String(data.getString('cc_horde_queue')).split(',').filter(x => x.length > 0).map(x => parseInt(x))
 }
 
-// worlds from before 0.3.15 kept one number for the furthest horde; those hordes stay done
+// is the next horde allowed tonight, or is this one of the quiet nights?
+function ccDue(server, data) {
+  let last = data.getInt('cc_horde_night'), today = Math.floor(server.overworld().dayTime() / 24000) + 1
+  return last == 0 || today < last || today - last > (ccQueue(data).length > 2 ? 1 : CC_QUIET_NIGHTS)
+}
+
+// worlds from before this script kept one number for the furthest horde; those hordes stay done
 function ccMigrate(data) {
   if (data.getBoolean('cc_horde_v2')) return
   data.putBoolean('cc_horde_v2', true)
@@ -252,7 +334,7 @@ FTBQuestsEvents.completed(event => {
   queue.push(info.n)
   data.putString('cc_horde_queue', queue.join(','))
   data.putInt('cc_horde_wait', 400)
-  let when = queue.length > 1 || data.getInt('cc_horde_now') > 0 ? ' will come on a later night.' : ' will come at sundown.'
+  let when = queue.length > 1 || !ccDue(server, data) || data.getInt('cc_horde_now') > 0 ? ' will come on a later night.' : ' will come at sundown.'
   server.runCommandSilent('tellraw @a [{"text":"' + info.line + '. ","color":"dark_red","bold":true},{"text":"' + info.name + when + ' You cannot sleep it away.","color":"red"}]')
   server.runCommandSilent('playsound minecraft:ambient.cave master @a ~ ~ ~ 1 0.6')
 })
@@ -278,7 +360,7 @@ function ccRunWave(server, data) {
   let spawned = false
   plans.forEach(p => {
     let waves = info.waves[p.style]
-    if (wave > waves || !ccSpawnWave(server, info, p.style, p.level, wave == waves, p.group)) return
+    if (wave > waves || !ccSpawnWave(server, info, p.style, p.level, wave, wave == waves, p.group)) return
     spawned = true
     console.info('Horde ' + info.name + ': wave ' + wave + ' of ' + waves + ', ' + CC_STYLES[p.style] + ', level ' + p.level + ', ' + p.group.length + ' player(s)')
   })
@@ -288,6 +370,7 @@ function ccRunWave(server, data) {
     data.putInt('cc_horde_wait', 0)
     return
   }
+  if (info.dry) server.runCommandSilent('weather clear')
   if (wave == 1) {
     server.runCommandSilent('title @a title {"text":"' + info.name + '","color":"dark_red"}')
   } else {
@@ -316,7 +399,7 @@ ServerEvents.tick(event => {
   let time = server.overworld().dayTime()
   let day = Math.floor(time / 24000), t = time % 24000
   if (t < 12000 || t > 21000) return
-  if (data.getInt('cc_horde_night') == day + 1) return // one horde a night
+  if (!ccDue(server, data)) return
   if (ccFighters(server).length == 0) return // nobody in the overworld yet: keep waiting
   data.putInt('cc_horde_night', day + 1)
   ccStart(data, queue.shift(), 0, 0)
@@ -327,7 +410,7 @@ ServerEvents.tick(event => {
 // no sleeping through a horde that is on its way
 BlockEvents.rightClicked(event => {
   let data = event.server.persistentData
-  if (ccQueue(data).length == 0 && data.getInt('cc_horde_now') <= 0) return
+  if (data.getInt('cc_horde_now') <= 0 && (ccQueue(data).length == 0 || !ccDue(event.server, data))) return
   if (!event.block.hasTag('minecraft:beds')) return
   event.player.setStatusMessage(Text.red('A horde is coming. You cannot sleep.'))
   event.cancel()

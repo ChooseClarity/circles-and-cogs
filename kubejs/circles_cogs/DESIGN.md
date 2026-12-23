@@ -174,9 +174,9 @@ A "Circles & Cogs" category (unlocked after First Steps) holds 20 entries. Every
 
 Entries: The Braid > Arcane Cog, Brewed Circuits > Runes of the Crucible > Flower-Mage Wands; Clockwork Sight > Sympathetic Links, Arcane Blueprints > Lodestone Lore, Skyward Engineering; Borrowed Infusions > Nothing, Held Still > Equivalent Exchange > Covalence and Fuel, Tables of Exchange, Dark Matter > Artifacts, Klein Stars > Condensation, Gem Armour.
 
-## Hordes, one per finale (Undead Nights)
+## Hordes, one per milestone quest (Undead Nights)
 
-Finishing a finale quest brings that finale's own horde at the next sundown (server_scripts/circles_cogs/hordes_by_finale.js, hand-written). Finales can be finished in any order, each horde comes once per world, and if several are waiting one comes per night. Beds refuse to work while one is waiting or under way. The state is in server persistentData (cc_horde_*), so a restart mid-horde carries on. Undead Nights' own horde nights are off, and its horde list (undeadnights_horde_mobs_config.json) is not used: the script spawns mobs itself through the mod, because spawn_horde ignored default_horde and picked at random from the level's listOfPossibleHordes.
+Seventeen milestone quests, the seven finales and ten of the biggest others (Sophie: favorites from the top 5% by size), each bring their own horde at the next sundown (server_scripts/circles_cogs/hordes_by_finale.js, hand-written). They can be finished in any order and each horde comes once per world. After a horde come two quiet nights, or one if three or more hordes are waiting. Beds refuse to work only on a night when a horde is due or under way. A quest that was already finished before its horde was added brings nothing. The state is in server persistentData (cc_horde_*), so a restart mid-horde carries on. Undead Nights' own horde nights are off, and its horde list (undeadnights_horde_mobs_config.json) is not used: the script spawns mobs itself through the mod, because spawn_horde ignored default_horde and picked at random from the level's listOfPossibleHordes.
 
 | Finale | Usual level | Horde | Leader in the last wave |
 |---|---|---|---|
@@ -187,14 +187,24 @@ Finishing a finale quest brings that finale's own horde at the next sundown (ser
 | 5 Elven Circuitry | IV | The Wild Hunt: hounds, pech, ents, shattered | horned huntsman |
 | 6 Void-Laced Core | V | The Pit Opens: corpses, cultists, bone crawlers, gravekeepers, hollowed | executioner |
 | 7 The Philosopher's Stone | V | The Failed Exchanges: taint crawlers, overanimated, quicksilver, dissolved | eldritch golem |
+| 8 The Crucible | I | What Boiled Over: zombie villagers, brainy zombies, slimes, thaumic slimes, witches | giant brainy zombie |
+| 9 The Infusion Matrix | II | Instability: mind spiders, inhabited zombies, wisps, gibs | eldritch guardian |
+| 10 Mechanical Crafters | II | Nine by Nine: husks with crafters for heads, always in nines | elite zombies |
+| 11 The Assembly Line | II | Mass Production: identical zombies with casings for heads, one or two extra waves, each bigger | illusioner |
+| 12 The Blood Altar | III | The Price: imps, vampires, blood demons, elite zombies | corrodis demon |
+| 13 Bio-Forge | III | Rejected Drafts: flesh cubes, hungry blobs, lampreys, gore expectorators | amalgam |
+| 14 Building a Train | II | The Great Train Robbery: pillagers, plunderers, vindicators | ravager |
+| 15 The Dream World | II | What You Dreamt: harmless insanities, poltergeists, scarecrows, vexes | masked hunter |
+| 16 The Ender Dragon | IV | The Empty Throne: endermites, endermen, phantoms (clears the rain) | giant enderman |
+| 17 The Outer Lands | IV | The Door Left Open: eldritch crabs, inhabited zombies, mind spiders, eldritch guardians | giant eldritch guardian |
 
-Defence sets the crowd, read from finished quests. By hand: 9 to 17 mobs a wave, 2 or 3 waves, from one side. Sentries (turrets, spud sentry, guard seal, small cannon): 12 to 20, from two sides. Guns (cannon and ammunition, autocannon, machine gun, mortar): 20 to 45, 3 or 4 waves, from three sides, and the fodder has 40% less health.
+Defence sets the crowd, read from finished quests. By hand: 8 to 18 mobs a wave, 2 or 3 waves, from one side. Sentries (turrets, spud sentry, guard seal, small cannon): 11 to 25, from two sides. Guns (cannon and ammunition, autocannon, machine gun, mortar): 20 to 55, 3 to 5 waves, from three sides, and the fodder has 40% less health.
 
 Gear moves the level one down or up to two up from the usual one. It is the better of armour worn (armour plus toughness) and armour quests finished. A hand wave is sized to about a minute to a minute and a half of killing at that level. Melee hits are capped per level (CC_HIT_CAP), because Thaumaturge champions can roll triple damage.
 
 Players within 96 blocks share one horde, 60% bigger per extra player. A new wave waits while more than 60 horde mobs are up. Quests need these kinds, so keep them in: horde zombie (15 in horde 1), elite and demolition zombie, brainy zombie, cultist knight, shattered, rotten corpse, gravekeeper, taint crawler.
 
-Test with /cc_horde <1-7> [hand|sentries|guns <level>].
+Test with /cc_horde <1-17> [hand|sentries|guns <level>].
 
 Thaumaturgic Concilium mobs no longer spawn naturally (its nine biome modifiers are overridden with neoforge:none in kubejs/data; the tainted-lands spawns stay). Some join the hordes instead (2, 4, 5 and 7).
 
