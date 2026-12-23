@@ -1,0 +1,77 @@
+{
+  "_comment": "Deep Void sky with shaders on. sky = sky, fog and aurora; light = light on the ground. Press R in game to reload shaders after an edit.",
+  "biomes": {
+    "default": {
+      "sky": "#ffffff",
+      "light": "#9898a0"
+    },
+    "the_deep_void:gathering_grounds": {
+      "sky": "#ffffff",
+      "light": "#9898a0"
+    },
+    "the_deep_void:forgotten_valley": {
+      "sky": "#e6e6ea",
+      "light": "#87878e"
+    },
+    "the_deep_void:windswept_hollow": {
+      "sky": "#d8dce4",
+      "light": "#848891"
+    },
+    "the_deep_void:gloomy_deathgrounds": {
+      "sky": "#d01410",
+      "light": "#843c3c"
+    },
+    "the_deep_void:staring_hills": {
+      "sky": "#b00c14",
+      "light": "#763437"
+    },
+    "the_deep_void:crawler_nest": {
+      "sky": "#9fb84a",
+      "light": "#737d50"
+    },
+    "the_deep_void:befouled_marsh": {
+      "sky": "#6f8a2c",
+      "light": "#5f6c46"
+    },
+    "the_deep_void:ashen_crags": {
+      "sky": "#e07a38",
+      "light": "#8a6955"
+    },
+    "the_deep_void:deep_marrows": {
+      "sky": "#e8d4a0",
+      "light": "#8c8270"
+    },
+    "the_deep_void:misted_remnants": {
+      "sky": "#b8dcec",
+      "light": "#808e98"
+    },
+    "the_deep_void:mourning_graveyard": {
+      "sky": "#6c94d8",
+      "light": "#62708c"
+    },
+    "the_deep_void:filled_graveyard": {
+      "sky": "#58a8a4",
+      "light": "#5a7a78"
+    },
+    "the_deep_void:grim_canopy": {
+      "sky": "#2f7a58",
+      "light": "#587468"
+    },
+    "the_deep_void:watching_undergrowth": {
+      "sky": "#3c6a34",
+      "light": "#4b5f46"
+    },
+    "the_deep_void:drifting_monoliths": {
+      "sky": "#4a52b8",
+      "light": "#555876"
+    },
+    "the_deep_void:gaol_of_heretics": {
+      "sky": "#a86a18",
+      "light": "#6e5c46"
+    },
+    "the_deep_void:the_gaol": {
+      "sky": "#000000",
+      "light": "#56565a"
+    }
+  }
+}

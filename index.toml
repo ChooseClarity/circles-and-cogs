@@ -17,6 +17,10 @@ file = "config/almostunified/unification/materials.json"
 hash = "9e4bef9b2a8f3666875c9e8b61b5dea02a36a0d33fc9027f90aee1ae098f985f"
 
 [[files]]
+file = "config/circles_cogs_void_sky.json"
+hash = "4875f6eb7c1d73001cd8b0027057a0d00b15f11ea4b197106d65df82e9cf7b88"
+
+[[files]]
 file = "config/create-server.toml"
 hash = "0533ae17aaa61cc894811cea33e8da781f9df162e1e6f0993091e87604eeab94"
 
@@ -978,7 +982,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "ee72130e979dd02ddb1e24ca62e00caeefecf85e886ac81ef76869dcc869233c"
+hash = "f6ec9a5ef70546e963643b30fe3bc4beb391a9c29c3ff64e3b7210bc34300157"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1668,8 +1672,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.5.jar"
-hash = "dcca6bb06f46ad4f4c206309946e5169dc124fec8bb2e3c87674dc04c4325b50"
+file = "mods/circles_cogs_compat-0.1.6.jar"
+hash = "c5adf173e628355bb6b9c00cd0bf1c63d4d1cb48b26fb46db372198782b3a0b2"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
