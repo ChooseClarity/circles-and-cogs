@@ -352,6 +352,7 @@ The whole book is one chapter, `config/ftbquests/quests/chapters/one_page.snbt`,
 - FTB counts a kill only while the quest is open. The Apostle, the Warden of the Pit and the Gravekeeper therefore use advancements (two of them ours, `kubejs/data/circles_cogs/advancement/deep_void/`), so a boss killed early completes its quest once that opens.
 - A place sits with its boss: The End beside the Ender Dragon, the Wither beside Fire Below, Echoes from Below and the Sculk Snapper in The Otherside's area.
 - Gear before fights (0.3.30): Diamond or Better and Netherite or Better complete with any chestplate in the item tags `circles_cogs:chestplates/*` (chosen by armor value: 7 or more plus thaumium, then netherite's 8 armor and 3 toughness plus late-game sets). Big bosses wait for one of them. Boss kills are advancements (`advancement/boss/`), so early kills count.
+- Estrogen (0.3.36) is a small optional area for the Estrogen mod's silly utilities. Nothing outside it needs its quests, and it should stay that way. Moths and Centrifuge moved there from The Workshop.
 - Line colors: `kubejs/assets/ftbquests/ftb_quests_theme.txt`. The pack's own Thaumonomicon entries were rewritten in the same style (`kubejs/assets/circles_cogs/lang/en_us.json`).
 
 ## Quest book: coverage pass (gen/quests_cov.py, cov/)

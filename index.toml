@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "b1c86e8d7a7164b2476556796761e766ca5a2dee4eb382637e2e99fd60a21272"
+hash = "25bc774227ab8a368c8ef4a991aa53257fb658e76e7e2cb21091c912224e0a5b"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -42,7 +42,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "96e82fb98876b63cdc936475ea82ea73939bcf07d9f141505f519e21d96d4f76"
+hash = "4f43ffbe47fc9f5a8db0a38bd504865595be76d220fd521ca372146e6e1408d8"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -151,7 +151,7 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "3641d87d287b6b25f84b43ee8453924069e87f312a95211e1e390411a9fa2d31"
+hash = "b270290ac662846c001417a1712215cfbb5df9d64eada804c5e2b80ac3fd9cfd"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner.png"
@@ -871,7 +871,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "8eb93279888e78d53a8d26ecc94c264786073c5033b874370d4bcd0ee79632ca"
+hash = "6773196649eef4d41047b2b2979261be61390e8f22bdc71621f21ba65a234abb"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"

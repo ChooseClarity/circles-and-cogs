@@ -777,6 +777,15 @@
 	quest.3670840510D47480.title: "&6Order: Train Track"
 	quest.11681A8B409D412C.title: "&cDiamond or Better"
 	quest.1ABC8F06BC2DA1B2.title: "&cNetherite or Better"
+	quest.11D9AAD0F023F33A.title: "&dHorse Girl"
+	quest.1786E76852BA3DF8.title: "&dGirl Power"
+	quest.15C897E26EB95B68.title: "&dDouble Dash"
+	quest.13ECDF9012D98BD8.title: "&dHormone Patch"
+	quest.12E3288D7F990527.title: "&dDream Block"
+	quest.151C307B0B52CDEC.title: "&dGender Fluid"
+	quest.13FEC9D51D4F3608.title: "&dProgrammer Socks"
+	quest.148F5E69C83237F7.title: "&dRosy Maple Wings"
+	quest.10371D1D8B0CB6CB.title: "&d:3"
 	quest.70FED5F8F4B4FB7B.quest_subtitle: "You are here"
 	quest.70FED5F8F4B4FB7B.quest_desc: ["Gray lines are hidden until you hover over a quest. Underlined words can be hovered for a meaning, or clicked to open the quest that teaches them.", "", "Large quests are milestones, and several of them bring a horde."]
 	quest.3ED7E262565BAC8A.quest_subtitle: "The wiki is lying to you"
@@ -1338,9 +1347,9 @@
 	quest.15CE08CB8F75DDAA.quest_subtitle: "Loud and clear"
 	quest.15CE08CB8F75DDAA.quest_desc: ["Echo goes over netherite. The set gives strength and resistance for as long as you wear it."]
 	quest.70AFDE2487B22BE6.quest_subtitle: "Drawn to the light"
-	quest.70AFDE2487B22BE6.quest_desc: ["Moths come to lights at night. They leave fuzz behind."]
+	quest.70AFDE2487B22BE6.quest_desc: ["Rosy maple moths live in dark forests and follow a torch in your hand. Shear one when it's fuzzy."]
 	quest.0AE26EFE87C20E86.quest_subtitle: "Round and round"
-	quest.0AE26EFE87C20E86.quest_desc: ["Fluids go in at the bottom and come out separated at the top."]
+	quest.0AE26EFE87C20E86.quest_desc: ["[\"\", {\"text\": \"The centrifuge turns filtered horse urine into liquid estrogen. It only runs at 256 \"}, {\"text\": \"RPM\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"RPM is how fast something turns.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"15AD4BF3790E1D9D\"}}, {\"text\": \", the fastest anything can turn. Fluids go in at the bottom and come out at the top.\"}]"]
 	quest.0A5F67FBF3D26ADB.quest_subtitle: "Extra gritty"
 	quest.0A5F67FBF3D26ADB.quest_desc: ["Black sand paper polishes like the ordinary kind."]
 	quest.601F66B3BB1E9C2A.quest_subtitle: "Papers, please"
@@ -2797,6 +2806,24 @@
 	quest.11681A8B409D412C.quest_desc: ["[\"\", {\"text\": \"Diamond armor is made in mechanical crafters, \"}, {\"text\": \"thaumium\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Thaumium is iron infused with magic.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6E965047E59FF2D7\"}}, {\"text\": \" armor on the arcane workbench, and dark \"}, {\"text\": \"steel\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Steel is iron and coal mixed in a superheated basin.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6BF850A721AEF147\"}}, {\"text\": \" comes from the Deep Void. Any one chestplate counts.\"}]"]
 	quest.1ABC8F06BC2DA1B2.quest_subtitle: "Overdressed"
 	quest.1ABC8F06BC2DA1B2.quest_desc: ["[\"\", {\"text\": \"Each piece of netherite armor needs an upgrade template, found in bastions. \"}, {\"text\": \"Terrasteel\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The terrestrial plate fuses three infused items into terrasteel.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"31D0DA3E9EE51093\"}}, {\"text\": \", \"}, {\"text\": \"void metal\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Void metal repairs itself and weakens what it hits.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4054BBA3585DA356\"}}, {\"text\": \", echo, and warden armor count too.\"}]"]
+	quest.11D9AAD0F023F33A.quest_subtitle: "Everyone starts somewhere"
+	quest.11D9AAD0F023F33A.quest_desc: ["Use a glass bottle on a horse, donkey, or mule. Estrogen pills have really been made from this since the 1940s."]
+	quest.1786E76852BA3DF8.quest_subtitle: "Take one daily"
+	quest.1786E76852BA3DF8.quest_desc: ["[\"\", {\"text\": \"A cookie filled with liquid estrogen becomes a pill. It gives you five minutes of \"}, {\"text\": \"girl power\", \"color\": \"gold\", \"bold\": true}, {\"text\": \": press X to dash where you're looking, once before you land.\"}]"]
+	quest.15C897E26EB95B68.quest_subtitle: "Now in crystal"
+	quest.15C897E26EB95B68.quest_desc: ["[\"\", {\"text\": \"Molten amethyst turns the pill to crystal. Its \"}, {\"text\": \"girl power\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"It gives you five minutes of girl power: press X to dash where you're looking, once before you land.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"1786E76852BA3DF8\"}}, {\"text\": \" gives you two dashes before you land.\"}]"]
+	quest.13ECDF9012D98BD8.quest_subtitle: "Set and forget"
+	quest.13ECDF9012D98BD8.quest_desc: ["[\"\", {\"text\": \"A patch goes on your thigh and gives \"}, {\"text\": \"girl power\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"It gives you five minutes of girl power: press X to dash where you're looking, once before you land.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"1786E76852BA3DF8\"}}, {\"text\": \" for as long as there's liquid estrogen in it. A full one lasts two hours.\"}]"]
+	quest.12E3288D7F990527.quest_subtitle: "Sleep on it"
+	quest.12E3288D7F990527.quest_desc: ["Sleep near a dream block and it can wake you up dreaming, unless a dreamcatcher hangs nearby. While you're dreaming, you can dash straight through dream blocks, and being inside one gives your dash back."]
+	quest.151C307B0B52CDEC.quest_subtitle: "Shaken and stirred"
+	quest.151C307B0B52CDEC.quest_desc: ["Drinking it changes your body's shape, and drinking another changes it back. The recipe needs estrogen, testosterone, and seven kinds of flower."]
+	quest.13FEC9D51D4F3608.quest_subtitle: "It compiles now"
+	quest.13FEC9D51D4F3608.quest_desc: ["Thigh highs cancel the damage from almost any fall. Chests sometimes hold a pair in pride colors."]
+	quest.148F5E69C83237F7.quest_subtitle: "Soft landing"
+	quest.148F5E69C83237F7.quest_desc: ["Press jump while you glide to flap upward. You get three flaps before you have to land."]
+	quest.10371D1D8B0CB6CB.quest_subtitle: ":3"
+	quest.10371D1D8B0CB6CB.quest_desc: ["[\"\", {\"text\": \"It takes thirty nether stars. While you carry it, it rewrites every word in the game. \"}, {\"color\": \"red\", \"bold\": true, \"text\": \"Using it kills you.\"}]"]
 	chapter.00460E953B9CE0DC.title: "&e&lCircles and Cogs"
 	image.0007A2A20CF34824.title: "&#FFFFFF&lStart here"
 	image.0B10DA4623D9B124.title: "&#EAC178&lHot Metal"
@@ -2822,4 +2849,5 @@
 	image.001B71A347D11A7D.title: "&#EAC178&lIron Roads"
 	image.06355E11DB8C7E11.title: "&#CBA2F5&lFirst Magic"
 	image.0AD649EDE292B83A.title: "&#EA8D8D&lThe Deep Void"
+	image.00C5EA5D6B8A6145.title: "&#F5A9B8&lEstrogen"
 }

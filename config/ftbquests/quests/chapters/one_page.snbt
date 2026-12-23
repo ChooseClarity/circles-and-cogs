@@ -10,6 +10,7 @@
 	}
 	id: "00460E953B9CE0DC"
 	images: [
+		{ id: "0C2B6006CF0AE4AE", x: 26.078d, y: -4.730d, width: 54.403d, height: 0.16d, rotation: -39.992d, image: "circles_cogs:textures/quests/line.png", color: 15915402, alpha: 110, order: -20, dev: false, corner: false, position_locked: true }
 		{ id: "00B010BCC5C9193A", x: 4.737d, y: 3.153d, width: 16.147d, height: 0.16d, rotation: -106.372d, image: "circles_cogs:textures/quests/line.png", color: 15915402, alpha: 110, order: -20, dev: false, corner: false, position_locked: true }
 		{ id: "0754CAD41AAC78E7", x: 2.347d, y: 7.771d, width: 10.258d, height: 0.16d, rotation: -144.257d, image: "circles_cogs:textures/quests/line.png", color: 15915402, alpha: 110, order: -20, dev: false, corner: false, position_locked: true }
 		{ id: "05259918754AE26B", x: 3.724d, y: 12.752d, width: 5.275d, height: 0.16d, rotation: 155.169d, image: "circles_cogs:textures/quests/line.png", color: 15915402, alpha: 110, order: -20, dev: false, corner: false, position_locked: true }
@@ -27,6 +28,15 @@
 		{ id: "0D8C65B4608C40A5", x: 19.392d, y: -8.170d, width: 50.113d, height: 0.16d, rotation: -57.587d, image: "circles_cogs:textures/quests/line.png", color: 15915402, alpha: 110, order: -20, dev: false, corner: false, position_locked: true }
 		{ id: "0BD85B1F5B45A447", x: 26.049d, y: 2.195d, width: 45.548d, height: 0.16d, rotation: -25.393d, image: "circles_cogs:textures/quests/line.png", color: 15915402, alpha: 110, order: -20, dev: false, corner: false, position_locked: true }
 		{ id: "0B1CBAD0B0825F27", x: 3.661d, y: 9.450d, width: 5.590d, height: 0.16d, rotation: -153.137d, image: "circles_cogs:textures/quests/line.png", color: 15915402, alpha: 110, order: -20, dev: false, corner: false, position_locked: true }
+		{ id: "0E072AA81EA2E124", x: 53.700d, y: -15.700d, width: 1.7814814814814814d, height: 1.7814814814814814d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 16099768, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "048F5A8159DC0AEB", x: 47.400d, y: -13.600d, width: 1.7814814814814817d, height: 1.7814814814814817d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 16099768, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "021D742D56EC8B4E", x: 49.600d, y: -15.600d, width: 2.022222222222222d, height: 2.022222222222222d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 16099768, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "0B6B746073A28CD0", x: 48.600d, y: -24.400d, width: 1.6444444444444442d, height: 1.6444444444444442d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 16099768, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "08108EBAA8615092", x: 55.500d, y: -19.900d, width: 1.7814814814814814d, height: 1.7814814814814814d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 16099768, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "01AFD8BA67091867", x: 54.100d, y: -21.900d, width: 1.6444444444444442d, height: 1.6444444444444442d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 16099768, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "0600F5F205777CAB", x: 52.500d, y: -24.200d, width: 1.3703703703703702d, height: 1.3703703703703702d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 16099768, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "0474E647C19951B6", x: 50.500d, y: -22.000d, width: 2.8777777777777778d, height: 2.8777777777777778d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 16099768, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "047D2D1FC1F1AC18", x: 44.400d, y: -20.100d, width: 2.1368421052631574d, height: 2.1368421052631574d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 16099768, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "03D684C75697D988", x: -7.577d, y: 2.608d, width: 2.4000000000000004d, height: 2.4000000000000004d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14700624, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "0CEE4C45C3D7F7DF", x: -7.127d, y: 4.708d, width: 2.4000000000000004d, height: 2.4000000000000004d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14700624, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "009254BD628277BA", x: 64.495d, y: 11.790d, width: 2.955555555555555d, height: 2.955555555555555d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 15913834, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
@@ -755,8 +765,8 @@
 		{ id: "0879E9FFC071A203", x: 29.760d, y: 16.489d, width: 1.5555555555555554d, height: 1.5555555555555554d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 8109882, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "098D417C2450D53A", x: 29.077d, y: 15.066d, width: 2.0999999999999996d, height: 2.0999999999999996d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14700624, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "0E811D90A7355329", x: 23.979d, y: 13.032d, width: 1.5555555555555554d, height: 1.5555555555555554d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 5294320, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
-		{ id: "0A50CD3E094CCADD", x: 29.027d, y: 1.880d, width: 1.5555555555555554d, height: 1.5555555555555554d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
-		{ id: "0A658C149A10141C", x: 12.616d, y: 0.062d, width: 1.5555555555555554d, height: 1.5555555555555554d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 8109882, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "0A50CD3E094CCADD", x: 47.100d, y: -21.800d, width: 2.4888888888888885d, height: 2.4888888888888885d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 16099768, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "0A658C149A10141C", x: 45.800d, y: -16.600d, width: 2.1777777777777776d, height: 2.1777777777777776d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 16099768, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "003B3FA909BEB354", x: -11.026d, y: 20.289d, width: 1.3703703703703702d, height: 1.3703703703703702d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14700624, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "0B33BF5C15A55ADB", x: -12.552d, y: 19.241d, width: 1.5d, height: 1.5d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14700624, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "09F1FB72CEB4E619", x: 29.972d, y: 12.247d, width: 1.5555555555555554d, height: 1.5555555555555554d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
@@ -1502,6 +1512,26 @@
 			x: -8.200d
 			y: -14.000d
 			width: 12.350d
+			height: 1.805d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/blank.png"
+			color: 16777215
+			alpha: 255
+			order: 10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
+		{
+			id: "00C5EA5D6B8A6145"
+			x: 50.500d
+			y: -18.500d
+			width: 7.600d
 			height: 1.805d
 			rotation: 0.0d
 			image: "circles_cogs:textures/quests/blank.png"
@@ -10954,10 +10984,11 @@
 		}
 		{
 			id: "70AFDE2487B22BE6"
-			x: 12.616d
-			y: 0.062d
-			size: 1.0d
+			x: 45.800d
+			y: -16.600d
+			size: 1.4d
 			dependencies: ["697CF317308F387C"]
+			dep_line_visibility: {"697CF317308F387C": false}
 			shape: "rsquare"
 			tasks: [
 				{
@@ -10984,10 +11015,11 @@
 		}
 		{
 			id: "0AE26EFE87C20E86"
-			x: 29.027d
-			y: 1.880d
-			size: 1.0d
-			dependencies: ["0D9C0646ED36B5AE", "590BFAB9F5F6ED8C", "70AFDE2487B22BE6"]
+			x: 47.100d
+			y: -21.800d
+			size: 1.6d
+			dependencies: ["0D9C0646ED36B5AE", "590BFAB9F5F6ED8C", "11D9AAD0F023F33A"]
+			dep_line_visibility: {"0D9C0646ED36B5AE": false, "590BFAB9F5F6ED8C": false}
 			shape: "rsquare"
 			tasks: [
 				{
@@ -34696,6 +34728,100 @@
 			rewards: [{"type": "xp", "xp": 100, "id": "1E4C746A5753A3D0"}]
 			shape: "circle"
 			tasks: [{"type": "advancement", "advancement": "circles_cogs:armor/netherite_or_better", "criterion": "", "id": "137830740BB8CD9E"}]
+		}
+		{
+			id: "11D9AAD0F023F33A"
+			x: 44.400d
+			y: -20.100d
+			size: 1.4d
+			dependencies: ["6C6AFDE589872B67"]
+			rewards: [{"type": "xp", "xp": 100, "id": "134CAF081E178D4D"}]
+			shape: "circle"
+			tasks: [{"type": "item", "item": {"count": 1.0, "id": "estrogen:horse_urine_bottle"}, "count": 1.0, "id": "1ECD94FA588FB677"}]
+		}
+		{
+			id: "1786E76852BA3DF8"
+			x: 50.500d
+			y: -22.000d
+			size: 2.1d
+			dependencies: ["0AE26EFE87C20E86", "66105C849843267A"]
+			dep_line_visibility: {"66105C849843267A": false}
+			rewards: [{"type": "xp", "xp": 100, "id": "1AD96ECAE9A9883E"}]
+			shape: "heart"
+			tasks: [{"type": "item", "item": {"count": 1.0, "id": "estrogen:estrogen_pill"}, "count": 1.0, "id": "101CD8C0F5597530"}]
+		}
+		{
+			id: "15C897E26EB95B68"
+			x: 52.500d
+			y: -24.200d
+			size: 1.0d
+			dependencies: ["1786E76852BA3DF8"]
+			rewards: [{"type": "xp", "xp": 100, "id": "1E8BCA9CE2EF033B"}]
+			shape: "circle"
+			tasks: [{"type": "item", "item": {"count": 1.0, "id": "estrogen:crystal_estrogen_pill"}, "count": 1.0, "id": "12A6EC22D88666C3"}]
+		}
+		{
+			id: "13ECDF9012D98BD8"
+			x: 54.100d
+			y: -21.900d
+			size: 1.2d
+			dependencies: ["1786E76852BA3DF8", "57108B4CD2F2E490"]
+			dep_line_visibility: {"57108B4CD2F2E490": false}
+			rewards: [{"type": "xp", "xp": 100, "id": "1CB3B19BC30E4CC8"}]
+			shape: "circle"
+			tasks: [{"type": "item", "item": {"count": 1.0, "id": "estrogen:estrogen_patch"}, "count": 1.0, "id": "15B1A925DEA6C34E"}]
+		}
+		{
+			id: "12E3288D7F990527"
+			x: 55.500d
+			y: -19.900d
+			size: 1.3d
+			dependencies: ["1786E76852BA3DF8"]
+			rewards: [{"type": "xp", "xp": 100, "id": "150EE6A45C7FBA39"}]
+			shape: "diamond"
+			tasks: [{"type": "item", "item": {"count": 1.0, "id": "estrogen:dormant_dream_block"}, "count": 1.0, "id": "19CE45804649B00E"}]
+		}
+		{
+			id: "151C307B0B52CDEC"
+			x: 48.600d
+			y: -24.400d
+			size: 1.2d
+			dependencies: ["1786E76852BA3DF8"]
+			rewards: [{"type": "xp", "xp": 100, "id": "18B88D159202432F"}]
+			shape: "circle"
+			tasks: [{"type": "item", "item": {"count": 1.0, "id": "estrogen:gender_change_potion"}, "count": 1.0, "id": "1FE4BC424D13F122"}]
+		}
+		{
+			id: "13FEC9D51D4F3608"
+			x: 49.600d
+			y: -15.600d
+			size: 1.3d
+			dependencies: ["70AFDE2487B22BE6"]
+			rewards: [{"type": "xp", "xp": 100, "id": "1DBF6DE0326AB8FA"}]
+			shape: "circle"
+			tasks: [{"type": "item", "item": {"count": 1.0, "id": "estrogen:thigh_highs"}, "count": 1.0, "id": "18843D69EC36CC64"}]
+		}
+		{
+			id: "148F5E69C83237F7"
+			x: 47.400d
+			y: -13.600d
+			size: 1.3d
+			dependencies: ["70AFDE2487B22BE6", "50B2A878B55F98DA"]
+			dep_line_visibility: {"50B2A878B55F98DA": false}
+			rewards: [{"type": "xp", "xp": 100, "id": "1BED2BF58D78A855"}]
+			shape: "diamond"
+			tasks: [{"type": "item", "item": {"count": 1.0, "id": "estrogen:moth_elytra"}, "count": 1.0, "id": "1F30BD4D7A6208D6"}]
+		}
+		{
+			id: "10371D1D8B0CB6CB"
+			x: 53.700d
+			y: -15.700d
+			size: 1.3d
+			dependencies: ["44760377CF1C9112", "57108B4CD2F2E490"]
+			dep_line_visibility: {"44760377CF1C9112": false, "57108B4CD2F2E490": false}
+			rewards: [{"type": "xp", "xp": 100, "id": "11BF6DA436429897"}]
+			shape: "octagon"
+			tasks: [{"type": "item", "item": {"count": 1.0, "id": "estrogen:colon_three"}, "count": 1.0, "id": "11F37D5DC37A978E"}]
 		}
 	]
 }
