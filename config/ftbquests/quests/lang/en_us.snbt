@@ -760,6 +760,7 @@
 	quest.1D6C0E870A75EE44.title: "&cShatterbone Pickaxe"
 	quest.1F2AB09F9D649212.title: "&cSentient Breastplate"
 	quest.10D919AD25015277.title: "&cWildfire Crown"
+	quest.1870A5876D473641.title: "&cSunheart"
 	quest.18D9FC421FE2B899.title: "&cSoul Elytra"
 	quest.332807A5AAECF795.title: "&6Order: Hot Meals"
 	quest.2187A846A696317B.title: "&6Order: Live Shells"
@@ -2049,7 +2050,7 @@
 	quest.5A1BA5162D022D2A.quest_subtitle: "Pulling the strings"
 	quest.5A1BA5162D022D2A.quest_desc: ["[\"\", {\"text\": \"The Weaver is chained inside a sepulcher in the Deep Void, and breaking the chains starts the fight. It is the only source of \"}, {\"text\": \"soul shards\", \"color\": \"gold\", \"bold\": true}, {\"text\": \".\"}]"]
 	quest.3D3C01250FB80443.quest_subtitle: "The landlord"
-	quest.3D3C01250FB80443.quest_desc: ["A death whistle calls the Warden of the Pit."]
+	quest.3D3C01250FB80443.quest_desc: ["A death whistle blown in the Pit calls the Warden. He drops the shackle that a voidrium chestplate is smithed with."]
 	quest.7E65B699F17D86A2.quest_subtitle: "Judge it by its cover"
 	quest.7E65B699F17D86A2.quest_desc: ["A written book thrown into a Nether portal opens a door to a new dimension. The words inside decide which one."]
 	quest.45DBB2DB2086EE3B.quest_subtitle: "Any door will do"
@@ -2057,7 +2058,7 @@
 	quest.03F59104E8E3A12F.quest_subtitle: "Bottled weather"
 	quest.03F59104E8E3A12F.quest_desc: ["The bottle picks up a biome and puts it down somewhere else."]
 	quest.7B1846C87ED139F0.quest_subtitle: "Checkmate"
-	quest.7B1846C87ED139F0.quest_desc: ["An ant block on the infinity altar calls the bishop."]
+	quest.7B1846C87ED139F0.quest_desc: ["An ant block on the transfinite altar calls the bishop. He drops a Star of Lang, which makes a pair of Mirror Gates."]
 	quest.348A3BC962D2CF25.quest_subtitle: "Moo-ving scenery"
 	quest.348A3BC962D2CF25.quest_desc: ["Mooblooms live in flower forests. Shear one for flowers."]
 	quest.0189A715BF14E88A.quest_subtitle: "It means well"
@@ -2085,7 +2086,7 @@
 	quest.36275F5F2EAE6929.quest_subtitle: "Six feet up"
 	quest.36275F5F2EAE6929.quest_desc: ["Each of these undead comes with a horde. The demolition zombie carries TNT, so kill it before it reaches your walls."]
 	quest.06E8B898B82FAD55.quest_subtitle: "Hot-headed"
-	quest.06E8B898B82FAD55.quest_desc: ["[\"\", {\"text\": \"The Sun Spirit is the last boss of the \"}, {\"text\": \"Aether\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Skyborn water lights the portal to the Aether.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"16C21FAD171ABEB1\"}}, {\"text\": \". Weapons don't hurt it: hit its ice crystals back at it.\"}]"]
+	quest.06E8B898B82FAD55.quest_desc: ["[\"\", {\"text\": \"The Sun Spirit is the last boss of the \"}, {\"text\": \"Aether\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Skyborn water lights the portal to the Aether.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"16C21FAD171ABEB1\"}}, {\"text\": \". Weapons don't hurt it: hit its ice crystals back at it. It drops a \"}, {\"text\": \"sunheart\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Under a boiler, a sunheart heats like a superheated burner and never needs fuel.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"1870A5876D473641\"}}, {\"text\": \".\"}]"]
 	quest.69B127EB39EE0ABB.quest_subtitle: "Respawn pending"
 	quest.69B127EB39EE0ABB.quest_desc: ["Dying leaves your items in a grave where you fell."]
 	quest.4307526328C14F7F.quest_subtitle: "All aboard"
@@ -2760,6 +2761,8 @@
 	quest.1F2AB09F9D649212.quest_desc: ["Sentient armor adapts during a fight, which raises your attack damage, attack speed and movement speed."]
 	quest.10D919AD25015277.quest_subtitle: "New king of the Nether"
 	quest.10D919AD25015277.quest_desc: ["The crown takes five fragments, and a wildfire drops at most that many."]
+	quest.1870A5876D473641.quest_subtitle: "Handle with oven mitts"
+	quest.1870A5876D473641.quest_desc: ["[\"\", {\"text\": \"Under a boiler, a \"}, {\"text\": \"sunheart\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" heats like a \"}, {\"text\": \"superheated\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A blaze burner fed a blaze cake becomes superheated for a while.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3DFD1512400741C3\"}}, {\"text\": \" burner and never needs fuel. It doesn't heat basins.\"}]"]
 	quest.18D9FC421FE2B899.quest_subtitle: "Second wind"
 	quest.18D9FC421FE2B899.quest_desc: ["These wings can boost you in midair without a rocket. The boost has a cooldown."]
 	quest.332807A5AAECF795.quest_subtitle: "Table for sixty-four"
@@ -2811,4 +2814,5 @@
 	image.015A4A8A206A216B.title: "&#EAC178&lArcane Engineering"
 	image.09F31138F4090AD8.title: "&#A9D57E&lHearth and Harvest"
 	image.001B71A347D11A7D.title: "&#EAC178&lIron Roads"
+	image.06355E11DB8C7E11.title: "&#CBA2F5&lFirst Magic"
 }

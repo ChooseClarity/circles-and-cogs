@@ -341,11 +341,12 @@ Note: Parchment mappings are skipped (its maven redirects to ldtteam.jfrog.io), 
 (plugins-artifacts.gradle.org); neither is needed to build.
 
 ## One-page quest book (0.3.17, Dec 23)
-The whole book is one chapter, `config/ftbquests/quests/chapters/one_page.snbt`, 1,007 quests (0.3.19 added thirteen cross-area orders; `orders.js` holds the fertilizer recipe for one of them). It replaces the chapter files that the sections below describe.
+The whole book is one chapter, `config/ftbquests/quests/chapters/one_page.snbt`, 1,008 quests (0.3.19 added thirteen cross-area orders; `orders.js` holds the fertilizer recipe for one of them). It replaces the chapter files that the sections below describe.
 - No chapter locks: recipes decide the order. Each dimension gates the quests that need its materials, and boss drops gate what is made from them.
 - Quest, task and reward ids are kept, so finished quests stay finished. 237 quests were cut (headings, sightseeing, decoration) and 24 doubles merged.
 - Size follows how many quests build on a quest or use the words it teaches, with landmarks set by hand. Links between distant quests show on hover (`dep_line_visibility`).
 - All text was rewritten: a term is taught once in bold, later uses are underlined, explain themselves on hover and open the quest that teaches them. Jokes stay in subtitles.
+- Boss drops (0.3.21, `boss_drops.js` in startup and server scripts, loot tables in `kubejs/data`): the Sun Spirit drops a Sunheart, a block that heats boilers like a superheated burner without fuel (Create's BoilerHeater registry, so basins ignore it). The Warden of the Pit drops the Warden's Shackle, the smithing template of the voidrium chestplate. The Bishop's Star of Lang replaces the ender pearl in the Mirror Gate infusion, which now makes two gates.
 - Line colors: `kubejs/assets/ftbquests/ftb_quests_theme.txt`. The pack's own Thaumonomicon entries were rewritten in the same style (`kubejs/assets/circles_cogs/lang/en_us.json`).
 
 ## Quest book: coverage pass (gen/quests_cov.py, cov/)

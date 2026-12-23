@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "kubejs:wardens_shackle"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "the_deep_void:entities/warden_of_the_pit"
+}
