@@ -311,7 +311,7 @@ gates (including every wrapped and crossmod3 output, so any leftover recipe for 
 markers, wraps (exists, original removed, contains its component and output) and exists.
 Custom types that hide ingredients/results are read through the recipe codec (Recipe.CODEC to JSON) instead of being skipped.
 
-## Circles & Cogs Compat mod (mods/circles_cogs_compat-0.1.2.jar)
+## Circles & Cogs Compat mod (mods/circles_cogs_compat-0.1.3.jar)
 Small NeoForge mod (ModDevGradle 2.0.150, NeoForge 21.1.268) built in the workspace; patches apply only when their target mod is installed.
 - The Deep Void soul forge: mixin on SoulForgeGUIWhileThisGUIIsOpenTickProcedure; crafting now reads the mod's own
   the_deep_void:soul_forge_jei_type recipes (slot 0 + slot 1 -> slot 2, whole stacks at once, like the original), so new
@@ -624,3 +624,13 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - New enchantment `circles_cogs_compat:slow_burn` (I to III): water and lava per block go from 10 mB to 5, 3 and 2.
 - The tags, enchantment and its name are inside the compat jar. Create Stuff and Additions only switches Chunk Eater on when a
   player logs in, so server tests without a player must set that flag themselves.
+
+## Guide books and JEI (0.3.11, compat mod 0.1.3)
+- The pack replaces 289 crafting recipes that the guide books of Botania, Extra Botany, Neo Vitae, Witchery and Icy's Better
+  Horses show, which left those pages blank. The books now show the item and the machine that makes it. The list is
+  `circles_cogs_book_recipes.json` in the compat jar, made by `book_recipes.py` (project files, "factory line tests") from a game
+  log and a recipe dump. Run it again after replacing more recipes, or when an item moves to another machine.
+- Patchouli books: JEI's recipe and uses keys work on items again.
+- Polymorph and JEI 19.76: the + button picks the recipe that was clicked again. Polymorph still logs that its own JEI module is off.
+- Estrogen: its recipes show in JEI again (wrong recipe class, and a crash on a mod's cauldron without interactions).
+- Tested in a full client without Sodium, Iris, Colorwheel and Entity Culling.
