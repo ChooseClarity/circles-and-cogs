@@ -931,7 +931,7 @@ hash = "e00a67922942660d77c213379b5128a46c5abc894178b0be04006d325ff5f6b3"
 
 [[files]]
 file = "kubejs/config/web_server.json"
-hash = "3c7e5f7d6588c28338439b83d8b639eae0c114fc4288edcdacca9033d7d76363"
+hash = "d792a0ee3aff13c03f703fa928b2b01840b1bcddd86f4b9b6cad7719deb4af7b"
 
 [[files]]
 file = "kubejs/data/aether/loot_table/entities/sun_spirit.json"

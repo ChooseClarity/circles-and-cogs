@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "port": 61423,
   "public_address": "",
   "auth": "v1QuC5oyiTk1NRx4PiQAPsQ2ttdHpVyiLRpRQCeOz9c1"
