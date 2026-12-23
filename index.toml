@@ -1141,6 +1141,10 @@ file = "kubejs/server_scripts/circles_cogs/hordes_by_finale.js"
 hash = "4241441fdd18da54df0895c04ce4fa8a143a5a8df77d7b0153d17ca808b2b8c5"
 
 [[files]]
+file = "kubejs/server_scripts/circles_cogs/levitite.js"
+hash = "44581cca0d3cea4a88a07fd6dcadd37f75c92d36d1c90e5f42bb54c2ee9cb78a"
+
+[[files]]
 file = "kubejs/server_scripts/circles_cogs/mob_crates.js"
 hash = "bd2c336c231abf0717f465483d7c779a79becbc414a9eb611afe8c07b574d9ab"
 
