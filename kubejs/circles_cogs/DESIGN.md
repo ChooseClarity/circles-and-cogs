@@ -348,6 +348,9 @@ The whole book is one chapter, `config/ftbquests/quests/chapters/one_page.snbt`,
 - All text was rewritten: a term is taught once in bold, later uses are underlined, explain themselves on hover and open the quest that teaches them. Jokes stay in subtitles.
 - Boss drops (0.3.21, `boss_drops.js` in startup and server scripts, loot tables in `kubejs/data`): the Sun Spirit drops a Sunheart, a block that heats boilers like a superheated burner without fuel (Create's BoilerHeater registry, so basins ignore it). The Warden of the Pit drops the Warden's Shackle, the smithing template of the voidrium chestplate. The Bishop's Star of Lang replaces the ender pearl in the Mirror Gate infusion, which now makes two gates.
 - Circles and Cogs is also a prerequisite of the ten old side areas' openers, next to what they already needed, so every area visibly starts from it. FTB fades lines to locked quests, so soft gold strokes (`line.png` page images) are drawn along all lines that leave it. Never add it to The Blood Altar, which needs only one of its prerequisites.
+- The Deep Void is its own area (0.3.28) and needs Iron Hide, not The End: abductors take players there from the first night. Its bosses open with Onyx OR Dark Steel (`min_required_dependencies: 1`; never add an easy prerequisite to such a quest).
+- FTB counts a kill only while the quest is open. The Apostle, the Warden of the Pit and the Gravekeeper therefore use advancements (two of them ours, `kubejs/data/circles_cogs/advancement/deep_void/`), so a boss killed early completes its quest once that opens.
+- A place sits with its boss: The End beside the Ender Dragon, the Wither beside Fire Below, Echoes from Below and the Sculk Snapper in The Otherside's area.
 - Line colors: `kubejs/assets/ftbquests/ftb_quests_theme.txt`. The pack's own Thaumonomicon entries were rewritten in the same style (`kubejs/assets/circles_cogs/lang/en_us.json`).
 
 ## Quest book: coverage pass (gen/quests_cov.py, cov/)

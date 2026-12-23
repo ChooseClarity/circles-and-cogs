@@ -2684,7 +2684,7 @@
 	quest.3467CEA7C9F08180.quest_subtitle: "Wear the monster"
 	quest.3467CEA7C9F08180.quest_desc: ["Warden armor is an upgrade to netherite. It lets you see in the dark."]
 	quest.6F70A5AF428ED07E.quest_subtitle: "There's a below"
-	quest.6F70A5AF428ED07E.quest_desc: ["Falling out of the End doesn't kill you. It drops you into the Deep Void.", "", "[\"\", {\"color\": \"red\", \"bold\": true, \"text\": \"A void pendant takes you home, but its materials are only found down here.\"}]"]
+	quest.6F70A5AF428ED07E.quest_desc: ["Abductors come out of complete darkness in the Overworld and take you to the Deep Void. Falling out of the End lands you there too.", "", "[\"\", {\"color\": \"red\", \"bold\": true, \"text\": \"A void pendant takes you home, but its materials are only found down here.\"}]"]
 	quest.41225EF523B56E98.quest_subtitle: "Someone else's soul"
 	quest.41225EF523B56E98.quest_desc: ["[\"\", {\"text\": \"The Deep Void's \"}, {\"text\": \"soul forges\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"When he dies, a soul forge is left where he stood.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0F36675F05375DBD\"}}, {\"text\": \" fuse a soul shard with netherite. You can't craft a forge, so bring the netherite with you.\"}]"]
 	quest.0D2972B3A19827A8.quest_subtitle: "The heavy ones"
@@ -2815,4 +2815,5 @@
 	image.09F31138F4090AD8.title: "&#A9D57E&lHearth and Harvest"
 	image.001B71A347D11A7D.title: "&#EAC178&lIron Roads"
 	image.06355E11DB8C7E11.title: "&#CBA2F5&lFirst Magic"
+	image.0AD649EDE292B83A.title: "&#EA8D8D&lThe Deep Void"
 }

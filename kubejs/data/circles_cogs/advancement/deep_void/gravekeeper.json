@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "killed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": { "entity": { "type": "the_deep_void:gravekeeper" } }
+    }
+  }
+}

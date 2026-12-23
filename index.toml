@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "fbd9eb1ba7e398086d0b3950a74d7b82c00346b1f4f33ee720ba49df6b9ee2a4"
+hash = "617517777b0d550e856c4df0248096ac0775299675e3db3f67f6be7c3a745fa4"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -42,7 +42,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2cff73081dd858095864b8d52c1dedcc72e5bd8ab9877a2ba10d7875dcb85692"
+hash = "0153fbc2589ba507faa432b6ebdcb613c18c5d9102b2d2744d1bebdfd8dcb3c4"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -862,7 +862,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "780373d041d1f2379a35b180113a59c3e4799c8a29ddc63203b4b11fd5a4372b"
+hash = "76e4a32171a2e4afae11a5fe358abe668a8232698fe7956b8e8073824048828d"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -927,6 +927,14 @@ hash = "3c7e5f7d6588c28338439b83d8b639eae0c114fc4288edcdacca9033d7d76363"
 [[files]]
 file = "kubejs/data/aether/loot_table/entities/sun_spirit.json"
 hash = "c579a18d299b9076f24cd0e76f8cdbd4b7cb952d524b42197806c268a54ade99"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/deep_void/gravekeeper.json"
+hash = "1614e6b11e6595f5134bd43632f1df3e5102b8fcd8a19a818368baeeaea8077c"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/deep_void/warden_of_the_pit.json"
+hash = "9a9084372804ab6da0a112c7010aac9713213eb8695c30a82ef31b3dd560e442"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_category/circles_cogs.json"
