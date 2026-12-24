@@ -42,7 +42,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c9bac76bb51930147c5506adf898a768275d226a2ba62cdcf06d1000d9a27e7d"
+hash = "17fe481b96aead32fb0d340e49d45ebed36aa65738c6b62b77450e7eab8a998a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -871,7 +871,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "55b47dc3f6d1c05e851141a27f1a872e7d6ba8290426525ff64222099afb1a20"
+hash = "d2cc1d54f715d9c8ae17ad3317f25fa8d3c5df8e003af27c6a11473d9e82b2c6"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -879,7 +879,7 @@ hash = "39fd7efa9bdd63a507ff78468971b32d590b56c5c287470e8e5adb001b0e8e1d"
 
 [[files]]
 file = "kubejs/circles_cogs/emc_values.csv"
-hash = "39f7a5dc4d48109cc94e99c4b10894f3775e5da3f1b55af9ca90a40a8ab4bfb0"
+hash = "ec11b8e0319ef1401a1070d3b28e03c99cf1a544892f6f25f6e397e64d802ecb"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/aether_gate_info.js"
@@ -1135,7 +1135,7 @@ hash = "e713a5613c33eb97ce433ac83cfc5c0f938a2862bc9cf4d055939e4f13c4d3f0"
 
 [[files]]
 file = "kubejs/data/projecte/pe_custom_conversions/zz_circles_cogs_emc.json"
-hash = "2a6bbf478979f403e0bd3725bb309802508e314ce785278d33f1b4e77eafad2a"
+hash = "e78db76f810c58af1efdcf2d288ff2558117743d9a77f3421729c5aa317db9a3"
 
 [[files]]
 file = "kubejs/data/thaumaturge/data_maps/item/base_aspects.json"
@@ -1227,11 +1227,11 @@ hash = "29cf0dc5a61eaa045748dcac2b0fd8c11b43cbd9512d79bfa1a510de6c25dd5c"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/crossmod_products.js"
-hash = "3b19e58b32ae685d21de8f8217e30c05f8658a387e76b3f2007e743b7864d3df"
+hash = "064420ebe258ded9936f7d706aaea47f6f4748ee20af60987db3a90cd1a18b99"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/crossmod_rituals.js"
-hash = "0b9351f5c9e9d350b574fbda25cf168463240c482672b22bbac1c2fb49e699f4"
+hash = "324dcfad7f29b67f67944fd366697f809ef697429509505c3184072b63ecb311"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/easing.js"

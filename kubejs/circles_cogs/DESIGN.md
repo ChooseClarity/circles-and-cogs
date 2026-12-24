@@ -915,3 +915,10 @@ Rules that catch recipes out:
 - Sound Physics took the last sound the game started to be the one it traces. Handles now carry their own name and category.
 - In one session with 60 test sounds a second: 2.2 and 1.1 ms per sound the old way, 0.16 and 0.06 the new way. All sounds started,
   on average no later than before. `SoundHandover.enabled = false` gives the old waiting back for comparing.
+
+## Decomposer loop (0.3.56)
+- Living flesh only comes from flesh blobs, blobs only from a primordial cradle. The cradle needs a primordial core and
+  vital gel, and vital gel needs bile from a decomposer. So the decomposer and the core must never need living flesh.
+  The only ways out were cradles in buried worm structures and a vault chest.
+- Decomposer infusion: catalyst is a flesh block. Core array: flesh bits. Bio-forge recipes keep living flesh.
+- The core's EMC went from 32768 to 258 (its ingredients), or cores would have been free EMC. Cradle and decomposer follow.

@@ -182,9 +182,9 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'simulated:altitude_sensor' })
   event.custom({"type": "thaumaturge:arcane_workbench_shaped", "crystals": [{"aspect": "thaumaturge:aer", "amount": 2}, {"aspect": "thaumaturge:ordo", "amount": 1}], "key": {"A": {"item": "create:andesite_casing"}, "P": {"item": "minecraft:paper"}, "S": {"tag": "c:plates/iron"}}, "pattern": ["P", "S", "A"], "research": {"entry": "circles_cogs:skyward"}, "result": {"count": 1, "id": "simulated:altitude_sensor"}, "vis": 10}).id("circles_cogs:crossmod/altitude_sensor_arcane")
 
-  // biomancy:decomposer: grown on a Thaumaturge infusion altar
+  // biomancy:decomposer: grown on a Thaumaturge infusion altar. No living flesh: that needs a cradle, which needs a decomposer
   event.remove({ id: 'biomancy:crafting/decomposer' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"amount": 20, "aspect": "thaumaturge:victus"}, {"amount": 12, "aspect": "thaumaturge:bestia"}, {"amount": 8, "aspect": "thaumaturge:mortuus"}], "catalyst": {"item": "biomancy:living_flesh"}, "components": [{"tag": "c:fangs"}, {"tag": "c:fangs"}, {"tag": "biomancy:raw_meats"}, {"item": "biomancy:mob_gland"}, {"tag": "biomancy:raw_meats"}, {"tag": "biomancy:raw_meats"}, {"tag": "biomancy:raw_meats"}], "instability": 3, "research": {"entry": "circles_cogs:borrowed_infusions"}, "result": {"count": 1, "id": "biomancy:decomposer"}}).id("circles_cogs:crossmod/decomposer_infusion")
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"amount": 20, "aspect": "thaumaturge:victus"}, {"amount": 12, "aspect": "thaumaturge:bestia"}, {"amount": 8, "aspect": "thaumaturge:mortuus"}], "catalyst": {"item": "thaumaturge:flesh_block"}, "components": [{"tag": "c:fangs"}, {"tag": "c:fangs"}, {"tag": "biomancy:raw_meats"}, {"item": "biomancy:mob_gland"}, {"tag": "biomancy:raw_meats"}, {"tag": "biomancy:raw_meats"}, {"tag": "biomancy:raw_meats"}], "instability": 3, "research": {"entry": "circles_cogs:borrowed_infusions"}, "result": {"count": 1, "id": "biomancy:decomposer"}}).id("circles_cogs:crossmod/decomposer_infusion")
 
   // create_enchantment_industry:experience_lantern: brewed in a Witchery cauldron
   event.remove({ id: 'create_enchantment_industry:crafting/experience_lantern' })

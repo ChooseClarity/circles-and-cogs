@@ -583,7 +583,7 @@ biomancy:cleansing_serum,Cleansing Serum,588,recipe: biomancy:bio_brewing/cleans
 biomancy:creator_mix,Exotic Flesh Mix,403,recipe: biomancy:bio_forging/creator_mix
 biomancy:decay_grenade,Decay Grenade,1176,recipe: biomancy:bio_forging/decay_grenade
 biomancy:decaying_additive,Decaying Additive,300,recipe: biomancy:bio_brewing/decaying_additive
-biomancy:decomposer,Decomposer,4228,recipe: circles_cogs:crossmod/decomposer_infusion
+biomancy:decomposer,Decomposer,2191,recipe: circles_cogs:crossmod/decomposer_infusion
 biomancy:despoil_sickle,Flesh Plunderer,176,recipe: circles_cogs:ov/magic/bloodcraft/biomancy_despoil_sickle
 biomancy:digester,Digester,2380,recipe: biomancy:bio_forging/digester
 biomancy:elastic_fibers,Elastic Fibers,16,judgement (raw material)
@@ -670,8 +670,8 @@ biomancy:primal_orifice,Primal Orifice,64,judgement (rarity fallback)
 biomancy:primal_permeable_membrane,Primal Membrane,33,recipe: circles_cogs:ov/magic/bloodcraft/biomancy_primal_permeable_membrane
 biomancy:primal_permeable_membrane_pane,Primal Membrane Pane,16,ProjectE default
 biomancy:primordial_bio_lantern,Bloom-Lantern,304,recipe: biomancy:crafting/primordial_bio_lantern
-biomancy:primordial_core,Primordial Core,32768,judgement (raw material)
-biomancy:primordial_cradle,Primordial Cradle,33440,recipe: biomancy:crafting/primordial_cradle
+biomancy:primordial_core,Primordial Core,258,recipe: circles_cogs:crossmod3/primordial_core_array
+biomancy:primordial_cradle,Primordial Cradle,930,recipe: biomancy:crafting/primordial_cradle
 biomancy:ravenous_claws,Ravenous Claws,3755,recipe: biomancy:bio_forging/ravenous_claws
 biomancy:regenerative_fluid,Regenerative Fluid,32,judgement (raw material)
 biomancy:rejuvenation_serum,Rejuvenation Serum,612,recipe: biomancy:bio_brewing/rejuvenation_serum

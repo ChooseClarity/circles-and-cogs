@@ -953,7 +953,7 @@
 	quest.6FCE239442871446.quest_subtitle: "Ring around the altar"
 	quest.6FCE239442871446.quest_desc: ["[\"\", {\"text\": \"Runes placed around a blood altar raise its \"}, {\"text\": \"tier\", \"color\": \"gold\", \"bold\": true}, {\"text\": \". Each tier unlocks new recipes, and the apprentice orb needs a tier 1 altar.\"}]"]
 	quest.4079248D33F24FAE.quest_subtitle: "Not a composter"
-	quest.4079248D33F24FAE.quest_desc: ["A decomposer breaks organic items into flesh, bile, and minerals. It eats nutrients to do it."]
+	quest.4079248D33F24FAE.quest_desc: ["A decomposer breaks organic items into flesh, bile, and minerals. It eats nutrients to do it.", "", "Sharp fangs and bile glands drop from some mobs when you kill them with a Flesh Plunderer."]
 	quest.3ED1C2F8409311D0.quest_subtitle: "Slightly alive"
 	quest.3ED1C2F8409311D0.quest_desc: ["[\"\", {\"text\": \"Vital gel holds blood, flesh, and \"}, {\"text\": \"mana\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The endoflame is a generating flower, which means it makes mana.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7ACDE44D282168CF\"}}, {\"text\": \" together. Living machines are built with it.\"}]"]
 	quest.5E7DEE4DAF0D8266.quest_subtitle: "Chemistry with a body count"
@@ -963,7 +963,7 @@
 	quest.4E4436F0EC50DC12.quest_subtitle: "It breathes"
 	quest.4E4436F0EC50DC12.quest_desc: ["The bio-forge builds living tools and organs from flesh and bile. It needs nutrients to work, and it keeps crafting the last recipe you picked as long as ingredients arrive."]
 	quest.542C4AE22F8153F4.quest_subtitle: "Don't name it"
-	quest.542C4AE22F8153F4.quest_desc: ["[\"\", {\"text\": \"The primordial core is living flesh and a blood shard joined in an \"}, {\"text\": \"alchemy array\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"An alchemy array is drawn on the ground with a scribe tool.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"30523842191362F9\"}}, {\"text\": \". It beats.\"}]"]
+	quest.542C4AE22F8153F4.quest_desc: ["[\"\", {\"text\": \"The primordial core is a flesh bit and a blood shard joined in an \"}, {\"text\": \"alchemy array\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"An alchemy array is drawn on the ground with a scribe tool.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"30523842191362F9\"}}, {\"text\": \". It beats.\"}]"]
 	quest.18B98B854154EBD1.quest_subtitle: "Feed me"
 	quest.18B98B854154EBD1.quest_desc: ["A primordial cradle grows a flesh blob from meat and life energy. What you feed it decides what comes out, and some of it is hostile."]
 	quest.5FE115926EB53A16.quest_subtitle: "Bring a friend"
