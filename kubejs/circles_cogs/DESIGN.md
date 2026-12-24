@@ -922,3 +922,13 @@ Rules that catch recipes out:
   The only ways out were cradles in buried worm structures and a vault chest.
 - Decomposer infusion: catalyst is a flesh block. Core array: flesh bits. Bio-forge recipes keep living flesh.
 - The core's EMC went from 32768 to 258 (its ingredients), or cores would have been free EMC. Cradle and decomposer follow.
+
+## Quest prerequisites (0.3.57)
+
+Every quest was traced to what its items really need: recipes, the machine that runs them, Thaumonomicon research with its parents and required items, blood altar tier, witch's altar power, dimensions, mob drops and structure loot. A link was added only where the quest's items can't be made without the other quest's item. Links already implied by another prerequisite are left out, and links longer than 9.5 units are hidden until hovered.
+
+- 261 prerequisites added and 9 removed. Quest ids and positions did not change.
+- The first whiff of magic comes from a rowan sapling in the witch's oven. The distillery needs an attuned stone, which needs a whiff.
+- Order in witchcraft: oven, clay jars, exhale, cauldron, mutandis, rowan, then the altar and the distillery. Tears need altar power, so they come after the altar.
+- `the_deep_void:lavendite_shard` can't be obtained. The ore drops `the_deep_void:lavendite`.
+- The Blood Altar needs only one of its prerequisites on purpose.
