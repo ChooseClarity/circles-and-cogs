@@ -769,3 +769,7 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 ## Thaumostatic Spire and curio slots (0.3.43, compat mod 0.1.17)
 - The spire only refueled a harness in the armor and hand slots, so one worn in a curio slot ran dry next to it. An empty harness still shows
   its gauge but won't switch on. `SpireCurioHarnessMixin` gives the spire the harness the player flies with, wherever it is worn.
+
+## Textures (0.3.44, compat mod 0.1.18)
+- All of the pack's own item icons, the Sunheart (now animated), the research tab icon and the bundle clasps were redrawn to match Create, Thaumaturge and
+  Botania: fixed color ramps, light from the top left, colored outlines, tilted plates. Bundle clasps are overlays, so they work on every dye.

@@ -331,7 +331,7 @@ hash = "7e4f155303ea470f26605302cbc68625b0bdd9875362c876af8aee11fff415b4"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/research/cat_circles_cogs.png"
-hash = "0a6f12d6f71b25a2e5cac5e2eaa8db68712c1c975ba791a84768facc9d1ae5d1"
+hash = "a786f8c3b24ec6e5b8781d685a4e49e8fe29663d2bffeb52e7e665faec583d91"
 
 [[files]]
 file = "kubejs/assets/create_thaumaturgy/lang/en_us.json"
@@ -351,19 +351,19 @@ hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/sunheart.png"
-hash = "f87deb747a98b5ebde9c1eddccafe163d90867242929c8b41f71093a5b0b4dcd"
+hash = "7bdfb4e43e7873dbbf51be391dd7f59ad9e734d40f8cda66cb48b7b1ec57be16"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/arcane_cog.png"
-hash = "596619688491d0e7ec991c0d1edbacc00d80e9f43d31b9404ff2a392c0a2e82b"
+hash = "e91f195a301f512380741fcd8482ee19e65a00c2a74b4c3fafb454dabd397987"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/drill_head.png"
-hash = "5eaac94d8c952ce3fc2bbfbfd12b9824c6865ab8216a05fb1e979171401bbf71"
+hash = "84eddd8eea04ce28f13f83a0068efba2e49b6fa2af1b05ac057d943558530e7d"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/elven_circuit.png"
-hash = "8756baa377e34412abd9e87dd53db85a5ada28252305855bc790a850e7086bd5"
+hash = "e8537512f813c5a5bf5be65538ba24de82acb1161a1dc26404c22d15fa87ee31"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/example_item.png"
@@ -371,59 +371,59 @@ hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/glyphed_plate.png"
-hash = "43245d3b0d11a46a5628e041abd05038ed2cbfbbbdfd01e36333d39914f8a1f3"
+hash = "1021c81b1f01d9c2958dae6aa98ab32ed799b08dedac18a5861a515090f896bd"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/hex_plate.png"
-hash = "71036f22dbadc35766ef708e1e61e47c47c51871d5ad901e78812da25975f3f0"
+hash = "90a3ecd5f7df024c5c7eac81703e8f909f0a4f661cb31ddff451bddfc63a6af0"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/incomplete_arcane_mechanism.png"
-hash = "5b566f5b20e63022f0597856c2ffdaa14b4529bec50a5194e24772dbc3722042"
+hash = "817234cbf5a30bcc857bbec74666370309db520735bb6729df5c957ac2664cd4"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/incomplete_glyphed_plate.png"
-hash = "6c31b3d9fad59a4527250069218e4bb95020e171f94cd49d670385a2085998bb"
+hash = "73a4bee6a094a654ddf3a3e10894f001b77e1f83f40c7f07afc9900b994e73b0"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/incomplete_vis_capacitor.png"
-hash = "d8870d79ca22d9534ae2d7a2761da04ff020b4e74bebd8852a108b8dd8be0dc0"
+hash = "4a6652b4a407988540162ad50de5e9b54d8c23b423f81fac45b7f699884ed644"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/mana_gear.png"
-hash = "14e54e2ff07b351ecab7063419ae2a7619dc27adcfe0bc7b8943cbebb21233df"
+hash = "63cb8f66db865c91a02dcc864c087476ae8cc5e2be8be84d3e93076cf680accb"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/sanguine_ingot.png"
-hash = "b3af001e0651c6d2a95d884e013a416408387c039f2ec5b7a805cf604e8e6a0d"
+hash = "a6591730f4f63897c5e07c254cee560e93d484b75232115c776b5715edfd7ef4"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/saw_blade.png"
-hash = "e6333f804c1683a6f08973282da5dea77e8eafe458c86b24437bba04fd1617d3"
+hash = "992be4b004cb0d6f963797b2b68a3938c2cb88cf5d49fde042ee4fbeced8dc71"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/skyborn_water.png"
-hash = "5b613acd661ee2773c51fde68272bac4f831aaf0f58ff9995bbc022022c52cbe"
+hash = "a86d3bef043001205ae847ace5f3d640b381b052b17cbfa4ffccbbceaff80efc"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/skyforged_frame.png"
-hash = "6e47ae343f55eaae5719dc8a2d82feb531f47330cfe1e6b4b8fdc56a94f14d68"
+hash = "092da6a9f86aa11f8dc3aa0573c37112c4bff2156d4f37678218bea0bbfaaaa4"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/vis_capacitor.png"
-hash = "ef5b4948c314846333415d9c59f5dd6548acd3afe0de066fef3a965343b81c3e"
+hash = "62cde0902b3e5cfc9e965c184bf812a26538fe07ccbfd6da245bb9eebee08598"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/vital_gel.png"
-hash = "8f1747ed35515222b2a6b639b1ace8fd6e7c65adf8ec620fd066f9ec8d342db1"
+hash = "9ba3c77cf184ee6c8c8d940fe186f4b1c725f8c5f4740c98863c117534f88430"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/void_core.png"
-hash = "a60aff91687b2303a4701e3510da87b542a696a3a55336be62fae700f3471172"
+hash = "5a2b5bbd7f078aace886e60af895d7128c1a286303fa39756703a77fb1dd225f"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/wardens_shackle.png"
-hash = "3872082b173f23c109b68b00d573f9a9341a272e530f2d91af3333b2936bd88b"
+hash = "33ee262534ddd717cde5d164080dfb60f0b42c52b5bf38c4f678ca3f168ad57a"
 
 [[files]]
 file = "kubejs/assets/thaumaturgicbases/models/block/ashroom_stage0.json"
@@ -871,7 +871,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "d8a36c760eb321f56cdade3cd5b79be4c7715654ac369ccb6cf1c91f009708c6"
+hash = "ede456f56d7aed548e35c5a08c0016b6eb8d09e3e73c6428c1f01178df5a13ff"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1654,8 +1654,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.17.jar"
-hash = "607a5ef5355a5c1e691bb95275b8e86e30e0ad077d1c4f9b098c348ce2bd896e"
+file = "mods/circles_cogs_compat-0.1.18.jar"
+hash = "d355d3c154b3bd67ca55d670e42c55612e23906bb01f3fe0b9a0de179938dba7"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
@@ -2620,3 +2620,7 @@ metafile = true
 file = "mods/yukamis-sophisticated-backpack-tab.pw.toml"
 hash = "6bc4bea448345ce04be8ede2470f9c32b8e6382ec0436cf480f92886168b3649"
 metafile = true
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/sunheart.png.mcmeta"
+hash = "efc948bf60ea83693e4aab351e8fba41a2ab67e8784cad3d8c7ec7b5003929b9"
