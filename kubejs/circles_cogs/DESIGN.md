@@ -778,3 +778,10 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - For the harness that fails for guests in an open-to-LAN world: each press of its key logs the state that decides flight, on the player's side
   (at once and a second later) and on the host's (before and after). Search latest.log for "Harness". Remove `HarnessLogMixin`,
   `HarnessClientLogMixin` and `HarnessState` once the bug is found.
+
+## Blood altars and mechanical arms (0.3.46, compat mod 0.1.20)
+- The altar is an arm target. Arms lay in one item, only if the altar has a recipe for it at its tier (or it is a bound orb).
+- An arm takes out only what the last recipe made, junk no recipe uses, or an orb that is done. The altar saves which item it made.
+- A result may itself be the next recipe's input (tabulae). The arm takes it at any grade its targets accept, so a filter on the target picks the grade.
+- An arm swapping items resets the altar's work. The altar rechecks its item only every five seconds, so the new item would inherit the old recipe.
+- Hoppers and funnels still pull unfinished items.
