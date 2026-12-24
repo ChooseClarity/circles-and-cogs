@@ -771,6 +771,10 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
   Its `fights` lists quests that ask for one of our kill advancements, so they keep their Fight and mod tags (0.3.31). Its `defaults` can hold settings copied from the graph, which then become everyone's starting look.
 - Each player's changes go to `config/circles_cogs_quest_graph.json`, which is not part of the pack. The search text is not kept.
 - `GraphSim` is the physics: links pull, quests push, areas hold together. A quest that needs any one of several counts its steps from the nearest.
+  A quest's size acts on its links and close by, never across the map (0.3.65): "Big quests pull harder" strengthens a big quest's own links, and links
+  between areas get as much of that as "Links between areas" lets through. "Big quests push harder" makes room around a big quest, while far-away quests all
+  push alike. "Link length force scale" is how the pull of a stretched link grows with its length: 1 in proportion, 0 the same at any length, below 0 weaker when long.
+- A quest's lists of dependencies and dependents (FTB's own, on both pages) stay on the screen and scroll by themselves (0.3.65, `QuestSideListMixin`, `QuestSideScrollMixin`).
 
 ## Bundle controls, tiers and stack upgrades (0.3.37, compat mod 0.1.13)
 - Controls follow the vanilla bundle of 1.21.2 and later: left-click in, right-click out, scroll over a bundle to pick the entry, tap use to
