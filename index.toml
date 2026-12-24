@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "9ddbe479a251a0ec4c2a52300e3a36214573d700d355932dfc1c39d0d0a8b256"
+hash = "18f5d69e226e182169f90cee4c017796b95006a5f929709e870518e24270bb56"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1227,7 +1227,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "b7e1f26c4cc84981aa3f3a5d98e9b3037bc5d31c41f928d59449dfe0be2aa60e"
+hash = "61d2139eae4147def510f1ec916d90ecf274b2ddaa2d5635252ea81b9e5e9791"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -3184,3 +3184,39 @@ hash = "67186de4b829739ccd99a7b075e46759cee702ed5b99916708564aa0d3821068"
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/research_recipes.js"
 hash = "1fdc2e518b259c72c87ea865b75d96206af5ddbc159c06b4c409103eb327eb2a"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/bedrock_dimension.png"
+hash = "b8303d87c46a032cd41fe16bbcbbb92a8e236f17be310ab0c59bd0ef7ea25bb9"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/behind_the_mirror.png"
+hash = "57684646d3092bb304a9291449d745503540d0fcc18396ce87c5173c90a3eb9f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/highway_to_hell.png"
+hash = "a6c8b07e25d60ffcfae94d3b0faf3be9ec8a2469b8a1570c672af991e9efe318"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/mirror_depth.png"
+hash = "5b6c61cb9aad293298c811d28944ff675b88c43d2297741d66c7ea666de33b67"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/multiverse.png"
+hash = "7990d2e3f97ebce448a62a1ad1122f6981ced5e9689b42969cd954cc42e162ab"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/nightmare.png"
+hash = "449e6670daf73186f5dd1cfdd12e3c1cefffd8f5803b0ea2a4e7b332d4d7454c"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/spirit_world.png"
+hash = "765cad4a96e58174854045da3618d66f10fd46fc3b05f077c4c5518c67548ea8"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/the_end.png"
+hash = "36079f5122b2fa2dca8796864c7841b9c0e4cb0475ee91c32d844612b2a7a3ad"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/the_pit.png"
+hash = "755b612e8f41fb5e215a966f0517424284a0876736187d01bf4e373cb01ccd82"

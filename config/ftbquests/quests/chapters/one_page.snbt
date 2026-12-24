@@ -4848,6 +4848,8 @@
 		}
 		{
 			id: "29E1854DCD2F67C7"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/nightmare.png" } }
+			icon_scale: 1.35d
 			x: -5.799d
 			y: -32.026d
 			size: 1.0d
@@ -4874,6 +4876,8 @@
 		}
 		{
 			id: "464E69D570FFC763"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/the_end.png" } }
+			icon_scale: 1.35d
 			x: 9.716d
 			y: 16.871d
 			size: 1.5d
@@ -22613,6 +22617,8 @@
 		}
 		{
 			id: "2906FDFE11A99A35"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/behind_the_mirror.png" } }
+			icon_scale: 1.35d
 			x: -15.914d
 			y: -49.375d
 			size: 1.0d
@@ -22640,6 +22646,8 @@
 		}
 		{
 			id: "31ED238994A4E57E"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/mirror_depth.png" } }
+			icon_scale: 1.35d
 			x: -37.069d
 			y: 22.905d
 			size: 1.0d
@@ -23195,6 +23203,8 @@
 		}
 		{
 			id: "7E65B699F17D86A2"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/multiverse.png" } }
+			icon_scale: 1.35d
 			x: -35.488d
 			y: -10.501d
 			size: 1.5d
@@ -27290,6 +27300,8 @@
 		}
 		{
 			id: "19715BCDE9E78BC7"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/spirit_world.png" } }
+			icon_scale: 1.35d
 			x: -2.567d
 			y: -43.252d
 			size: 1.35d
@@ -33566,6 +33578,8 @@
 		}
 		{
 			id: "547D07E58709D6B4"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/the_pit.png" } }
+			icon_scale: 1.35d
 			x: -4.271d
 			y: -16.489d
 			size: 1.35d
@@ -35764,6 +35778,8 @@
 		}
 		{
 			id: "19BF1A3BC06BDD5A"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/highway_to_hell.png" } }
+			icon_scale: 1.35d
 			x: 7.082d
 			y: -48.909d
 			size: 1.8d
@@ -36967,7 +36983,8 @@
 		}
 		{
 			id: "1D4AD0D2D3A4C678"
-			icon: { count: 1, id: "thaumaturgictinkerer:bedrock_raw" }
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/bedrock_dimension.png" } }
+			icon_scale: 1.35d
 			x: -22.700d
 			y: -10.795d
 			size: 1.7d

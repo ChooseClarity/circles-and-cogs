@@ -981,3 +981,7 @@ A closer look at the mods that 0.3.59 only skimmed: Biomancy, the Deep Void, the
 - JEI pages of these recipes have a button with Ponder's magnifying glass (`PonderJei`). Closing the scene goes back to the page.
 - Thaumaturge draws aura nodes after the world, which never happens in a scene, so `AuraNode` draws them itself.
 - Checked in a test client: all 755 played from start to end, every rite, ritual, array, structure and written scene looked at, infusions sampled.
+
+## Art for every dimension quest (0.3.64)
+- Every quest about reaching a dimension has its own picture, whatever its size: The Nightmare, The End, Behind the Mirror, Mirror Depth, The Pit, The Bedrock Dimension, Highway to Hell, The Spirit World and The Multiverse joined the earlier ones.
+- These quests are small, so each picture is one bold shape. New dimension quests need one too (`art2.py`, then `apply_art.py`).
