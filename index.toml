@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "a860e26f5522d7ee1ff8fb8ea43b557389f8ac895ce250be85f32048dc4b277c"
+hash = "d2f2b0d55bfe21bb884384f915493eb35b188a9b08666c7e99370e5db2bad9a5"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -42,7 +42,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "a68ded74de01eb7c33dc838eb703f9a85f713aa943ca3e59dbf812372644cad3"
+hash = "a8ac652c0339183b7d59cc1db21123acc31638cc47bb068c15379777e336e143"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -151,7 +151,111 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "b270290ac662846c001417a1712215cfbb5df9d64eada804c5e2b80ac3fd9cfd"
+hash = "c02f37754fc1d1acd5668804f55ed80fddbb2f57aaf558dd4751c108d8967cf2"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim_portal.png"
+hash = "245386a2afb9fb8650f2d9aa1c25aa65bc65cb5c3556fec76e64fe086487322b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/arcane_cog.png"
+hash = "ab62ab0c4d87796fa70bf06a3430867d5221bb6404ebb4ba91331cde198bd554"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/assembly_line.png"
+hash = "208361345901cbfb4d5fa797e43f4912a3f7cae6ce685e94b0012abaf03746b9"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/bio_forge.png"
+hash = "6db9dff11b8e5234452d92efdf5377d02d4ae59bd61a995efa850ae0bbce7c67"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/blaze_rods.png"
+hash = "afb28dbf1d811692a524050ea9a325f13229650a1dffd08afe236615baa5bf44"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/blood_altar.png"
+hash = "4d292fc23e8928a70785690808c4288c253501980321b396986a4caf33cee3c4"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/circles_and_cogs.png"
+hash = "19d01925c5c88f2133cb910656ef9dbf337b5caa9e7fd476074a1b60f413ef2e"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/crucible.png"
+hash = "d9166b1453573ea71a5cde7e325acaf6e11a84dcf8e9c25514265137bb823cfe"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/elven_circuit.png"
+hash = "53e7e3233f9c3dea57e32836efc891c9de34f238ca3647a98e95157501aef38a"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/energiser.png"
+hash = "9e68dca13706b247f2009803b9270d0328b28044a0feed184eed00e4f28c4c39"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/first_wand.png"
+hash = "c6fba5fd94e2626cf82846d9055fc37e0efc602875db809206129f1db8b29127"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/foundry.png"
+hash = "594dfca89436d7bb8b11f2704b211371ad48e67fb6ca997e8ded0b9b76719977"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/golemancy.png"
+hash = "6c4772277b4e7783e0fdb91b63059da4fc57d3c5903999ddc1635e363adf0fba"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/infusion_matrix.png"
+hash = "62cc2330f8baac266e08ff40760c955650e40f608573c03d48cebbb9e28094c1"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/maiden_voyage.png"
+hash = "1afadc0a8517d6a5134f54a7972d47142c03e76fc72d34a7b101ba00aa51d5c3"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/mana_pool.png"
+hash = "0fb859c12f3729e5c2f3750389e02ee8cf0c191eeee9101a568d79c3f2dc796c"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/mechanical_bearing.png"
+hash = "d9966702086b0fd02b0f1d109a6fb793f19ca53911405d67636f0135a26c6365"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/mechanical_crafters.png"
+hash = "1b2231c1675f8a23b3447b43d98f113f8f92b22a8055ac5e2d40f46ff571ea4b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/philosophers_stone.png"
+hash = "5ccc2617de527cbd7328a7bd2a8b7dbc337e632f87bd929ada582d0eed8d73fa"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/pit_opens.png"
+hash = "d9352473d54f5e14e86ad9966fbe33fd9685dd2b560492b0e0a3f69e2c7c1ddf"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/precision_mechanism.png"
+hash = "999866c45c018312c60e9aceb6502c23aa2bfcf925e393ddb11f16e602ebbd8d"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/sky_door.png"
+hash = "9ff20b75bc061f365a57a8ee432377a0cc82f4760f00939e5f0e6444d835cfa4"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/skyforged_frame.png"
+hash = "3e9cf58c174b95719283d40afd6464c01d813cc48af4610cc69c387337572d81"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/steam_power.png"
+hash = "513f2076ea68ef05bab9b3119c05a4576c2ecf1b3c9b051c61c967a72cfa498d"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/void_core.png"
+hash = "41411dc160ce6ec9e3ecc24e49566b1f4aaf0698f411c97635a8ea43453d875b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/witchs_cauldron.png"
+hash = "2be87afa7b49e5d051713572f0a0f93c7ecec3d8141773348b9732416dbaa5c1"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/banner.png"
@@ -334,6 +438,10 @@ file = "kubejs/assets/circles_cogs/textures/research/cat_circles_cogs.png"
 hash = "a786f8c3b24ec6e5b8781d685a4e49e8fe29663d2bffeb52e7e665faec583d91"
 
 [[files]]
+file = "kubejs/assets/circles_cogs/textures/slot/trophy.png"
+hash = "ce42b2c1884cb1dabbf3dbbeb90ee0d449b97e04b605e51c90eeaf6790c91fed"
+
+[[files]]
 file = "kubejs/assets/create_thaumaturgy/lang/en_us.json"
 hash = "4fdc24816cc6afc63feb049831fe9880ed95e53caf500e2f9b62cc49757acc3c"
 
@@ -352,6 +460,10 @@ hash = "783d78bd1ee61d3b32273670dff9d82c34cd74c5ae899a10f104f473828d5bbc"
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/sunheart.png"
 hash = "7bdfb4e43e7873dbbf51be391dd7f59ad9e734d40f8cda66cb48b7b1ec57be16"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/sunheart.png.mcmeta"
+hash = "efc948bf60ea83693e4aab351e8fba41a2ab67e8784cad3d8c7ec7b5003929b9"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/arcane_cog.png"
@@ -376,6 +488,10 @@ hash = "819a2482a7eef520551c8f08e9c43081d8d4a7a97baed2886ab7c8d844232ab0"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/hex_plate.png"
 hash = "90a3ecd5f7df024c5c7eac81703e8f909f0a4f661cb31ddff451bddfc63a6af0"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/horde_bell.png"
+hash = "de9d0d9dfc76ecb434bb0fda759664c76306ae2093d850ad1e9c5791434bdab9"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/incomplete_arcane_mechanism.png"
@@ -408,6 +524,74 @@ hash = "a86d3bef043001205ae847ace5f3d640b381b052b17cbfa4ffccbbceaff80efc"
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/skyforged_frame.png"
 hash = "092da6a9f86aa11f8dc3aa0573c37112c4bff2156d4f37678218bea0bbfaaaa4"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_banked_coal.png"
+hash = "0fea64a644315ada24340be84adfb596338fae449cdc79eac4b2b9c068203596"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_crimson_votive.png"
+hash = "e6e6beaa2585e2aec14737b155834c1a42f0f87ed463fdcd84f4a3beeb8d2dc1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_door_ajar.png"
+hash = "35050110169bc62176231956b6d14048d5b936461cbb7f08577d553c3ad4fcc9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_fixed_point.png"
+hash = "1420f1e2c6125312f76381208a9cf5a728a89186870b381ad09e8eee608953f6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_gravekeepers_key.png"
+hash = "6756a0f7abf23416d487985409492bc78b7b6578a52e7011df5090f1d21b7f3e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_heirless_pearl.png"
+hash = "d8458d3c7c586d3e5e60138873d303625a09dd3e1cc2484c4e72b68086bde314"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_huntsmans_horn.png"
+hash = "4de751447fea0d8d2de33dbd55f8c2dabce20a3d9c03fbc2f7789fa27229347e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_interchangeable_part.png"
+hash = "2698999ffb94b5f0c2fe82b379303ad8438d7f48caed939156d2261a62f84314"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_ninth_part.png"
+hash = "dc0cf47d9fe32ae933a15757d264e6a879cbfcf09a118e7e3071df0ec9ff1cf9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_punch_card.png"
+hash = "ad53dca95b3a9ebbacb723bf99cae149a117442ed73ba221e315704079366922"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_refused_exchange.png"
+hash = "66a06efbf390d0ffc86aad8494d45a362abddd8f74bd69ea5fbb62977ae73057"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_skimming_ladle.png"
+hash = "e0c923be57acf02cbe35e89a44e22b5d72131798bbb99f603034ddcdc04061a8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_spare_heart.png"
+hash = "3edd973de43a3d605222cc717ddee8185256a02e57bda89da34c4b7bdab41a4b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_stolen_payroll.png"
+hash = "c53b5e3822498a87bc1b8b31857845fad59e06429b3c880c8194b83f60df6774"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_thralls_cup.png"
+hash = "d1fa5a8679bb96d8f7e49f18109f2f6c7bf074d487de0b997bf2775ffad220d5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_valkyries_tether.png"
+hash = "92318d8eb0746c05c2d21d782ddb964a70d3e9c256576d38afcfd37db1686509"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_way_back.png"
+hash = "dfe54529754a742efa436a583613ee73b25d4dbda85284495bcf6e70f90b2bc5"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/vis_capacitor.png"
@@ -871,7 +1055,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "a8d3333efc82b9a242cd4ae83d8983299fac72ddd6b564e65ab16930e247f589"
+hash = "3b5ea33f4514905c88eb02f42584890975c64d72c78d1cd686463be617f920dc"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -918,6 +1102,10 @@ file = "kubejs/client_scripts/circles_cogs/tier1_info.js"
 hash = "573f0bdf5f7d18a2bf8b66cc17a501f83360ef3472eba6af4192ce27350995ac"
 
 [[files]]
+file = "kubejs/client_scripts/circles_cogs/trophies_info.js"
+hash = "a446330aa4cdc854578a9f145335f76b23347447286bcc93b945123f548a0e06"
+
+[[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
@@ -958,6 +1146,10 @@ file = "kubejs/data/circles_cogs/advancement/boss/crimson_paladin.json"
 hash = "70a276701f0794e64fdbf8ae7a705f966538c78869656ba30d9b385eff7280f9"
 
 [[files]]
+file = "kubejs/data/circles_cogs/advancement/boss/death.json"
+hash = "3d95c6335fcaa08786670db65fad91fddd9d0a2c5900d77f1cf219a935a0f3e9"
+
+[[files]]
 file = "kubejs/data/circles_cogs/advancement/boss/eldritch_warden.json"
 hash = "bbd260efa015dc4a43ec5cacfef1806a7c72eec36974828a6f7db373f3f10242"
 
@@ -992,6 +1184,22 @@ hash = "1614e6b11e6595f5134bd43632f1df3e5102b8fcd8a19a818368baeeaea8077c"
 [[files]]
 file = "kubejs/data/circles_cogs/advancement/deep_void/warden_of_the_pit.json"
 hash = "9a9084372804ab6da0a112c7010aac9713213eb8695c30a82ef31b3dd560e442"
+
+[[files]]
+file = "kubejs/data/circles_cogs/curios/entities/trophy.json"
+hash = "5d1f4f83a70f0702b4f0c79548949ec7992ed99c1bc575e97e40ba4a13efb7a9"
+
+[[files]]
+file = "kubejs/data/circles_cogs/curios/slots/trophy.json"
+hash = "7c91456854a49ee7e6ac20155a5262277a7ad988c8db1e2602b532748e3ebe00"
+
+[[files]]
+file = "kubejs/data/circles_cogs/fundamentum/relics/avatar_of_corruption.json"
+hash = "234da9725f61f307de1ecbb2fc4082a87baaae591cb62a4429bdf83b1c62e312"
+
+[[files]]
+file = "kubejs/data/circles_cogs/fundamentum/relics/crimson_king.json"
+hash = "1ec2294b52ba0daf3b05101d55f9759eed43fb213a79dbfd5c6e84c010d3ad06"
 
 [[files]]
 file = "kubejs/data/circles_cogs/tags/item/chestplates/diamond_or_better.json"
@@ -1234,6 +1442,10 @@ file = "kubejs/server_scripts/circles_cogs/crossmod_rituals.js"
 hash = "324dcfad7f29b67f67944fd366697f809ef697429509505c3184072b63ecb311"
 
 [[files]]
+file = "kubejs/server_scripts/circles_cogs/dead_ends.js"
+hash = "12fcb6f57c1c68d608d8eb3900b8cd292d4295cd0cf0118c208432d6ba9a27b0"
+
+[[files]]
 file = "kubejs/server_scripts/circles_cogs/easing.js"
 hash = "2a3b410d60d65232957c53864d605254c4331fd3062e8002c91b59c454895763"
 
@@ -1314,6 +1526,14 @@ file = "kubejs/server_scripts/circles_cogs/tier5_gates.js"
 hash = "8e37d58bf5f25c9a8c07b0522633338833b27bac9f9ba99db19b1e98b8e3e53f"
 
 [[files]]
+file = "kubejs/server_scripts/circles_cogs/trophies.js"
+hash = "72658ad41776bf5971073b5c7d78e418f9177e7f279439b95ee9fcb67ea6247a"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/zx_mod_recipe_fixes.js"
+hash = "bf69d417da9c4be69382bbb18b24c5dcf9ec7e55f414ae21c940cb9b7731423c"
+
+[[files]]
 file = "kubejs/server_scripts/circles_cogs/zx_recipe_clashes.js"
 hash = "7438278957250d7a05dc5dad2d538c0855d47d562572a5843bcab3374c6d7cd2"
 
@@ -1344,6 +1564,10 @@ hash = "fee7b02e65e11e42577d561399311ecd909bf7011bc76c693e49cfddbf53634e"
 [[files]]
 file = "kubejs/startup_scripts/circles_cogs/overhaul_fluids.js"
 hash = "b53272cb4edfcceba29aa877a8529f0fb2ac4262f53cb041a32bc7a73585c9cf"
+
+[[files]]
+file = "kubejs/startup_scripts/circles_cogs/trophies.js"
+hash = "339363fd4e61b8d6e815fa7404b7b6a84bf14a0c80d8f2f11bdb35d73091c4e7"
 
 [[files]]
 file = "kubejs/startup_scripts/circles_cogs/workshop_parts.js"
@@ -1652,6 +1876,10 @@ metafile = true
 file = "mods/chunky-pregenerator-forge.pw.toml"
 hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
+
+[[files]]
+file = "mods/circles_cogs_compat-0.1.28.jar"
+hash = "c6cac1283fccef1df1d14425f880398fe904c6bcdf8181fa2a6512db568ab15b"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
@@ -2616,227 +2844,3 @@ metafile = true
 file = "mods/yukamis-sophisticated-backpack-tab.pw.toml"
 hash = "6bc4bea448345ce04be8ede2470f9c32b8e6382ec0436cf480f92886168b3649"
 metafile = true
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/block/sunheart.png.mcmeta"
-hash = "efc948bf60ea83693e4aab351e8fba41a2ab67e8784cad3d8c7ec7b5003929b9"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/slot/trophy.png"
-hash = "ce42b2c1884cb1dabbf3dbbeb90ee0d449b97e04b605e51c90eeaf6790c91fed"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/horde_bell.png"
-hash = "de9d0d9dfc76ecb434bb0fda759664c76306ae2093d850ad1e9c5791434bdab9"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_banked_coal.png"
-hash = "0fea64a644315ada24340be84adfb596338fae449cdc79eac4b2b9c068203596"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_crimson_votive.png"
-hash = "e6e6beaa2585e2aec14737b155834c1a42f0f87ed463fdcd84f4a3beeb8d2dc1"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_door_ajar.png"
-hash = "35050110169bc62176231956b6d14048d5b936461cbb7f08577d553c3ad4fcc9"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_fixed_point.png"
-hash = "1420f1e2c6125312f76381208a9cf5a728a89186870b381ad09e8eee608953f6"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_gravekeepers_key.png"
-hash = "6756a0f7abf23416d487985409492bc78b7b6578a52e7011df5090f1d21b7f3e"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_heirless_pearl.png"
-hash = "d8458d3c7c586d3e5e60138873d303625a09dd3e1cc2484c4e72b68086bde314"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_huntsmans_horn.png"
-hash = "4de751447fea0d8d2de33dbd55f8c2dabce20a3d9c03fbc2f7789fa27229347e"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_interchangeable_part.png"
-hash = "2698999ffb94b5f0c2fe82b379303ad8438d7f48caed939156d2261a62f84314"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_ninth_part.png"
-hash = "dc0cf47d9fe32ae933a15757d264e6a879cbfcf09a118e7e3071df0ec9ff1cf9"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_punch_card.png"
-hash = "ad53dca95b3a9ebbacb723bf99cae149a117442ed73ba221e315704079366922"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_refused_exchange.png"
-hash = "66a06efbf390d0ffc86aad8494d45a362abddd8f74bd69ea5fbb62977ae73057"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_skimming_ladle.png"
-hash = "e0c923be57acf02cbe35e89a44e22b5d72131798bbb99f603034ddcdc04061a8"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_spare_heart.png"
-hash = "3edd973de43a3d605222cc717ddee8185256a02e57bda89da34c4b7bdab41a4b"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_stolen_payroll.png"
-hash = "c53b5e3822498a87bc1b8b31857845fad59e06429b3c880c8194b83f60df6774"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_thralls_cup.png"
-hash = "d1fa5a8679bb96d8f7e49f18109f2f6c7bf074d487de0b997bf2775ffad220d5"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_valkyries_tether.png"
-hash = "92318d8eb0746c05c2d21d782ddb964a70d3e9c256576d38afcfd37db1686509"
-
-[[files]]
-file = "kubejs/assets/kubejs/textures/item/trophy_way_back.png"
-hash = "dfe54529754a742efa436a583613ee73b25d4dbda85284495bcf6e70f90b2bc5"
-
-[[files]]
-file = "kubejs/client_scripts/circles_cogs/trophies_info.js"
-hash = "a446330aa4cdc854578a9f145335f76b23347447286bcc93b945123f548a0e06"
-
-[[files]]
-file = "kubejs/data/circles_cogs/curios/entities/trophy.json"
-hash = "5d1f4f83a70f0702b4f0c79548949ec7992ed99c1bc575e97e40ba4a13efb7a9"
-
-[[files]]
-file = "kubejs/data/circles_cogs/curios/slots/trophy.json"
-hash = "7c91456854a49ee7e6ac20155a5262277a7ad988c8db1e2602b532748e3ebe00"
-
-[[files]]
-file = "kubejs/server_scripts/circles_cogs/trophies.js"
-hash = "72658ad41776bf5971073b5c7d78e418f9177e7f279439b95ee9fcb67ea6247a"
-
-[[files]]
-file = "kubejs/startup_scripts/circles_cogs/trophies.js"
-hash = "339363fd4e61b8d6e815fa7404b7b6a84bf14a0c80d8f2f11bdb35d73091c4e7"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim_portal.png"
-hash = "245386a2afb9fb8650f2d9aa1c25aa65bc65cb5c3556fec76e64fe086487322b"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/arcane_cog.png"
-hash = "ab62ab0c4d87796fa70bf06a3430867d5221bb6404ebb4ba91331cde198bd554"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/assembly_line.png"
-hash = "208361345901cbfb4d5fa797e43f4912a3f7cae6ce685e94b0012abaf03746b9"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/bio_forge.png"
-hash = "6db9dff11b8e5234452d92efdf5377d02d4ae59bd61a995efa850ae0bbce7c67"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/blaze_rods.png"
-hash = "afb28dbf1d811692a524050ea9a325f13229650a1dffd08afe236615baa5bf44"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/blood_altar.png"
-hash = "4d292fc23e8928a70785690808c4288c253501980321b396986a4caf33cee3c4"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/circles_and_cogs.png"
-hash = "19d01925c5c88f2133cb910656ef9dbf337b5caa9e7fd476074a1b60f413ef2e"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/crucible.png"
-hash = "d9166b1453573ea71a5cde7e325acaf6e11a84dcf8e9c25514265137bb823cfe"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/elven_circuit.png"
-hash = "53e7e3233f9c3dea57e32836efc891c9de34f238ca3647a98e95157501aef38a"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/energiser.png"
-hash = "9e68dca13706b247f2009803b9270d0328b28044a0feed184eed00e4f28c4c39"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/first_wand.png"
-hash = "c6fba5fd94e2626cf82846d9055fc37e0efc602875db809206129f1db8b29127"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/foundry.png"
-hash = "594dfca89436d7bb8b11f2704b211371ad48e67fb6ca997e8ded0b9b76719977"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/golemancy.png"
-hash = "6c4772277b4e7783e0fdb91b63059da4fc57d3c5903999ddc1635e363adf0fba"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/infusion_matrix.png"
-hash = "62cc2330f8baac266e08ff40760c955650e40f608573c03d48cebbb9e28094c1"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/maiden_voyage.png"
-hash = "1afadc0a8517d6a5134f54a7972d47142c03e76fc72d34a7b101ba00aa51d5c3"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/mana_pool.png"
-hash = "0fb859c12f3729e5c2f3750389e02ee8cf0c191eeee9101a568d79c3f2dc796c"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/mechanical_bearing.png"
-hash = "d9966702086b0fd02b0f1d109a6fb793f19ca53911405d67636f0135a26c6365"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/mechanical_crafters.png"
-hash = "1b2231c1675f8a23b3447b43d98f113f8f92b22a8055ac5e2d40f46ff571ea4b"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/philosophers_stone.png"
-hash = "5ccc2617de527cbd7328a7bd2a8b7dbc337e632f87bd929ada582d0eed8d73fa"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/pit_opens.png"
-hash = "d9352473d54f5e14e86ad9966fbe33fd9685dd2b560492b0e0a3f69e2c7c1ddf"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/precision_mechanism.png"
-hash = "999866c45c018312c60e9aceb6502c23aa2bfcf925e393ddb11f16e602ebbd8d"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/sky_door.png"
-hash = "9ff20b75bc061f365a57a8ee432377a0cc82f4760f00939e5f0e6444d835cfa4"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/skyforged_frame.png"
-hash = "3e9cf58c174b95719283d40afd6464c01d813cc48af4610cc69c387337572d81"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/steam_power.png"
-hash = "513f2076ea68ef05bab9b3119c05a4576c2ecf1b3c9b051c61c967a72cfa498d"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/void_core.png"
-hash = "41411dc160ce6ec9e3ecc24e49566b1f4aaf0698f411c97635a8ea43453d875b"
-
-[[files]]
-file = "kubejs/assets/circles_cogs/textures/quests/art/witchs_cauldron.png"
-hash = "2be87afa7b49e5d051713572f0a0f93c7ecec3d8141773348b9732416dbaa5c1"
-
-[[files]]
-file = "kubejs/data/circles_cogs/fundamentum/relics/avatar_of_corruption.json"
-hash = "234da9725f61f307de1ecbb2fc4082a87baaae591cb62a4429bdf83b1c62e312"
-
-[[files]]
-file = "kubejs/data/circles_cogs/fundamentum/relics/crimson_king.json"
-hash = "1ec2294b52ba0daf3b05101d55f9759eed43fb213a79dbfd5c6e84c010d3ad06"
-
-[[files]]
-file = "kubejs/server_scripts/circles_cogs/dead_ends.js"
-hash = "12fcb6f57c1c68d608d8eb3900b8cd292d4295cd0cf0118c208432d6ba9a27b0"
-
-[[files]]
-file = "kubejs/server_scripts/circles_cogs/zx_mod_recipe_fixes.js"
-hash = "bf69d417da9c4be69382bbb18b24c5dcf9ec7e55f414ae21c940cb9b7731423c"
-
-[[files]]
-file = "mods/circles_cogs_compat-0.1.28.jar"
-hash = "c6cac1283fccef1df1d14425f880398fe904c6bcdf8181fa2a6512db568ab15b"

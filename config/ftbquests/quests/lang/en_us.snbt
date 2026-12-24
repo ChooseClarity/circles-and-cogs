@@ -1574,7 +1574,7 @@
 	quest.790C32AAC4AC1AF6.quest_subtitle: "Deep reflection"
 	quest.790C32AAC4AC1AF6.quest_desc: ["To a pipe, this mirror is the block its partner is attached to."]
 	quest.721D2AFCAB6A8B83.quest_subtitle: "Leap of faith"
-	quest.721D2AFCAB6A8B83.quest_desc: ["[\"\", {\"text\": \"Mirror frogports send \"}, {\"text\": \"packages\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Packages are cardboard boxes that hold a mix of items and carry an address.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2E081EA69AB97BAC\"}}, {\"text\": \" straight to each other, with no conveyor. The \"}, {\"text\": \"infusion\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Infusion changes an item on the center pedestal, using the items around it and essentia from nearby jars.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6EA312692806736D\"}}, {\"text\": \" kind sets out a package on the altar for you.\"}]"]
+	quest.721D2AFCAB6A8B83.quest_desc: ["[\"\", {\"text\": \"Mirror frogports send \"}, {\"text\": \"packages\", \"underlined\": true, \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2E081EA69AB97BAC\"}}, {\"text\": \" straight to each other, with no conveyor. The infusion kind runs an \"}, {\"text\": \"infusion\", \"underlined\": true, \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6EA312692806736D\"}}, {\"text\": \" altar for you: it reads an arcane formula and lays out the items.\"}]"]
 	quest.6ACEC5BDBDA744E9.quest_subtitle: "Mind the gap between worlds"
 	quest.6ACEC5BDBDA744E9.quest_desc: ["A train that drives into one gate comes out of the other, even in another dimension."]
 	quest.6E915E111CF9B0C1.quest_subtitle: "Union rules"
@@ -2084,7 +2084,7 @@
 	quest.3EA7486F321AF26E.quest_subtitle: "Finders, keepers"
 	quest.3EA7486F321AF26E.quest_desc: ["Pechs live near magical forests. One that likes you will trade for shiny things, and an angry one brings friends."]
 	quest.3393F2D87F4498DC.quest_subtitle: "Wit, to woo"
-	quest.3393F2D87F4498DC.quest_desc: ["This owl can be tamed, and can carry items to a waystone."]
+	quest.3393F2D87F4498DC.quest_desc: ["Owls only come from a mutating sprig. This one can be tamed, and can carry items to a waystone."]
 	quest.7F41A41FC18EBD74.quest_subtitle: "Ice to meet you"
 	quest.7F41A41FC18EBD74.quest_desc: ["The iceologer always drops a totem of freezing. It freezes everything near you when you fall to half health."]
 	quest.0A2A8509D1EF0E62.quest_subtitle: "Which one is it"
@@ -2250,13 +2250,13 @@
 	quest.7FDF31F185E9342D.quest_subtitle: "Bring earplugs"
 	quest.7FDF31F185E9342D.quest_desc: ["Wild grass drops witchery seeds, mandrake among them. Mandrakes harvested at night can come up alive."]
 	quest.22AE58CA5154E954.quest_subtitle: "Knock on wood"
-	quest.22AE58CA5154E954.quest_desc: ["Rowan, alder, and hawthorn are the three witch woods. Each gives something different when it's burned or carved."]
+	quest.22AE58CA5154E954.quest_desc: ["None of the three witch woods grow wild. Mutandis on any sapling can turn it into one of them, and each gives something different when it's burned or carved."]
 	quest.00AD5DD808D3E343.quest_subtitle: "Scrambled botany"
-	quest.00AD5DD808D3E343.quest_desc: ["Mutandis turns one plant into another. The result is random."]
+	quest.00AD5DD808D3E343.quest_desc: ["Mutandis turns one plant into another at random. It's the only way to get rowan, alder, and hawthorn saplings, which come from other saplings."]
 	quest.51A7A63C4B7282EB.quest_subtitle: "Extra scrambled"
 	quest.51A7A63C4B7282EB.quest_desc: ["This stronger mutandis also works on crops, grass, and plants that ordinary mutandis leaves alone."]
 	quest.51356766FCF57085.quest_subtitle: "Do not mow"
-	quest.51356766FCF57085.quest_desc: ["Spanish moss and ember moss are witchery ingredients. Ember moss burns whatever walks through it."]
+	quest.51356766FCF57085.quest_desc: ["Mutandis makes these too: Spanish moss from vines, ember moss from leafy plants. Ember moss burns whatever walks through it."]
 	quest.30B6BAFDBE477219.quest_subtitle: "Save the smoke"
 	quest.30B6BAFDBE477219.quest_desc: ["[\"\", {\"text\": \"The distillery separates \"}, {\"text\": \"fumes\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Each kind of sapling or log gives a different fume.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4D62634E3163C88D\"}}, {\"text\": \" further. Tears and most of the stronger ingredients come out of it, and it needs \"}, {\"text\": \"altar power\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"It draws altar power, so it needs a witch's altar nearby.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7153F756BC237B4C\"}}, {\"text\": \".\"}]"]
 	quest.01F9BBA1CB418EC9.quest_subtitle: "Gesundheit"
@@ -2851,4 +2851,400 @@
 	image.06355E11DB8C7E11.title: "&#CBA2F5&lFirst Magic"
 	image.0AD649EDE292B83A.title: "&#EA8D8D&lThe Deep Void"
 	image.00C5EA5D6B8A6145.title: "&#F5A9B8&lEstrogen"
+	quest.1FA87D14DFF5E16D.title: "&dMutating Sprig"
+	quest.1FA87D14DFF5E16D.quest_subtitle: "Pruning, but worse"
+	quest.1FA87D14DFF5E16D.quest_desc: ["Enough chopping in a rowan, alder, or hawthorn wakes an ent, and the sprig needs one of its twigs. The sprig rearranges small patterns of plants, water, and animals into a new plant or creature."]
+	quest.1B95B2F853F998CD.title: "&dSymbol Magic"
+	quest.1B95B2F853F998CD.quest_subtitle: "Wrist exercises"
+	quest.1B95B2F853F998CD.quest_desc: ["[\"\", {\"text\": \"In a rite, mystic ungent turns an ent twig into a mystic branch. You draw \"}, {\"text\": \"symbols\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" in the air with it, and each one casts something: a shove, a small heal, a block of water. Symbols spend the charge of an \"}, {\"text\": \"infusion\", \"underlined\": true, \"color\": \"aqua\", \"clickEvent\": {\"action\": \"change_page\", \"value\": \"19BCB9772EF7675B\"}}, {\"text\": \".\"}]"]
+	quest.19BCB9772EF7675B.title: "&dThe Witch's Hand"
+	quest.19BCB9772EF7675B.quest_subtitle: "Lend me a hand"
+	quest.19BCB9772EF7675B.quest_desc: ["[\"\", {\"text\": \"Witches killed with an arthana sometimes leave a hand. It channels an \"}, {\"text\": \"infusion\", \"color\": \"gold\", \"bold\": true}, {\"text\": \", a power that a rite puts into you. You carry one infusion at a time, and it runs on a charge that you have to refill.\"}]"]
+	quest.10E340AF0FFF4465.title: "&dSoul of the World"
+	quest.10E340AF0FFF4465.quest_subtitle: "Move mountains"
+	quest.10E340AF0FFF4465.quest_desc: ["The overworld infusion lets the witch's hand move earth and stone."]
+	quest.15B77080627FE253.title: "&dGhost of the Light"
+	quest.15B77080627FE253.quest_subtitle: "Now you see me"
+	quest.15B77080627FE253.quest_desc: ["The light infusion lets the witch's hand turn you invisible."]
+	quest.197354614E67CF63.title: "&dSpirit of Otherwhere"
+	quest.197354614E67CF63.quest_subtitle: "Mind the gap"
+	quest.197354614E67CF63.quest_desc: ["The otherwhere infusion lets the witch's hand teleport you."]
+	quest.167C22F71223252B.title: "&dInfernal Animus"
+	quest.167C22F71223252B.quest_subtitle: "You are what you kill"
+	quest.167C22F71223252B.quest_desc: ["The infernal infusion gives the witch's hand a power of the last creature you killed. The brew takes a whole demon heart and refined evil besides."]
+	quest.12DD4056876188B4.title: "&dDeal with an Imp"
+	quest.12DD4056876188B4.quest_subtitle: "Souls accepted here"
+	quest.12DD4056876188B4.quest_desc: ["An imp trades goods for souls. It only counts souls that are close by, and some are worth more than others."]
+	quest.10D21F4435006A46.title: "&dHag's Ring"
+	quest.10D21F4435006A46.quest_subtitle: "Long arm of the craft"
+	quest.10D21F4435006A46.quest_desc: ["A gold ring dropped into a finished brew of webs becomes a hag's ring, which lengthens your reach while you hold a witch's hand. Other brews turn it into a ring that fells whole trees or mines whole veins."]
+	quest.12AA560D5892222F.title: "&dEnchanting by Cauldron"
+	quest.12AA560D5892222F.quest_subtitle: "Dip and wait"
+	quest.12AA560D5892222F.quest_desc: ["A finished brew can put one enchantment on gear dropped into it. Verdant foul gives Mending. The brew is used up, and each brew has its own enchantment."]
+	quest.15485D9CE2228594.title: "&bBrew of Flowing Spirit"
+	quest.15485D9CE2228594.quest_subtitle: "Bathwater"
+	quest.15485D9CE2228594.quest_desc: ["This brew can only be made inside the Spirit World, and nothing you carry comes with you, so the ingredients have to grow there. The pool it makes heals whoever stands in it. On a pair of doors in the Spirit World, it opens a way out for a manifested sleeper."]
+	quest.1C3EEE9A6CFC148F.title: "&cBrew of Last Stand"
+	quest.1C3EEE9A6CFC148F.quest_subtitle: "One for the road"
+	quest.1C3EEE9A6CFC148F.quest_desc: ["This brew keeps you standing when you should have died. It needs an owl's wing and focused will, which only comes out of hollow tears."]
+	quest.151B8DC033E45C19.title: "&dSeer Stone"
+	quest.151B8DC033E45C19.quest_subtitle: "Crystal clear"
+	quest.151B8DC033E45C19.quest_desc: ["Held near a golden chalk glyph, the seer stone calls your coven to you."]
+	quest.149A1DFAC49F2CA4.title: "&dA Coven of Your Own"
+	quest.149A1DFAC49F2CA4.quest_subtitle: "Terms and conditions"
+	quest.149A1DFAC49F2CA4.quest_desc: ["A crystal ball turns paper into a contract, and signing it binds witches to your coven. Each may ask for a favor first. More members give your rites more power."]
+	quest.10FC89BD60FEFAA4.title: "&dPalevine Sigils"
+	quest.10FC89BD60FEFAA4.quest_subtitle: "Read the small print"
+	quest.10FC89BD60FEFAA4.quest_desc: ["A palevine quill draws sigils that push mobs away or ward off curses."]
+	quest.1CC14EB738F5185A.title: "&dHobgoblin Labor"
+	quest.1CC14EB738F5185A.quest_subtitle: "Will work for food"
+	quest.1CC14EB738F5185A.quest_desc: ["Hobgoblins stay near their huts. Give one a pickaxe and food, and it digs for koboldite dust, which it keeps until you ask for it or it finds a chest."]
+	quest.1F380D1D82DD4D03.title: "&dKoboldite Pickaxe"
+	quest.1F380D1D82DD4D03.quest_subtitle: "Union rates"
+	quest.1F380D1D82DD4D03.quest_desc: ["Hobgoblins trade koboldite dust up to nuggets, and nuggets up to ingots, nine for one each time. One of them works much faster with this pickaxe."]
+	quest.1E644B8211DCEB6D.title: "&dStatue of the Hobgoblin Patron"
+	quest.1E644B8211DCEB6D.quest_subtitle: "Employee of the century"
+	quest.1E644B8211DCEB6D.quest_desc: ["Hobgoblins pray at a statue that a rite has bound to you, and that refills your infusion. Too many of them praying for too long calls their two gods, Mog and Gulg."]
+	quest.1FE63B63076F4A39.title: "&dOre from Below"
+	quest.1FE63B63076F4A39.quest_subtitle: "It comes to you"
+	quest.1FE63B63076F4A39.quest_desc: ["This rite pulls every block of one ore out of the ground under its circle. The attuned stone has to be charged, and the ingot you add chooses the ore."]
+	quest.100D8C2A593A8ACE.title: "&dBound Spirits"
+	quest.100D8C2A593A8ACE.quest_subtitle: "Haunted on purpose"
+	quest.100D8C2A593A8ACE.quest_desc: ["Spirits called with a brazier can be bound to an effigy. What the effigy then does depends on which spirits it holds and how many."]
+	quest.197E86478AD8C0F1.title: "&cDeath"
+	quest.197E86478AD8C0F1.quest_subtitle: "Speak of him"
+	quest.197E86478AD8C0F1.quest_desc: ["[\"\", {\"text\": \"Six banshees, six spectres, and six poltergeists bound to one effigy summon Death. \"}, {\"text\": \"He can kill you through armor.\", \"color\": \"red\", \"bold\": true}, {\"text\": \" His robes and sickle are the only ones there are.\"}]"]
+	quest.12DE62EEE89D4E0A.title: "&dVampiric Poppet"
+	quest.12DE62EEE89D4E0A.quest_subtitle: "Somebody else's problem"
+	quest.12DE62EEE89D4E0A.quest_desc: ["This poppet is bound to two creatures. Most of the harm meant for the first one goes to the second."]
+	quest.1933214FB00E2084.title: "&dSunstone Pendant"
+	quest.1933214FB00E2084.quest_subtitle: "SPF infinity"
+	quest.1933214FB00E2084.quest_desc: ["A quartz sphere left on a sunlight collector fills with sunlight. In a pendant, it gives a vampire a short time in the sun, and the Rite of Sunbinding makes that permanent."]
+	quest.14F492222E6EAE77.title: "&cCane Sword"
+	quest.14F492222E6EAE77.quest_subtitle: "Walk softly"
+	quest.14F492222E6EAE77.quest_desc: ["Each hit with this sword draws blood into the cane, and a vampire can drink it later."]
+	quest.1540A7D17C307BA2.title: "&dBatwing Pendant"
+	quest.1540A7D17C307BA2.quest_subtitle: "Fly by night"
+	quest.1540A7D17C307BA2.quest_desc: ["At the eighth level a vampire can turn into a bat. The pendant makes that last much longer."]
+	quest.1CADFA1B5910A7AA.title: "&dMoon Charm"
+	quest.1CADFA1B5910A7AA.quest_subtitle: "Howl on demand"
+	quest.1CADFA1B5910A7AA.quest_desc: ["The altar's first trial costs three gold ingots and pays with a moon charm. From the second level, wearing it turns you into a wolf or a werewolf whenever you want."]
+	quest.1AA95E29C2CCD175.title: "&cThe Horned Huntsman"
+	quest.1AA95E29C2CCD175.quest_subtitle: "Burn after building"
+	quest.1AA95E29C2CCD175.quest_desc: ["A wicker man built from blood-stained hay calls the Horned Huntsman when you set it on fire. Beating him is the fourth trial of the werewolf."]
+	quest.135F6F3A14141A03.title: "&cLeonard"
+	quest.135F6F3A14141A03.quest_subtitle: "Party guest"
+	quest.135F6F3A14141A03.quest_desc: ["A witch's hat in a custom brew summons Leonard. He drops an urn that carries several brews at once."]
+	quest.150FB3546AC42973.title: "&6Incense Altar"
+	quest.150FB3546AC42973.quest_subtitle: "Breathe in, bleed out"
+	quest.150FB3546AC42973.quest_desc: ["[\"\", {\"text\": \"The incense altar makes your next blood sacrifice worth more. Its strength comes from the paths, plants, and water you put around it, and variety counts. \"}, {\"text\": \"A sacrifice under incense leaves you with a tenth of your health.\", \"color\": \"red\", \"bold\": true}]"]
+	quest.1FF8EFDA1DA1F625.title: "&dWorking Arrays"
+	quest.1FF8EFDA1DA1F625.quest_subtitle: "Ground rules"
+	quest.1FF8EFDA1DA1F625.quest_desc: ["Some arrays stay on the ground and work: one pushes things along, one collects items, and a pair works as an elevator. The items you lay down decide which it is."]
+	quest.19024E10F08A9DF9.title: "&6Array of Imprisonment"
+	quest.19024E10F08A9DF9.quest_subtitle: "New tenant"
+	quest.19024E10F08A9DF9.quest_desc: ["Drawn on top of a monster spawner, this array changes what the spawner makes to the next creature you kill beside it."]
+	quest.17DCE6247B5151DC.title: "&cSentient Armor"
+	quest.17DCE6247B5151DC.quest_subtitle: "Break it in"
+	quest.17DCE6247B5151DC.quest_desc: ["[\"\", {\"text\": \"Sentient armor learns from whatever happens to you: sprinting makes you faster, falling softens falls. The chestplate stores what it has learned, and has room for a limited number of \"}, {\"text\": \"upgrade points\", \"color\": \"gold\", \"bold\": true}, {\"text\": \".\"}]"]
+	quest.16BF1E76FF7405B6.title: "&dTraining Bracelet"
+	quest.16BF1E76FF7405B6.quest_subtitle: "Picky student"
+	quest.16BF1E76FF7405B6.quest_desc: ["The training bracelet decides which upgrades your armor may learn, so it doesn't spend points on the wrong ones."]
+	quest.1D924FDC6DED9B24.title: "&dRitual of Sentient Evolution"
+	quest.1D924FDC6DED9B24.quest_subtitle: "Growth spurt"
+	quest.1D924FDC6DED9B24.quest_desc: ["This ritual gives the armor you're wearing 100 more upgrade points, up to 500. It needs an awakened activation crystal, and tenebrae ritual stones between the normal ones."]
+	quest.18962E8E4DAA3FAD.title: "&6Well of Suffering"
+	quest.18962E8E4DAA3FAD.quest_subtitle: "An honest living"
+	quest.18962E8E4DAA3FAD.quest_desc: ["This ritual slowly kills everything standing in its area and sends the life essence to an altar. It takes an altar and a steady supply of mobs, and your health is no longer the price."]
+	quest.1E872DD887590250.title: "&6Ritual of Meteo"
+	quest.1E872DD887590250.quest_subtitle: "Heads up"
+	quest.1E872DD887590250.quest_desc: ["An offering in a chest on the master stone calls down a meteor of ore, and the offering decides which kind. It costs 250,000 EV."]
+	quest.136B2A7B27BDF1B1.title: "&dThe Deus Rituals"
+	quest.136B2A7B27BDF1B1.quest_subtitle: "Same again, but holy"
+	quest.136B2A7B27BDF1B1.quest_desc: ["Deus rituals are larger versions of the ones you know, ringed with deus stones and started with a divinus crystal."]
+	quest.166F04138C009657.title: "&eUnbounded Flight"
+	quest.166F04138C009657.quest_subtitle: "No wings needed"
+	quest.166F04138C009657.quest_desc: ["[\"\", {\"text\": \"Fully evolved armor can learn to fly from this tome. \"}, {\"text\": \"You fall if your Anima runs dry.\", \"color\": \"red\", \"bold\": true}]"]
+	quest.19BF1A3BC06BDD5A.title: "&bHighway to Hell"
+	quest.19BF1A3BC06BDD5A.quest_subtitle: "No speed limit"
+	quest.19BF1A3BC06BDD5A.quest_desc: ["This ritual opens a blood dungeon that never ends. The Foreman waits behind a door of his own, and the keys he drops open the mines."]
+	quest.124313B5EFB5C65C.title: "&dSigil of the Damned"
+	quest.124313B5EFB5C65C.quest_subtitle: "Good company"
+	quest.124313B5EFB5C65C.quest_desc: ["Carried anywhere on you, this sigil heals you with every kill and collects more spiritus. Its ingredients are trophies from the blood dungeon's demons."]
+	quest.19C319BBB9DC6EFD.title: "&cLex Vitae"
+	quest.19C319BBB9DC6EFD.quest_subtitle: "Jack of all blades"
+	quest.19C319BBB9DC6EFD.quest_desc: ["The Lex Vitae is every tool and a sword in one, and it changes shape for what you point it at. It has a mining beam, and it levels up as you use it."]
+	quest.1CD140CE487AD9D8.title: "&dSigil of Teleposition"
+	quest.1CD140CE487AD9D8.quest_subtitle: "There's no place like it"
+	quest.1CD140CE487AD9D8.quest_desc: ["Bound to a teleposer, this sigil takes you back to it from anywhere for 1,000 EV."]
+	quest.1CB17250FCD6D318.title: "&dSigil of Suppression"
+	quest.1CB17250FCD6D318.quest_subtitle: "Dry feet"
+	quest.1CB17250FCD6D318.quest_desc: ["While it's on, water and lava near you are gone. They come back once you leave."]
+	quest.1F93B7C64042B458.title: "&dTranscendent Orb"
+	quest.1F93B7C64042B458.quest_subtitle: "Bottomless"
+	quest.1F93B7C64042B458.quest_desc: ["The largest orb needs the highest altar tier and a crystal cluster on the altar."]
+	quest.11217FD7BCFBF728.title: "&dMana Tablet"
+	quest.11217FD7BCFBF728.quest_subtitle: "Mana to go"
+	quest.11217FD7BCFBF728.quest_desc: ["A mana tablet carries mana for your tools and trinkets. Drop it in a pool to fill it."]
+	quest.13028A789758D606.title: "&dBands of Mana and Aura"
+	quest.13028A789758D606.quest_subtitle: "Put a ring on it"
+	quest.13028A789758D606.quest_desc: ["The band of mana is a tablet you can wear. The band of aura makes its own mana slowly."]
+	quest.1AB46A36A9962018.title: "&dMana Lenses"
+	quest.1AB46A36A9962018.quest_subtitle: "Change your focus"
+	quest.1AB46A36A9962018.quest_desc: ["A lens in a spreader changes what its bursts do. Some mine, some carry items, some only fly faster. Two can be glued together with slime."]
+	quest.16EB601D035F22F1.title: "&dSojourner's Sash"
+	quest.16EB601D035F22F1.quest_subtitle: "Comfortable shoes not included"
+	quest.16EB601D035F22F1.quest_desc: ["The sash makes you faster, lets you jump higher, and walks you up full blocks."]
+	quest.193190BABE184855.title: "&dCirrus Amulet"
+	quest.193190BABE184855.quest_subtitle: "And another one"
+	quest.193190BABE184855.quest_desc: ["The cirrus amulet gives you a second jump in the air, and it cancels the fall before it."]
+	quest.1F5A1BA73F206B68.title: "&6Mana Motor"
+	quest.1F5A1BA73F206B68.quest_subtitle: "Flower power"
+	quest.1F5A1BA73F206B68.quest_desc: ["A mana motor turns mana into rotation."]
+	quest.1620F4AEF97C522A.title: "&dRunes of Sin"
+	quest.1620F4AEF97C522A.quest_subtitle: "Pick four"
+	quest.1620F4AEF97C522A.quest_desc: ["Each rune of sin takes two runes of the seasons. The stronger flowers, rings, and rods all ask for them."]
+	quest.1E00302A4DB7A191.title: "&dFlowers That Farm"
+	quest.1E00302A4DB7A191.quest_subtitle: "Many hands"
+	quest.1E00302A4DB7A191.quest_desc: ["[\"\", {\"text\": \"These are \"}, {\"text\": \"functional flowers\", \"color\": \"gold\", \"bold\": true}, {\"text\": \", which spend mana to do work. The agricarnation speeds up crops around it, and the jaded amaranthus plants mystical flowers.\"}]"]
+	quest.19473D6BC17AC51E.title: "&cTerra Blade"
+	quest.19473D6BC17AC51E.quest_subtitle: "Swing first"
+	quest.19473D6BC17AC51E.quest_desc: ["Each swing of the terra blade at full strength throws a blade of light, paid with mana."]
+	quest.1C598D0C03386DDE.title: "&cTerra Truncator"
+	quest.1C598D0C03386DDE.quest_subtitle: "Timber"
+	quest.1C598D0C03386DDE.quest_desc: ["The truncator fells a whole tree at once."]
+	quest.16D8E9FF60C0B241.title: "&dRed String"
+	quest.16D8E9FF60C0B241.quest_subtitle: "Pull the thread"
+	quest.16D8E9FF60C0B241.quest_desc: ["Red string blocks act on the first block in front of them as if they touched it, up to eight blocks away."]
+	quest.14CB0427AA5AC578.title: "&dConjuration Catalyst"
+	quest.14CB0427AA5AC578.quest_subtitle: "Two for one"
+	quest.14CB0427AA5AC578.quest_desc: ["Over this catalyst, a mana pool doubles redstone, glowstone, quartz, and other simple materials."]
+	quest.15DA5AEB7BDF3688.title: "&dResolute Ivy"
+	quest.15DA5AEB7BDF3688.quest_subtitle: "It grows on you"
+	quest.15DA5AEB7BDF3688.quest_desc: ["An item wrapped in resolute ivy stays with you when you die. The ivy is used up."]
+	quest.16BD70381434B771.title: "&dRing of Far Reach"
+	quest.16BD70381434B771.quest_subtitle: "Top shelf access"
+	quest.16BD70381434B771.quest_desc: ["This ring adds about three blocks to your reach."]
+	quest.157324AFAD28A5E8.title: "&dSpark Augments"
+	quest.157324AFAD28A5E8.quest_subtitle: "Choose a side"
+	quest.157324AFAD28A5E8.quest_desc: ["Augments tell a spark which way to move mana. A dominant one fills its pool from the others, and a recessive one empties it into them."]
+	quest.11BA54F886AB796C.title: "&dLoonium"
+	quest.11BA54F886AB796C.quest_subtitle: "Lost and found"
+	quest.11BA54F886AB796C.quest_desc: ["The loonium turns mana into dungeon loot. The loot arrives on a mob that has to be killed for it."]
+	quest.1E581E9AA41FF896.title: "&eGaia Spirit Ingot"
+	quest.1E581E9AA41FF896.quest_subtitle: "Spirited away"
+	quest.1E581E9AA41FF896.quest_desc: ["Gaia spirits are what the Guardian leaves behind, eight or more at a time. Alloyed with terrasteel, they go into almost everything past this point."]
+	quest.1E3EE27298DFEF33.title: "&dFlügel Tiara"
+	quest.1E3EE27298DFEF33.quest_subtitle: "Bird brain"
+	quest.1E3EE27298DFEF33.quest_desc: ["The tiara lets you fly on mana for about half a minute, and then rests. Gliding with it costs nothing."]
+	quest.1BF9AE861468CE13.title: "&dLife Aggregator"
+	quest.1BF9AE861468CE13.quest_subtitle: "Handle with care"
+	quest.1BF9AE861468CE13.quest_desc: ["The life aggregator picks up one monster spawner and puts it down somewhere else."]
+	quest.1A5BC11138728619.title: "&dBlack Hole Talisman"
+	quest.1A5BC11138728619.quest_subtitle: "Where does it all go"
+	quest.1A5BC11138728619.quest_desc: ["The talisman holds one kind of block without a limit, and can place them straight from inside."]
+	quest.1B709C3065873198.title: "&dGlobetrotter's Sash"
+	quest.1B709C3065873198.quest_subtitle: "World tour"
+	quest.1B709C3065873198.quest_desc: ["This is the sojourner's sash with more of everything."]
+	quest.1CF3999A33C47B57.title: "&dDandelifeon"
+	quest.1CF3999A33C47B57.quest_subtitle: "Conway's garden"
+	quest.1CF3999A33C47B57.quest_desc: ["The dandelifeon plays the Game of Life with cell blocks, and makes mana from the ones that reach it. The older a cell's line is, the more mana it gives."]
+	quest.1E4316F3B408FDAE.title: "&dGaia Mana Spreader"
+	quest.1E4316F3B408FDAE.quest_subtitle: "Wide angle"
+	quest.1E4316F3B408FDAE.quest_desc: ["One burst from this spreader carries far more mana than one from any wooden spreader, and it flies further."]
+	quest.1463A3D5E390FA72.title: "&cGuardian of Gaia II"
+	quest.1463A3D5E390FA72.quest_subtitle: "He remembers"
+	quest.1463A3D5E390FA72.quest_desc: ["A gaia spirit ingot on the beacon calls the Guardian back, stronger. He drops a die of fate for everyone who fought."]
+	quest.1FAF3CB25D6A0550.title: "&dRelics of the Aesir"
+	quest.1FAF3CB25D6A0550.quest_subtitle: "Roll for initiative"
+	quest.1FAF3CB25D6A0550.quest_desc: ["[\"\", {\"text\": \"A die of fate gives one of six \"}, {\"text\": \"relics\", \"color\": \"gold\", \"bold\": true}, {\"text\": \", and never the same one twice. Among them are flight you can aim, food that never runs out, and a storm of swords. Relics only work for whoever rolled them.\"}]"]
+	quest.14F9ED0E89BA7A47.title: "&cMjöllnir"
+	quest.14F9ED0E89BA7A47.quest_subtitle: "Worthy enough"
+	quest.14F9ED0E89BA7A47.quest_desc: ["Mjöllnir calls lightning where it hits, and comes back when thrown. It's made by rune ritual."]
+	quest.16F5349F43FAE269.title: "&dRing of Andwari"
+	quest.16F5349F43FAE269.quest_subtitle: "Finders keepers"
+	quest.16F5349F43FAE269.quest_desc: ["The ring lies cursed in a cave under Alfheim's golden fields. A rune ritual lifts the curse, and then it makes gold from mana."]
+	quest.135ED37A5F220751.title: "&dPandora's Box"
+	quest.135ED37A5F220751.quest_subtitle: "Curiosity rewarded"
+	quest.135ED37A5F220751.quest_desc: ["The Ego and the third guardian each drop a box. It holds reward bags and a hero medal, which the last weapons and armor of Botania ask for."]
+	quest.130E08BDB995AE98.title: "&dPhotonium and Shadowium"
+	quest.130E08BDB995AE98.quest_subtitle: "Night and day"
+	quest.130E08BDB995AE98.quest_desc: ["These two metals are made at the runic altar from elementium and spirit fragments."]
+	quest.19D4750EA9E422A5.title: "&cAchilles Shield"
+	quest.19D4750EA9E422A5.quest_subtitle: "Mind the heel"
+	quest.19D4750EA9E422A5.quest_desc: ["Orichalcos and a hero medal turn a terrasteel shield into this one."]
+	quest.16D4AC96F72DFFE6.title: "&cTrue Terra Blade"
+	quest.16D4AC96F72DFFE6.quest_subtitle: "Certificate included"
+	quest.16D4AC96F72DFFE6.quest_desc: ["The blade of light from this sword passes through everything it hits."]
+	quest.1B0F9C1C56A00703.title: "&dALL FOR ONE"
+	quest.1B0F9C1C56A00703.quest_subtitle: "All of them, please"
+	quest.1B0F9C1C56A00703.quest_desc: ["This ring makes every trinket in a bauble box count as worn."]
+	quest.128F4CE7A11A5179.title: "&cHerrscher of the Void"
+	quest.128F4CE7A11A5179.quest_subtitle: "She was here first"
+	quest.128F4CE7A11A5179.quest_desc: ["The Call of the Void summons the Herrscher at a beacon with four gaia pylons. She only accepts fighters carrying Botania, Extra Botany, and vanilla items. She's the last boss of Botania."]
+	quest.1B908CFA1CE43089.title: "&eCore of the Void"
+	quest.1B908CFA1CE43089.quest_subtitle: "Read the warranty"
+	quest.1B908CFA1CE43089.quest_desc: ["[\"\", {\"text\": \"The core gives you creative flight and makes you immune to projectiles and bad effects. \"}, {\"text\": \"When your mana runs out, it drains your life instead.\", \"color\": \"red\", \"bold\": true}]"]
+	quest.1A8D054E6C680D7B.title: "&cFirst Fractal"
+	quest.1A8D054E6C680D7B.quest_subtitle: "Infinity plus one"
+	quest.1A8D054E6C680D7B.quest_desc: ["Ten swords go into this one, and it throws them back out at whatever you point it at."]
+	quest.16E5F354E0601547.title: "&dQuantum Mana Buffer"
+	quest.16E5F354E0601547.quest_subtitle: "Room for a thousand"
+	quest.16E5F354E0601547.quest_desc: ["One buffer holds as much mana as 1,024 pools."]
+	quest.1734B171DC518063.title: "&dCosmic Car Key"
+	quest.1734B171DC518063.quest_subtitle: "No parking"
+	quest.1734B171DC518063.quest_desc: ["A flying car. It can pick up a creature under it and carry it along."]
+	quest.144A66C24B660D4A.title: "&dBoots of the Traveler"
+	quest.144A66C24B660D4A.quest_subtitle: "Walk it off"
+	quest.144A66C24B660D4A.quest_desc: ["These boots make you faster, jump you higher, and soften falls. They run on vis and have to be recharged."]
+	quest.1D1D5CB5AA9D5E51.title: "&dCloudstepper Ring"
+	quest.1D1D5CB5AA9D5E51.quest_subtitle: "Spring in your step"
+	quest.1D1D5CB5AA9D5E51.quest_desc: ["This ring gives you a second jump and softens falls. It doesn't need charging."]
+	quest.1A43ECA4552A7392.title: "&dCharm of Undying"
+	quest.1A43ECA4552A7392.quest_subtitle: "Hands-free"
+	quest.1A43ECA4552A7392.quest_desc: ["A totem of undying, worn as a charm instead of held."]
+	quest.181DB2DC7A8D5F35.title: "&cFortress Armor"
+	quest.181DB2DC7A8D5F35.quest_subtitle: "Walls you can wear"
+	quest.181DB2DC7A8D5F35.quest_desc: ["Fortress armor protects like diamond and also resists magic and fire. Each piece you add makes the others stronger. The helmet takes a mask, and each mask has an effect of its own."]
+	quest.175067A0D7558A6A.title: "&cVoid Robes"
+	quest.175067A0D7558A6A.quest_subtitle: "Dressed for the abyss"
+	quest.175067A0D7558A6A.quest_desc: ["[\"\", {\"text\": \"These robes lower vis costs, protect like armor, and mend themselves. The hood works as goggles of revealing. \"}, {\"text\": \"Void metal gives warp to whoever wears it.\", \"color\": \"red\", \"bold\": true}]"]
+	quest.1519FD1BD8BAE3F0.title: "&cPrimal Crusher"
+	quest.1519FD1BD8BAE3F0.quest_subtitle: "It hums"
+	quest.1519FD1BD8BAE3F0.quest_desc: ["The primal crusher is a pickaxe and a shovel that digs a 3 by 3 area and mends itself."]
+	quest.1358CB8439E122FC.title: "&dEldritch Blood Orb"
+	quest.1358CB8439E122FC.quest_subtitle: "Past the last one"
+	quest.1358CB8439E122FC.quest_desc: ["[\"\", {\"text\": \"This orb holds 25 million EV and fills faster than any other. \"}, {\"text\": \"Carrying it gives you five warp.\", \"color\": \"red\", \"bold\": true}]"]
+	quest.1109FA5A760E2F43.title: "&dSanity Soap"
+	quest.1109FA5A760E2F43.quest_subtitle: "Wash your brain"
+	quest.1109FA5A760E2F43.quest_desc: ["[\"\", {\"text\": \"Warp\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" is what forbidden knowledge does to your mind, and some of it stays. Soap removes the temporary part, and sometimes a little of the rest. It works better in a bath of purifying salts.\"}]"]
+	quest.1A828F5729D1238A.title: "&dSoul Brazier"
+	quest.1A828F5729D1238A.quest_subtitle: "Out of sight, out of mind"
+	quest.1A828F5729D1238A.quest_desc: ["[\"\", {\"text\": \"A burning soul brazier holds all of your permanent warp. \"}, {\"text\": \"If it goes out, all of it comes back at once.\", \"color\": \"red\", \"bold\": true}]"]
+	quest.161DE6C00B73F45C.title: "&dEthereal Bloom"
+	quest.161DE6C00B73F45C.quest_subtitle: "Weed killer"
+	quest.161DE6C00B73F45C.quest_desc: ["Taint can't spread within eight blocks of an ethereal bloom, and a taint seed that close starves."]
+	quest.1D5D3D72F14F5A0B.title: "&dClosing a Rift"
+	quest.1D5D3D72F14F5A0B.quest_subtitle: "Slam the door"
+	quest.1D5D3D72F14F5A0B.quest_desc: ["A causality collapser thrown into a flux rift closes it with an explosion. The bigger the rift, the more it leaves behind."]
+	quest.16D4A4AA3F2363E7.title: "&dMagic Mirrors"
+	quest.16D4A4AA3F2363E7.quest_subtitle: "Objects may be closer"
+	quest.16D4A4AA3F2363E7.quest_desc: ["Items that go into one mirror come out of its twin, at any distance and in any dimension. A hand mirror sends things from your inventory."]
+	quest.11119D524AEC814C.title: "&dRunic Shielding"
+	quest.11119D524AEC814C.quest_subtitle: "Bonus hearts"
+	quest.11119D524AEC814C.quest_desc: ["[\"\", {\"text\": \"Runic shielding\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" is extra health that comes back by itself and is spent before your own. Baubles add it, and infusion can put more on armor.\"}]"]
+	quest.1661E8A423380E7F.title: "&dOverchanting Table"
+	quest.1661E8A423380E7F.quest_subtitle: "One louder"
+	quest.1661E8A423380E7F.quest_desc: ["The overchanting table raises an item's first enchantment by one level, past its normal limit. Each enchantment can only be raised once."]
+	quest.1872097B7DA52957.title: "&6Node in a Jar"
+	quest.1872097B7DA52957.quest_subtitle: "Lightning in a bottle"
+	quest.1872097B7DA52957.quest_desc: ["[\"\", {\"text\": \"A shell of glass around an aura node, with a roof of wooden slabs, folds into a jar when you strike it with a wand. \"}, {\"text\": \"The node is often damaged on the way.\", \"color\": \"red\", \"bold\": true}]"]
+	quest.12AE96F8D478005F.title: "&6Node Manipulator"
+	quest.12AE96F8D478005F.quest_subtitle: "Gene therapy"
+	quest.12AE96F8D478005F.quest_desc: ["The node manipulator can brighten a node, change its type, or change what it holds."]
+	quest.1BB7124D870B0A1C.title: "&6Arcane Pattern Crafter"
+	quest.1BB7124D870B0A1C.quest_subtitle: "Three by three"
+	quest.1BB7124D870B0A1C.quest_desc: ["This crafter keeps making one pattern from the chest above it into the chest below. The dial on the front picks the pattern."]
+	quest.1BAFC170D660531F.title: "&dTalisman of Nourishment"
+	quest.1BAFC170D660531F.quest_subtitle: "Eats so you don't"
+	quest.1BAFC170D660531F.quest_desc: ["Carried anywhere, the talisman eats food from your hotbar, stores it, and feeds you when you're hungry."]
+	quest.11641C3511D628B2.title: "&dThink Tank"
+	quest.11641C3511D628B2.quest_subtitle: "Three heads are better"
+	quest.11641C3511D628B2.quest_desc: ["The think tank reads books and now and then writes down something you can research from. Enchanted books work far better."]
+	quest.15C00B8D211C2BE2.title: "&6Thaumic Replicator"
+	quest.15C00B8D211C2BE2.quest_subtitle: "Copy, right"
+	quest.15C00B8D211C2BE2.quest_desc: ["The replicator makes copies of one building block out of essentia."]
+	quest.110AE06D2C93F2F7.title: "&cReaper of Sins"
+	quest.110AE06D2C93F2F7.quest_subtitle: "All seven at once"
+	quest.110AE06D2C93F2F7.quest_desc: ["The scythe stores a soul with every kill, and each one makes the next hits stronger and heals you a little. It takes one shard of every sin."]
+	quest.18C791B82EC51677.title: "&dThe Sin Censer"
+	quest.18C791B82EC51677.quest_subtitle: "Smells like regret"
+	quest.18C791B82EC51677.quest_desc: ["The sin censer burns sin crystals beside an infusion altar. Wrath makes infusions faster, greed makes them cheaper, and pride steadies them."]
+	quest.12BBEE0E6133B25D.title: "&6Wrath Cage"
+	quest.12BBEE0E6133B25D.quest_subtitle: "Spawner, custom order"
+	quest.12BBEE0E6133B25D.quest_desc: ["The wrath cage is a spawner that runs on essentia. It makes whatever creature is in its mob crystal."]
+	quest.19375227A4E3EEE3.title: "&dArcane Cake"
+	quest.19375227A4E3EEE3.quest_subtitle: "Seconds, always"
+	quest.19375227A4E3EEE3.quest_desc: ["Twelve slices, and it grows them back. It only runs out if you eat the last one."]
+	quest.19D485632B9DF748.title: "&dInfernal Wand Core"
+	quest.19D485632B9DF748.quest_subtitle: "Hot to the touch"
+	quest.19D485632B9DF748.quest_desc: ["An infernal core holds 150 vis of each kind and refills its own fire vis. While you carry it, you don't burn or wither."]
+	quest.1BBBFAC4AB0C17FF.title: "&dLivingwood Core"
+	quest.1BBBFAC4AB0C17FF.quest_subtitle: "Cross-pollination"
+	quest.1BBBFAC4AB0C17FF.quest_desc: ["This core refills vis from the mana in your tablets and rings."]
+	quest.14EAF33105D16BCF.title: "&cPontifex's Hammer"
+	quest.14EAF33105D16BCF.quest_subtitle: "Take a bow"
+	quest.14EAF33105D16BCF.quest_desc: ["The hammer steals health from whatever it's held on."]
+	quest.17C1CCB9C2ADCDF1.title: "&6Astral Gyroscopic Stabiliser"
+	quest.17C1CCB9C2ADCDF1.quest_subtitle: "Spin class, advanced"
+	quest.17C1CCB9C2ADCDF1.quest_desc: ["Void and astral stabilisers are bigger versions of the thaumium pair. Different kinds add up without weakening each other."]
+	quest.1184460F571E26C9.title: "&6Eldritch Watcher"
+	quest.1184460F571E26C9.quest_subtitle: "Always looking"
+	quest.1184460F571E26C9.quest_desc: ["The watcher keeps its chunk loaded for as long as it has rotation and flux goo."]
+	quest.1870C7622AD9BCB4.title: "&6Dimensional Ripper"
+	quest.1870C7622AD9BCB4.quest_subtitle: "Tear here"
+	quest.1870C7622AD9BCB4.quest_desc: ["[\"\", {\"text\": \"Two rippers facing each other, exactly ten blocks apart, tear open a flux rift between them. \"}, {\"text\": \"The rift is as dangerous as any other.\", \"color\": \"red\", \"bold\": true}]"]
+	quest.13BF3EB43AE3F787.title: "&6Void Portals"
+	quest.13BF3EB43AE3F787.quest_subtitle: "Skip the walk"
+	quest.13BF3EB43AE3F787.quest_desc: ["A void portal takes you to its anchor from any distance and any dimension."]
+	quest.16BD8717CF9FE99C.title: "&6Primordial Accelerator"
+	quest.16BD8717CF9FE99C.quest_subtitle: "Smash and grab"
+	quest.16BD8717CF9FE99C.quest_desc: ["The accelerator breaks a primordial pearl into grains, and each grain can grow into a new pearl. It's the only way to have more of them than you find."]
+	quest.1DD8F2F2776194A0.title: "&6Void Beacon"
+	quest.1DD8F2F2776194A0.quest_subtitle: "Something from nothing"
+	quest.1DD8F2F2776194A0.quest_desc: ["The void beacon makes blocks and ores out of essentia, pulled from inside a rift."]
+	quest.1A0FA93790C36710.title: "&dStructure Diviner"
+	quest.1A0FA93790C36710.quest_subtitle: "Getting warmer"
+	quest.1A0FA93790C36710.quest_desc: ["Press the button and it points to the nearest structure in this dimension."]
+	quest.1935BE51B7EA11CA.title: "&dAlchemist's Stone"
+	quest.1935BE51B7EA11CA.quest_subtitle: "Not that stone"
+	quest.1935BE51B7EA11CA.quest_desc: ["In a catalyzation chamber, this stone turns ore into clusters without a crucible. One lasts for about a stack."]
+	quest.149B385E5542C937.title: "&dVoid Metal Anvil"
+	quest.149B385E5542C937.quest_subtitle: "Flat rate"
+	quest.149B385E5542C937.quest_desc: ["Everything on this anvil costs three levels, and it never breaks."]
+	quest.1D2692DD3335CFB7.title: "&dTobacco"
+	quest.1D2692DD3335CFB7.quest_subtitle: "Pipe dreams"
+	quest.1D2692DD3335CFB7.quest_desc: ["Each blend does something else when you smoke it: Strength, Haste, a full stomach, or a sudden insight. The wood of the pipe matters."]
+	quest.1533C79BFEAA84F7.title: "&cAwakened Ichorium Pickaxe"
+	quest.1533C79BFEAA84F7.quest_subtitle: "Wide awake"
+	quest.1533C79BFEAA84F7.quest_desc: ["This pickaxe digs a 5 by 5 square or a ten block tunnel, and it can pry bedrock out of the ground."]
+	quest.1D4AD0D2D3A4C678.title: "&bThe Bedrock Dimension"
+	quest.1D4AD0D2D3A4C678.quest_subtitle: "Rock bottom"
+	quest.1D4AD0D2D3A4C678.quest_desc: ["Use the awakened pickaxe on the lowest bedrock in the overworld and it opens a way down. The world below is solid bedrock, full of every ore."]
+	quest.1D770948A705436B.title: "&dWarp Gates"
+	quest.1D770948A705436B.quest_subtitle: "Next stop"
+	quest.1D770948A705436B.quest_desc: ["A warp gate takes you to any gate whose sky pearl it holds. Both have to be in the same dimension."]
+	quest.159F433F8E644876.title: "&dIchor Pouch"
+	quest.159F433F8E644876.quest_subtitle: "Deeper pockets"
+	quest.159F433F8E644876.quest_desc: ["One pouch, 117 slots."]
+	quest.10834C5929D6FD69.title: "&dTalisman of Remedium"
+	quest.10834C5929D6FD69.quest_subtitle: "Off you get"
+	quest.10834C5929D6FD69.quest_desc: ["While it's on, the talisman puts out fires on you and removes bad effects, one each second. It has 100 uses."]
+	quest.1548510DAABE9FCE.title: "&6Tool Repairer"
+	quest.1548510DAABE9FCE.quest_subtitle: "Good as new"
+	quest.1548510DAABE9FCE.quest_desc: ["The tool repairer mends whatever is in it with essentia."]
+	quest.1228EDE87406C97B.title: "&6Brighter Collectors"
+	quest.1228EDE87406C97B.quest_subtitle: "Sunnier side"
+	quest.1228EDE87406C97B.quest_desc: ["Each grade of collector makes EMC several times faster than the last. The third needs red matter."]
+	quest.1D7E6A571A41CE07.title: "&6Condenser MK2"
+	quest.1D7E6A571A41CE07.quest_subtitle: "In one side, out the other"
+	quest.1D7E6A571A41CE07.quest_desc: ["The second condenser keeps what goes in apart from what comes out, so machines can fill it and empty it."]
+	quest.1199C07A29D38D92.title: "&dKlein Star Omega"
+	quest.1199C07A29D38D92.quest_subtitle: "Four to the fifth"
+	quest.1199C07A29D38D92.quest_desc: ["The last star holds more than 50 million EMC. It takes 1,024 of the first one."]
+	quest.166519772B19F872.title: "&cRed Morning Star"
+	quest.166519772B19F872.quest_subtitle: "Digs everything"
+	quest.166519772B19F872.quest_desc: ["The morning star is a hammer, a pickaxe, and a shovel at once, with the reach of all three."]
+	quest.16BD76068A4648D6.title: "&dRing of Arcana"
+	quest.16BD76068A4648D6.quest_subtitle: "Four in one"
+	quest.16BD76068A4648D6.quest_desc: ["This ring freezes, burns, grows plants, and lets you fly."]
+	quest.125DF7982D8F8F07.title: "&dWatch of Flowing Time"
+	quest.125DF7982D8F8F07.quest_subtitle: "Borrowed time"
+	quest.125DF7982D8F8F07.quest_desc: ["The watch moves the sun forward or back. On a dark matter pedestal, it speeds up the machines around it."]
+	quest.1ED41A0B5057BEDB.title: "&dLife Stone"
+	quest.1ED41A0B5057BEDB.quest_subtitle: "Never hungry, never hurt"
+	quest.1ED41A0B5057BEDB.quest_desc: ["The life stone heals and feeds you out of EMC."]
+	quest.1EB0E8DD1B801B06.title: "&dTransmutation Tablet"
+	quest.1EB0E8DD1B801B06.quest_subtitle: "The whole table, folded"
+	quest.1EB0E8DD1B801B06.quest_desc: ["The tablet is a transmutation table you can use from anywhere."]
 }

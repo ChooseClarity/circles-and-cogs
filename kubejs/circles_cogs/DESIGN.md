@@ -932,3 +932,14 @@ Every quest was traced to what its items really need: recipes, the machine that 
 - Order in witchcraft: oven, clay jars, exhale, cauldron, mutandis, rowan, then the altar and the distillery. Tears need altar power, so they come after the altar.
 - `the_deep_void:lavendite_shard` can't be obtained. The ore drops `the_deep_void:lavendite`.
 - The Blood Altar needs only one of its prerequisites on purpose.
+
+## Quests from the mods' guidebooks (0.3.59)
+
+Every mod's in-game guidebook was compared with the quest book. Where a mod's features or late game had no quest, one was added. Where the guidebook and this pack's recipes disagree on the order, the recipes win.
+
+- 132 new quests: 37 for Botania and its addons, 28 for Witchery, 17 for Neo Vitae, 39 for Thaumaturge and its addons, 11 for The Philosopher's Stone. Existing ids, tasks, rewards and positions did not change.
+- Prerequisites come from the recipes, the machines that run them and the research they need, then a trace of every item from raw materials. The full trace needs about two minutes in parts.
+- The Witch's Owl now follows Mutating Sprig, which is the only source of owls. A Familiar follows Demons Blood. Behind the Mirror follows Brew of Flowing Spirit, and Tarot follows Seer Stone.
+- Death has its own kill advancement, `boss/death`. Guardian of Gaia II and Herrscher of the Void use their mods' advancements.
+- Koboldite ingots have no recipe because hobgoblins trade for them (`hobgoblin_trades`). A recipe search alone reports them as unobtainable.
+- Not given quests: rites from Forsaken Magic that don't exist in game (`sin_ward_*`), and items without any recipe (Herobrine's scythe, servoscrivener, astral monitor).
