@@ -827,3 +827,13 @@ client update (20 times a second) roughly 10 to 25% shorter. Classes: package `p
 - Create Radars: keeps its cleaned debug names. TFMG: looks for used-up oil deposits once a second instead of every tick.
 - Infinity: its cap on the aquifer index is done inline (`PerfTransforms`, bytecode edit after all mixins are applied).
 - Streams Reflowing is about 15% of terrain generation, but its author forbids decompiling it, so leave its code alone.
+
+## Performance, second batch (0.3.49, compat mod 0.1.22)
+Same cloud machine: client update (20 times a second) 5 to 13% shorter, and the parts below fell from about 10% to 5% of the render thread.
+The server gains about 1%, too little to see in tick times.
+- Subtle Effects: runs several effects for each mob, and all of them now share one check of whether it is alive and near (`EntityReach`).
+  Finished effects are cleared in one pass. The first roll for fireflies and spores uses a lighter random source (`Dice`), same odds.
+- Curios: searches by item or plain filter look at the slots directly (`CurioSearch`). The old cache built its key from the item's components
+  as text (90 microseconds a search on five vanilla items, now 0.2), and gave outdated answers for the rest of a tick in which a slot changed.
+- "Is it on fire": asks whether it burns before asking whether it is immune, because Create reads saved data for the second question.
+- Alconautics: skips four of its five size attributes for mobs of normal size.
