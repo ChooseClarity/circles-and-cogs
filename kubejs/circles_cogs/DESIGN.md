@@ -814,3 +814,16 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
 - A result may itself be the next recipe's input (tabulae). The arm takes it at any grade its targets accept, so a filter on the target picks the grade.
 - An arm swapping items resets the altar's work. The altar rechecks its item only every five seconds, so the new item would inherit the old recipe.
 - Hoppers and funnels still pull unfinished items.
+
+## Performance, first batch (0.3.48, compat mod 0.1.21)
+Measured on a cloud machine with the full pack: world update 13 to 16% less processor time and 29% less garbage, new terrain 4 to 9% faster,
+client update (20 times a second) roughly 10 to 25% shorter. Classes: package `perf`, mixins `Perf*`.
+- Biome lookup (`BiomeZoom`): only works out corners that can still win. Same result as the game in 20 million random positions, 3 times faster.
+- Subtle Effects: rolls the odds of spores, pollen and fireflies before the biome and light checks. Same odds. Looks for chests only in blocks
+  that have a block entity.
+- Fzzy Config: reads its conditions without a lock.
+- Atmosphere: goes straight to the world's weather while there is no local weather.
+- Blazing Hot: keeps its list of lava-like fluids. Witchery: skips the mirror check while nobody is stuck in one.
+- Create Radars: keeps its cleaned debug names. TFMG: looks for used-up oil deposits once a second instead of every tick.
+- Infinity: its cap on the aquifer index is done inline (`PerfTransforms`, bytecode edit after all mixins are applied).
+- Streams Reflowing is about 15% of terrain generation, but its author forbids decompiling it, so leave its code alone.
