@@ -905,3 +905,13 @@ Rules that catch recipes out:
   the result isn't turned back.
 - Elven portal (`ElvenTradeOrderMixin`): the same 4 second wait.
 - Seven nuggets make a truss, nine an ingot. For the first truss put in exactly seven.
+
+## Performance: starting sounds without waiting (0.3.55, compat mod 0.1.28)
+- The game waited, on its drawing thread, for the sound thread to hand out a slot for each new sound. Sound Physics traces echoes on that
+  same thread, so every new sound waited for the echoes of the ones before it: 4.5 s of every minute in Sophie's base, the largest part of
+  the longer frame in each game tick.
+- `SoundHandover` gives out the handle at once and fills in the slot on the sound thread, ahead of anything the handle is told to do. Echoes
+  are unchanged. The game still waits when fewer than 16 slots are free, when 64 sounds are waiting, and for streamed sounds (music).
+- Sound Physics took the last sound the game started to be the one it traces. Handles now carry their own name and category.
+- In one session with 60 test sounds a second: 2.2 and 1.1 ms per sound the old way, 0.16 and 0.06 the new way. All sounds started,
+  on average no later than before. `SoundHandover.enabled = false` gives the old waiting back for comparing.
