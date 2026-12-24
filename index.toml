@@ -115,7 +115,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/lang/en_us.json"
-hash = "f83834ac9b2897b59bf7d7ee4ebcef03e8420f99c85531019b6ed723237ba48a"
+hash = "bc7c32dbb0e91ca7a5e5f20480c208aebc5b92143e3f16ea45196d606363537f"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/ponder/alloy.nbt"
@@ -871,7 +871,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "8a1a8681e6b39875b5e097300da8b3f39420ddcd567f705209e7c150671dca7d"
+hash = "24700a6ea55987bf2294f292a2933e28e3c80d24c0b7e5cb8e652d7011a76a65"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1239,7 +1239,7 @@ hash = "2a3b410d60d65232957c53864d605254c4331fd3062e8002c91b59c454895763"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/hordes_by_finale.js"
-hash = "4241441fdd18da54df0895c04ce4fa8a143a5a8df77d7b0153d17ca808b2b8c5"
+hash = "70631dfe78d26e7e40279ac2ce0826ec8d85b1628e1d728571c1867c34f598c7"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/levitite.js"
@@ -2624,3 +2624,99 @@ metafile = true
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/sunheart.png.mcmeta"
 hash = "efc948bf60ea83693e4aab351e8fba41a2ab67e8784cad3d8c7ec7b5003929b9"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/slot/trophy.png"
+hash = "ce42b2c1884cb1dabbf3dbbeb90ee0d449b97e04b605e51c90eeaf6790c91fed"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/horde_bell.png"
+hash = "de9d0d9dfc76ecb434bb0fda759664c76306ae2093d850ad1e9c5791434bdab9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_banked_coal.png"
+hash = "0fea64a644315ada24340be84adfb596338fae449cdc79eac4b2b9c068203596"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_crimson_votive.png"
+hash = "e6e6beaa2585e2aec14737b155834c1a42f0f87ed463fdcd84f4a3beeb8d2dc1"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_door_ajar.png"
+hash = "35050110169bc62176231956b6d14048d5b936461cbb7f08577d553c3ad4fcc9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_fixed_point.png"
+hash = "1420f1e2c6125312f76381208a9cf5a728a89186870b381ad09e8eee608953f6"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_gravekeepers_key.png"
+hash = "6756a0f7abf23416d487985409492bc78b7b6578a52e7011df5090f1d21b7f3e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_heirless_pearl.png"
+hash = "d8458d3c7c586d3e5e60138873d303625a09dd3e1cc2484c4e72b68086bde314"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_huntsmans_horn.png"
+hash = "4de751447fea0d8d2de33dbd55f8c2dabce20a3d9c03fbc2f7789fa27229347e"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_interchangeable_part.png"
+hash = "2698999ffb94b5f0c2fe82b379303ad8438d7f48caed939156d2261a62f84314"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_ninth_part.png"
+hash = "dc0cf47d9fe32ae933a15757d264e6a879cbfcf09a118e7e3071df0ec9ff1cf9"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_punch_card.png"
+hash = "ad53dca95b3a9ebbacb723bf99cae149a117442ed73ba221e315704079366922"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_refused_exchange.png"
+hash = "66a06efbf390d0ffc86aad8494d45a362abddd8f74bd69ea5fbb62977ae73057"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_skimming_ladle.png"
+hash = "e0c923be57acf02cbe35e89a44e22b5d72131798bbb99f603034ddcdc04061a8"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_spare_heart.png"
+hash = "3edd973de43a3d605222cc717ddee8185256a02e57bda89da34c4b7bdab41a4b"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_stolen_payroll.png"
+hash = "c53b5e3822498a87bc1b8b31857845fad59e06429b3c880c8194b83f60df6774"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_thralls_cup.png"
+hash = "d1fa5a8679bb96d8f7e49f18109f2f6c7bf074d487de0b997bf2775ffad220d5"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_valkyries_tether.png"
+hash = "92318d8eb0746c05c2d21d782ddb964a70d3e9c256576d38afcfd37db1686509"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/item/trophy_way_back.png"
+hash = "dfe54529754a742efa436a583613ee73b25d4dbda85284495bcf6e70f90b2bc5"
+
+[[files]]
+file = "kubejs/client_scripts/circles_cogs/trophies_info.js"
+hash = "a446330aa4cdc854578a9f145335f76b23347447286bcc93b945123f548a0e06"
+
+[[files]]
+file = "kubejs/data/circles_cogs/curios/entities/trophy.json"
+hash = "5d1f4f83a70f0702b4f0c79548949ec7992ed99c1bc575e97e40ba4a13efb7a9"
+
+[[files]]
+file = "kubejs/data/circles_cogs/curios/slots/trophy.json"
+hash = "7c91456854a49ee7e6ac20155a5262277a7ad988c8db1e2602b532748e3ebe00"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/trophies.js"
+hash = "72658ad41776bf5971073b5c7d78e418f9177e7f279439b95ee9fcb67ea6247a"
+
+[[files]]
+file = "kubejs/startup_scripts/circles_cogs/trophies.js"
+hash = "339363fd4e61b8d6e815fa7404b7b6a84bf14a0c80d8f2f11bdb35d73091c4e7"

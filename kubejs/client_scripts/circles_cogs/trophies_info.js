@@ -1,0 +1,22 @@
+// Circles & Cogs - horde trophies in JEI
+RecipeViewerEvents.addInformation('item', event => {
+  let worn = 'Goes in a trophy slot. '
+  event.add('kubejs:trophy_banked_coal', [worn + "Flames go out as soon as you step out of them, and magma and campfires don't burn you. Lava does."])
+  event.add('kubejs:trophy_punch_card', [worn + 'You mine 40% faster at night in the Overworld.'])
+  event.add('kubejs:trophy_valkyries_tether', [worn + 'Falling into the void puts you back on the last ground you stood on. Two minutes between saves.'])
+  event.add('kubejs:trophy_crimson_votive', [worn + 'Sleeping through the night clears all your temporary warp and one point of normal warp.'])
+  event.add('kubejs:trophy_huntsmans_horn', ['Every hostile creature within 48 blocks glows through walls for 20 seconds. 45 seconds between calls.'])
+  event.add('kubejs:trophy_gravekeepers_key', ['Takes you to the place you last died, in any dimension. Ten minutes between uses.'])
+  event.add('kubejs:trophy_refused_exchange', [worn + 'A killing blow takes all your experience levels instead, if you have 30 or more.'])
+  event.add('kubejs:trophy_skimming_ladle', [worn + 'Harmful effects last half as long.'])
+  event.add('kubejs:trophy_fixed_point', [worn + "Hits and explosions don't push you, and soul sand doesn't slow you."])
+  event.add('kubejs:trophy_ninth_part', [worn + 'Every ninth melee hit you land does triple damage.'])
+  event.add('kubejs:trophy_interchangeable_part', [worn + 'Your armor and whatever you hold regain one durability every four seconds.'])
+  event.add('kubejs:trophy_thralls_cup', [worn + 'Each hostile creature you kill heals one heart.'])
+  event.add('kubejs:trophy_spare_heart', [worn + 'Three more hearts.'])
+  event.add('kubejs:trophy_stolen_payroll', [worn + 'Villagers treat you as the hero of their village: lower prices, and gifts.'])
+  event.add('kubejs:trophy_way_back', ['You wake up in your own bed. Ten minutes between uses.'])
+  event.add('kubejs:trophy_heirless_pearl', ["An ender pearl that is never used up, and landing doesn't hurt."])
+  event.add('kubejs:trophy_door_ajar', [worn + 'You reach three blocks further, and hit from one and a half blocks further.'])
+  event.add('kubejs:horde_bell', ["Rung at night in the Overworld, it calls a horde whose quest you've finished but whose trophy nobody has won. The bell isn't used up."])
+})

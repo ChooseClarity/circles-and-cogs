@@ -1,0 +1,1 @@
+{"order": 20, "size": 2, "icon": "circles_cogs:slot/trophy", "drop_rule": "ALWAYS_KEEP", "validators": ["curios:tag"]}
