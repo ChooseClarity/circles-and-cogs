@@ -947,3 +947,12 @@ Every mod's in-game guidebook was compared with the quest book. Where a mod's fe
 ## Art for the next landmarks (0.3.60, compat mod 0.1.29)
 - Every quest of size 2.4 and up now has its own picture, plus four bosses added in 0.3.59 (Herrscher of the Void, Death, Guardian of Gaia II, Horned Huntsman).
 - Places are drawn as a view through a diamond, because their quests are diamonds. New quests of size 2.4 and up need a picture too (`art2.py`, then `apply_art.py`).
+
+## Second guidebook pass (0.3.61)
+
+A closer look at the mods that 0.3.59 only skimmed: Biomancy, the Deep Void, the Aether, the Create addons, farming, horses and Fundamentum.
+
+- 40 new quests: 19 for the Deep Void, 8 for the Aether, 6 for Biomancy, 3 for horses, 2 for Create gear, 2 for farming. Existing ids, tasks, rewards and positions did not change. Fundamentum's only item already had its quest.
+- The Decomposer now follows Flesh Plunderer. The decomposer needs fangs and glands, which only drop to a plunderer (item id `biomancy:despoil_sickle`), and the plunderer is made in the hellfire forge. No quest said so before.
+- Bone crawler chitin has no recipe or loot table. A hatched crawler drops it when it has been fed enough bones, which only exists in the mod's code.
+- Aether armor and treasure quests ask for random chest loot from the dungeons, so they can take more than one dungeon.

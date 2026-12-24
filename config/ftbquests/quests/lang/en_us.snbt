@@ -3247,4 +3247,124 @@
 	quest.1EB0E8DD1B801B06.title: "&dTransmutation Tablet"
 	quest.1EB0E8DD1B801B06.quest_subtitle: "The whole table, folded"
 	quest.1EB0E8DD1B801B06.quest_desc: ["The tablet is a transmutation table you can use from anywhere."]
+	quest.1F5C7CEB4BC112F1.title: "&cFlesh Plunderer"
+	quest.1F5C7CEB4BC112F1.quest_subtitle: "Waste not"
+	quest.1F5C7CEB4BC112F1.quest_desc: ["Mobs you kill with this in hand also drop their fangs, glands, and claws, if they have any. Wolves and cats have fangs, and most animals have glands. It wears out quickly."]
+	quest.187C8A64905FEA3A.title: "&eRide or Die"
+	quest.187C8A64905FEA3A.quest_subtitle: "It would take an arrow for you"
+	quest.187C8A64905FEA3A.quest_desc: ["Bond grows while you stay near your horse, and brushing helps. Every breed has an ability of its own, which gets stronger at 40 bond and again at 100. A dead horse can be summoned back for 10 levels and 20 bond, but its gear stays where it died."]
+	quest.188C32E639513931.title: "&eSecond Chance"
+	quest.188C32E639513931.quest_subtitle: "And sometimes it does"
+	quest.188C32E639513931.quest_desc: ["At 100 bond, an Andalusian takes a killing blow for its rider and survives on one heart. Andalusians live in meadows, cherry groves, and flower forests."]
+	quest.111D32742531E6A4.title: "&dCavalry"
+	quest.111D32742531E6A4.quest_subtitle: "Mind the paintwork"
+	quest.111D32742531E6A4.quest_desc: ["A horse at full gallop hits whatever it runs into. War horses hit hardest and never panic, and horse armor adds to the damage."]
+	quest.1BF26BAD9E51709E.title: "&cSentry Boots"
+	quest.1BF26BAD9E51709E.quest_subtitle: "Look before you leap, or don't"
+	quest.1BF26BAD9E51709E.quest_desc: ["These boots stop all fall damage. They can be in any bronze dungeon's treasure chest."]
+	quest.15938AC94841B660.title: "&cValkyrie Armor"
+	quest.15938AC94841B660.quest_subtitle: "Borrowed wings"
+	quest.15938AC94841B660.quest_desc: ["A full set lets you fly for a short time. The pieces are in silver dungeons."]
+	quest.1588300CE7CB3AC5.title: "&dRegeneration Stone"
+	quest.1588300CE7CB3AC5.quest_subtitle: "Feeling better already"
+	quest.1588300CE7CB3AC5.quest_desc: ["The stone heals you while you wear it, and a second one adds to it. It's silver dungeon treasure."]
+	quest.1AFD8FA29CFFC08B.title: "&dInvisibility Cloak"
+	quest.1AFD8FA29CFFC08B.quest_subtitle: "Nobody home"
+	quest.1AFD8FA29CFFC08B.quest_desc: ["Mobs can't see you in this cloak, so they don't attack. It's silver dungeon treasure."]
+	quest.11A13B1CA963604D.title: "&cPhoenix Armor"
+	quest.11A13B1CA963604D.quest_subtitle: "Do not get wet"
+	quest.11A13B1CA963604D.quest_desc: ["A full set makes you fireproof and lets you swim in lava. Water turns it into obsidian armor for good."]
+	quest.10BD23141332946D.title: "&eLife Shard"
+	quest.10BD23141332946D.quest_subtitle: "Heart of gold"
+	quest.10BD23141332946D.quest_desc: ["Each shard adds a heart to your health for good. They're rare, and only gold dungeons have them."]
+	quest.136345513539AAE3.title: "&dIce Pendant"
+	quest.136345513539AAE3.quest_subtitle: "Cold feet"
+	quest.136345513539AAE3.quest_desc: ["Water and lava freeze under you while you wear it. A freezer makes it from a zanite or golden pendant, and burns icestone."]
+	quest.1EBFE506ECD4A869.title: "&dGolden Parachute"
+	quest.1EBFE506ECD4A869.quest_subtitle: "Twenty second thoughts"
+	quest.1EBFE506ECD4A869.quest_desc: ["A parachute opens by itself when you fall off an island. This one lasts 20 falls. The altar turns cold aerclouds golden."]
+	quest.191E39AFB86CC509.title: "&dAbsorption Stimulant"
+	quest.191E39AFB86CC509.quest_subtitle: "Padding"
+	quest.191E39AFB86CC509.quest_desc: ["Each dose adds absorption hearts on top of the last one, up to a limit."]
+	quest.1E628B83869DBC80.title: "&dBreeding Stimulant"
+	quest.1E628B83869DBC80.quest_subtitle: "Side effects may include cows"
+	quest.1E628B83869DBC80.quest_desc: ["An injected animal can breed again and again for a short time. Some of the young come out mutated."]
+	quest.1BE16D1B39A2B4AF.title: "&dAging and Rejuvenation"
+	quest.1BE16D1B39A2B4AF.quest_subtitle: "Forever young, or not"
+	quest.1BE16D1B39A2B4AF.quest_desc: ["One serum makes young mobs grow up, and the other turns adults back into babies."]
+	quest.17F68279FDCAD216.title: "&6Biometric Membrane"
+	quest.17F68279FDCAD216.quest_subtitle: "Guest list"
+	quest.17F68279FDCAD216.quest_desc: ["This membrane only lets through what its essence came from. It can be a kind of mob or one single creature, such as you."]
+	quest.1BE67DEAFEA3D7B3.title: "&dFleshkin Chest"
+	quest.1BE67DEAFEA3D7B3.quest_subtitle: "It knows your hands"
+	quest.1BE67DEAFEA3D7B3.quest_desc: ["The chest opens for its owner and bites anyone else. Explosions don't hurt it."]
+	quest.1C042EDB2B60721C.title: "&cBloodstone Armor"
+	quest.1C042EDB2B60721C.quest_subtitle: "Take, don't mend"
+	quest.1C042EDB2B60721C.quest_desc: ["The armor steals health from whatever you hit. You don't heal naturally while you wear it."]
+	quest.1EC9E1EDFF81F7EF.title: "&cAll-Seeing Armor"
+	quest.1EC9E1EDFF81F7EF.quest_subtitle: "Look who's looking"
+	quest.1EC9E1EDFF81F7EF.quest_desc: ["Whatever targets you starts to glow. The armor ability key makes you dash."]
+	quest.10A7E90EF5A8C308.title: "&cBismuth-Netherite Armor"
+	quest.10A7E90EF5A8C308.quest_subtitle: "Every color of armor"
+	quest.10A7E90EF5A8C308.quest_desc: ["Experience orbs heal you while you wear it."]
+	quest.1149CECB8C589B25.title: "&cOnyx Flare Gun"
+	quest.1149CECB8C589B25.quest_subtitle: "Fire at will, or on it"
+	quest.1149CECB8C589B25.quest_desc: ["It fires the flares in your off hand. A voidrium flare shows nearby ores, and a bright flare weakens the Stalker."]
+	quest.1342D26415CC5CB8.title: "&cPlague Doctor"
+	quest.1342D26415CC5CB8.quest_subtitle: "House calls"
+	quest.1342D26415CC5CB8.quest_desc: ["Enemies near you that are rotting, poisoned, or withering catch the plague as well, and you slowly heal around them. The armor can save you from death, which costs durability."]
+	quest.1D6CDE0B6F3E6351.title: "&cGunslinger"
+	quest.1D6CDE0B6F3E6351.quest_subtitle: "Shoot first"
+	quest.1D6CDE0B6F3E6351.quest_desc: ["Guns hit 20% harder and cost less to reload. The ability gives your guns no cooldown for a while and aims them for you."]
+	quest.1407E3543E3AE365.title: "&cEndless Quiver"
+	quest.1407E3543E3AE365.quest_subtitle: "It's quivers all the way down"
+	quest.1407E3543E3AE365.quest_desc: ["It never runs out of ordinary arrows."]
+	quest.196C0ABDCEE056DC.title: "&dMending Stone"
+	quest.196C0ABDCEE056DC.quest_subtitle: "A stone's throw from new"
+	quest.196C0ABDCEE056DC.quest_desc: ["It spends your experience to repair your armor and whatever is in your hands."]
+	quest.1A4BA3944771B6D4.title: "&dVoid Mirror"
+	quest.1A4BA3944771B6D4.quest_subtitle: "There and back"
+	quest.1A4BA3944771B6D4.quest_desc: ["The mirror takes you to the Deep Void from any other dimension, and from there to the Overworld."]
+	quest.14105C1577BDF514.title: "&6Anchored Pendant"
+	quest.14105C1577BDF514.quest_subtitle: "Leave a light on"
+	quest.14105C1577BDF514.quest_desc: ["Use a void pendant on a void core, and the pendant takes you to that core."]
+	quest.1B469F93D2AD753A.title: "&6Void Effigy"
+	quest.1B469F93D2AD753A.quest_subtitle: "Friends in low places"
+	quest.1B469F93D2AD753A.quest_desc: ["A powered effigy blesses every player nearby. The blessing stops fall damage and keeps the Stalker away."]
+	quest.1F219ADC7625836C.title: "&cSoul Wings"
+	quest.1F219ADC7625836C.quest_subtitle: "Somebody else's soul, usually"
+	quest.1F219ADC7625836C.quest_desc: ["The wings fly on the armor ability key, and climb while you sneak. They also stop fall damage."]
+	quest.1E42FE3AF5A7A207.title: "&cVoid Cloak"
+	quest.1E42FE3AF5A7A207.quest_subtitle: "Walls are a suggestion"
+	quest.1E42FE3AF5A7A207.quest_desc: ["The armor ability key lets you walk through walls for seven seconds."]
+	quest.1B4F1463EA2850DC.title: "&cGrim Scythe"
+	quest.1B4F1463EA2850DC.quest_subtitle: "Reap what you didn't sow"
+	quest.1B4F1463EA2850DC.quest_desc: ["Each hit also hurts everything around the target. After five reaped souls, the scythe releases one huge slash."]
+	quest.10BC497AA403E226.title: "&cThe Rest of the Sentient Set"
+	quest.10BC497AA403E226.quest_subtitle: "It's learning"
+	quest.10BC497AA403E226.quest_desc: ["A full set doubles what each adaptation gives you."]
+	quest.18554DBCE651D15C.title: "&dBone Crawler"
+	quest.18554DBCE651D15C.quest_subtitle: "Who's a good bug?"
+	quest.18554DBCE651D15C.quest_desc: ["Hatching enzyme opens the egg. Feed the young crawler bones, and it sheds chitin as it grows."]
+	quest.183D9950CAEA412E.title: "&cBone Crawler Armor"
+	quest.183D9950CAEA412E.quest_subtitle: "Dressed by a friend"
+	quest.183D9950CAEA412E.quest_desc: ["The armor ability key gives you slow falling. A grim gem upgrades the set."]
+	quest.16CC5D3374E62AB3.title: "&6Glutton Block"
+	quest.16CC5D3374E62AB3.quest_subtitle: "Always room for dessert"
+	quest.16CC5D3374E62AB3.quest_desc: ["The block eats food, soil, and minerals, and spits out random materials. Better food gives better ones. Hoppers can feed it."]
+	quest.10EBFF08C38449CE.title: "&6Voidrium Glass"
+	quest.10EBFF08C38449CE.quest_subtitle: "Look, don't touch"
+	quest.10EBFF08C38449CE.quest_desc: ["On top of a beacon in the open, it stops other players from breaking blocks nearby."]
+	quest.164D280553044717.title: "&cExoskeleton"
+	quest.164D280553044717.quest_subtitle: "Some assembly worn"
+	quest.164D280553044717.quest_desc: ["The brass exoskeleton makes you mine faster and hit harder, as long as it has fuel and water."]
+	quest.1261D4DBA1F4EA20.title: "&dExtendo Grip"
+	quest.1261D4DBA1F4EA20.quest_subtitle: "Within reach"
+	quest.1261D4DBA1F4EA20.quest_desc: ["Hold it in your off hand to reach further, or hold one in each hand to reach further still. A worn backtank powers it and saves its durability."]
+	quest.15B2DC103A991428.title: "&6Mechanical Insolator"
+	quest.15B2DC103A991428.quest_subtitle: "Sunshine, bottled"
+	quest.15B2DC103A991428.quest_desc: ["It multiplies crops, flowers, and saplings without any soil. Most only need water, and trees need liquid compost."]
+	quest.1C212B2DFEE443C5.title: "&6Roost"
+	quest.1C212B2DFEE443C5.quest_subtitle: "Rent is due in eggs"
+	quest.1C212B2DFEE443C5.quest_desc: ["A roost holds one bird, which lays on its own. Feeding it makes the next egg come sooner."]
 }
