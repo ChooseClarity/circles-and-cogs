@@ -871,7 +871,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "40dfa70262767686ed10ba5e982e14d7090e4c18cec19cd504f24620ab2d21ab"
+hash = "51c209c6abd86cba2ac55ae386c769c3b1ffc2c462347a39c5f3be742ad08d18"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -2834,5 +2834,5 @@ file = "kubejs/server_scripts/circles_cogs/dead_ends.js"
 hash = "12fcb6f57c1c68d608d8eb3900b8cd292d4295cd0cf0118c208432d6ba9a27b0"
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.24.jar"
-hash = "a4b896be44e7fb26fe25a9c1f72995aa8d13f7263c266cc9b28aca914511b0ef"
+file = "mods/circles_cogs_compat-0.1.25.jar"
+hash = "b361b6158cd0a980670e08b0fcc491467a11dc10837d69de39f0b00b55c62e28"

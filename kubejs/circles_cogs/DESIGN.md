@@ -853,3 +853,14 @@ Every quest item was traced from raw materials through the loaded recipes, drops
 - Molten brass and neon tubes asked for more fluid than a basin holds (1,000 mB for each fluid).
 - Two quests asked for items without a recipe: the potato crate (now Farmer's Delight's) and the propulsion wing (now the copycat wing).
 - Run on a test server: elven trade, track, hexwrought mixing, thaumic mechanism with warded spouts, biodiesel piped into a Task Screen.
+
+## Performance, third batch (0.3.52, compat mod 0.1.25)
+- Entity Culling's own thread used about 13% of a core all the time, more than the whole client update, and 95% of it went to tracing rays
+  to things that were hidden and still are. `HiddenMemo` skips a check while neither the thing nor the camera moved enough to matter, for
+  5 ticks at most; everything is checked again when a block changes within 12 blocks. Now about a third (6.3 to 2.2 ms per tick, standing,
+  walking and sprinting). About 1 in 5,000 skipped checks would have shown something, a quarter of a second earlier at most.
+  A faster ray walk gave the same answers but only 20% more, so it was left out.
+- Ambient particles: looks up biomes only if one within reach has drifting particles (`QuietBiomes`). Half of that pass was biome lookups.
+- Particles in open air skip the search for blocks to bump into (`OpenAir`).
+- Sophisticated Backpacks asked each mob twice a tick for backpack data and made an empty tag for the answer. Sable made a chunk table for
+  every move of every entity. Both gone: about 11% less garbage from the world update, tick times unchanged.
