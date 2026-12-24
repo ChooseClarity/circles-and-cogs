@@ -5692,7 +5692,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "cratedelight:potato_crate"
+						id: "farmersdelight:potato_crate"
 					}
 					count: 1L
 					id: "4B53FDE0D78A85A1"
@@ -19611,7 +19611,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "createpropulsion:wing"
+						id: "createpropulsion:copycat_wing"
 					}
 					count: 4L
 					id: "5C01D7862611E2DC"

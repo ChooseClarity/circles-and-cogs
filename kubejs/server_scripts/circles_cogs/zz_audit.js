@@ -379,6 +379,13 @@ let WRAPS = [
 
 // recipes that must exist
 let EXISTS = [
+  'circles_cogs:dead_ends/envy_shard',
+  'circles_cogs:dead_ends/lust_shard',
+  'circles_cogs:dead_ends/gluttony_shard',
+  'circles_cogs:dead_ends/sloth_shard',
+  'circles_cogs:dead_ends/pride_shard',
+  'circles_cogs:dead_ends/greed_shard',
+  'circles_cogs:dead_ends/bound_djinni',
   'circles_cogs:ov/foundry/melt/raw_iron',
   'circles_cogs:ov/foundry/melt/crushed_iron',
   'circles_cogs:ov/foundry/melt/ore_iron',

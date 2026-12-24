@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "9f96c0a80382de296b7518dc99a9c22270a0770e032cce594fff7c8a390496f3"
+hash = "4dae6dc84ff3cd5074a584ec0c9413f1ae14dbe175bd4703ed2e9d4456acfd8e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -42,7 +42,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "0c5d0ac23c00517959cfa97f43e09816071e1c9d9a40d61610f6a69f11962efd"
+hash = "c9bac76bb51930147c5506adf898a768275d226a2ba62cdcf06d1000d9a27e7d"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -871,7 +871,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "abb7c7ba7e48ca725307def7a88177f7a5e4d01ff055cf1c9d8fa0173654935d"
+hash = "40dfa70262767686ed10ba5e982e14d7090e4c18cec19cd504f24620ab2d21ab"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1271,7 +1271,7 @@ hash = "551084230f9da55dd4f96e24d06ba6044d39f7ffb0ecaa9b037e2894f79415cd"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_handmade.js"
-hash = "8de43c5959404e599132fdc49251679ff11a2b081ddb805dd17682dfbd6f903b"
+hash = "4872ba22ab4292e3f32f71dd551fd74b567c1c270db5274ae2d875ba161610b5"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_kitchen.js"
@@ -1295,7 +1295,7 @@ hash = "b19e0654324229b7f24009b4ff8fdf59e4308d5f75273f287ffaec33c643a7cd"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/tier1_gates.js"
-hash = "9235612ae4440b779127c8e67e29a7a32195669148f6bf4bec2dcf83ac6baee1"
+hash = "b00229ea080957e26b43b95b9f050c24dde59bc8f87c8193372172b9f41f413a"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/tier2_gates.js"
@@ -1323,7 +1323,7 @@ hash = "3098ef5a4be0b39bb5a11d857a9965afc53a9c3b89aab6c01eb6a0d1927a2fb2"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zz_audit.js"
-hash = "ceec0ccddebaa073853811cd26d98a20603910b7cc4e0db1c774120428d84a2c"
+hash = "17b7969a060cf580fe4086db4446768409a128e7e5d8361afdb685616752564d"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
@@ -1652,10 +1652,6 @@ metafile = true
 file = "mods/chunky-pregenerator-forge.pw.toml"
 hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
-
-[[files]]
-file = "mods/circles_cogs_compat-0.1.23.jar"
-hash = "d2ce5dac3e2ea01f8f0a1348d3d41706727d0f68a8825dce40c04f6b4237e8f7"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
@@ -2824,3 +2820,19 @@ hash = "41411dc160ce6ec9e3ecc24e49566b1f4aaf0698f411c97635a8ea43453d875b"
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/art/witchs_cauldron.png"
 hash = "2be87afa7b49e5d051713572f0a0f93c7ecec3d8141773348b9732416dbaa5c1"
+
+[[files]]
+file = "kubejs/data/circles_cogs/fundamentum/relics/avatar_of_corruption.json"
+hash = "234da9725f61f307de1ecbb2fc4082a87baaae591cb62a4429bdf83b1c62e312"
+
+[[files]]
+file = "kubejs/data/circles_cogs/fundamentum/relics/crimson_king.json"
+hash = "1ec2294b52ba0daf3b05101d55f9759eed43fb213a79dbfd5c6e84c010d3ad06"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/dead_ends.js"
+hash = "12fcb6f57c1c68d608d8eb3900b8cd292d4295cd0cf0118c208432d6ba9a27b0"
+
+[[files]]
+file = "mods/circles_cogs_compat-0.1.24.jar"
+hash = "a4b896be44e7fb26fe25a9c1f72995aa8d13f7263c266cc9b28aca914511b0ef"

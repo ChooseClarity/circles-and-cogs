@@ -1185,17 +1185,17 @@
 	quest.51603CA167F9CB8E.quest_subtitle: "It grew"
 	quest.51603CA167F9CB8E.quest_desc: ["[\"\", {\"text\": \"Oil, \"}, {\"text\": \"steel\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Steel is iron and coal mixed in a superheated basin.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6BF850A721AEF147\"}}, {\"text\": \", circuits, and a grid to run them on. The factory is as big as you let it be.\"}]"]
 	quest.1108F2237291E2D2.quest_subtitle: "Handle angrily"
-	quest.1108F2237291E2D2.quest_desc: ["Sin shards drop from mobs killed in the Nether. Which one you get depends on the mob."]
+	quest.1108F2237291E2D2.quest_desc: ["Wrath shards drop from Nether fighters you kill yourself. The other sins drop as crystals, and each comes from a different act."]
 	quest.05EA0504427E2B30.quest_subtitle: "Count to ten"
 	quest.05EA0504427E2B30.quest_desc: ["Rings made from sin shards each give one strength, at a cost."]
 	quest.08C33EB887203F76.quest_subtitle: "Green-eyed"
-	quest.08C33EB887203F76.quest_desc: ["[\"\", {\"text\": \"This \"}, {\"text\": \"focus\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A focus decides what your wand casts.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"12A5ABDF4000D169\"}}, {\"text\": \" takes what the target is holding.\"}]"]
+	quest.08C33EB887203F76.quest_desc: ["[\"\", {\"text\": \"This \"}, {\"text\": \"focus\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A focus decides what your wand casts.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"12A5ABDF4000D169\"}}, {\"text\": \" halves the cost of Echo, Echo of Envy, and Siphon, and lets a spell use each of them one extra time.\"}]"]
 	quest.3F660809374DD7C0.quest_subtitle: "Whatever you need"
-	quest.3F660809374DD7C0.quest_desc: ["It becomes a pickaxe, an axe, or a shovel, depending on what you hit."]
+	quest.3F660809374DD7C0.quest_desc: ["It holds three separate sets of enchantments. Sneaking and using it switches between them, for five durability."]
 	quest.7563E73409C25A63.quest_subtitle: "Contractually obliged"
 	quest.7563E73409C25A63.quest_desc: ["A djinni bound to a wrath cage collects the drops of whatever the cage spawns."]
 	quest.613E9B331F05F922.quest_subtitle: "Dinner and a duel"
-	quest.613E9B331F05F922.quest_desc: ["It strikes fast and heals you with what it takes."]
+	quest.613E9B331F05F922.quest_desc: ["It strikes fast. A player hit by it loses a quarter of their Anima, and can't use the rest for a minute."]
 	quest.1104A6F4A1AEB950.quest_subtitle: "Thaumium's cousin"
 	quest.1104A6F4A1AEB950.quest_desc: ["[\"\", {\"text\": \"Thauminite is stronger than \"}, {\"text\": \"thaumium\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Thaumium is iron infused with magic.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6E965047E59FF2D7\"}}, {\"text\": \", and it's cast like any other metal.\"}]"]
 	quest.2F65687700EE60E8.quest_subtitle: "Plant one, get ten"
@@ -1219,7 +1219,7 @@
 	quest.70FB88239EDF6944.quest_subtitle: "Regicide"
 	quest.70FB88239EDF6944.quest_desc: ["He fights in stages, and his guards come back."]
 	quest.40895ADBC4CF38D7.quest_subtitle: "Enchant what you want"
-	quest.40895ADBC4CF38D7.quest_desc: ["[\"\", {\"text\": \"You choose the enchantments, and pay in \"}, {\"text\": \"vis\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The arcane workbench crafts with vis, which it drains from the aura of the chunk it stands in.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"26A5E895006AC5D2\"}}, {\"text\": \". The pillars around it decide how strong they can be.\"}]"]
+	quest.40895ADBC4CF38D7.quest_desc: ["[\"\", {\"text\": \"You choose the enchantments, and pay in \"}, {\"text\": \"vis\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The arcane workbench crafts with vis, which it drains from the aura of the chunk it stands in.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"26A5E895006AC5D2\"}}, {\"text\": \". It only works with six pillars around it, and adds enchantment levels one at a time.\"}]"]
 	quest.6A0875A2BEB81622.quest_subtitle: "Longer arms"
 	quest.6A0875A2BEB81622.quest_desc: ["A transvector interface lets machines reach a block somewhere else. The connector sets which block."]
 	quest.41130A86C555BC25.quest_subtitle: "Blood of the gods"
@@ -1241,11 +1241,12 @@
 	quest.00207AD4A4CCBD9D.quest_subtitle: "An apple a day"
 	quest.00207AD4A4CCBD9D.quest_desc: ["A golden apple that also cures what ails you."]
 	quest.6FF00E1F28E3E831.quest_subtitle: "It got worse"
-	quest.6FF00E1F28E3E831.quest_desc: ["The avatar comes when taint has had a place to itself for too long."]
+	quest.6FF00E1F28E3E831.quest_desc: ["The avatar never comes on its own. A fully charged coalescence matrix summons it, and only a flux rift nearby can charge one."]
 	quest.3AF0E76B239CB25F.quest_subtitle: "Eau de something"
 	quest.3AF0E76B239CB25F.quest_desc: ["[\"\", {\"text\": \"Scents\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" are pressed from flowers and herbs. Burning one gives its effect to everyone nearby.\"}]"]
 	quest.00AF190A1B1C3A37.quest_subtitle: "Rock solid"
 	quest.00AF190A1B1C3A37.quest_desc: ["One core steadies an altar twice as well as a candle does."]
+	quest.2650F1B4F05CAAB9.title: "&cBoss Relic"
 	quest.2650F1B4F05CAAB9.quest_subtitle: "Look who I met"
 	quest.2650F1B4F05CAAB9.quest_desc: ["A relic stand displays a boss you've beaten. A redstone signal stops it turning."]
 	quest.41F790B65CCA323B.quest_subtitle: "Bang"
@@ -1471,7 +1472,7 @@
 	quest.0F1D66D93FE61CA6.quest_subtitle: "Slurp"
 	quest.0F1D66D93FE61CA6.quest_desc: ["A thirsty tank drinks fluid that touches it, one source block at a time."]
 	quest.426F0B2FA4E9A497.quest_subtitle: "I'm watching you"
-	quest.426F0B2FA4E9A497.quest_desc: ["An overseer watches the mobs in range and gives a signal when they do what you're looking for."]
+	quest.426F0B2FA4E9A497.quest_desc: ["An overseer watches the golems linked to it, and sends an idle one to any golem workbench in range that has work waiting."]
 	quest.60977F826832A82D.quest_subtitle: "Bolt-on brains"
 	quest.60977F826832A82D.quest_desc: ["[\"\", {\"text\": \"Upgrades let a \"}, {\"text\": \"golem\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Golemancy builds golems, workers that follow orders.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"68368C0D429061D0\"}}, {\"text\": \"'s workbench hold more patterns, work faster, or craft by itself.\"}]"]
 	quest.3B2B869B0C8F47A6.quest_subtitle: "Order in"
@@ -1517,7 +1518,7 @@
 	quest.714A720FE2B3C62C.quest_subtitle: "Spin until separate"
 	quest.714A720FE2B3C62C.quest_desc: ["[\"\", {\"text\": \"Compound\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" \"}, {\"text\": \"aspects\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Everything is made of aspects, such as fire, metal, or life.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"44EBF7AF44F17122\"}}, {\"text\": \" are built from simpler ones. A centrifuge breaks them down, one step at a time, and you don't choose which half you get.\"}]"]
 	quest.3F72C9D9B2BEFA60.quest_subtitle: "Black and very hungry"
-	quest.3F72C9D9B2BEFA60.quest_desc: ["[\"\", {\"text\": \"Void metal\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Void metal repairs itself and weakens what it hits.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4054BBA3585DA356\"}}, {\"text\": \" makes the fastest smeltery that still fits in one block.\"}]"]
+	quest.3F72C9D9B2BEFA60.quest_desc: ["[\"\", {\"text\": \"Void metal\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Void metal repairs itself and weakens what it hits.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4054BBA3585DA356\"}}, {\"text\": \" makes the smeltery that wastes the least essentia. A thaumium one burns faster.\"}]"]
 	quest.313DED37718D986F.quest_subtitle: "Three blocks, no mercy"
 	quest.313DED37718D986F.quest_desc: ["[\"\", {\"text\": \"The advanced furnace is larger than a smeltery and much faster. It runs on \"}, {\"text\": \"vis\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The arcane workbench crafts with vis, which it drains from the aura of the chunk it stands in.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"26A5E895006AC5D2\"}}, {\"text\": \" as well as fuel.\"}]"]
 	quest.015EC576BC64E118.quest_subtitle: "Room for all of it"
@@ -1679,7 +1680,7 @@
 	quest.6221B0398D69ADF9.quest_subtitle: "Still going"
 	quest.6221B0398D69ADF9.quest_desc: ["[\"\", {\"text\": \"Distilling\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" boils a drink and catches the strong part. The still is several blocks tall and needs heat below.\"}]"]
 	quest.0A2517694E37072A.quest_subtitle: "Bathtub not included"
-	quest.0A2517694E37072A.quest_desc: ["Distilled fruit wine is moonshine. It doubles as something you can set on fire."]
+	quest.0A2517694E37072A.quest_desc: ["Moonshine is distilled from fruit mash. It doubles as something you can set on fire."]
 	quest.56975CCC9C8910E4.quest_subtitle: "Hop to it"
 	quest.56975CCC9C8910E4.quest_desc: ["Hops give beer its strength. They climb whatever they grow beside."]
 	quest.19F1CC4F9007FD5B.quest_subtitle: "Dry humor"
@@ -1723,7 +1724,7 @@
 	quest.3F3E762E56EB450C.quest_subtitle: "Buying in bulk"
 	quest.3F3E762E56EB450C.quest_desc: ["A trading depot trades with villagers by belt. They only work during the day."]
 	quest.74C20EF638A90865.quest_subtitle: "No refunds"
-	quest.74C20EF638A90865.quest_desc: ["A trading depot can pack what it buys straight into packages."]
+	quest.74C20EF638A90865.quest_desc: ["A trading depot can pack what it buys straight into packages. This quest takes 64 emeralds earned by a single depot."]
 	quest.6B4C6D11CF42E220.quest_subtitle: "All fired up"
 	quest.6B4C6D11CF42E220.quest_desc: ["The kiln fires clay and sets the color."]
 	quest.20BBF631AF139E16.quest_subtitle: "Going potty"
@@ -1799,7 +1800,7 @@
 	quest.32AE395E23AFD70B.quest_subtitle: "Timing is everything"
 	quest.32AE395E23AFD70B.quest_desc: ["[\"\", {\"text\": \"An impact \"}, {\"text\": \"fuze\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Shells need a fuze, and do their damage when it goes off.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"5F11BF0E9ECB09A4\"}}, {\"text\": \" goes off when it hits, most of the time. A timed fuze goes off when you tell it to.\"}]"]
 	quest.64803F77859A5D8A.quest_subtitle: "Smart enough"
-	quest.64803F77859A5D8A.quest_desc: ["[\"\", {\"text\": \"A proximity \"}, {\"text\": \"fuze\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Shells need a fuze, and do their damage when it goes off.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"5F11BF0E9ECB09A4\"}}, {\"text\": \" goes off close to a target. An inertia fuze goes off after it has broken through something.\"}]"]
+	quest.64803F77859A5D8A.quest_desc: ["[\"\", {\"text\": \"A proximity \"}, {\"text\": \"fuze\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Shells need a fuze, and do their damage when it goes off.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"5F11BF0E9ECB09A4\"}}, {\"text\": \" goes off close to a target. An inertia fuze goes off on impact, even when the shell only glances off.\"}]"]
 	quest.5F3AE03807CB25F6.quest_subtitle: "Quantity over quality"
 	quest.5F3AE03807CB25F6.quest_desc: ["Autocannons fire small rounds quickly, and are fed by belt or by hand. They don't break walls."]
 	quest.4ACA1D431A96DC3C.quest_subtitle: "Next"
@@ -1895,7 +1896,7 @@
 	quest.6BB27F208A94059B.quest_subtitle: "A bigger you"
 	quest.6BB27F208A94059B.quest_desc: ["[\"\", {\"text\": \"Larger orbs hold a larger \"}, {\"text\": \"Anima\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A blood orb ties you to your own store of life essence, called your Anima.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"476670CECBF672F2\"}}, {\"text\": \". Each needs a higher altar \"}, {\"text\": \"tier\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Runes placed around a blood altar raise its tier.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6FCE239442871446\"}}, {\"text\": \".\"}]"]
 	quest.75A502EF2B67EB65.quest_subtitle: "A drop of someone"
-	quest.75A502EF2B67EB65.quest_desc: ["[\"\", {\"text\": \"Blood shards drop from mobs killed with a bound blade. Higher altar \"}, {\"text\": \"tiers\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Runes placed around a blood altar raise its tier.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6FCE239442871446\"}}, {\"text\": \" are built with them.\"}]"]
+	quest.75A502EF2B67EB65.quest_desc: ["[\"\", {\"text\": \"Blood shards are made in the athanor, from strong tau and life essence. Higher altar \"}, {\"text\": \"tiers\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Runes placed around a blood altar raise its tier.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6FCE239442871446\"}}, {\"text\": \" are built with them.\"}]"]
 	quest.56749E534428A3CC.quest_subtitle: "Deep pockets"
 	quest.56749E534428A3CC.quest_desc: ["[\"\", {\"text\": \"The Dominus orb holds more \"}, {\"text\": \"life essence\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The Ara Vitae runs on life essence, and for now the only source is you.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0D5C673247AC09D0\"}}, {\"text\": \" than any ritual asks for at once.\"}]"]
 	quest.12BDAC434E19FBFE.quest_subtitle: "Slates of the realm"
@@ -1985,7 +1986,7 @@
 	quest.4CEC7ADBDBC58B19.quest_subtitle: "This may sting"
 	quest.4CEC7ADBDBC58B19.quest_desc: ["Serums do nothing in the vial. The injector puts them into you, or into something else."]
 	quest.0BB07BC91B32D111.quest_subtitle: "Side effects may vary"
-	quest.0BB07BC91B32D111.quest_desc: ["One serum makes things larger, one makes them smaller, and the cleansing serum removes every effect, good or bad."]
+	quest.0BB07BC91B32D111.quest_desc: ["The enlargement and shrinking serums only work on slimes, magma cubes, and flesh blobs. The cleansing serum removes every effect, good or bad."]
 	quest.1089547920387A14.quest_subtitle: "Sleep is optional"
 	quest.1089547920387A14.quest_desc: ["Frenzy makes you hit harder and faster, with withdrawal afterwards. The insomnia cure keeps phantoms off you."]
 	quest.699BA7020A2F4754.quest_subtitle: "Grow up"
@@ -2065,7 +2066,7 @@
 	quest.7E65B699F17D86A2.quest_subtitle: "Judge it by its cover"
 	quest.7E65B699F17D86A2.quest_desc: ["A written book thrown into a Nether portal opens a door to a new dimension. The words inside decide which one."]
 	quest.45DBB2DB2086EE3B.quest_subtitle: "Any door will do"
-	quest.45DBB2DB2086EE3B.quest_desc: ["This key opens a random dimension."]
+	quest.45DBB2DB2086EE3B.quest_desc: ["An amethyst shard thrown into an infinity portal becomes a key that opens the same dimension again."]
 	quest.03F59104E8E3A12F.quest_subtitle: "Bottled weather"
 	quest.03F59104E8E3A12F.quest_desc: ["The bottle picks up a biome and puts it down somewhere else."]
 	quest.7B1846C87ED139F0.quest_subtitle: "Checkmate"
@@ -2221,7 +2222,7 @@
 	quest.511352EAC66F2B10.quest_subtitle: "Hammer time"
 	quest.511352EAC66F2B10.quest_desc: ["It does an anvil's work, and never says that something is too expensive."]
 	quest.7066D40DBCB6DF38.quest_subtitle: "Let them have it too"
-	quest.7066D40DBCB6DF38.quest_desc: ["Super enchanting goes past the normal maximum level. It needs hyper experience, made with the cake."]
+	quest.7066D40DBCB6DF38.quest_desc: ["Super enchanting goes past the normal maximum level. The enchanter burns a cake o' enchanting for it, and only takes super templates. Those are pressed from super experience, which a block of experience can become when lightning strikes it."]
 	quest.71AA5C85C05DF2B1.quest_subtitle: "Copy that"
 	quest.71AA5C85C05DF2B1.quest_desc: ["The printer copies books, name tags, and enchanted books onto blank ones."]
 	quest.7A7F144D088DD0B7.quest_subtitle: "A glowing review"
@@ -2263,7 +2264,7 @@
 	quest.5158090917AE7E37.quest_subtitle: "Smells like antlers"
 	quest.5158090917AE7E37.quest_desc: ["[\"\", {\"text\": \"Oak and dark oak give the Exhale of the Horned One. The witch's altar and most \"}, {\"text\": \"distilling\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Distilling boils a drink and catches the strong part.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6221B0398D69ADF9\"}}, {\"text\": \" need it.\"}]"]
 	quest.625E5C01ECC605D7.quest_subtitle: "Do not drink"
-	quest.625E5C01ECC605D7.quest_desc: ["[\"\", {\"text\": \"Foul \"}, {\"text\": \"fume\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Each kind of sapling or log gives a different fume.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4D62634E3163C88D\"}}, {\"text\": \" and wood ash distill into oil of vitriol, with phantom vapor on the side. Stronger brews start here.\"}]"]
+	quest.625E5C01ECC605D7.quest_desc: ["[\"\", {\"text\": \"Foul \"}, {\"text\": \"fume\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Each kind of sapling or log gives a different fume.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4D62634E3163C88D\"}}, {\"text\": \" and wood ash distill into oil of vitriol, with gypsum on the side. Stronger brews start here.\"}]"]
 	quest.7E7A2D1CAF0CF749.quest_subtitle: "Bottled coincidence"
 	quest.7E7A2D1CAF0CF749.quest_desc: ["[\"\", {\"text\": \"A drop of luck goes into \"}, {\"text\": \"poppets\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A poppet takes harm in place of the person it's bound to.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"04CB3FEF409783FB\"}}, {\"text\": \" and the stronger \"}, {\"text\": \"infusions\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Infusion changes an item on the center pedestal, using the items around it and essentia from nearby jars.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6EA312692806736D\"}}, {\"text\": \".\"}]"]
 	quest.4256E9AB688A321D.quest_subtitle: "Vintage"
@@ -2325,7 +2326,7 @@
 	quest.1FBF14938029FB73.quest_subtitle: "Wake up, all of it"
 	quest.1FBF14938029FB73.quest_desc: ["[\"\", {\"text\": \"This \"}, {\"text\": \"rite\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A rite is a circle of chalk with a golden glyph in the middle.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3D1D4D4B2533327C\"}}, {\"text\": \" lets you walk out of the Spirit World as a ghost, away from your sleeping body. Time runs out, and then you go back.\"}]"]
 	quest.52D2EF0615C255FB.quest_subtitle: "Read the fine print"
-	quest.52D2EF0615C255FB.quest_desc: ["Vampires and werewolves each have nine levels, and every level adds a power and a weakness. Neither is easy to undo."]
+	quest.52D2EF0615C255FB.quest_desc: ["Vampires and werewolves each have ten levels, with new powers and new weaknesses along the way. Neither is easy to undo."]
 	quest.3B9102A0F26E6159.quest_subtitle: "Who's a good boy"
 	quest.3B9102A0F26E6159.quest_desc: ["Werewolves level up by bringing offerings to this altar and finishing the trials it sets."]
 	quest.2311E1348AF1E8FB.quest_subtitle: "Mind the stains"
@@ -2337,7 +2338,7 @@
 	quest.2D67E7050AC4919A.quest_subtitle: "The wells are yours"
 	quest.2D67E7050AC4919A.quest_desc: ["[\"\", {\"text\": \"An altar with strong modifiers, brews of your own, every chalk, and a \"}, {\"text\": \"poppet\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A poppet takes harm in place of the person it's bound to.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"04CB3FEF409783FB\"}}, {\"text\": \" for each bad day. The craft has little left to teach you.\"}]"]
 	quest.5EE2ECB9C9F783E5.quest_subtitle: "Mana, without the aim"
-	quest.5EE2ECB9C9F783E5.quest_desc: ["[\"\", {\"text\": \"Sparks\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" pass \"}, {\"text\": \"mana\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The endoflame is a generating flower, which means it makes mana.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7ACDE44D282168CF\"}}, {\"text\": \" between pools and machines, through walls and without \"}, {\"text\": \"spreaders\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Mana travels in bursts from a spreader to wherever it's aimed.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4C3977A2CDFBA923\"}}, {\"text\": \". The \"}, {\"text\": \"terrestrial plate\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The terrestrial plate fuses three infused items into terrasteel.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"31D0DA3E9EE51093\"}}, {\"text\": \" only takes mana this way.\"}]"]
+	quest.5EE2ECB9C9F783E5.quest_desc: ["[\"\", {\"text\": \"Sparks\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" pass \"}, {\"text\": \"mana\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The endoflame is a generating flower, which means it makes mana.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7ACDE44D282168CF\"}}, {\"text\": \" between pools and machines, through walls and without \"}, {\"text\": \"spreaders\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Mana travels in bursts from a spreader to wherever it's aimed.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4C3977A2CDFBA923\"}}, {\"text\": \".\"}]"]
 	quest.4885F08543088E3B.quest_subtitle: "Terraforming, slowly"
 	quest.4885F08543088E3B.quest_desc: ["[\"\", {\"text\": \"This rod makes dirt out of \"}, {\"text\": \"mana\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The endoflame is a generating flower, which means it makes mana.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7ACDE44D282168CF\"}}, {\"text\": \".\"}]"]
 	quest.335FD3973183388B.quest_subtitle: "Flip for more time"
@@ -2387,7 +2388,7 @@
 	quest.2A8AF21AD7C13058.quest_subtitle: "Don't smelt it yet"
 	quest.2A8AF21AD7C13058.quest_desc: ["A furnace turns raw ore into six nuggets here, not an ingot. Set some raw ore aside, because a better way opens up soon."]
 	quest.3D0B6CAB13C8BC5E.quest_subtitle: "Measure twice"
-	quest.3D0B6CAB13C8BC5E.quest_desc: ["The saw cuts logs into more planks than a crafting table does, and into parts the crafting table can't make."]
+	quest.3D0B6CAB13C8BC5E.quest_desc: ["The saw cuts logs straight into stairs, slabs, and fences. Stairs take less wood than crafting them."]
 	quest.6C8537DFFCE1DDCC.quest_subtitle: "Measure once"
 	quest.6C8537DFFCE1DDCC.quest_desc: ["Slabs, stairs, and walls cost less stone at a stonecutter. Several clay molds are cut here too."]
 	quest.7AD0CA84C0169FFF.quest_subtitle: "The gray stuff"
@@ -2635,7 +2636,7 @@
 	quest.7E9C41A8AB144B36.quest_subtitle: "It wants to leave"
 	quest.7E9C41A8AB144B36.quest_desc: ["[\"\", {\"text\": \"Gravitite floats upward when it's mined, so it's gone if there's nothing above it. \"}, {\"text\": \"Mixing\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A mixer over a basin mixes its contents.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2AF705C8CE368639\"}}, {\"text\": \" the ore with ambrosium enchants it without an altar.\"}]"]
 	quest.63DF4F5873C565C6.quest_subtitle: "Up you go"
-	quest.63DF4F5873C565C6.quest_desc: ["A gravitite sword throws what it hits into the air. The armor slows your fall."]
+	quest.63DF4F5873C565C6.quest_desc: ["A gravitite sword throws what it hits into the air. The full set of armor jumps much higher and takes no fall damage."]
 	quest.5A6F17B83024FDC0.quest_subtitle: "She plays fair"
 	quest.5A6F17B83024FDC0.quest_desc: ["Win medals from the valkyries in the silver dungeon to earn a fight with their queen. She throws lightning you can hit back."]
 	quest.1B61AD02932585F6.quest_subtitle: "Please wipe your feet"
@@ -2723,7 +2724,7 @@
 	quest.1012B2860CD36506.quest_subtitle: "Everything you've got"
 	quest.1012B2860CD36506.quest_desc: ["Forty million is what a reactor and strong magnets are for. A steam generator would take most of a day."]
 	quest.5AC5DE464DC395DA.quest_subtitle: "The last shortcut"
-	quest.5AC5DE464DC395DA.quest_desc: ["[\"\", {\"text\": \"Void metal\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Void metal repairs itself and weakens what it hits.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4054BBA3585DA356\"}}, {\"text\": \", \"}, {\"text\": \"steel\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Steel is iron and coal mixed in a superheated basin.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6BF850A721AEF147\"}}, {\"text\": \", and iron can be \"}, {\"text\": \"melted\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Raw ore mixed in a heated basin melts into 120 mB of metal.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0CE3E2DD15E57612\"}}, {\"text\": \" together in one \"}, {\"text\": \"superheated\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A blaze burner fed a blaze cake becomes superheated for a while.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3DFD1512400741C3\"}}, {\"text\": \" basin.\"}]"]
+	quest.5AC5DE464DC395DA.quest_desc: ["[\"\", {\"text\": \"A nugget of \"}, {\"text\": \"void metal\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Void metal repairs itself and weakens what it hits.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4054BBA3585DA356\"}}, {\"text\": \" lets seven iron ingots and some coal make ten ingots of molten \"}, {\"text\": \"steel\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Steel is iron and coal mixed in a superheated basin.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6BF850A721AEF147\"}}, {\"text\": \" in a \"}, {\"text\": \"superheated\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A blaze burner fed a blaze cake becomes superheated for a while.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3DFD1512400741C3\"}}, {\"text\": \" basin.\"}]"]
 	quest.5F70866C357E9477.quest_subtitle: "As strong as they get"
 	quest.5F70866C357E9477.quest_desc: ["[\"\", {\"text\": \"Netherite magnets are the strongest. One ring of them needs more \"}, {\"text\": \"stress\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Every machine adds stress, and more at higher RPM.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"15AD4BF3790E1D9D\"}}, {\"text\": \" than most boilers can supply.\"}]"]
 	quest.60FE03ACB91A6C8D.quest_subtitle: "Turn out your pockets"
@@ -2737,13 +2738,13 @@
 	quest.52DB42D49DA29CB2.quest_subtitle: "One of those, forever"
 	quest.52DB42D49DA29CB2.quest_desc: ["[\"\", {\"text\": \"A condenser turns whatever you put in it into copies of one item, at equal \"}, {\"text\": \"EMC\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Every material you've learned has a price in EMC.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"090E1A110B1C5AD5\"}}, {\"text\": \".\"}]"]
 	quest.6BFA4706BFD67EED.quest_subtitle: "It weighs nothing"
-	quest.6BFA4706BFD67EED.quest_desc: ["Dark matter is made from aeternalis fuel and a diamond. Its tools never wear out."]
+	quest.6BFA4706BFD67EED.quest_desc: ["Dark matter is made from aeternalis fuel and a block of diamond. Its tools never wear out."]
 	quest.63F482883F37BF0B.quest_subtitle: "Unbreakable, unfair"
 	quest.63F482883F37BF0B.quest_desc: ["Dark matter tools can be charged to affect a larger area."]
 	quest.3E4F53AFDB809C7D.quest_subtitle: "Bird, simulated"
 	quest.3E4F53AFDB809C7D.quest_desc: ["[\"\", {\"text\": \"The gale lets you fly, and pushes mobs and arrows away. It uses \"}, {\"text\": \"EMC\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Every material you've learned has a price in EMC.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"090E1A110B1C5AD5\"}}, {\"text\": \" while you're in the air.\"}]"]
 	quest.13361D41DB117732.quest_subtitle: "Redder, denser"
-	quest.13361D41DB117732.quest_desc: ["Red matter is made from dark matter and mobius fuel. The gem armor starts here."]
+	quest.13361D41DB117732.quest_desc: ["Red matter is made from dark matter and aeternalis fuel. The gem armor starts here."]
 	quest.45BF0A4FB413BDEE.quest_subtitle: "Glue for matter"
 	quest.45BF0A4FB413BDEE.quest_desc: ["Covalence dust repairs damaged items in a crafting grid. Each grade works on better materials."]
 	quest.6A115926E1CE4630.quest_subtitle: "Very big box"
@@ -2793,7 +2794,7 @@
 	quest.2E61475F658CFF60.quest_subtitle: "It grows on trees"
 	quest.2E61475F658CFF60.quest_desc: ["[\"\", {\"text\": \"Logs burned in the witch's oven leave wood ash, and foul \"}, {\"text\": \"fume\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Each kind of sapling or log gives a different fume.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"4D62634E3163C88D\"}}, {\"text\": \" about half the time. Without a jar in the oven, there is no fume.\"}]"]
 	quest.20192F6648713BFF.quest_subtitle: "International shipping"
-	quest.20192F6648713BFF.quest_desc: ["[\"\", {\"text\": \"Copper circuits and \"}, {\"text\": \"mana\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The endoflame is a generating flower, which means it makes mana.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7ACDE44D282168CF\"}}, {\"text\": \" pearls go through the portal as dropped items, and so does what comes back. Each pearl takes 6,000 mana.\"}]"]
+	quest.20192F6648713BFF.quest_desc: ["[\"\", {\"text\": \"Copper circuits and \"}, {\"text\": \"mana\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The endoflame is a generating flower, which means it makes mana.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7ACDE44D282168CF\"}}, {\"text\": \" pearls go through the portal as dropped items, and so does what comes back. Each pearl takes 6,000 mana, and one that goes in without a circuit turns into pixie dust.\"}]"]
 	quest.1EEB0D5DDD3E8881.quest_subtitle: "High in iron"
 	quest.1EEB0D5DDD3E8881.quest_desc: ["[\"\", {\"text\": \"The altar holds one ingot at a time and takes 2,000 \"}, {\"text\": \"life essence\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The Ara Vitae runs on life essence, and for now the only source is you.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"0D5C673247AC09D0\"}}, {\"text\": \" for each. A hopper under it pulls the \"}, {\"text\": \"steel\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Steel is iron and coal mixed in a superheated basin.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6BF850A721AEF147\"}}, {\"text\": \" straight back out, but a mechanical arm waits for the finished ingot.\"}]"]
 	quest.19C974989243F4C2.quest_subtitle: "Runs on salad"

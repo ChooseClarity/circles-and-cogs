@@ -842,3 +842,14 @@ The server gains about 1%, too little to see in tick times.
 - The 26 quests of size 2.8 and up have their own 48x48 pictures in `textures/quests/art/`, set as quest icons (`ftbquests:custom_icon`), so they show on
   the graph, on FTB Quests' page, in search and in notices. Drawn by script in the style of the item icons; rebuilding the quest page needs them applied again.
 - The graph keeps all pictures in one texture (`GraphArt.makePictures`), so they cost one draw call. They fill the quest's shape, and are darker while it is locked.
+
+## Progression check (0.3.51, compat mod 0.1.24)
+Every quest item was traced from raw materials through the loaded recipes, drops and research; quest text was compared with recipes and mod code.
+- The elven portal makes the first trade it can pay for, in no useful order. A mana pearl alone makes pixie dust, so elven circuits could never be made.
+  `ElvenTradeOrderMixin` puts trades with more ingredients first. A pearl that waits four ticks without a circuit still becomes pixie dust.
+- `dead_ends.js`: sin shards from vice crystals (the sin foci need a real shard and only wrath shards drop) and an infusion for the bound djinni
+  (its only recipe was an Occultism ritual).
+- Fundamentum relics exist only through data files, so `data/circles_cogs/fundamentum/relics/` adds the Crimson King and the Avatar of Corruption.
+- Molten brass and neon tubes asked for more fluid than a basin holds (1,000 mB for each fluid).
+- Two quests asked for items without a recipe: the potato crate (now Farmer's Delight's) and the propulsion wing (now the copycat wing).
+- Run on a test server: elven trade, track, hexwrought mixing, thaumic mechanism with warded spouts, biodiesel piped into a Task Screen.
