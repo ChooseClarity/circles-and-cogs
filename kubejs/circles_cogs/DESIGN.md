@@ -892,3 +892,16 @@ Rules that catch recipes out:
 - Witch's cauldron: one of each item, thrown in order. Rites: 16 stacks, and the longest matching list wins.
 - Distillery 2 inputs, spinning wheel 4 stacks, hellfire forge 4, alchemy table 6, cooking pot 6, bio-forge 5 kinds, runic altar and apothecary 16.
 - Tested in the game's code, not by hand: research gates, altar power and essentia supply were not part of this check.
+
+## Machines that pick the wrong recipe (0.3.54, compat mod 0.1.27)
+- A filter needs the item (or a bucket of the fluid) first, so it doesn't count as the way to get the first one.
+- Saw: checked every item on the live machine. One recipe per input still holds, copper ingots match none.
+- Basins (`BasinBiggerRecipeMixin`): 79 mixer and press recipes contain a smaller one, which used to start while the
+  rest was being loaded. Without a filter, the small one now waits until nothing useful has arrived for 4 seconds. It
+  runs without pauses after that, and waits again after a minute without use. It never runs while the bigger recipe is
+  complete and only its output is full.
+- Loading slower than one item per 4 seconds still starts the small recipe.
+- Two recipes that turn a fluid into each other (blood, slime, quicksilver, experience) only use the input tanks, so
+  the result isn't turned back.
+- Elven portal (`ElvenTradeOrderMixin`): the same 4 second wait.
+- Seven nuggets make a truss, nine an ingot. For the first truss put in exactly seven.

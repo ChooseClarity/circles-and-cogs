@@ -871,7 +871,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "5eb5ac5845288ae09d18eb860bbc75a3c1a33e5a7235d04c6b4e2ac6e7c8aea3"
+hash = "a07c93ed38530773dfb965c03e13c9de167a7b7366840473df379e83ba74859d"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -2838,5 +2838,5 @@ file = "kubejs/server_scripts/circles_cogs/zx_mod_recipe_fixes.js"
 hash = "bf69d417da9c4be69382bbb18b24c5dcf9ec7e55f414ae21c940cb9b7731423c"
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.26.jar"
-hash = "f39cab656f0408a7f7271093c70ecfa50a4cc99a1d11092cc734e6e2f0e58a77"
+file = "mods/circles_cogs_compat-0.1.27.jar"
+hash = "7306b02934d60d6a2c88e60f31b1483bceb778528ca508b587f43891b7045fe5"
