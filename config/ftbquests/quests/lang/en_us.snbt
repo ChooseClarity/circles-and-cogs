@@ -2738,13 +2738,13 @@
 	quest.52DB42D49DA29CB2.quest_subtitle: "One of those, forever"
 	quest.52DB42D49DA29CB2.quest_desc: ["[\"\", {\"text\": \"A condenser turns whatever you put in it into copies of one item, at equal \"}, {\"text\": \"EMC\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Every material you've learned has a price in EMC.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"090E1A110B1C5AD5\"}}, {\"text\": \".\"}]"]
 	quest.6BFA4706BFD67EED.quest_subtitle: "It weighs nothing"
-	quest.6BFA4706BFD67EED.quest_desc: ["Dark matter is made from aeternalis fuel and a block of diamond. Its tools never wear out."]
+	quest.6BFA4706BFD67EED.quest_desc: ["Dark matter is a void-laced core infused with aeternalis fuel, void matter, ichorium, and a block of diamond. Its tools never wear out."]
 	quest.63F482883F37BF0B.quest_subtitle: "Unbreakable, unfair"
 	quest.63F482883F37BF0B.quest_desc: ["Dark matter tools can be charged to affect a larger area."]
 	quest.3E4F53AFDB809C7D.quest_subtitle: "Bird, simulated"
 	quest.3E4F53AFDB809C7D.quest_desc: ["[\"\", {\"text\": \"The gale lets you fly, and pushes mobs and arrows away. It uses \"}, {\"text\": \"EMC\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Every material you've learned has a price in EMC.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"090E1A110B1C5AD5\"}}, {\"text\": \" while you're in the air.\"}]"]
 	quest.13361D41DB117732.quest_subtitle: "Redder, denser"
-	quest.13361D41DB117732.quest_desc: ["Red matter is made from dark matter and aeternalis fuel. The gem armor starts here."]
+	quest.13361D41DB117732.quest_desc: ["Red matter is three dark matter fused on a terrestrial plate with aeternalis fuel, orichalcos, a hellforged block, and a demon heart. The gem armor starts here."]
 	quest.45BF0A4FB413BDEE.quest_subtitle: "Glue for matter"
 	quest.45BF0A4FB413BDEE.quest_desc: ["Covalence dust repairs damaged items in a crafting grid. Each grade works on better materials."]
 	quest.6A115926E1CE4630.quest_subtitle: "Very big box"

@@ -156,17 +156,17 @@ Every ProjectE and ProjectExtended item has a pack recipe on another mod's machi
 
 | Machine | Recipes |
 |---|---|
-| create:mechanical_crafting | 32 |
+| create:mechanical_crafting | 33 |
 | thaumaturge:infusion | 27 |
 | witchery:spinning_wheel | 16 |
-| botania:runic_altar | 13 |
+| botania:runic_altar | 14 |
 | thaumaturge:arcane_workbench_shaped | 7 |
 | thaumaturge:crucible | 6 |
 | create:compacting | 5 |
 | create:mixing | 2 |
 | botania:terra_plate | 1 |
 
-Highlights: fuels and covalence dusts in the crucible; dark matter by infusion; red matter on the terrestrial plate; tools, armour and furnaces by mechanical crafters; rings and stones by infusion; collectors, relays and Klein-star merging on the runic altar; alchemical bags on the spinning wheel.
+Since 0.3.67 every recipe is built around the finest thing another mod makes for the same job (see "ProjectE as the pinnacle"). Fuels and covalence dusts in the crucible; dark matter by infusion; red matter on the terrestrial plate; tools, armour and furnaces by mechanical crafters; rings and stones by infusion; collectors, relays and Klein-star merging on the runic altar; alchemical bags on the spinning wheel.
 
 ## Research (Thaumonomicon)
 
@@ -989,3 +989,20 @@ A closer look at the mods that 0.3.59 only skimmed: Biomancy, the Deep Void, the
 ## Art for every dimension quest (0.3.64)
 - Every quest about reaching a dimension has its own picture, whatever its size: The Nightmare, The End, Behind the Mirror, Mirror Depth, The Pit, The Bedrock Dimension, Highway to Hell, The Spirit World and The Multiverse joined the earlier ones.
 - These quests are small, so each picture is one bold shape. New dimension quests need one too (`art2.py`, then `apply_art.py`).
+
+## ProjectE as the pinnacle (0.3.67)
+- Sophie: every ProjectE recipe should fit its place as the pinnacle mod, not only the Philosopher's Stone. The stone's recipe is unchanged and still comes first.
+- Rule: each item absorbs the best thing another mod makes for the same job. The dark matter pickaxe is built around an ichorium pickaxe, the
+  archangel's smite around Failnaught, the black hole band around the Black Hole Talisman, the transmutation table around a cosmic altar.
+  A new ProjectE recipe should follow it.
+- The chain: nuclear fuel makes alchemical coal, a block of it makes two Mobius fuel, a block of that makes two Aeternalis fuel. Dark matter is
+  a void-laced core with four Aeternalis, void matter, ichorium and a block of diamond. Red matter adds orichalcos, a demon heart and a hellforged block.
+- The low, medium and high covalence dusts come from void metal, terrasteel and soul-fused ingots, sixteen at a time.
+- Item ids and most recipe ids are the same as before, so things players own keep working. The first collector and the first condenser moved
+  from `consumers_t5.js` to `projecte.js`: runic altar and mechanical crafters.
+- EMC: ingredients plus essentia, at the usual rates, with no charge for mana, vis or power. The old fuel prices let the stone turn one
+  Aeternalis into four Mobius for a profit. The nine-block steps close that loop.
+- `base_aspects.json`: 16 ProjectE entries follow the new recipes. Some aspects belong to Forsaken Magic (`forsakenmagic:infernus`), and one wrong
+  namespace makes the game drop the whole file, so look for "Could not read data map" in the log after editing it.
+- Research: Covalence and Fuel now asks for nuclear fuel instead of coal. 25 ProjectE quests gained 52 prerequisites.
+- Tested on a full pack server: recipe choice in every machine, all crafter recipes run to the end, every item traced from raw materials, live EMC and aspects.

@@ -17879,8 +17879,8 @@
 			x: -24.063d
 			y: -2.402d
 			size: 1.0d
-			dependencies: ["52BF09D7F88224C3", "6BFA4706BFD67EED"]
-			dep_line_visibility: {"52BF09D7F88224C3": false}
+			dependencies: ["52BF09D7F88224C3", "6BFA4706BFD67EED", "14156849EDE5E97F"]
+			dep_line_visibility: {"52BF09D7F88224C3": false, "14156849EDE5E97F": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34199,7 +34199,8 @@
 			x: -31.880d
 			y: -17.190d
 			size: 2.4d
-			dependencies: ["090E1A110B1C5AD5"]
+			dependencies: ["090E1A110B1C5AD5", "4E988BBE678C8F74", "45BF0A4FB413BDEE"]
+			dep_line_visibility: {"4E988BBE678C8F74": false, "45BF0A4FB413BDEE": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34229,7 +34230,8 @@
 			x: -28.243d
 			y: -18.492d
 			size: 1.35d
-			dependencies: ["090E1A110B1C5AD5"]
+			dependencies: ["090E1A110B1C5AD5", "7E5E78E3F07AAAC7", "1E581E9AA41FF896", "45BF0A4FB413BDEE"]
+			dep_line_visibility: {"7E5E78E3F07AAAC7": false, "1E581E9AA41FF896": false, "45BF0A4FB413BDEE": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34259,7 +34261,8 @@
 			x: -25.497d
 			y: -18.012d
 			size: 1.0d
-			dependencies: ["6A115926E1CE4630", "439575448CF8A4DD"]
+			dependencies: ["6A115926E1CE4630", "439575448CF8A4DD", "15C00B8D211C2BE2", "1935BE51B7EA11CA"]
+			dep_line_visibility: {"15C00B8D211C2BE2": false, "1935BE51B7EA11CA": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34289,7 +34292,7 @@
 			x: -25.766d
 			y: 0.510d
 			size: 1.85d
-			dependencies: ["6EA312692806736D", "090E1A110B1C5AD5"]
+			dependencies: ["6EA312692806736D", "090E1A110B1C5AD5", "1536A37132596883", "45BF0A4FB413BDEE"]
 			dep_line_visibility: {"090E1A110B1C5AD5": false}
 			shape: "hexagon"
 			tasks: [
@@ -34351,8 +34354,8 @@
 			x: -22.656d
 			y: 0.332d
 			size: 1.0d
-			dependencies: ["2D7FAD2A0993E1E8", "745F13139AA6D1C8", "6BFA4706BFD67EED"]
-			dep_line_visibility: {"2D7FAD2A0993E1E8": false, "745F13139AA6D1C8": false}
+			dependencies: ["2D7FAD2A0993E1E8", "745F13139AA6D1C8", "6BFA4706BFD67EED", "1620F4AEF97C522A", "18D9FC421FE2B899", "193190BABE184855", "1E3EE27298DFEF33"]
+			dep_line_visibility: {"2D7FAD2A0993E1E8": false, "745F13139AA6D1C8": false, "1620F4AEF97C522A": false, "18D9FC421FE2B899": false, "193190BABE184855": false, "1E3EE27298DFEF33": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34382,8 +34385,8 @@
 			x: -27.566d
 			y: 1.721d
 			size: 1.0d
-			dependencies: ["6BFA4706BFD67EED", "31D0DA3E9EE51093"]
-			dep_line_visibility: {"31D0DA3E9EE51093": false}
+			dependencies: ["6BFA4706BFD67EED", "31D0DA3E9EE51093", "4C19B1C7B272064D"]
+			dep_line_visibility: {"31D0DA3E9EE51093": false, "4C19B1C7B272064D": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34413,8 +34416,8 @@
 			x: -25.779d
 			y: -4.574d
 			size: 1.5d
-			dependencies: ["3DA289FB7CA67BE3", "090E1A110B1C5AD5"]
-			dep_line_visibility: {"090E1A110B1C5AD5": false}
+			dependencies: ["3DA289FB7CA67BE3", "090E1A110B1C5AD5", "6591171B2957A6D8"]
+			dep_line_visibility: {"090E1A110B1C5AD5": false, "6591171B2957A6D8": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34444,7 +34447,8 @@
 			x: -26.666d
 			y: -7.126d
 			size: 1.0d
-			dependencies: ["45BF0A4FB413BDEE"]
+			dependencies: ["45BF0A4FB413BDEE", "353699C351D17125", "515A6C1FB7E5E7CC"]
+			dep_line_visibility: {"353699C351D17125": false, "515A6C1FB7E5E7CC": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34474,7 +34478,7 @@
 			x: -28.410d
 			y: -5.783d
 			size: 1.0d
-			dependencies: ["45BF0A4FB413BDEE", "6A115926E1CE4630", "7153F756BC237B4C"]
+			dependencies: ["45BF0A4FB413BDEE", "6A115926E1CE4630", "7153F756BC237B4C", "41130A86C555BC25"]
 			dep_line_visibility: {"7153F756BC237B4C": false}
 			shape: "circle"
 			tasks: [
@@ -34505,8 +34509,8 @@
 			x: -25.640d
 			y: -2.060d
 			size: 1.0d
-			dependencies: ["6EA312692806736D", "45BF0A4FB413BDEE"]
-			dep_line_visibility: {"6EA312692806736D": false}
+			dependencies: ["6EA312692806736D", "45BF0A4FB413BDEE", "622088A70DF54052", "515A6C1FB7E5E7CC"]
+			dep_line_visibility: {"6EA312692806736D": false, "622088A70DF54052": false, "515A6C1FB7E5E7CC": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34536,7 +34540,8 @@
 			x: -29.975d
 			y: -20.526d
 			size: 1.0d
-			dependencies: ["439575448CF8A4DD"]
+			dependencies: ["439575448CF8A4DD", "1AB46A36A9962018"]
+			dep_line_visibility: {"1AB46A36A9962018": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34566,8 +34571,8 @@
 			x: -22.166d
 			y: 1.674d
 			size: 1.0d
-			dependencies: ["2D7FAD2A0993E1E8", "745F13139AA6D1C8", "6BFA4706BFD67EED"]
-			dep_line_visibility: {"2D7FAD2A0993E1E8": false, "745F13139AA6D1C8": false}
+			dependencies: ["2D7FAD2A0993E1E8", "745F13139AA6D1C8", "6BFA4706BFD67EED", "3CF60E9DB3FA5B83"]
+			dep_line_visibility: {"2D7FAD2A0993E1E8": false, "745F13139AA6D1C8": false, "3CF60E9DB3FA5B83": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34597,8 +34602,8 @@
 			x: -22.567d
 			y: -1.127d
 			size: 1.0d
-			dependencies: ["2D7FAD2A0993E1E8", "745F13139AA6D1C8", "6BFA4706BFD67EED"]
-			dep_line_visibility: {"2D7FAD2A0993E1E8": false, "745F13139AA6D1C8": false}
+			dependencies: ["2D7FAD2A0993E1E8", "745F13139AA6D1C8", "6BFA4706BFD67EED", "1AB46A36A9962018", "1620F4AEF97C522A", "1A5BC11138728619"]
+			dep_line_visibility: {"2D7FAD2A0993E1E8": false, "745F13139AA6D1C8": false, "1AB46A36A9962018": false, "1620F4AEF97C522A": false, "1A5BC11138728619": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34628,8 +34633,8 @@
 			x: -28.310d
 			y: 3.558d
 			size: 1.0d
-			dependencies: ["52BF09D7F88224C3", "6BFA4706BFD67EED"]
-			dep_line_visibility: {"52BF09D7F88224C3": false}
+			dependencies: ["52BF09D7F88224C3", "6BFA4706BFD67EED", "57536D23208D1CE3", "7E5E78E3F07AAAC7", "3F72C9D9B2BEFA60"]
+			dep_line_visibility: {"52BF09D7F88224C3": false, "57536D23208D1CE3": false, "7E5E78E3F07AAAC7": false, "3F72C9D9B2BEFA60": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -34659,7 +34664,8 @@
 			x: -30.529d
 			y: 1.738d
 			size: 1.0d
-			dependencies: ["13361D41DB117732", "63F482883F37BF0B", "0C72A11D4B9B6AE1", "1199C07A29D38D92"]
+			dependencies: ["13361D41DB117732", "63F482883F37BF0B", "0C72A11D4B9B6AE1", "1199C07A29D38D92", "1620F4AEF97C522A", "3467CEA7C9F08180", "6403265514A0610C"]
+			dep_line_visibility: {"1620F4AEF97C522A": false, "3467CEA7C9F08180": false, "6403265514A0610C": false}
 			shape: "gear"
 			min_width: 300
 			tasks: [
@@ -34695,7 +34701,8 @@
 			x: -31.058d
 			y: 0.276d
 			size: 1.0d
-			dependencies: ["63F482883F37BF0B"]
+			dependencies: ["63F482883F37BF0B", "19D4750EA9E422A5"]
+			dep_line_visibility: {"19D4750EA9E422A5": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -37063,8 +37070,8 @@
 			x: -31.770d
 			y: -10.902d
 			size: 1.4d
-			dependencies: ["13361D41DB117732", "2A7EF10F2D2F9424"]
-			dep_line_visibility: {"13361D41DB117732": false, "2A7EF10F2D2F9424": false}
+			dependencies: ["13361D41DB117732", "2A7EF10F2D2F9424", "13028A789758D606", "16BD70381434B771", "1E4316F3B408FDAE", "16E5F354E0601547"]
+			dep_line_visibility: {"13361D41DB117732": false, "2A7EF10F2D2F9424": false, "13028A789758D606": false, "16BD70381434B771": false, "1E4316F3B408FDAE": false, "16E5F354E0601547": false}
 			shape: "rsquare"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "projecte:collector_mk3" }, count: 1L, id: "1CF75A3195723E7E" }
@@ -37079,8 +37086,8 @@
 			x: -28.032d
 			y: -10.645d
 			size: 1.6d
-			dependencies: ["52DB42D49DA29CB2", "13361D41DB117732"]
-			dep_line_visibility: {"13361D41DB117732": false}
+			dependencies: ["52DB42D49DA29CB2", "13361D41DB117732", "1358CB8439E122FC"]
+			dep_line_visibility: {"13361D41DB117732": false, "1358CB8439E122FC": false}
 			shape: "rsquare"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "projecte:condenser_mk2" }, count: 1L, id: "199B9CC2E5458EE5" }
@@ -37094,7 +37101,8 @@
 			x: -31.140d
 			y: -3.060d
 			size: 1.6d
-			dependencies: ["0C72A11D4B9B6AE1"]
+			dependencies: ["0C72A11D4B9B6AE1", "1536A37132596883", "4C19B1C7B272064D", "130E08BDB995AE98", "1F93B7C64042B458"]
+			dep_line_visibility: {"4C19B1C7B272064D": false, "130E08BDB995AE98": false, "1F93B7C64042B458": false}
 			shape: "circle"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "projecte:klein_star_omega" }, count: 1L, id: "17C4092A69EA7277" }
@@ -37108,7 +37116,8 @@
 			x: -23.814d
 			y: 2.159d
 			size: 1.4d
-			dependencies: ["13361D41DB117732", "2A59C6DF69079796"]
+			dependencies: ["13361D41DB117732", "2A59C6DF69079796", "130E08BDB995AE98"]
+			dep_line_visibility: {"130E08BDB995AE98": false}
 			shape: "rsquare"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "projecte:rm_morning_star" }, count: 1L, id: "1E73527AB062848A" }
@@ -37122,8 +37131,8 @@
 			x: -32.334d
 			y: -1.340d
 			size: 1.6d
-			dependencies: ["13361D41DB117732", "3E4F53AFDB809C7D", "45BF0A4FB413BDEE"]
-			dep_line_visibility: {"3E4F53AFDB809C7D": false}
+			dependencies: ["13361D41DB117732", "3E4F53AFDB809C7D", "45BF0A4FB413BDEE", "6F9E1599213E5597", "16F5349F43FAE269", "130E08BDB995AE98"]
+			dep_line_visibility: {"3E4F53AFDB809C7D": false, "6F9E1599213E5597": false, "16F5349F43FAE269": false, "130E08BDB995AE98": false}
 			shape: "circle"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "projecte:arcana_ring" }, count: 1L, id: "1F9977F6E88AFDFE" }
@@ -37137,7 +37146,8 @@
 			x: -29.766d
 			y: -4.490d
 			size: 1.3d
-			dependencies: ["6BFA4706BFD67EED"]
+			dependencies: ["6BFA4706BFD67EED", "45556F6CC3FF3FDA", "5771878C469DC9A3"]
+			dep_line_visibility: {"45556F6CC3FF3FDA": false, "5771878C469DC9A3": false}
 			shape: "circle"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "projecte:watch_of_flowing_time" }, count: 1L, id: "1FC7022DE3591D4B" }
@@ -37151,7 +37161,8 @@
 			x: -33.066d
 			y: -3.279d
 			size: 1.3d
-			dependencies: ["13361D41DB117732"]
+			dependencies: ["13361D41DB117732", "1A43ECA4552A7392", "10E340AF0FFF4465", "04CB3FEF409783FB"]
+			dep_line_visibility: {"1A43ECA4552A7392": false, "10E340AF0FFF4465": false, "04CB3FEF409783FB": false}
 			shape: "circle"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "projecte:life_stone" }, count: 1L, id: "125ECA973E39A73E" }
@@ -37165,8 +37176,8 @@
 			x: -29.823d
 			y: -11.840d
 			size: 1.4d
-			dependencies: ["6FEEFEB566DDCCE2", "6BFA4706BFD67EED"]
-			dep_line_visibility: {"6BFA4706BFD67EED": false}
+			dependencies: ["6FEEFEB566DDCCE2", "6BFA4706BFD67EED", "16D4A4AA3F2363E7"]
+			dep_line_visibility: {"6BFA4706BFD67EED": false, "16D4A4AA3F2363E7": false}
 			shape: "circle"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "projecte:transmutation_tablet" }, count: 1L, id: "1BE93EA639DFA729" }

@@ -16882,119 +16882,119 @@ offroad:small_tire,Small Tire,2,recipe: offroad:small_tire
 offroad:tire,Tire,5,recipe: offroad:tire
 offroad:wheel_mount,Wheel Mount,406,recipe: offroad:wheel_mount
 patchouli:guide_book,,1024,judgement (rarity fallback)
-projecte:aeternalis_fuel,Aeternalis Fuel,1920,recipe: circles_cogs:projecte/aeternalis_fuel
-projecte:aeternalis_fuel_block,Aeternalis Fuel Block,17280,recipe: circles_cogs:projecte/aeternalis_fuel_block
-projecte:alchemical_chest,Alchemical Chest,9530,recipe: circles_cogs:projecte/alchemical_chest
-projecte:alchemical_coal,Alchemical Coal,384,recipe: circles_cogs:projecte/alchemical_coal
-projecte:alchemical_coal_block,Alchemical Coal Block,3456,recipe: circles_cogs:projecte/alchemical_coal_block
-projecte:arcana_ring,Ring of Arcana,2369707,recipe: circles_cogs:projecte/arcana_ring
-projecte:archangel_smite,Archangel's Smite,185394,recipe: circles_cogs:projecte/archangel_smite
-projecte:black_alchemical_bag,Alchemical Bag (Black),11402,recipe: circles_cogs:projecte/black_alchemical_bag
-projecte:black_hole_band,Black Hole Band,185353,recipe: circles_cogs:projecte/black_hole_band
-projecte:blue_alchemical_bag,Alchemical Bag (Blue),11402,recipe: circles_cogs:projecte/blue_alchemical_bag
-projecte:body_stone,Body Stone,578910,recipe: circles_cogs:projecte/body_stone
-projecte:brown_alchemical_bag,Alchemical Bag (Brown),11402,recipe: circles_cogs:projecte/brown_alchemical_bag
-projecte:catalytic_lens,Catalytic Lens,878472,recipe: circles_cogs:projecte/catalytic_lens
-projecte:collector_mk1,Energy Collector MK1,22685,recipe: projecte:collector_mk1
-projecte:collector_mk2,Energy Collector MK2,124917,recipe: circles_cogs:projecte/collector_mk2
-projecte:collector_mk3,Energy Collector MK3,425269,recipe: circles_cogs:projecte/collector_mk3
-projecte:condenser_mk1,Energy Condenser,47822,recipe: projecte:condenser_mk1
-projecte:condenser_mk2,Energy Condenser MK2,6118350,recipe: circles_cogs:projecte/condenser_mk2
-projecte:cyan_alchemical_bag,Alchemical Bag (Cyan),11402,recipe: pack:pseudo/colour/projecte:cyan_alchemical_bag
-projecte:dark_matter,Dark Matter,90880,recipe: circles_cogs:projecte/dark_matter
-projecte:dark_matter_block,Dark Matter Block,363520,recipe: circles_cogs:projecte/dark_matter_block
-projecte:destruction_catalyst,Destruction Catalyst,7764,recipe: circles_cogs:projecte/destruction_catalyst
-projecte:divining_rod_1,Divining Rod (low),217,recipe: circles_cogs:projecte/divining_rod_1
-projecte:divining_rod_2,Divining Rod (medium),865,recipe: circles_cogs:projecte/divining_rod_2
-projecte:divining_rod_3,Divining Rod (high),5405,recipe: circles_cogs:projecte/divining_rod_3
-projecte:dm_axe,Dark Matter Axe,289024,recipe: circles_cogs:projecte/dm_axe
-projecte:dm_boots,Dark Matter Boots,363520,recipe: circles_cogs:projecte/dm_boots
-projecte:dm_chestplate,Dark Matter Chestplate,727040,recipe: circles_cogs:projecte/dm_chestplate
-projecte:dm_furnace,Dark Matter Furnace,2908168,recipe: circles_cogs:projecte/dm_furnace
-projecte:dm_hammer,Dark Matter Hammer,206336,recipe: circles_cogs:projecte/dm_hammer
-projecte:dm_helmet,Dark Matter Helmet,454400,recipe: circles_cogs:projecte/dm_helmet
-projecte:dm_hoe,Dark Matter Hoe,198144,recipe: circles_cogs:projecte/dm_hoe
-projecte:dm_leggings,Dark Matter Leggings,636160,recipe: circles_cogs:projecte/dm_leggings
-projecte:dm_pedestal,Dark Matter Pedestal,2971200,recipe: circles_cogs:projecte/dm_pedestal
-projecte:dm_pick,Dark Matter Pickaxe,289024,recipe: circles_cogs:projecte/dm_pick
-projecte:dm_shears,Dark Matter Shears,99072,recipe: circles_cogs:projecte/dm_shears
-projecte:dm_shovel,Dark Matter Shovel,107264,recipe: circles_cogs:projecte/dm_shovel
-projecte:dm_sword,Dark Matter Sword,189952,recipe: circles_cogs:projecte/dm_sword
-projecte:evertide_amulet,Evertide Amulet,306424,recipe: circles_cogs:projecte/evertide_amulet
-projecte:gem_boots,Gem Boots,19024642,recipe: circles_cogs:projecte/gem_boots
-projecte:gem_chestplate,Gem Chestplate,20659984,recipe: circles_cogs:projecte/gem_chestplate
-projecte:gem_helmet,Gem Helmet,19556904,recipe: circles_cogs:projecte/gem_helmet
-projecte:gem_leggings,Gem Leggings,19988249,recipe: circles_cogs:projecte/gem_leggings
-projecte:gem_of_eternal_density,Gem of Eternal Density,224128,recipe: circles_cogs:projecte/gem_of_eternal_density
-projecte:gray_alchemical_bag,Alchemical Bag (Gray),11402,recipe: pack:pseudo/colour/projecte:gray_alchemical_bag
-projecte:green_alchemical_bag,Alchemical Bag (Green),11402,recipe: circles_cogs:projecte/green_alchemical_bag
-projecte:harvest_goddess_band,Harvest Goddess Band,185394,recipe: circles_cogs:projecte/harvest_goddess_band
-projecte:high_covalence_dust,High Covalence Dust,544,recipe: circles_cogs:projecte/high_covalence_dust
-projecte:hyperkinetic_lens,Hyperkinetic Lens,232884,recipe: circles_cogs:projecte/hyperkinetic_lens
-projecte:ignition_ring,Ignition Ring,188033,recipe: circles_cogs:projecte/ignition_ring
-projecte:interdiction_torch,Interdiction Torch,26760,recipe: circles_cogs:projecte/interdiction_torch
-projecte:iron_band,Iron Band,2417,recipe: circles_cogs:projecte/iron_band
-projecte:klein_star_drei,Klein Star Drei,261596,recipe: circles_cogs:projecte/klein_star_drei
-projecte:klein_star_ein,Klein Star Ein,16256,recipe: circles_cogs:projecte/klein_star_ein
-projecte:klein_star_omega,Klein Star Omega,16770144,recipe: circles_cogs:projecte/klein_star_omega
-projecte:klein_star_sphere,Klein Star Sphere,4191536,recipe: circles_cogs:projecte/klein_star_sphere
-projecte:klein_star_vier,Klein Star Vier,1047384,recipe: circles_cogs:projecte/klein_star_vier
-projecte:klein_star_zwei,Klein Star Zwei,65274,recipe: circles_cogs:projecte/klein_star_zwei
-projecte:life_stone,Life Stone,1161694,recipe: circles_cogs:projecte/life_stone
-projecte:light_blue_alchemical_bag,Alchemical Bag (Light Blue),11402,recipe: pack:pseudo/colour/projecte:light_blue_alchemical_bag
-projecte:light_gray_alchemical_bag,Alchemical Bag (Light Gray),11402,recipe: circles_cogs:projecte/light_gray_alchemical_bag
-projecte:lime_alchemical_bag,Alchemical Bag (Lime),11402,recipe: pack:pseudo/colour/projecte:lime_alchemical_bag
-projecte:low_covalence_dust,Low Covalence Dust,16,recipe: circles_cogs:projecte/low_covalence_dust
-projecte:magenta_alchemical_bag,Alchemical Bag (Magenta),11402,recipe: pack:pseudo/colour/projecte:magenta_alchemical_bag
-projecte:medium_covalence_dust,Medium Covalence Dust,60,recipe: circles_cogs:projecte/medium_covalence_dust
-projecte:mercurial_eye,Mercurial Eye,298288,recipe: circles_cogs:projecte/mercurial_eye
-projecte:mind_stone,Mind Stone,578759,recipe: circles_cogs:projecte/mind_stone
-projecte:mobius_fuel,Mobius Fuel,896,recipe: circles_cogs:projecte/mobius_fuel
-projecte:mobius_fuel_block,Mobius Fuel Block,8064,recipe: circles_cogs:projecte/mobius_fuel_block
-projecte:nova_cataclysm,Nova Cataclysm,2644,recipe: circles_cogs:projecte/nova_cataclysm
-projecte:nova_catalyst,Nova Catalyst,692,recipe: circles_cogs:projecte/nova_catalyst
-projecte:orange_alchemical_bag,Alchemical Bag (Orange),11402,recipe: circles_cogs:projecte/orange_alchemical_bag
+projecte:aeternalis_fuel,Aeternalis Fuel,15032,recipe: circles_cogs:projecte/aeternalis_fuel
+projecte:aeternalis_fuel_block,Aeternalis Fuel Block,135288,recipe: circles_cogs:projecte/aeternalis_fuel_block
+projecte:alchemical_chest,Alchemical Chest,106597,recipe: circles_cogs:projecte/alchemical_chest
+projecte:alchemical_coal,Alchemical Coal,608,recipe: circles_cogs:projecte/alchemical_coal
+projecte:alchemical_coal_block,Alchemical Coal Block,5472,recipe: circles_cogs:projecte/alchemical_coal_block
+projecte:arcana_ring,Ring of Arcana,6603914,recipe: circles_cogs:projecte/arcana_ring
+projecte:archangel_smite,Archangel's Smite,803474,recipe: circles_cogs:projecte/archangel_smite
+projecte:black_alchemical_bag,Alchemical Bag (Black),167552,recipe: circles_cogs:projecte/black_alchemical_bag
+projecte:black_hole_band,Black Hole Band,655272,recipe: circles_cogs:projecte/black_hole_band
+projecte:blue_alchemical_bag,Alchemical Bag (Blue),167552,recipe: circles_cogs:projecte/blue_alchemical_bag
+projecte:body_stone,Body Stone,1550491,recipe: circles_cogs:projecte/body_stone
+projecte:brown_alchemical_bag,Alchemical Bag (Brown),167552,recipe: circles_cogs:projecte/brown_alchemical_bag
+projecte:catalytic_lens,Catalytic Lens,2433833,recipe: circles_cogs:projecte/catalytic_lens
+projecte:collector_mk1,Energy Collector MK1,81650,recipe: projecte:collector_mk1
+projecte:collector_mk2,Energy Collector MK2,360510,recipe: circles_cogs:projecte/collector_mk2
+projecte:collector_mk3,Energy Collector MK3,1403669,recipe: circles_cogs:projecte/collector_mk3
+projecte:condenser_mk1,Energy Condenser,285949,recipe: projecte:condenser_mk1
+projecte:condenser_mk2,Energy Condenser MK2,16530887,recipe: circles_cogs:projecte/condenser_mk2
+projecte:cyan_alchemical_bag,Alchemical Bag (Cyan),167552,recipe: circles_cogs:projecte/cyan_alchemical_bag
+projecte:dark_matter,Dark Matter,224282,recipe: circles_cogs:projecte/dark_matter
+projecte:dark_matter_block,Dark Matter Block,897128,recipe: circles_cogs:projecte/dark_matter_block
+projecte:destruction_catalyst,Destruction Catalyst,60892,recipe: circles_cogs:projecte/destruction_catalyst
+projecte:divining_rod_1,Divining Rod (low),5126,recipe: circles_cogs:projecte/divining_rod_1
+projecte:divining_rod_2,Divining Rod (medium),30514,recipe: circles_cogs:projecte/divining_rod_2
+projecte:divining_rod_3,Divining Rod (high),54100,recipe: circles_cogs:projecte/divining_rod_3
+projecte:dm_axe,Dark Matter Axe,821698,recipe: circles_cogs:projecte/dm_axe
+projecte:dm_boots,Dark Matter Boots,968292,recipe: circles_cogs:projecte/dm_boots
+projecte:dm_chestplate,Dark Matter Chestplate,1971433,recipe: circles_cogs:projecte/dm_chestplate
+projecte:dm_furnace,Dark Matter Furnace,3692315,recipe: circles_cogs:projecte/dm_furnace
+projecte:dm_hammer,Dark Matter Hammer,620066,recipe: circles_cogs:projecte/dm_hammer
+projecte:dm_helmet,Dark Matter Helmet,1261188,recipe: circles_cogs:projecte/dm_helmet
+projecte:dm_hoe,Dark Matter Hoe,606156,recipe: circles_cogs:projecte/dm_hoe
+projecte:dm_leggings,Dark Matter Leggings,1820131,recipe: circles_cogs:projecte/dm_leggings
+projecte:dm_pedestal,Dark Matter Pedestal,7034993,recipe: circles_cogs:projecte/dm_pedestal
+projecte:dm_pick,Dark Matter Pickaxe,899480,recipe: circles_cogs:projecte/dm_pick
+projecte:dm_shears,Dark Matter Shears,340646,recipe: circles_cogs:projecte/dm_shears
+projecte:dm_shovel,Dark Matter Shovel,442651,recipe: circles_cogs:projecte/dm_shovel
+projecte:dm_sword,Dark Matter Sword,626489,recipe: circles_cogs:projecte/dm_sword
+projecte:evertide_amulet,Evertide Amulet,769204,recipe: circles_cogs:projecte/evertide_amulet
+projecte:gem_boots,Gem Boots,39414679,recipe: circles_cogs:projecte/gem_boots
+projecte:gem_chestplate,Gem Chestplate,43541368,recipe: circles_cogs:projecte/gem_chestplate
+projecte:gem_helmet,Gem Helmet,40547839,recipe: circles_cogs:projecte/gem_helmet
+projecte:gem_leggings,Gem Leggings,41889028,recipe: circles_cogs:projecte/gem_leggings
+projecte:gem_of_eternal_density,Gem of Eternal Density,622070,recipe: circles_cogs:projecte/gem_of_eternal_density
+projecte:gray_alchemical_bag,Alchemical Bag (Gray),167552,recipe: circles_cogs:projecte/gray_alchemical_bag
+projecte:green_alchemical_bag,Alchemical Bag (Green),167552,recipe: circles_cogs:projecte/green_alchemical_bag
+projecte:harvest_goddess_band,Harvest Goddess Band,743755,recipe: circles_cogs:projecte/harvest_goddess_band
+projecte:high_covalence_dust,High Covalence Dust,1921,recipe: circles_cogs:projecte/high_covalence_dust
+projecte:hyperkinetic_lens,Hyperkinetic Lens,554250,recipe: circles_cogs:projecte/hyperkinetic_lens
+projecte:ignition_ring,Ignition Ring,669074,recipe: circles_cogs:projecte/ignition_ring
+projecte:interdiction_torch,Interdiction Torch,26446,recipe: circles_cogs:projecte/interdiction_torch
+projecte:iron_band,Iron Band,161998,recipe: circles_cogs:projecte/iron_band
+projecte:klein_star_drei,Klein Star Drei,476846,recipe: circles_cogs:projecte/klein_star_drei
+projecte:klein_star_ein,Klein Star Ein,23500,recipe: circles_cogs:projecte/klein_star_ein
+projecte:klein_star_omega,Klein Star Omega,32702369,recipe: circles_cogs:projecte/klein_star_omega
+projecte:klein_star_sphere,Klein Star Sphere,8115400,recipe: circles_cogs:projecte/klein_star_sphere
+projecte:klein_star_vier,Klein Star Vier,1985842,recipe: circles_cogs:projecte/klein_star_vier
+projecte:klein_star_zwei,Klein Star Zwei,102672,recipe: circles_cogs:projecte/klein_star_zwei
+projecte:life_stone,Life Stone,3412189,recipe: circles_cogs:projecte/life_stone
+projecte:light_blue_alchemical_bag,Alchemical Bag (Light Blue),167552,recipe: circles_cogs:projecte/light_blue_alchemical_bag
+projecte:light_gray_alchemical_bag,Alchemical Bag (Light Gray),167552,recipe: circles_cogs:projecte/light_gray_alchemical_bag
+projecte:lime_alchemical_bag,Alchemical Bag (Lime),167552,recipe: circles_cogs:projecte/lime_alchemical_bag
+projecte:low_covalence_dust,Low Covalence Dust,303,recipe: circles_cogs:projecte/low_covalence_dust
+projecte:magenta_alchemical_bag,Alchemical Bag (Magenta),167552,recipe: circles_cogs:projecte/magenta_alchemical_bag
+projecte:medium_covalence_dust,Medium Covalence Dust,956,recipe: circles_cogs:projecte/medium_covalence_dust
+projecte:mercurial_eye,Mercurial Eye,899967,recipe: circles_cogs:projecte/mercurial_eye
+projecte:mind_stone,Mind Stone,1558017,recipe: circles_cogs:projecte/mind_stone
+projecte:mobius_fuel,Mobius Fuel,3184,recipe: circles_cogs:projecte/mobius_fuel
+projecte:mobius_fuel_block,Mobius Fuel Block,28656,recipe: circles_cogs:projecte/mobius_fuel_block
+projecte:nova_cataclysm,Nova Cataclysm,17421,recipe: circles_cogs:projecte/nova_cataclysm
+projecte:nova_catalyst,Nova Catalyst,2876,recipe: circles_cogs:projecte/nova_catalyst
+projecte:orange_alchemical_bag,Alchemical Bag (Orange),167552,recipe: circles_cogs:projecte/orange_alchemical_bag
 projecte:philosophers_stone,Philosopher's Stone,388129,recipe: projecte:philosophers_stone
-projecte:pink_alchemical_bag,Alchemical Bag (Pink),11402,recipe: circles_cogs:projecte/pink_alchemical_bag
-projecte:purple_alchemical_bag,Alchemical Bag (Purple),11402,recipe: pack:pseudo/colour/projecte:purple_alchemical_bag
-projecte:red_alchemical_bag,Alchemical Bag (Red),11402,recipe: pack:pseudo/colour/projecte:red_alchemical_bag
-projecte:red_matter,Red Matter,288400,recipe: circles_cogs:projecte/red_matter
-projecte:red_matter_block,Red Matter Block,1153600,recipe: circles_cogs:projecte/red_matter_block
-projecte:relay_mk1,Anti-Matter Relay MK1,74477,recipe: circles_cogs:projecte/relay_mk1
-projecte:relay_mk2,Anti-Matter Relay MK2,166405,recipe: circles_cogs:projecte/relay_mk2
-projecte:relay_mk3,Anti-Matter Relay MK3,456453,recipe: circles_cogs:projecte/relay_mk3
-projecte:repair_talisman,Repair Talisman,2280,recipe: circles_cogs:projecte/repair_talisman
-projecte:rm_axe,Red Matter Axe,1245104,recipe: circles_cogs:projecte/rm_axe
-projecte:rm_boots,Red Matter Boots,1517120,recipe: circles_cogs:projecte/rm_boots
-projecte:rm_chestplate,Red Matter Chestplate,3034240,recipe: circles_cogs:projecte/rm_chestplate
-projecte:rm_furnace,Red Matter Furnace,6368968,recipe: circles_cogs:projecte/rm_furnace
-projecte:rm_hammer,Red Matter Hammer,964896,recipe: circles_cogs:projecte/rm_hammer
-projecte:rm_helmet,Red Matter Helmet,1896400,recipe: circles_cogs:projecte/rm_helmet
-projecte:rm_hoe,Red Matter Hoe,865824,recipe: circles_cogs:projecte/rm_hoe
-projecte:rm_katar,Red Katar,4707152,recipe: circles_cogs:projecte/rm_katar
-projecte:rm_leggings,Red Matter Leggings,2654960,recipe: circles_cogs:projecte/rm_leggings
-projecte:rm_morning_star,Red Morningstar,4426944,recipe: circles_cogs:projecte/rm_morning_star
-projecte:rm_pick,Red Matter Pickaxe,1245104,recipe: circles_cogs:projecte/rm_pick
-projecte:rm_shears,Red Matter Shears,387472,recipe: circles_cogs:projecte/rm_shears
-projecte:rm_shovel,Red Matter Shovel,486544,recipe: circles_cogs:projecte/rm_shovel
-projecte:rm_sword,Red Matter Sword,766752,recipe: circles_cogs:projecte/rm_sword
-projecte:soul_stone,Soul Stone,581120,recipe: circles_cogs:projecte/soul_stone
-projecte:swiftwolf_rending_gale,Swiftwolf's Rending Gale,367281,recipe: circles_cogs:projecte/swiftwolf_rending_gale
+projecte:pink_alchemical_bag,Alchemical Bag (Pink),167552,recipe: circles_cogs:projecte/pink_alchemical_bag
+projecte:purple_alchemical_bag,Alchemical Bag (Purple),167552,recipe: circles_cogs:projecte/purple_alchemical_bag
+projecte:red_alchemical_bag,Alchemical Bag (Red),167552,recipe: circles_cogs:projecte/red_alchemical_bag
+projecte:red_matter,Red Matter,750523,recipe: circles_cogs:projecte/red_matter
+projecte:red_matter_block,Red Matter Block,3002092,recipe: circles_cogs:projecte/red_matter_block
+projecte:relay_mk1,Anti-Matter Relay MK1,76314,recipe: circles_cogs:projecte/relay_mk1
+projecte:relay_mk2,Anti-Matter Relay MK2,348980,recipe: circles_cogs:projecte/relay_mk2
+projecte:relay_mk3,Anti-Matter Relay MK3,1410366,recipe: circles_cogs:projecte/relay_mk3
+projecte:repair_talisman,Repair Talisman,74227,recipe: circles_cogs:projecte/repair_talisman
+projecte:rm_axe,Red Matter Axe,3376007,recipe: circles_cogs:projecte/rm_axe
+projecte:rm_boots,Red Matter Boots,4009613,recipe: circles_cogs:projecte/rm_boots
+projecte:rm_chestplate,Red Matter Chestplate,8014846,recipe: circles_cogs:projecte/rm_chestplate
+projecte:rm_furnace,Red Matter Furnace,12712693,recipe: circles_cogs:projecte/rm_furnace
+projecte:rm_hammer,Red Matter Hammer,2648134,recipe: circles_cogs:projecte/rm_hammer
+projecte:rm_helmet,Red Matter Helmet,5053032,recipe: circles_cogs:projecte/rm_helmet
+projecte:rm_hoe,Red Matter Hoe,2409942,recipe: circles_cogs:projecte/rm_hoe
+projecte:rm_katar,Red Katar,12965394,recipe: circles_cogs:projecte/rm_katar
+projecte:rm_leggings,Red Matter Leggings,7113021,recipe: circles_cogs:projecte/rm_leggings
+projecte:rm_morning_star,Red Morningstar,12306581,recipe: circles_cogs:projecte/rm_morning_star
+projecte:rm_pick,Red Matter Pickaxe,3453789,recipe: circles_cogs:projecte/rm_pick
+projecte:rm_shears,Red Matter Shears,1169627,recipe: circles_cogs:projecte/rm_shears
+projecte:rm_shovel,Red Matter Shovel,1495914,recipe: circles_cogs:projecte/rm_shovel
+projecte:rm_sword,Red Matter Sword,2205993,recipe: circles_cogs:projecte/rm_sword
+projecte:soul_stone,Soul Stone,1578444,recipe: circles_cogs:projecte/soul_stone
+projecte:swiftwolf_rending_gale,Swiftwolf's Rending Gale,1155453,recipe: circles_cogs:projecte/swiftwolf_rending_gale
 projecte:tome,Tome of Knowledge,131072,judgement (rarity fallback)
-projecte:transmutation_table,Transmutation Table,548,recipe: circles_cogs:projecte/transmutation_table
-projecte:transmutation_tablet,Transmutation Tablet,1454974,recipe: circles_cogs:projecte/transmutation_tablet
-projecte:void_ring,Void Ring,988073,recipe: circles_cogs:projecte/void_ring
-projecte:volcanite_amulet,Volcanite Amulet,273874,recipe: circles_cogs:projecte/volcanite_amulet
-projecte:watch_of_flowing_time,Watch of Flowing Time,374976,recipe: circles_cogs:projecte/watch_of_flowing_time
-projecte:white_alchemical_bag,Alchemical Bag (White),11402,recipe: pack:pseudo/colour/projecte:white_alchemical_bag
-projecte:yellow_alchemical_bag,Alchemical Bag (Yellow),11402,recipe: pack:pseudo/colour/projecte:yellow_alchemical_bag
-projecte:zero_ring,Zero Ring,185207,recipe: circles_cogs:projecte/zero_ring
-projectextended:alchemical_barrel,Alchemical Barrel,9522,recipe: circles_cogs:projecte/alchemical_barrel
-projectextended:dark_matter_shield,Dark Matter Shield,140032,recipe: circles_cogs:projecte/dark_matter_shield
-projectextended:dark_matter_trident,Dark Matter Trident,198344,recipe: circles_cogs:projecte/dark_matter_trident
-projectextended:interdiction_lantern,Interdiction Lantern,26796,recipe: circles_cogs:projecte/interdiction_lantern
-projectextended:red_matter_shield,Red Matter Shield,882832,recipe: circles_cogs:projecte/red_matter_shield
-projectextended:red_matter_trident,Red Matter Trident,956904,recipe: circles_cogs:projecte/red_matter_trident
+projecte:transmutation_table,Transmutation Table,233852,recipe: circles_cogs:projecte/transmutation_table
+projecte:transmutation_tablet,Transmutation Tablet,3874412,recipe: circles_cogs:projecte/transmutation_tablet
+projecte:void_ring,Void Ring,2869728,recipe: circles_cogs:projecte/void_ring
+projecte:volcanite_amulet,Volcanite Amulet,709612,recipe: circles_cogs:projecte/volcanite_amulet
+projecte:watch_of_flowing_time,Watch of Flowing Time,934960,recipe: circles_cogs:projecte/watch_of_flowing_time
+projecte:white_alchemical_bag,Alchemical Bag (White),167552,recipe: circles_cogs:projecte/white_alchemical_bag
+projecte:yellow_alchemical_bag,Alchemical Bag (Yellow),167552,recipe: circles_cogs:projecte/yellow_alchemical_bag
+projecte:zero_ring,Zero Ring,639433,recipe: circles_cogs:projecte/zero_ring
+projectextended:alchemical_barrel,Alchemical Barrel,106589,recipe: circles_cogs:projecte/alchemical_barrel
+projectextended:dark_matter_shield,Dark Matter Shield,1060875,recipe: circles_cogs:projecte/dark_matter_shield
+projectextended:dark_matter_trident,Dark Matter Trident,561670,recipe: circles_cogs:projecte/dark_matter_trident
+projectextended:interdiction_lantern,Interdiction Lantern,26651,recipe: circles_cogs:projecte/interdiction_lantern
+projectextended:red_matter_shield,Red Matter Shield,2562702,recipe: circles_cogs:projecte/red_matter_shield
+projectextended:red_matter_trident,Red Matter Trident,2589738,recipe: circles_cogs:projecte/red_matter_trident
 railways:benchcart,Minecart with Workbench,804,recipe: railways:benchcart
 railways:big_buffer,Big Buffer,120,recipe: railways:crafting/big_buffer
 railways:black_brass_wrapped_locometal,Black Brass Wrapped Locometal,296,recipe: pack:pseudo/colour/railways:black_brass_wrapped_locometal

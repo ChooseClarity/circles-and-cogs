@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "18f5d69e226e182169f90cee4c017796b95006a5f929709e870518e24270bb56"
+hash = "35c831c16f9d0047572b21c4af952327376685012928187821aac2fe907d2c28"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -42,7 +42,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8124ebbcdae36968981a1bb598f3366a40caa26a2b8f018ca424af29e8d99efc"
+hash = "ad875a36c7c10701e277a6340edf4315cfe457743866f85e9709ab92219e5c15"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -115,7 +115,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/lang/en_us.json"
-hash = "dc05567707447da1287772304aa7b6337cf001d42c533ebb8698f4179af919a7"
+hash = "2fe9378394a3a325710f70c93944d15a89cd6b36b1f8527a017a8bbf5f2bdabb"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/ponder/alloy.nbt"
@@ -1227,15 +1227,15 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "5c6af2e66755cf52f4911f18b875d49c18d5419983065ab4052962ee1405e1c9"
+hash = "077bd4e3f63a08c63e0b230eb0d58b77f28fc8d63a094542ded8d9fc03abdad0"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
-hash = "39fd7efa9bdd63a507ff78468971b32d590b56c5c287470e8e5adb001b0e8e1d"
+hash = "e3f4fb7530e018bb11e867565c680d4f061676cb482ea666e1582415f98e88ff"
 
 [[files]]
 file = "kubejs/circles_cogs/emc_values.csv"
-hash = "ec11b8e0319ef1401a1070d3b28e03c99cf1a544892f6f25f6e397e64d802ecb"
+hash = "629b3b20e27172ef774b5f810ca4ccb9e046d3dc90480e1e8132f02f22464fc7"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/aether_gate_info.js"
@@ -1415,7 +1415,7 @@ hash = "3bb8b9b8b0826ac49571168fcd43a86ffedd8308f67853ada741fa2b027e6cd1"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/covalence.json"
-hash = "4fc110b8f782bfe61afec249b5a44f71b3d22441ba93bf73e86310e69736301d"
+hash = "43ebfbdbde79025dcdf90a76deac640b7b319ea658cd522ad86634467b8fc542"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/crucible_runes.json"
@@ -1515,11 +1515,11 @@ hash = "e713a5613c33eb97ce433ac83cfc5c0f938a2862bc9cf4d055939e4f13c4d3f0"
 
 [[files]]
 file = "kubejs/data/projecte/pe_custom_conversions/zz_circles_cogs_emc.json"
-hash = "e78db76f810c58af1efdcf2d288ff2558117743d9a77f3421729c5aa317db9a3"
+hash = "614a898d487cf7d54f279cc82128bce2ef30e8d747590270a09871b7923b1485"
 
 [[files]]
 file = "kubejs/data/thaumaturge/data_maps/item/base_aspects.json"
-hash = "6736cff32cf4af2bdb5bc7ca012a40cef1099203c648ca827add3addf359b618"
+hash = "6b3dd2d5231974cd78806d441e08dc17e0a886004c442b50ce138ccd04072780"
 
 [[files]]
 file = "kubejs/data/thaumaturgicconcilium/neoforge/biome_modifier/spawn_burned_witch.json"
@@ -1599,7 +1599,7 @@ hash = "91db9b0cfdb69ab3f118c845a190092b21aa2534858402724679fde12b46c68c"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/consumers_t5.js"
-hash = "4a6e9594d92c65dded4341da438e5b39f9c338f729f70f5c58a7a8552079ae04"
+hash = "45ab3e21dea1fcae348570c033663105e77e814fb6e8007decf7bc91b541ac9c"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/crossmod.js"
@@ -1675,7 +1675,7 @@ hash = "990c1baab3a0c1f02494db43e5e5942d97803b9324eea7e38cc23c07dcb31f34"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/projecte.js"
-hash = "0b7419b4e66c97f35b0695fae16d2f558703ff474e7aa0101521ba14b6d3f5d0"
+hash = "bb516446993672a08b6d0f9e60f55668e69957c6147f0799771d3de57725a322"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/tier1_gates.js"

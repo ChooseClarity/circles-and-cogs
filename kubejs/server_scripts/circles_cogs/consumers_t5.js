@@ -10,14 +10,6 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'create_new_age:shapeless/reactor_heat_vent' })
   event.custom({"type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": [{"item": "create_new_age:reactor_casing"}, {"item": "create_new_age:reactor_casing"}, {"item": "kubejs:void_core"}, {"item": "create_new_age:heat_pipe"}], "result": {"count": 1, "id": "create_new_age:reactor_heat_vent"}}).id("create_new_age:shapeless/reactor_heat_vent")
 
-  // void_core -> projecte:condenser_mk1
-  event.remove({ id: 'projecte:condenser_mk1' })
-  event.custom({"type": "minecraft:crafting_shaped", "category": "misc", "key": {"C": {"item": "projecte:alchemical_chest"}, "D": {"tag": "c:gems/diamond"}, "O": {"tag": "c:obsidians/normal"}, "X": {"item": "kubejs:void_core"}}, "pattern": ["OXO", "DCD", "ODO"], "result": {"count": 1, "id": "projecte:condenser_mk1"}}).id("projecte:condenser_mk1")
-
-  // void_core -> projecte:collector_mk1
-  event.remove({ id: 'projecte:collector_mk1' })
-  event.custom({"type": "minecraft:crafting_shaped", "category": "misc", "key": {"D": {"item": "kubejs:void_core"}, "F": {"item": "minecraft:furnace"}, "G": {"item": "minecraft:glowstone"}, "T": {"item": "minecraft:glass"}}, "pattern": ["GTG", "GDG", "GFG"], "result": {"count": 1, "id": "projecte:collector_mk1"}}).id("projecte:collector_mk1")
-
   // void_core -> create_thaumaturgy:arcane_workbench/void_metal_gearbox (re-made as thaumaturgicwonders:catalyzation)
   event.remove({ id: 'create_thaumaturgy:arcane_workbench/void_metal_gearbox' })
   event.custom({"type": "thaumaturgicwonders:catalyzation", "stone": {"item": "thaumaturgicwonders:alienist_stone"}, "input": {"item": "kubejs:void_core"}, "result": {"id": "create_thaumaturgy:void_metal_gearbox"}}).id("circles_cogs:wrapped/void_gearbox_catalyzation")

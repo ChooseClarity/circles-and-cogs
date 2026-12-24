@@ -22,7 +22,7 @@
       "obtain": [
         {
           "items": [
-            "minecraft:coal"
+            "create_new_age:nuclear_fuel"
           ],
           "amount": 1
         }
