@@ -371,7 +371,7 @@ hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/glyphed_plate.png"
-hash = "1021c81b1f01d9c2958dae6aa98ab32ed799b08dedac18a5861a515090f896bd"
+hash = "819a2482a7eef520551c8f08e9c43081d8d4a7a97baed2886ab7c8d844232ab0"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/hex_plate.png"
@@ -383,7 +383,7 @@ hash = "817234cbf5a30bcc857bbec74666370309db520735bb6729df5c957ac2664cd4"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/incomplete_glyphed_plate.png"
-hash = "73a4bee6a094a654ddf3a3e10894f001b77e1f83f40c7f07afc9900b994e73b0"
+hash = "50d4652718055726509778764464007df4ef5dc5cb35d8c72b4902d47bad4b6d"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/incomplete_vis_capacitor.png"
