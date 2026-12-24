@@ -3222,6 +3222,8 @@
 		}
 		{
 			id: "03323B06AA6DCD01"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/big_guns.png" } }
+			icon_scale: 1.35d
 			x: 6.348d
 			y: -29.863d
 			size: 2.4d
@@ -3571,6 +3573,8 @@
 		}
 		{
 			id: "0552376BF5FF3D83"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/ore_veins.png" } }
+			icon_scale: 1.35d
 			x: 46.543d
 			y: 4.179d
 			size: 2.4d
@@ -4705,6 +4709,8 @@
 		}
 		{
 			id: "5FE115926EB53A16"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/blood_dungeon.png" } }
+			icon_scale: 1.35d
 			x: 17.510d
 			y: -45.562d
 			size: 2.4d
@@ -4854,7 +4860,8 @@
 		}
 		{
 			id: "297A31F65F7B151C"
-			icon: { count: 1, id: "minecraft:ender_dragon_spawn_egg" }
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/ender_dragon.png" } }
+			icon_scale: 1.35d
 			x: 8.316d
 			y: 19.871d
 			size: 2.4d
@@ -7124,6 +7131,8 @@
 		}
 		{
 			id: "402A0CE62A82AF62"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/distillation_tower.png" } }
+			icon_scale: 1.35d
 			x: 40.897d
 			y: -15.238d
 			size: 2.4d
@@ -12652,6 +12661,8 @@
 		}
 		{
 			id: "522D28BE8664B657"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/inventarium.png" } }
+			icon_scale: 1.35d
 			x: -4.758d
 			y: 41.341d
 			size: 2.4d
@@ -15533,6 +15544,8 @@
 		}
 		{
 			id: "4F2CE13DEB8D3AB6"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/brass_colossus.png" } }
+			icon_scale: 1.35d
 			x: -28.059d
 			y: 33.549d
 			size: 2.4d
@@ -23916,6 +23929,8 @@
 		}
 		{
 			id: "7311EADC8C89B553"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/building_a_train.png" } }
+			icon_scale: 1.35d
 			x: 56.201d
 			y: 13.136d
 			size: 2.4d
@@ -24882,6 +24897,8 @@
 		}
 		{
 			id: "59DB973A4BD2A54F"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/stock_ticker.png" } }
+			icon_scale: 1.35d
 			x: 40.885d
 			y: 3.282d
 			size: 2.4d
@@ -27386,6 +27403,8 @@
 		}
 		{
 			id: "52D2EF0615C255FB"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/bloodlines.png" } }
+			icon_scale: 1.35d
 			x: -17.491d
 			y: -43.679d
 			size: 2.4d
@@ -28415,6 +28434,8 @@
 		}
 		{
 			id: "3D0B6CAB13C8BC5E"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/woodcutter.png" } }
+			icon_scale: 1.35d
 			x: 3.494d
 			y: 6.874d
 			size: 2.4d
@@ -28475,6 +28496,8 @@
 		}
 		{
 			id: "7AD0CA84C0169FFF"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/andesite_alloy.png" } }
+			icon_scale: 1.35d
 			x: 6.807d
 			y: 4.392d
 			size: 2.4d
@@ -28784,6 +28807,8 @@
 		}
 		{
 			id: "68B62E573E84625B"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/millstone.png" } }
+			icon_scale: 1.35d
 			x: 7.316d
 			y: -0.407d
 			size: 2.4d
@@ -28844,6 +28869,8 @@
 		}
 		{
 			id: "4495919F1D53CA51"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/wind_and_water.png" } }
+			icon_scale: 1.35d
 			x: 16.212d
 			y: -8.970d
 			size: 2.4d
@@ -29379,6 +29406,8 @@
 		}
 		{
 			id: "3DD11F7E634E1C93"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/first_long_night.png" } }
+			icon_scale: 1.35d
 			x: -6.679d
 			y: 7.080d
 			size: 2.4d
@@ -29445,6 +29474,8 @@
 		}
 		{
 			id: "42B0F8D5EBA5743A"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/fire_below.png" } }
+			icon_scale: 1.35d
 			x: -3.516d
 			y: -8.720d
 			size: 2.4d
@@ -29566,6 +29597,8 @@
 		}
 		{
 			id: "26A5E895006AC5D2"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/arcane_workbench.png" } }
+			icon_scale: 1.35d
 			x: -3.901d
 			y: 11.640d
 			size: 2.75d
@@ -29777,6 +29810,8 @@
 		}
 		{
 			id: "3DA289FB7CA67BE3"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/boiling_it_down.png" } }
+			icon_scale: 1.35d
 			x: -19.594d
 			y: 9.037d
 			size: 2.7d
@@ -29949,6 +29984,8 @@
 		}
 		{
 			id: "423EE0118B184BE9"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/brass_casing.png" } }
+			icon_scale: 1.35d
 			x: 26.504d
 			y: 12.971d
 			size: 2.5d
@@ -30009,6 +30046,8 @@
 		}
 		{
 			id: "6E97D432B9EF30C7"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/deployer.png" } }
+			icon_scale: 1.35d
 			x: 20.779d
 			y: 9.083d
 			size: 2.45d
@@ -30840,6 +30879,8 @@
 		}
 		{
 			id: "38E32B505B0163BC"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/jetpack.png" } }
+			icon_scale: 1.35d
 			x: 32.051d
 			y: 16.784d
 			size: 2.4d
@@ -31714,6 +31755,8 @@
 		}
 		{
 			id: "3518E245AB79ED04"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/blast_furnace.png" } }
+			icon_scale: 1.35d
 			x: 23.635d
 			y: -30.251d
 			size: 2.4d
@@ -31771,6 +31814,8 @@
 		}
 		{
 			id: "206F2C5330252AD8"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/through_the_glow.png" } }
+			icon_scale: 1.35d
 			x: 36.289d
 			y: 29.878d
 			size: 2.4d
@@ -31927,6 +31972,8 @@
 		}
 		{
 			id: "2F2D5B0D88A817F6"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/slider.png" } }
+			icon_scale: 1.35d
 			x: 36.267d
 			y: 34.672d
 			size: 2.4d
@@ -32028,6 +32075,8 @@
 		}
 		{
 			id: "439406969B70A07A"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/levitite.png" } }
+			icon_scale: 1.35d
 			x: 39.752d
 			y: 27.492d
 			size: 2.4d
@@ -32124,6 +32173,8 @@
 		}
 		{
 			id: "19D40E27EB440236"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/dream_world.png" } }
+			icon_scale: 1.35d
 			x: -1.222d
 			y: -28.311d
 			size: 2.4d
@@ -32429,7 +32480,8 @@
 		}
 		{
 			id: "5A6F17B83024FDC0"
-			icon: { count: 1, id: "aether:valkyrie_queen_spawn_egg" }
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/valkyrie_queen.png" } }
+			icon_scale: 1.35d
 			x: 40.366d
 			y: 36.017d
 			size: 2.4d
@@ -32573,6 +32625,8 @@
 		}
 		{
 			id: "0DFC7B4780C56E19"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/alfheim.png" } }
+			icon_scale: 1.35d
 			x: 30.857d
 			y: 39.118d
 			size: 2.4d
@@ -32956,6 +33010,8 @@
 		}
 		{
 			id: "375547BF5858C6A7"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/outer_lands.png" } }
+			icon_scale: 1.35d
 			x: -35.333d
 			y: 6.915d
 			size: 2.4d
@@ -32982,7 +33038,8 @@
 		}
 		{
 			id: "2B99C0213B072934"
-			icon: { count: 1, id: "thaumaturge:eldritch_warden_spawn_egg" }
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/eldritch_warden.png" } }
+			icon_scale: 1.35d
 			x: -34.192d
 			y: 9.746d
 			size: 2.4d
@@ -33088,7 +33145,8 @@
 		}
 		{
 			id: "2A4B38A66B654454"
-			icon: { count: 1, id: "botania:gaia_head" }
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/guardian_of_gaia.png" } }
+			icon_scale: 1.35d
 			x: 18.770d
 			y: 40.487d
 			size: 2.4d
@@ -33218,6 +33276,8 @@
 		}
 		{
 			id: "6591171B2957A6D8"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/nuclear_power.png" } }
+			icon_scale: 1.35d
 			x: 36.660d
 			y: -3.825d
 			size: 2.4d
@@ -33249,6 +33309,8 @@
 		}
 		{
 			id: "1C0DFB09516BC3EC"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/otherside.png" } }
+			icon_scale: 1.35d
 			x: -3.387d
 			y: 17.138d
 			size: 2.4d
@@ -33275,7 +33337,8 @@
 		}
 		{
 			id: "649B464FF0B8D6D8"
-			icon: { count: 1, id: "minecraft:warden_spawn_egg" }
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/warden.png" } }
+			icon_scale: 1.35d
 			x: -10.022d
 			y: 18.560d
 			size: 2.4d
@@ -33374,6 +33437,8 @@
 		}
 		{
 			id: "6F70A5AF428ED07E"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/deep_void.png" } }
+			icon_scale: 1.35d
 			x: -9.271d
 			y: -11.737d
 			size: 2.4d
@@ -33525,6 +33590,8 @@
 		}
 		{
 			id: "0F36675F05375DBD"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/apostle.png" } }
+			icon_scale: 1.35d
 			x: -17.334d
 			y: -19.324d
 			size: 2.4d
@@ -33653,7 +33720,8 @@
 		}
 		{
 			id: "44760377CF1C9112"
-			icon: { count: 1, id: "minecraft:wither_spawn_egg" }
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/wither.png" } }
+			icon_scale: 1.35d
 			x: -2.316d
 			y: -6.120d
 			size: 2.4d
@@ -33732,6 +33800,8 @@
 		}
 		{
 			id: "4E988BBE678C8F74"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/doors_without_end.png" } }
+			icon_scale: 1.35d
 			x: -32.171d
 			y: -6.354d
 			size: 2.4d
@@ -34070,6 +34140,8 @@
 		}
 		{
 			id: "6FEEFEB566DDCCE2"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/transmutation_table.png" } }
+			icon_scale: 1.35d
 			x: -31.880d
 			y: -17.190d
 			size: 2.4d
@@ -35377,7 +35449,8 @@
 		}
 		{
 			id: "197E86478AD8C0F1"
-			icon: { count: 1, id: "witchery:death_sickle" }
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/death.png" } }
+			icon_scale: 1.35d
 			x: 3.305d
 			y: -37.900d
 			size: 2.0d
@@ -35466,6 +35539,8 @@
 		}
 		{
 			id: "1AA95E29C2CCD175"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/horned_huntsman.png" } }
+			icon_scale: 1.35d
 			x: -20.218d
 			y: -48.177d
 			size: 1.6d
@@ -36079,7 +36154,8 @@
 		}
 		{
 			id: "1463A3D5E390FA72"
-			icon: { count: 1, id: "botania:gaia_ingot" }
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/guardian_of_gaia_two.png" } }
+			icon_scale: 1.35d
 			x: 13.770d
 			y: 40.487d
 			size: 2.0d
@@ -36209,7 +36285,8 @@
 		}
 		{
 			id: "128F4CE7A11A5179"
-			icon: { count: 1, id: "extrabotany:core_of_the_void" }
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/herrscher_of_the_void.png" } }
+			icon_scale: 1.35d
 			x: 19.341d
 			y: 50.113d
 			size: 2.2d

@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "d2f2b0d55bfe21bb884384f915493eb35b188a9b08666c7e99370e5db2bad9a5"
+hash = "303b80ad75508968375669c15df2a9aefd451c5ac1db917a08d0206db302e34d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1055,7 +1055,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "3b5ea33f4514905c88eb02f42584890975c64d72c78d1cd686463be617f920dc"
+hash = "a696c9f9aa6f46867543ac2e3b8210a55d252095d00363f72a748aa07b5437de"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1878,8 +1878,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.28.jar"
-hash = "c6cac1283fccef1df1d14425f880398fe904c6bcdf8181fa2a6512db568ab15b"
+file = "mods/circles_cogs_compat-0.1.29.jar"
+hash = "e7c325a7285b5ec241b97b75ceac6da23eb882a451ebf4a75dda79ccfee32bf4"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
@@ -2844,3 +2844,175 @@ metafile = true
 file = "mods/yukamis-sophisticated-backpack-tab.pw.toml"
 hash = "6bc4bea448345ce04be8ede2470f9c32b8e6382ec0436cf480f92886168b3649"
 metafile = true
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim.png"
+hash = "1c7a233918a8ee08ef1749a9bd83f971a37bca56cab736121311d057cc359786"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/andesite_alloy.png"
+hash = "e32783b30962459ba6c439b15d9e918274415cc6206b586007abeda214621127"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/apostle.png"
+hash = "6c87e9b45a864d1b64e1c0a40a01cbeabeb7fd00411a6df829f0c900468154ea"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/arcane_workbench.png"
+hash = "963b1efb01195b4357328d7172e286850de5f3d1288384fc5f539845496a1f4f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/big_guns.png"
+hash = "bb9e243b39c793c87f532c32e3cc2a9096cec08766e992b9b52f37735aa40489"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/blast_furnace.png"
+hash = "a15f5403248c3efdcd41bffa8c10acf74a05a746ac0f76f1b31d39955aa6db34"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/blood_dungeon.png"
+hash = "877b8031f266633830e779e56d7a9da26819ec46f31a480e5e1402b843753890"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/bloodlines.png"
+hash = "8768d53cdccf26509d2ebee3517e8ce656cd93752838e43bd6e41a2ca98c6c75"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/boiling_it_down.png"
+hash = "bfacaaf712fdc0ada57c61859baa3c45a88bd2ee622cb0a9ed4b97aef218c057"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/brass_casing.png"
+hash = "9af6e0c8e5a87a4cb92a1b989066fd48679cc4ebd513dc29280f978d5ca36889"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/brass_colossus.png"
+hash = "e0ef05f530e34c07fd42bb6e57a63084933ff09f073d8b05eb0fb4c125d4b6b2"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/building_a_train.png"
+hash = "4614bccd5ac77f4a2ffe13c546f84ba7d6c15f39b3984d4ee36936ff81d98d48"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/death.png"
+hash = "ab1aa2dc94bcec3c9356e9390dc5868a1342c7b3b4ff9d14da3a12d554e5a276"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/deep_void.png"
+hash = "72c671a7af9066519125c933da9c93b9fb53ba192c56f6ddbe6744f0d941b18d"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/deployer.png"
+hash = "140d01cbd319060ab62aa71d90a8569537317d545700400d2bcbc14d47688ba7"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/distillation_tower.png"
+hash = "e3fd7c518e854ddf1f1cdb3983f2f5863c0c719cf593d7f1f4185a6b15f30c2b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/doors_without_end.png"
+hash = "658c8ae42d7b0d058667887f76dd0f00ba5f0735fd4859963a3d9843a3406df4"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/dream_world.png"
+hash = "8bde44af60ecc94a9345cda9e3132d2bac73ba21d9048fcb9a113dae55e29715"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/eldritch_warden.png"
+hash = "f0966c1bd0fc342225d0fab7c5c57a89b427841da09dce6574be259651484503"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/ender_dragon.png"
+hash = "4b15a6112c5e76f7f56cf44540a02742ded9caa161042c2696f52349946fffd3"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/fire_below.png"
+hash = "472e9a5789a6719bb0bbe184fa2a7f0e79e6dc96aee76b1adfaa71694e134084"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/first_long_night.png"
+hash = "351e209765dccfcf098f95701472919cc7557be4659cc6db7760534a23ba4b09"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/guardian_of_gaia.png"
+hash = "3300a320040e16f9569050ba559af523ac50ef939a75960b16e4079a45661f45"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/guardian_of_gaia_two.png"
+hash = "54aacba95a8785fc783a4f8d15373b1ec2abfcf7c509325e0b886f71271412d7"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/herrscher_of_the_void.png"
+hash = "1c7c3edd937373342516ad823c2e162d538f4078264cbb9ae9e590644bb148c7"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/horned_huntsman.png"
+hash = "7d33c740d1edb1c654d75c3de860a4e1d4cd543241ec8dba9e1c931113570c78"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/inventarium.png"
+hash = "9dad09dac6f5546bbf6f96f6e77f1dbfa8a361e548fe591dc2f828f9f8ecc093"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/jetpack.png"
+hash = "f947da1691d79791b46d0a22a64282c2faee0b8d2d68e594cff6d48adba801c0"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/levitite.png"
+hash = "98e27ed3343fcfefdaf6a5e741ddfa878423a70cd96f83f300a1a2120c517c8f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/millstone.png"
+hash = "7c3783289dad3858bc66acd15aaa803cfcfed7e38f75d1dc5438c526b497f11a"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/nuclear_power.png"
+hash = "eee30793ba7b1f79f647575a49c17ddff8202231eadb0c0fc1e04d72d9cf6e15"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/ore_veins.png"
+hash = "f6c35a46c5e16d50bfcbc6892acce584dd93f81271733731ae36027997d41b5b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/otherside.png"
+hash = "5adfd186e094915027a5b46edb907d47356d7b54bd1005ceef64cc3876a27f50"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/outer_lands.png"
+hash = "df3537ff49c450f3c9acc3ff7d76394b40cb9f7cf8b21cbe0ea7184db286fdbd"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/slider.png"
+hash = "43d4de272e88c78373c2e12800ea47b16764165b887232439fb231bdd63b0013"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/stock_ticker.png"
+hash = "ba2d210eeb242e794676cf2bb89b91ca1fc8375576f2e96fd6c52ef154982297"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/through_the_glow.png"
+hash = "5884cdd6eba3a9e45e7ec41db77bf18dc1480af9705b0c5d302fd0d208d3d82b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/transmutation_table.png"
+hash = "341e58f8711c2737facd66a1ac79526867cd631fc6dcdbb99dea416920deaaf5"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/valkyrie_queen.png"
+hash = "01c7d8cc40c8e9a40be08644cc1c36fca10b6f25a6ea866e40cd9fc208b8e852"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/warden.png"
+hash = "8daf5c9e7e78f52900b4db1eb916ad1fc52e9b6eaf3cded0820b4741b3a4b05f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/wind_and_water.png"
+hash = "a53d0b6120a189bf96e1d1fc07e0cbb442736536b8ff89c758d78099cf30a962"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/wither.png"
+hash = "e1b23584116cca59cb81e9f639fae73e6dbf839347a62630245ae77293dca999"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/woodcutter.png"
+hash = "61da7df464ded35b84bc9ce3be9296994df1212bfd3e82f30c5617ef69fc5a14"

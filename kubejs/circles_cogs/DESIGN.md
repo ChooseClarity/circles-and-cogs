@@ -943,3 +943,7 @@ Every mod's in-game guidebook was compared with the quest book. Where a mod's fe
 - Death has its own kill advancement, `boss/death`. Guardian of Gaia II and Herrscher of the Void use their mods' advancements.
 - Koboldite ingots have no recipe because hobgoblins trade for them (`hobgoblin_trades`). A recipe search alone reports them as unobtainable.
 - Not given quests: rites from Forsaken Magic that don't exist in game (`sin_ward_*`), and items without any recipe (Herobrine's scythe, servoscrivener, astral monitor).
+
+## Art for the next landmarks (0.3.60, compat mod 0.1.29)
+- Every quest of size 2.4 and up now has its own picture, plus four bosses added in 0.3.59 (Herrscher of the Void, Death, Guardian of Gaia II, Horned Huntsman).
+- Places are drawn as a view through a diamond, because their quests are diamonds. New quests of size 2.4 and up need a picture too (`art2.py`, then `apply_art.py`).
