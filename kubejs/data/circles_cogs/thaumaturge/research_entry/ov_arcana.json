@@ -5,8 +5,8 @@
     "circles_cogs:the_braid",
     "thaumaturge:unlock_alchemy"
   ],
-  "column": 0,
-  "row": 6,
+  "column": 3,
+  "row": 14,
   "icons": [
     "minecraft:enchanting_table"
   ],
@@ -35,27 +35,9 @@
         "circles_cogs:ov/magic/arcana/handmade_vein_finder",
         "circles_cogs:ov/magic/arcana/thaumaturge_label",
         "circles_cogs:ov/magic/arcana/thaumaturge_jar_brace",
-        "circles_cogs:ov/magic/arcana/thaumaturge_ring_mundane",
-        "circles_cogs:ov/magic/arcana/thaumaturge_amulet_mundane",
-        "circles_cogs:ov/magic/arcana/thaumaturge_girdle_mundane",
         "circles_cogs:ov/magic/arcana/thaumaturge_golem_bell",
         "circles_cogs:ov/magic/arcana/thaumaturge_table_stone",
         "circles_cogs:ov/magic/arcana/thaumaturge_wand_cap_iron",
-        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_sword",
-        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_pickaxe",
-        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_axe",
-        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_shovel",
-        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_hoe",
-        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_helm",
-        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_chest",
-        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_legs",
-        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_boots",
-        "circles_cogs:ov/vanilla/arcana/minecraft_enchanting_table",
-        "circles_cogs:ov/vanilla/arcana/minecraft_lodestone",
-        "circles_cogs:ov/vanilla/arcana/minecraft_jukebox",
-        "circles_cogs:ov/vanilla/arcana/minecraft_note_block",
-        "circles_cogs:ov/vanilla/arcana/minecraft_end_rod",
-        "circles_cogs:ov/vanilla/arcana/brewing_stand",
         "circles_cogs:ov/vanilla/arcana/ender_eye"
       ]
     }

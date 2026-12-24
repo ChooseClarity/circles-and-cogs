@@ -34914,8 +34914,8 @@
 			x: 5.370d
 			y: 23.972d
 			size: 1.0d
-			dependencies: ["50B2A878B55F98DA", "6EA312692806736D", "0B827F641871525B", "37D709311EFDC82F", "500B4B13EE262E79", "76A9C8EFA13C527E", "25053A1A5410D51A", "5A440961B9CBA561"]
-			dep_line_visibility: {"6EA312692806736D": false, "500B4B13EE262E79": false, "76A9C8EFA13C527E": false, "25053A1A5410D51A": false, "5A440961B9CBA561": false}
+			dependencies: ["50B2A878B55F98DA", "6EA312692806736D", "0B827F641871525B", "37D709311EFDC82F", "4DEBF64E5AD0140C", "3DFD1512400741C3"]
+			dep_line_visibility: {"6EA312692806736D": false, "4DEBF64E5AD0140C": false, "3DFD1512400741C3": false}
 			rewards: [{"type": "xp", "xp": 100, "id": "1AB87727852E5068"}]
 			shape: "diamond"
 			tasks: [{"type": "item", "item": {"count": 1.0, "id": "deeperdarker:soul_elytra"}, "count": 1.0, "id": "1BB10C49B79FC2E0"}]

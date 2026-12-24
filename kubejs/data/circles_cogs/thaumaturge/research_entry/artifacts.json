@@ -4,8 +4,8 @@
   "parents": [
     "circles_cogs:dark_matter"
   ],
-  "column": 10,
-  "row": 2,
+  "column": 35,
+  "row": -3,
   "icons": [
     "projecte:black_hole_band"
   ],
@@ -38,19 +38,7 @@
         "circles_cogs:projecte/archangel_smite",
         "circles_cogs:projecte/harvest_goddess_band",
         "circles_cogs:projecte/void_ring",
-        "circles_cogs:projecte/arcana_ring",
-        "circles_cogs:projecte/body_stone",
-        "circles_cogs:projecte/soul_stone",
-        "circles_cogs:projecte/mind_stone",
-        "circles_cogs:projecte/life_stone",
-        "circles_cogs:projecte/gem_of_eternal_density",
-        "circles_cogs:projecte/mercurial_eye",
-        "circles_cogs:projecte/repair_talisman",
-        "circles_cogs:projecte/destruction_catalyst",
-        "circles_cogs:projecte/hyperkinetic_lens",
-        "circles_cogs:projecte/catalytic_lens",
-        "circles_cogs:projecte/interdiction_torch",
-        "circles_cogs:projecte/interdiction_lantern"
+        "circles_cogs:projecte/arcana_ring"
       ]
     }
   ],

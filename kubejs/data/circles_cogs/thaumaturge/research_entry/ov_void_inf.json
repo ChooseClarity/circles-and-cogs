@@ -4,8 +4,8 @@
   "parents": [
     "circles_cogs:void_core"
   ],
-  "column": 7,
-  "row": 2,
+  "column": 23,
+  "row": 7,
   "icons": [
     "the_deep_void:bloodstone_sword"
   ],
@@ -31,42 +31,6 @@
     {
       "text": "research.circles_cogs.ov_void_inf.stage_1",
       "recipes": [
-        "circles_cogs:ov/magic/void/handmade_void_chest",
-        "circles_cogs:ov/magic/void/handmade_void_sword",
-        "circles_cogs:ov/magic/void/handmade_void_pickaxe",
-        "circles_cogs:ov/magic/void/handmade_void_axe",
-        "circles_cogs:ov/magic/void/handmade_void_shovel",
-        "circles_cogs:ov/magic/void/handmade_void_hoe",
-        "circles_cogs:ov/magic/void/handmade_void_helm",
-        "circles_cogs:ov/magic/void/handmade_void_legs",
-        "circles_cogs:ov/magic/void/handmade_void_boots",
-        "circles_cogs:ov/magic/void/deeperdarker_sonorous_staff",
-        "circles_cogs:ov/magic/void/deeperdarker_ancient_compass",
-        "circles_cogs:ov/magic/void/deeperdarker_soul_elytra",
-        "circles_cogs:ov/magic/void/infinity_cosmic_altar",
-        "circles_cogs:ov/magic/void/the_deep_void_bloodstone_sword",
-        "circles_cogs:ov/magic/void/the_deep_void_bloodstone_pickaxe",
-        "circles_cogs:ov/magic/void/the_deep_void_bloodstone_axe",
-        "circles_cogs:ov/magic/void/the_deep_void_bloodstone_shovel",
-        "circles_cogs:ov/magic/void/the_deep_void_bloodstone_hoe",
-        "circles_cogs:ov/magic/void/the_deep_void_bloodstone_armor_helmet",
-        "circles_cogs:ov/magic/void/the_deep_void_bloodstone_armor_chestplate",
-        "circles_cogs:ov/magic/void/the_deep_void_bloodstone_armor_leggings",
-        "circles_cogs:ov/magic/void/the_deep_void_bloodstone_armor_boots",
-        "circles_cogs:ov/magic/void/the_deep_void_lavendite_sword",
-        "circles_cogs:ov/magic/void/the_deep_void_lavendite_pickaxe",
-        "circles_cogs:ov/magic/void/the_deep_void_lavendite_axe",
-        "circles_cogs:ov/magic/void/the_deep_void_lavendite_shovel",
-        "circles_cogs:ov/magic/void/the_deep_void_lavendite_hoe",
-        "circles_cogs:ov/magic/void/the_deep_void_all_seeing_sword",
-        "circles_cogs:ov/magic/void/the_deep_void_all_seeing_pickaxe",
-        "circles_cogs:ov/magic/void/the_deep_void_all_seeing_axe",
-        "circles_cogs:ov/magic/void/the_deep_void_all_seeing_shovel",
-        "circles_cogs:ov/magic/void/the_deep_void_all_seeing_hoe",
-        "circles_cogs:ov/magic/void/the_deep_void_all_seeing_helmet",
-        "circles_cogs:ov/magic/void/the_deep_void_all_seeing_chestplate",
-        "circles_cogs:ov/magic/void/the_deep_void_all_seeing_leggings",
-        "circles_cogs:ov/magic/void/the_deep_void_all_seeing_boots",
         "circles_cogs:ov/magic/void/the_deep_void_crawler_helmet",
         "circles_cogs:ov/magic/void/the_deep_void_crawler_chestplate",
         "circles_cogs:ov/magic/void/the_deep_void_crawler_leggings",
@@ -87,9 +51,7 @@
         "circles_cogs:ov/magic/void/the_deep_void_hunters_helmet",
         "circles_cogs:ov/magic/void/the_deep_void_hunters_chestplate",
         "circles_cogs:ov/magic/void/the_deep_void_hunters_leggings",
-        "circles_cogs:ov/magic/void/the_deep_void_hunters_boots",
-        "circles_cogs:ov/magic/void/the_deep_void_double_barrel_shotgun",
-        "circles_cogs:ov/magic/void/the_deep_void_onyx_flare_gun"
+        "circles_cogs:ov/magic/void/the_deep_void_hunters_boots"
       ]
     }
   ],

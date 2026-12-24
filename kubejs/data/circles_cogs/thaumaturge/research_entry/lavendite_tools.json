@@ -1,0 +1,57 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.lavendite_tools.title",
+  "parents": [
+    "circles_cogs:ov_void_inf"
+  ],
+  "column": 25,
+  "row": 11,
+  "icons": [
+    "the_deep_void:lavendite_axe"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.lavendite_tools.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:eldritch",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "the_deep_void:lavendite"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.lavendite_tools.stage_1",
+      "recipes": [
+        "circles_cogs:ov/magic/void/the_deep_void_lavendite_axe",
+        "circles_cogs:ov/magic/void/the_deep_void_lavendite_hoe",
+        "circles_cogs:ov/magic/void/the_deep_void_lavendite_pickaxe",
+        "circles_cogs:ov/magic/void/the_deep_void_lavendite_shovel",
+        "circles_cogs:ov/magic/void/the_deep_void_lavendite_sword"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:tenebrae",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}

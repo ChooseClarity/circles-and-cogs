@@ -4,8 +4,8 @@
   "parents": [
     "circles_cogs:the_braid"
   ],
-  "column": 1,
-  "row": 1,
+  "column": 2,
+  "row": -1,
   "icons": [
     "minecraft:comparator"
   ],

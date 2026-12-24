@@ -1,0 +1,58 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.house_magic.title",
+  "parents": [
+    "circles_cogs:ov_arcana"
+  ],
+  "column": 7,
+  "row": 13,
+  "icons": [
+    "minecraft:enchanting_table"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.house_magic.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:basics",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "minecraft:diamond"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.house_magic.stage_1",
+      "recipes": [
+        "circles_cogs:ov/vanilla/arcana/brewing_stand",
+        "circles_cogs:ov/vanilla/arcana/minecraft_enchanting_table",
+        "circles_cogs:ov/vanilla/arcana/minecraft_end_rod",
+        "circles_cogs:ov/vanilla/arcana/minecraft_jukebox",
+        "circles_cogs:ov/vanilla/arcana/minecraft_lodestone",
+        "circles_cogs:ov/vanilla/arcana/minecraft_note_block"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:cognitio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:fabrico",
+      "amount": 3
+    }
+  ],
+  "complexity": 1
+}

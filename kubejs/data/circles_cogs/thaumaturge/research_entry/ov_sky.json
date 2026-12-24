@@ -4,8 +4,8 @@
   "parents": [
     "circles_cogs:skyward"
   ],
-  "column": 5,
-  "row": 1,
+  "column": 12,
+  "row": 0,
   "icons": [
     "aether:iron_ring"
   ],
@@ -38,15 +38,10 @@
         "circles_cogs:ov/magic/sky/aether_leather_gloves",
         "circles_cogs:ov/magic/sky/aether_iron_gloves",
         "circles_cogs:ov/magic/sky/aether_golden_gloves",
-        "circles_cogs:ov/magic/sky/aether_cold_parachute",
-        "circles_cogs:ov/magic/sky/aether_golden_parachute",
-        "circles_cogs:ov/magic/sky/aether_golden_dart_shooter",
         "circles_cogs:ov/magic/sky/aether_zanite_ring",
         "circles_cogs:ov/magic/sky/aether_zanite_pendant",
         "circles_cogs:ov/magic/sky/aether_zanite_gloves",
-        "circles_cogs:ov/magic/sky/aether_diamond_gloves",
-        "circles_cogs:ov/magic/sky/aether_nature_staff",
-        "circles_cogs:ov/magic/sky/aether_poison_dart_shooter"
+        "circles_cogs:ov/magic/sky/aether_diamond_gloves"
       ]
     }
   ],

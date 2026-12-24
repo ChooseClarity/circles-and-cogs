@@ -1,0 +1,61 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.worn_metal.title",
+  "parents": [
+    "circles_cogs:ov_arcana"
+  ],
+  "column": 5,
+  "row": 15,
+  "icons": [
+    "thaumaturge:thaumium_pickaxe"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.worn_metal.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:basics",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "thaumaturge:ingot_thaumium"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.worn_metal.stage_1",
+      "recipes": [
+        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_axe",
+        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_boots",
+        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_chest",
+        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_helm",
+        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_hoe",
+        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_legs",
+        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_pickaxe",
+        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_shovel",
+        "circles_cogs:ov/magic/arcana/thaumaturge_thaumium_sword"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:cognitio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:fabrico",
+      "amount": 3
+    }
+  ],
+  "complexity": 1
+}

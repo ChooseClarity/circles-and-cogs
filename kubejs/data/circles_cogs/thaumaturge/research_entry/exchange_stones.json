@@ -1,0 +1,58 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.exchange_stones.title",
+  "parents": [
+    "circles_cogs:dark_matter"
+  ],
+  "column": 29,
+  "row": -2,
+  "icons": [
+    "projecte:body_stone"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.exchange_stones.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "projecte:dark_matter"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.exchange_stones.stage_1",
+      "recipes": [
+        "circles_cogs:projecte/body_stone",
+        "circles_cogs:projecte/gem_of_eternal_density",
+        "circles_cogs:projecte/life_stone",
+        "circles_cogs:projecte/mind_stone",
+        "circles_cogs:projecte/repair_talisman",
+        "circles_cogs:projecte/soul_stone"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}

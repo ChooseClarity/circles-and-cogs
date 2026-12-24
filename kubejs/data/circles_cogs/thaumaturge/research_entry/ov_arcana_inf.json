@@ -5,8 +5,8 @@
     "circles_cogs:ov_arcana",
     "circles_cogs:borrowed_infusions"
   ],
-  "column": 6,
-  "row": 6,
+  "column": 15,
+  "row": 11,
   "icons": [
     "minecraft:beacon"
   ],
@@ -39,15 +39,8 @@
         "circles_cogs:ov/magic/arcana/thaumaturgicconcilium_verdant_band",
         "circles_cogs:ov/magic/arcana/automagia_hourglass",
         "circles_cogs:ov/magic/arcana/aromara_brazier_cart",
-        "circles_cogs:ov/magic/arcana/thaumaturgicbases_void_flint_and_steel",
-        "circles_cogs:ov/magic/arcana/thaumaturgicbases_void_shears",
-        "circles_cogs:ov/magic/arcana/thaumaturgicbases_eldritch_ark",
         "circles_cogs:ov/magic/arcana/thaumaturgictinkerer_infused_inkwell",
-        "circles_cogs:ov/magic/arcana/thaumaturgictinkerer_dark_quartz",
-        "circles_cogs:ov/vanilla/arcana/minecraft_beacon",
-        "circles_cogs:ov/vanilla/arcana/minecraft_conduit",
-        "circles_cogs:ov/vanilla/arcana/minecraft_end_crystal",
-        "circles_cogs:ov/vanilla/arcana/minecraft_respawn_anchor"
+        "circles_cogs:ov/magic/arcana/thaumaturgictinkerer_dark_quartz"
       ]
     }
   ],

@@ -4,8 +4,8 @@
   "parents": [
     "circles_cogs:clockwork_sight"
   ],
-  "column": 3,
-  "row": 1,
+  "column": 8,
+  "row": -8,
   "icons": [
     "create:redstone_link"
   ],

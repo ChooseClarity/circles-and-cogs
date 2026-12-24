@@ -1,0 +1,62 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.foundry.title",
+  "parents": [
+    "circles_cogs:ov_clockwork"
+  ],
+  "column": 13,
+  "row": -5,
+  "icons": [
+    "tfmg:fireclay"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.foundry.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "minecraft:clay_ball"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.foundry.stage_1",
+      "recipes": [
+        "circles_cogs:ov/create/clockwork/tfmg_blast_furnace_hatch",
+        "circles_cogs:ov/create/clockwork/tfmg_blast_furnace_reinforcement",
+        "circles_cogs:ov/create/clockwork/tfmg_cast_iron_chemical_vat",
+        "circles_cogs:ov/create/clockwork/tfmg_cooling_fluid_bottle",
+        "circles_cogs:ov/create/clockwork/tfmg_copper_truss",
+        "circles_cogs:ov/create/clockwork/tfmg_fire_extinguisher",
+        "circles_cogs:ov/create/clockwork/tfmg_fireclay",
+        "circles_cogs:ov/create/clockwork/tfmg_multimeter",
+        "circles_cogs:ov/create/clockwork/tfmg_rebar_floor",
+        "circles_cogs:ov/create/clockwork/tfmg_rebar_pile"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:fabrico",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

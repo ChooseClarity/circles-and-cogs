@@ -1,0 +1,54 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.never_lost.title",
+  "parents": [
+    "circles_cogs:ov_storage_inf"
+  ],
+  "column": 19,
+  "row": 8,
+  "icons": [
+    "sophisticatedbackpacks:everlasting_upgrade"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.never_lost.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "sophisticatedbackpacks:upgrade_base"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.never_lost.stage_1",
+      "recipes": [
+        "circles_cogs:ov/storage/storage/everlasting_infusion",
+        "circles_cogs:ov/storage/storage/sophisticatedbackpacks_inception_upgrade"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:fabrico",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}

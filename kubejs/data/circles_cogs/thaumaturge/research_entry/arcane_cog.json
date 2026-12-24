@@ -4,8 +4,8 @@
   "parents": [
     "circles_cogs:the_braid"
   ],
-  "column": 1,
-  "row": 3,
+  "column": 2,
+  "row": -9,
   "icons": [
     "kubejs:arcane_cog"
   ],

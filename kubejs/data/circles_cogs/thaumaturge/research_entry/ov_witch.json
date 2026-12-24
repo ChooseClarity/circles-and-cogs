@@ -4,8 +4,8 @@
   "parents": [
     "circles_cogs:ov_arcana"
   ],
-  "column": 1,
-  "row": 7,
+  "column": 5,
+  "row": 23,
   "icons": [
     "witchery:taglock"
   ],
@@ -33,16 +33,7 @@
       "recipes": [
         "circles_cogs:ov/magic/witchcraft/witchery_copper_witches_oven",
         "circles_cogs:ov/magic/witchcraft/witchery_copper_witches_oven_fume_extension",
-        "circles_cogs:ov/magic/witchcraft/witchery_clay_effigy",
-        "circles_cogs:ov/magic/witchcraft/witchery_scarecrow",
-        "circles_cogs:ov/magic/witchcraft/witchery_iron_candelabra",
         "circles_cogs:ov/magic/witchcraft/witchery_bark_belt",
-        "circles_cogs:ov/magic/witchcraft/witchery_dreamweaver_charm",
-        "circles_cogs:ov/magic/witchcraft/witchery_voodoo_protection_poppet",
-        "circles_cogs:ov/magic/witchcraft/witchery_cane_sword",
-        "circles_cogs:ov/magic/witchcraft/witchery_coffin",
-        "circles_cogs:ov/magic/witchcraft/witchery_blood_crucible",
-        "circles_cogs:ov/magic/witchcraft/witchery_nullified_leather",
         "circles_cogs:ov/magic/witchcraft/witchery_koboldite_pickaxe"
       ]
     }

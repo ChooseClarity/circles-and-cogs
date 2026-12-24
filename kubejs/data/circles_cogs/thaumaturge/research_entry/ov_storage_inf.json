@@ -4,8 +4,8 @@
   "parents": [
     "circles_cogs:borrowed_infusions"
   ],
-  "column": 5,
-  "row": 7,
+  "column": 17,
+  "row": 4,
   "icons": [
     "sophisticatedstorage:stack_upgrade_tier_4"
   ],
@@ -35,28 +35,7 @@
         "circles_cogs:ov/storage/storage/sophisticatedstorage_copper_to_netherite_tier_upgrade",
         "circles_cogs:ov/storage/storage/sophisticatedstorage_iron_to_netherite_tier_upgrade",
         "circles_cogs:ov/storage/storage/sophisticatedstorage_gold_to_netherite_tier_upgrade",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_diamond_to_netherite_tier_upgrade",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_4",
-        "circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_3",
-        "circles_cogs:ov/storage/storage/sophisticatedbackpacks_inception_upgrade",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_5",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_omega_tier",
-        "circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_4",
-        "circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_omega_tier",
-        "circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_starter_tier_to_tier_4_conversion",
-        "circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_1_to_tier_4_conversion",
-        "circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_2_to_tier_4_conversion",
-        "circles_cogs:ov/storage/storage/sophisticatedbackpacks_stack_upgrade_tier_3_to_tier_4_conversion",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_plus_to_tier_4_conversion",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_plus_to_tier_5_conversion",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_to_tier_4_conversion",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_1_to_tier_5_conversion",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_2_to_tier_4_conversion",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_2_to_tier_5_conversion",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_3_to_tier_4_conversion",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_3_to_tier_5_conversion",
-        "circles_cogs:ov/storage/storage/sophisticatedstorage_stack_upgrade_tier_4_to_tier_5_conversion",
-        "circles_cogs:ov/storage/storage/everlasting_infusion"
+        "circles_cogs:ov/storage/storage/sophisticatedstorage_diamond_to_netherite_tier_upgrade"
       ]
     }
   ],

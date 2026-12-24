@@ -4,8 +4,8 @@
   "parents": [
     "circles_cogs:ov_arcana_inf"
   ],
-  "column": 6,
-  "row": 7,
+  "column": 17,
+  "row": 13,
   "icons": [
     "neovitae:rune_blank"
   ],
@@ -37,9 +37,7 @@
         "circles_cogs:ov/magic/bloodcraft/neovitae_ritual_diviner",
         "circles_cogs:ov/magic/bloodcraft/neovitae_athanor",
         "circles_cogs:ov/magic/bloodcraft/neovitae_experience_tome",
-        "circles_cogs:ov/magic/bloodcraft/neovitae_rune_capacity_augmented",
-        "circles_cogs:ov/magic/bloodcraft/the_deep_void_blood_effigy",
-        "circles_cogs:ov/magic/bloodcraft/the_deep_void_forbidden_tome"
+        "circles_cogs:ov/magic/bloodcraft/neovitae_rune_capacity_augmented"
       ]
     }
   ],

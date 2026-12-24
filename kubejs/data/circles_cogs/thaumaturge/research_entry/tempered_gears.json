@@ -1,0 +1,53 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.tempered_gears.title",
+  "parents": [
+    "circles_cogs:arcane_cog"
+  ],
+  "column": 9,
+  "row": -11,
+  "icons": [
+    "kubejs:mana_gear"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.tempered_gears.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "kubejs:mana_gear"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.tempered_gears.stage_1",
+      "recipes": [
+        "circles_cogs:research/tempered_gears"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:motus",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

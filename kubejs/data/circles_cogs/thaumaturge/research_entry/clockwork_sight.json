@@ -4,8 +4,8 @@
   "parents": [
     "circles_cogs:arcane_cog"
   ],
-  "column": 2,
-  "row": 2,
+  "column": 6,
+  "row": -6,
   "icons": [
     "create:goggles"
   ],

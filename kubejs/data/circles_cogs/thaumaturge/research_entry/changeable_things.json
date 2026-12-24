@@ -1,0 +1,53 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.changeable_things.title",
+  "parents": [
+    "circles_cogs:ov_witch"
+  ],
+  "column": 7,
+  "row": 24,
+  "icons": [
+    "witchery:mutandis"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.changeable_things.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:alchemy",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "witchery:mutandis"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.changeable_things.stage_1",
+      "recipes": [
+        "circles_cogs:research/changeable_things"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:tenebrae",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

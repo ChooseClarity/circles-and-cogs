@@ -4,8 +4,8 @@
   "parents": [
     "circles_cogs:clockwork_sight"
   ],
-  "column": 4,
-  "row": 4,
+  "column": 11,
+  "row": -6,
   "icons": [
     "create:brass_tunnel"
   ],
@@ -40,34 +40,9 @@
         "circles_cogs:ov/create/clockwork/create_connected_sequenced_pulse_generator",
         "circles_cogs:ov/create/clockwork/dndesires_gold_mixer",
         "circles_cogs:ov/create/clockwork/dndesires_smart_hopper",
-        "circles_cogs:ov/create/clockwork/createbigcannons_cannon_carriage",
-        "circles_cogs:ov/create/clockwork/createbigcannons_autocannon_ammo_container",
-        "circles_cogs:ov/create/clockwork/createbigcannons_proximity_fuze",
-        "circles_cogs:ov/create/clockwork/createbigcannons_wired_fuze",
-        "circles_cogs:ov/create/clockwork/createbigcannons_delayed_inertia_fuze",
-        "circles_cogs:ov/create/clockwork/createbigcannons_big_cartridge_sheet",
-        "circles_cogs:ov/create/clockwork/createbigcannons_flak_autocannon_round",
-        "circles_cogs:ov/create/clockwork/simulated_analog_transmission",
-        "circles_cogs:ov/create/clockwork/simulated_laser_sensor",
-        "circles_cogs:ov/create/clockwork/simulated_auger_shaft",
-        "circles_cogs:ov/create/clockwork/simulated_red_portable_engine",
-        "circles_cogs:ov/create/clockwork/createpropulsion_stirling_engine",
-        "circles_cogs:ov/create/clockwork/createpropulsion_cable_relay",
-        "circles_cogs:ov/create/clockwork/createpropulsion_redstone_transmission",
         "circles_cogs:ov/create/clockwork/create_radar_ident_filter_item",
         "circles_cogs:ov/create/clockwork/create_sa_copper_magnet",
-        "circles_cogs:ov/create/clockwork/create_sa_fan_component",
-        "circles_cogs:ov/create/clockwork/tfmg_blast_furnace_reinforcement",
-        "circles_cogs:ov/create/clockwork/tfmg_blast_furnace_hatch",
-        "circles_cogs:ov/create/clockwork/tfmg_fireclay",
-        "circles_cogs:ov/create/clockwork/tfmg_cast_iron_chemical_vat",
-        "circles_cogs:ov/create/clockwork/tfmg_copper_truss",
-        "circles_cogs:ov/create/clockwork/tfmg_cooling_fluid_bottle",
-        "circles_cogs:ov/create/clockwork/tfmg_multimeter",
-        "circles_cogs:ov/create/clockwork/tfmg_fire_extinguisher",
-        "circles_cogs:ov/create/clockwork/tfmg_rebar_pile",
-        "circles_cogs:ov/create/clockwork/tfmg_rebar_floor",
-        "circles_cogs:ov/create/clockwork/create_new_age_overcharged_iron_wire"
+        "circles_cogs:ov/create/clockwork/create_sa_fan_component"
       ]
     }
   ],

@@ -14,7 +14,7 @@ let GATES = {
   'minecraft:cobblestone': [/^farm_and_charm:mincer\/cobblestone$/, /^circles_cogs:ov\/foundry\//],
   'thaumaturge:crucible': [/^thaumaturge:dust_trigger\/cauldron_to_crucible$/, /^circles_cogs:ov\/foundry\//],
   'botania:runic_altar': [/^botania:runic_altar$/, /^botania:runic_altar_alt$/, /^circles_cogs:ov\/foundry\//],
-  'create:precision_mechanism': [/^create:sequenced_assembly\/precision_mechanism$/, /^circles_cogs:easing\/precision_elementium$/, /^circles_cogs:ov\/foundry\//],
+  'create:precision_mechanism': [/^create:sequenced_assembly\/precision_mechanism$/, /^circles_cogs:research\/sure_mechanisms$/, /^circles_cogs:easing\/precision_elementium$/, /^circles_cogs:ov\/foundry\//],
   'witchery:distillery': [/^witchery:distillery$/, /^circles_cogs:ov\/foundry\//],
   'create_new_age:generator_coil': [/^create_new_age:shaped\/generator_coil$/, /^circles_cogs:ov\/foundry\//],
   'thaumaturge:infusion_matrix': [/^thaumaturge:arcane_workbench\/infusion_matrix$/, /^thaumaturge:dust_trigger\/infusion_altar/, /^circles_cogs:ov\/foundry\//],

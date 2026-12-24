@@ -5,8 +5,8 @@
     "circles_cogs:arcane_blueprints",
     "thaumaturge:levitator"
   ],
-  "column": 4,
-  "row": 2,
+  "column": 10,
+  "row": -1,
   "icons": [
     "aeronautics:propeller_bearing"
   ],

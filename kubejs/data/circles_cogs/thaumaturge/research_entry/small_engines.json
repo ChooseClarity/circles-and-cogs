@@ -1,0 +1,59 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.small_engines.title",
+  "parents": [
+    "circles_cogs:ov_clockwork"
+  ],
+  "column": 15,
+  "row": -6,
+  "icons": [
+    "createpropulsion:cable_relay"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.small_engines.stage_0",
+      "required_knowledge": [
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "create:shaft"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.small_engines.stage_1",
+      "recipes": [
+        "circles_cogs:ov/create/clockwork/createpropulsion_cable_relay",
+        "circles_cogs:ov/create/clockwork/createpropulsion_redstone_transmission",
+        "circles_cogs:ov/create/clockwork/createpropulsion_stirling_engine",
+        "circles_cogs:ov/create/clockwork/simulated_analog_transmission",
+        "circles_cogs:ov/create/clockwork/simulated_auger_shaft",
+        "circles_cogs:ov/create/clockwork/simulated_laser_sensor",
+        "circles_cogs:ov/create/clockwork/simulated_red_portable_engine"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:fabrico",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

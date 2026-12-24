@@ -1,0 +1,53 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.private_trade.title",
+  "parents": [
+    "circles_cogs:borrowed_infusions"
+  ],
+  "column": 15,
+  "row": 4,
+  "icons": [
+    "kubejs:elven_circuit"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.private_trade.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "kubejs:elven_circuit"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.private_trade.stage_1",
+      "recipes": [
+        "circles_cogs:research/private_trade"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}

@@ -1,0 +1,53 @@
+{
+  "category": "circles_cogs:circles_cogs",
+  "name": "research.circles_cogs.door_anywhere.title",
+  "parents": [
+    "circles_cogs:ov_void_inf"
+  ],
+  "column": 27,
+  "row": 5,
+  "icons": [
+    "infinity:cosmic_altar"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.door_anywhere.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:eldritch",
+          "amount": 1
+        }
+      ],
+      "obtain": [
+        {
+          "items": [
+            "minecraft:ender_pearl"
+          ],
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.circles_cogs.door_anywhere.stage_1",
+      "recipes": [
+        "circles_cogs:ov/magic/void/infinity_cosmic_altar"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:vacuos",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:tenebrae",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}
