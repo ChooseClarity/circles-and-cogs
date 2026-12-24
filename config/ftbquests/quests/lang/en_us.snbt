@@ -3367,4 +3367,29 @@
 	quest.1C212B2DFEE443C5.title: "&6Roost"
 	quest.1C212B2DFEE443C5.quest_subtitle: "Rent is due in eggs"
 	quest.1C212B2DFEE443C5.quest_desc: ["A roost holds one bird, which lays on its own. Feeding it makes the next egg come sooner."]
+	quest.1A37E01FB24BADC6.title: "&6Order: Captive Stars"
+	quest.1A37E01FB24BADC6.quest_subtitle: "Contents may still be hot"
+	quest.1A37E01FB24BADC6.quest_desc: ["One star superheats a blaze burner for an hour. Each shell takes 100,000 mana on the Terrestrial Plate, and the last mix burns lava in the blaze mixer itself as well as a superheated burner below it."]
+	quest.10DFAA05D18AA37E.title: "&6Order: Six-Course Banquets"
+	quest.10DFAA05D18AA37E.quest_subtitle: "Dinner is at eight. Also at nine, ten and eleven"
+	quest.10DFAA05D18AA37E.quest_desc: ["Eating one fills you up and gives half an hour of haste, strength, resistance and extra health. The six dishes come out of six different kitchens at six different speeds. The cheese is a finished amethyst wheel, pressed again."]
+	quest.1E1875D77B50CF7F.title: "&6Order: Bottled Sky"
+	quest.1E1875D77B50CF7F.quest_subtitle: "Shake well before falling"
+	quest.1E1875D77B50CF7F.quest_desc: ["Drinking one lets you fly for ten minutes and floats you down at the end. Every second bottle costs a piece of ichor cloth, and the bio-lab only takes the dew in its reactant slot."]
+	quest.188EC3440E964523.title: "&6Order: Living Solder"
+	quest.188EC3440E964523.quest_subtitle: "It likes you"
+	quest.188EC3440E964523.quest_desc: ["Using one repairs everything you carry and wear, curios included. The alloy only melts superheated, and the energiser won't take an ingot that hasn't been through the bio-forge."]
+	quest.1D65134821B5BE5B.title: "&6Order: Return Tickets"
+	quest.1D65134821B5BE5B.quest_subtitle: "Non-refundable"
+	quest.1D65134821B5BE5B.quest_desc: ["The first use marks where you stand. The next one takes you back there from any dimension and spends the ticket. The polarizer won't start a new ticket until the last one is taken out, and the hydraulic press drinks a bucket of water per stroke."]
+	quest.1643BBE3810B4863.title: "&6Order: Pocket Springs"
+	quest.1643BBE3810B4863.quest_subtitle: "Spring forward"
+	quest.1643BBE3810B4863.quest_desc: ["Using one on the ground fully grows the crops, saplings and baby animals within eight blocks. The insolator keeps ordinary seeds, but it uses up Mutandis Extremis."]
+	quest.16272524CC3DA71C.title: "&6Order: Lost Luggage"
+	quest.16272524CC3DA71C.quest_subtitle: "Has anyone claimed this?"
+	quest.16272524CC3DA71C.quest_desc: ["Opening one gives you the contents of a random treasure chest, from any dimension. Every case takes its own infusion and then its own trip through the blood altar."]
+	quest.15C0373558C6F523.title: "&6Order: Dawnglass"
+	quest.15C0373558C6F523.quest_subtitle: "No curtains available"
+	quest.15C0373558C6F523.quest_desc: ["Dawnglass is as bright as glowstone and as blast-proof as obsidian. A casting basin sets one gob at a time, and a gob has to be frozen before the energiser takes it."]
+	image.177A200C4B6A8301.title: "&#F2D36A&lGrand Orders"
 }

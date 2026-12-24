@@ -1006,3 +1006,16 @@ A closer look at the mods that 0.3.59 only skimmed: Biomancy, the Deep Void, the
   namespace makes the game drop the whole file, so look for "Could not read data map" in the log after editing it.
 - Research: Covalence and Fuel now asks for nuclear fuel instead of coal. 25 ProjectE quests gained 52 prerequisites.
 - Tested on a full pack server: recipe choice in every machine, all crafter recipes run to the end, every item traced from raw materials, live EMC and aspects.
+
+## Grand Orders (0.3.68)
+- Sophie: a bunch of true endgame orders that need six or more mods each. There is no ending in this pack, so these are eight separate orders with no last one.
+- Every order runs through machines of six or seven different mods. Each step works on a part made by the step before, so no mod can be left out.
+- The parts and products are free in ProjectE (`zzz_circles_cogs_endgame.json`), so they have no EMC and can't be copied. In that file a value of 0 doesn't load; it has to be `"free"`.
+- The products are worth keeping: Captive Star, Six-Course Banquet, Bottled Sky, Living Solder, Return Ticket, Pocket Spring, Lost Luggage, Dawnglass.
+  What they do is in `endgame_products.js`, the recipes are in `endgame_orders.js`.
+- Machine rules found on the way: the Meadow cheese form looks only at the milk, so two cheeses can't share one. The botanical insolator keeps its input
+  unless the recipe says `consume_input`. The bio-lab wants a stack as one ingredient with a count. Hoppers merge equal stacks in the alchemy table,
+  so its ingredients must all differ. The Dreams & Desires press drinks 1000 mB of water a stroke. The polarizer waits for an empty output.
+- Tested on a full pack server. Run in the real machines: energiser, aether altar, freezer, stove, silo, witch's oven, cheese form, wine barrel, distillery,
+  spinning wheel, digester, bio-lab, casting, insolator, polarizer, blaze mixer, alloy mixing, fermenting basin, hydraulic press. Checked by recipe choice only: crucible, infusion,
+  mana pool, Terrestrial Plate, blood altar, alchemy table, bio-forge, deploying, spouting, fans, saw, crafter, elven trade, cooking pot. Products were used by a stand-in player.
