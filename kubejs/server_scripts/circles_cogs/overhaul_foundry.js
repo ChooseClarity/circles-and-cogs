@@ -2173,7 +2173,7 @@ ServerEvents.recipes(event => {
   // fluid:create_thaumaturgy:liquid_quicksilver: the two liquid quicksilvers are the same thing
   event.custom({"type": "create:mixing", "ingredients": [{"type": "neoforge:single", "fluid": "thaumaturgicwonders:quicksilver", "amount": 100}], "results": [{"id": "create_thaumaturgy:liquid_quicksilver", "amount": 100}], "processing_time": 40}).id("circles_cogs:ov/foundry/convert/quicksilver_to_thaumaturgy")
   // fluid:thaumaturgicwonders:quicksilver: the two liquid quicksilvers are the same thing
-  event.custom({"type": "create:mixing", "ingredients": [{"type": "neoforge:single", "fluid": "create_thaumaturgy:liquid_quicksilver", "amount": 100}], "results": [{"id": "thaumaturgicwonders:quicksilver", "amount": 100}], "processing_time": 40}).id("circles_cogs:ov/foundry/convert/quicksilver_to_wonders")
+  event.custom({"type": "create:mixing", "ingredients": [{"type": "neoforge:single", "fluid": "create_thaumaturgy:liquid_quicksilver", "amount": 100}], "results": [{"id": "thaumaturgicwonders:quicksilver", "amount": 100}], "heat_requirement": "heated", "processing_time": 40}).id("circles_cogs:ov/foundry/convert/quicksilver_to_wonders")
   // fluid:mechanical_botany:blood: the two bloods are the same thing
   event.custom({"type": "create:mixing", "ingredients": [{"type": "neoforge:single", "fluid": "biomesoplenty:blood", "amount": 100}], "results": [{"id": "mechanical_botany:blood", "amount": 100}], "processing_time": 40}).id("circles_cogs:ov/foundry/convert/blood_to_botany")
   // fluid:biomesoplenty:blood: the two bloods are the same thing

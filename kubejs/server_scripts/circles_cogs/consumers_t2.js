@@ -128,7 +128,7 @@ ServerEvents.recipes(event => {
 
   // mana_gear -> botania:brewery (re-made as witchery:distilling)
   event.remove({ id: 'botania:brewery' })
-  event.custom({"type": "witchery:distilling", "altar_power": 5, "cooking_time": 200, "jar_consumption": 1, "inputs": [{"item": "kubejs:mana_gear"}, {"item": "botania:livingrock"}, {"item": "minecraft:brewing_stand"}], "outputs": [{"count": 1, "id": "botania:brewery"}]}).id("circles_cogs:wrapped/brewery_distilling")
+  event.custom({"type": "witchery:distilling", "altar_power": 5, "cooking_time": 200, "jar_consumption": 1, "inputs": [{"item": "kubejs:mana_gear"}, {"item": "minecraft:brewing_stand"}], "outputs": [{"count": 1, "id": "botania:brewery"}]}).id("circles_cogs:wrapped/brewery_distilling")
 
   // hex_plate -> witchery:bear_trap (re-made as extrabotany:pedestal_smash)
   event.remove({ id: 'witchery:bear_trap' })

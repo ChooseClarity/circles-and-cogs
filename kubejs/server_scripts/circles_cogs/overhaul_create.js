@@ -126,7 +126,7 @@ ServerEvents.recipes(event => {
   // create:track_observer: Train Observer: pressed into a casing by hand
   event.remove({ id: 'create:crafting/kinetics/track_observer' })
   event.remove({ id: 'create:crafting/kinetics/track_observer_from_other_plates' })
-  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:railway_casing"}, {"tag": "minecraft:wooden_pressure_plates"}], "results": [{"id": "create:track_observer", "count": 2}]}).id("circles_cogs:ov/create/clockwork/create_track_observer")
+  event.custom({"type": "create:item_application", "ingredients": [{"item": "create:railway_casing"}, {"tag": "minecraft:wooden_pressure_plates"}], "results": [{"id": "create:track_observer"}, {"id": "create:track_observer"}]}).id("circles_cogs:ov/create/clockwork/create_track_observer")
   // create:crafting_blueprint: Crafting Blueprint: a deployer fits crafting table to painting
   event.remove({ id: 'create:crafting/appliances/crafting_blueprint' })
   event.custom({"type": "create:deploying", "ingredients": [{"item": "minecraft:painting"}, {"item": "minecraft:crafting_table"}], "results": [{"id": "create:crafting_blueprint"}]}).id("circles_cogs:ov/create/clockwork/create_crafting_blueprint")

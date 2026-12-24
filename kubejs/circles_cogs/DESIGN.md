@@ -864,3 +864,31 @@ Every quest item was traced from raw materials through the loaded recipes, drops
 - Particles in open air skip the search for blocks to bump into (`OpenAir`).
 - Sophisticated Backpacks asked each mob twice a tick for backpack data and made an empty tag for the answer. Sable made a chunk table for
   every move of every entity. Both gone: about 11% less garbage from the world update, tick times unchanged.
+
+## Crafting methods (0.3.53)
+Every recipe the pack adds or changes was checked against the code of the machine that runs it, then run through that
+machine's own recipe choice on a full pack server. Tools and tests: project files, "recipe checks".
+
+Fixed because the machine could not do it:
+- Botanical brewery: the witches' distillery has two input slots, the recipe had three inputs.
+- Hunter helmet, leggings, boots: a rite is started by the recipe with the longest item list whose items are each present
+  at least once, so the chestplate answered for every piece. Leather is now one entry with a count, plus the matching leather piece.
+- Super packing tape: a basin holds only one of an unstackable item. Now mechanical crafting.
+- Nitropowder, testosterone powder (mods' own): a millstone never finishes a recipe with no processing time.
+- Amber, cinnabar and zinc mining rites (mod's own): same starting items, so only amber ever ran.
+- Flux amalgam (mod's own): an unheated basin turned the quicksilver into the other quicksilver first. That conversion is now heated.
+
+Fixed because it cost or gave the wrong amount:
+- Track observer, penalty anchor: applying an item by hand places one block whatever the count. Two results of one each give both.
+- Mixed, fruit and nether salad: the cooking pot asks for the serving bowl itself, so the bowl was paid twice.
+- Athanor: the infusion catalyst is used up even if it is reusable, so it ate the blood orb. The orb now sits on a pedestal.
+- Rune of the Orb: the hellfire forge fills the first ingredient that fits, so the strong orb could take the weak orb's place.
+- Alkahest vat (compat mod 0.1.26): products over one stack were lost.
+
+Rules that catch recipes out:
+- Millstone: processing_time is required. Basin: 9 item slots, one slot per item kind, two fluids of 1000 mB in and out, four items out.
+- Item choice: most machines take the first recipe that matches. Order overlapping ingredients strictest first.
+- Mechanical crafters: ingredients must touch side to side. Normal crafting recipes are tried first.
+- Witch's cauldron: one of each item, thrown in order. Rites: 16 stacks, and the longest matching list wins.
+- Distillery 2 inputs, spinning wheel 4 stacks, hellfire forge 4, alchemy table 6, cooking pot 6, bio-forge 5 kinds, runic altar and apothecary 16.
+- Tested in the game's code, not by hand: research gates, altar power and essentia supply were not part of this check.

@@ -73,11 +73,11 @@ ServerEvents.recipes(event => {
   event.custom({"type": "farmersdelight:cooking", "experience": 1.0, "ingredients": [{"item": "farmersdelight:cooked_bacon"}, {"item": "farmersdelight:cooked_bacon"}, {"item": "farmersdelight:fried_egg"}, {"item": "farmersdelight:fried_egg"}], "recipe_book_tab": "meals", "result": {"id": "farmersdelight:bacon_and_eggs", "count": 1}}).id("circles_cogs:ov/kitchen/pot/bacon_and_eggs")
   // farmersdelight:mixed_salad: Mixed Salad is cooked in a cooking pot
   event.remove({ id: 'farmersdelight:mixed_salad' })
-  event.custom({"type": "farmersdelight:cooking", "experience": 1.0, "ingredients": [{"item": "farmersdelight:cabbage_leaf"}, {"item": "farmersdelight:tomato"}, {"item": "minecraft:beetroot"}, {"item": "minecraft:bowl"}], "recipe_book_tab": "meals", "result": {"id": "farmersdelight:mixed_salad", "count": 1}}).id("circles_cogs:ov/kitchen/pot/mixed_salad")
+  event.custom({"type": "farmersdelight:cooking", "experience": 1.0, "ingredients": [{"item": "farmersdelight:cabbage_leaf"}, {"item": "farmersdelight:tomato"}, {"item": "minecraft:beetroot"}], "recipe_book_tab": "meals", "result": {"id": "farmersdelight:mixed_salad", "count": 1}}).id("circles_cogs:ov/kitchen/pot/mixed_salad")
   // farmersdelight:fruit_salad: Fruit Salad is cooked in a cooking pot
   event.remove({ id: 'farmersdelight:fruit_salad' })
-  event.custom({"type": "farmersdelight:cooking", "experience": 1.0, "ingredients": [{"item": "minecraft:apple"}, {"item": "minecraft:melon_slice"}, {"item": "minecraft:melon_slice"}, {"item": "minecraft:sweet_berries"}, {"item": "minecraft:bowl"}], "recipe_book_tab": "meals", "result": {"id": "farmersdelight:fruit_salad", "count": 1}}).id("circles_cogs:ov/kitchen/pot/fruit_salad")
+  event.custom({"type": "farmersdelight:cooking", "experience": 1.0, "ingredients": [{"item": "minecraft:apple"}, {"item": "minecraft:melon_slice"}, {"item": "minecraft:melon_slice"}, {"item": "minecraft:sweet_berries"}], "recipe_book_tab": "meals", "result": {"id": "farmersdelight:fruit_salad", "count": 1}}).id("circles_cogs:ov/kitchen/pot/fruit_salad")
   // farmersdelight:nether_salad: Nether Salad is cooked in a cooking pot
   event.remove({ id: 'farmersdelight:nether_salad' })
-  event.custom({"type": "farmersdelight:cooking", "experience": 1.0, "ingredients": [{"item": "minecraft:crimson_fungus"}, {"item": "minecraft:warped_fungus"}, {"item": "minecraft:bowl"}], "recipe_book_tab": "meals", "result": {"id": "farmersdelight:nether_salad", "count": 1}}).id("circles_cogs:ov/kitchen/pot/nether_salad")
+  event.custom({"type": "farmersdelight:cooking", "experience": 1.0, "ingredients": [{"item": "minecraft:crimson_fungus"}, {"item": "minecraft:warped_fungus"}], "recipe_book_tab": "meals", "result": {"id": "farmersdelight:nether_salad", "count": 1}}).id("circles_cogs:ov/kitchen/pot/nether_salad")
 })

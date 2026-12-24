@@ -1530,8 +1530,8 @@ botania:blue_petal_block,Blue Petal Block,72,recipe: botania:blue_petal_block
 botania:blue_shiny_flower,Glimmering Blue Flower,784,recipe: botania:blue_shiny_flower
 botania:brew_flask,Flask of %s (%s),1024,judgement (rarity fallback)
 botania:brew_vial,Vial of %s (%s),1024,judgement (rarity fallback)
-botania:brewery,Botanical Brewery,1842,recipe: circles_cogs:wrapped/brewery_distilling
-botania:brewery_upgrade,Botanical Brewery Upgrade,69031,recipe: botania:sophisticated/brewery_upgrade
+botania:brewery,Botanical Brewery,1841,recipe: circles_cogs:wrapped/brewery_distilling
+botania:brewery_upgrade,Botanical Brewery Upgrade,69030,recipe: botania:sophisticated/brewery_upgrade
 botania:brown_double_flower,Tall Mystical Brown Flower,32,ProjectE default
 botania:brown_floating_flower,Floating Brown Flower,811,recipe: botania:brown_floating_flower
 botania:brown_iridescent_dirt,Brown Iridescent Dirt,1,recipe: pack:pseudo/colour/botania:brown_iridescent_dirt
