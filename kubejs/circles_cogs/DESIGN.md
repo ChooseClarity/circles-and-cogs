@@ -1017,5 +1017,9 @@ A closer look at the mods that 0.3.59 only skimmed: Biomancy, the Deep Void, the
   unless the recipe says `consume_input`. The bio-lab wants a stack as one ingredient with a count. Hoppers merge equal stacks in the alchemy table,
   so its ingredients must all differ. The Dreams & Desires press drinks 1000 mB of water a stroke. The polarizer waits for an empty output.
 - Tested on a full pack server. Run in the real machines: energiser, aether altar, freezer, stove, silo, witch's oven, cheese form, wine barrel, distillery,
-  spinning wheel, digester, bio-lab, casting, insolator, polarizer, blaze mixer, alloy mixing, fermenting basin, hydraulic press. Checked by recipe choice only: crucible, infusion,
-  mana pool, Terrestrial Plate, blood altar, alchemy table, bio-forge, deploying, spouting, fans, saw, crafter, elven trade, cooking pot. Products were used by a stand-in player.
+  spinning wheel, digester, bio-lab, casting, insolator, polarizer, blaze mixer, alloy mixing, fermenting basin, hydraulic press. Checked by recipe choice only: crucible,
+  Terrestrial Plate, alchemy table, bio-forge, deploying, spouting, fans, saw, crafter, elven trade, cooking pot. Products were used by a stand-in player.
+- 0.3.69: The Big Orders, one checkmark quest that all eight orders need. The quest map only pulls along links, and without a shared quest each order drifted
+  to the area its machines come from. A new area always needs a quest that ties it together (`hub.py`).
+- Also run for real since: both infusions (530 and 495 ticks in ordinary jars), all three mana pool steps, the blood altar at tier 3 (one item at a time, tier 2 refuses).
+  Dawnglass placed: light 15, survives a TNT-sized blast beside it. Icons, Dawnglass and the quest map were looked at in the full pack client.

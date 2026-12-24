@@ -3367,6 +3367,9 @@
 	quest.1C212B2DFEE443C5.title: "&6Roost"
 	quest.1C212B2DFEE443C5.quest_subtitle: "Rent is due in eggs"
 	quest.1C212B2DFEE443C5.quest_desc: ["A roost holds one bird, which lays on its own. Feeding it makes the next egg come sooner."]
+	quest.1F0C175806735BEF.title: "&eThe Big Orders"
+	quest.1F0C175806735BEF.quest_subtitle: "Allow six to eight weeks for delivery"
+	quest.1F0C175806735BEF.quest_desc: ["Every order here goes through machines from six or seven mods, each working on what the last one made. The Transmutation Table can't copy any of the parts."]
 	quest.1A37E01FB24BADC6.title: "&6Order: Captive Stars"
 	quest.1A37E01FB24BADC6.quest_subtitle: "Contents may still be hot"
 	quest.1A37E01FB24BADC6.quest_desc: ["One star superheats a blaze burner for an hour. Each shell takes 100,000 mana on the Terrestrial Plate, and the last mix burns lava in the blaze mixer itself as well as a superheated burner below it."]

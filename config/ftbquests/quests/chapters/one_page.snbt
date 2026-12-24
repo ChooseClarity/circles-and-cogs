@@ -18,10 +18,11 @@
 		{ id: "14D3AFDB73EAC88B", x: -32.588d, y: -27.001d, width: 3.0140d, height: 3.0140d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "1E7241CDCE2456A0", x: -38.000d, y: -28.400d, width: 3.0140d, height: 3.0140d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "152A17677004A257", x: -43.412d, y: -27.001d, width: 3.0140d, height: 3.0140d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "12098770C22756EA", x: -38.000d, y: -25.500d, width: 2.4660d, height: 2.4660d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{
 			id: "177A200C4B6A8301"
 			x: -38.000d
-			y: -24.000d
+			y: -23.100d
 			width: 11.400d
 			height: 1.805d
 			rotation: 0.0d
@@ -37802,11 +37803,23 @@
 			]
 		}
 		{
+			id: "1F0C175806735BEF"
+			x: -38.000d
+			y: -25.500d
+			size: 1.8d
+			dependencies: ["790983C947E30D94"]
+			dep_line_visibility: {"790983C947E30D94": false}
+			icon: { count: 1, id: "create:clipboard" }
+			rewards: [{"id": "17FA46FF4AFEEB6E", "type": "xp_levels", "xp_levels": 5}]
+			shape: "rsquare"
+			tasks: [{"id": "194F0ACF6034DB25", "type": "checkmark"}]
+		}
+		{
 			id: "1A37E01FB24BADC6"
 			x: -30.600d
 			y: -24.000d
 			size: 2.2d
-			dependencies: ["6649E23995E6B1E3", "18A1FC93F53F8E68", "45BF0A4FB413BDEE", "090E1A110B1C5AD5"]
+			dependencies: ["1F0C175806735BEF", "6649E23995E6B1E3", "18A1FC93F53F8E68", "45BF0A4FB413BDEE", "090E1A110B1C5AD5"]
 			dep_line_visibility: {"6649E23995E6B1E3": false, "18A1FC93F53F8E68": false, "45BF0A4FB413BDEE": false}
 			rewards: [{"id": "185708B377F66246", "type": "xp_levels", "xp_levels": 20}, {"id": "10CEEC19E290132D", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "engineers_kit"}}, "count": 1}, {"id": "1C4745F80EBAE2A8", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "relic_coffer"}}, "count": 2}]
 			shape: "gear"
@@ -37817,8 +37830,8 @@
 			x: -43.412d
 			y: -20.999d
 			size: 2.2d
-			dependencies: ["330AC8FA681831E6", "37DA799F56CC1FAA", "7F5D5CD7405D4F91", "4D62634E3163C88D", "6649E23995E6B1E3", "7CAE97A9E00F2E5C", "6F70A5AF428ED07E", "790983C947E30D94"]
-			dep_line_visibility: {"330AC8FA681831E6": false, "37DA799F56CC1FAA": false, "7F5D5CD7405D4F91": false, "4D62634E3163C88D": false, "6649E23995E6B1E3": false, "7CAE97A9E00F2E5C": false, "6F70A5AF428ED07E": false, "790983C947E30D94": false}
+			dependencies: ["1F0C175806735BEF", "330AC8FA681831E6", "37DA799F56CC1FAA", "7F5D5CD7405D4F91", "4D62634E3163C88D", "6649E23995E6B1E3", "7CAE97A9E00F2E5C", "6F70A5AF428ED07E"]
+			dep_line_visibility: {"330AC8FA681831E6": false, "37DA799F56CC1FAA": false, "7F5D5CD7405D4F91": false, "4D62634E3163C88D": false, "6649E23995E6B1E3": false, "7CAE97A9E00F2E5C": false, "6F70A5AF428ED07E": false}
 			rewards: [{"id": "1E372D39BA68E227", "type": "xp_levels", "xp_levels": 20}, {"id": "1F1B64A64CD745D8", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "hearthside"}}, "count": 2}, {"id": "16DB5D7CCDEDF6E7", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "relic_coffer"}}, "count": 1}]
 			shape: "gear"
 			tasks: [{"id": "16F59AFD47BFDD2F", "type": "item", "item": {"id": "kubejs:six_course_banquet", "count": 1}, "count": 64, "consume_items": true, "task_screen_only": true}]
@@ -37828,8 +37841,8 @@
 			x: -38.000d
 			y: -19.600d
 			size: 2.2d
-			dependencies: ["67B5BDAAFBF3F2EE", "439406969B70A07A", "41130A86C555BC25", "6649E23995E6B1E3", "790983C947E30D94"]
-			dep_line_visibility: {"67B5BDAAFBF3F2EE": false, "439406969B70A07A": false, "41130A86C555BC25": false, "6649E23995E6B1E3": false, "790983C947E30D94": false}
+			dependencies: ["1F0C175806735BEF", "67B5BDAAFBF3F2EE", "439406969B70A07A", "41130A86C555BC25", "6649E23995E6B1E3"]
+			dep_line_visibility: {"67B5BDAAFBF3F2EE": false, "439406969B70A07A": false, "41130A86C555BC25": false, "6649E23995E6B1E3": false}
 			rewards: [{"id": "1EC9ED02D91F482B", "type": "xp_levels", "xp_levels": 20}, {"id": "1ED3C60761BF7698", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "travel_aids"}}, "count": 1}, {"id": "13C65D6DCE5CB414", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "relic_coffer"}}, "count": 2}]
 			shape: "gear"
 			tasks: [{"id": "1B54DD9E1F3D9162", "type": "item", "item": {"id": "kubejs:bottled_sky", "count": 1}, "count": 64, "consume_items": true, "task_screen_only": true}]
@@ -37839,7 +37852,7 @@
 			x: -32.588d
 			y: -20.999d
 			size: 2.2d
-			dependencies: ["45BF0A4FB413BDEE", "61BC003F71B2FF10", "4E4436F0EC50DC12", "7153F756BC237B4C", "090E1A110B1C5AD5"]
+			dependencies: ["1F0C175806735BEF", "45BF0A4FB413BDEE", "61BC003F71B2FF10", "4E4436F0EC50DC12", "7153F756BC237B4C", "090E1A110B1C5AD5"]
 			dep_line_visibility: {"45BF0A4FB413BDEE": false, "61BC003F71B2FF10": false, "4E4436F0EC50DC12": false, "7153F756BC237B4C": false}
 			rewards: [{"id": "14E37276DC32EFD6", "type": "xp_levels", "xp_levels": 20}, {"id": "103B0AB8E1E11997", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "tinkers_satchel"}}, "count": 2}, {"id": "19ACDC245523F8F7", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "relic_coffer"}}, "count": 1}]
 			shape: "gear"
@@ -37850,8 +37863,8 @@
 			x: -45.400d
 			y: -24.000d
 			size: 2.2d
-			dependencies: ["6F70A5AF428ED07E", "2F0307A59BE331E8", "297A31F65F7B151C", "6BB27F208A94059B", "080491AFA643294A", "790983C947E30D94"]
-			dep_line_visibility: {"6F70A5AF428ED07E": false, "2F0307A59BE331E8": false, "297A31F65F7B151C": false, "6BB27F208A94059B": false, "080491AFA643294A": false, "790983C947E30D94": false}
+			dependencies: ["1F0C175806735BEF", "6F70A5AF428ED07E", "2F0307A59BE331E8", "297A31F65F7B151C", "6BB27F208A94059B", "080491AFA643294A"]
+			dep_line_visibility: {"6F70A5AF428ED07E": false, "2F0307A59BE331E8": false, "297A31F65F7B151C": false, "6BB27F208A94059B": false, "080491AFA643294A": false}
 			rewards: [{"id": "1FFB4B55FDCFB76F", "type": "xp_levels", "xp_levels": 20}, {"id": "1A70FD8F61F44F77", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "travel_aids"}}, "count": 1}, {"id": "1E5DE8710B36B6B8", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "explorers_cache"}}, "count": 1}, {"id": "11CB3B81901A09CD", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "relic_coffer"}}, "count": 1}]
 			shape: "gear"
 			tasks: [{"id": "1AD2BB9053511BC4", "type": "item", "item": {"id": "kubejs:return_ticket", "count": 1}, "count": 64, "consume_items": true, "task_screen_only": true}]
@@ -37861,8 +37874,8 @@
 			x: -32.588d
 			y: -27.001d
 			size: 2.2d
-			dependencies: ["15B2DC103A991428", "51A7A63C4B7282EB", "0750E73FEF1EA284", "19F1CC4F9007FD5B", "790983C947E30D94"]
-			dep_line_visibility: {"15B2DC103A991428": false, "51A7A63C4B7282EB": false, "0750E73FEF1EA284": false, "19F1CC4F9007FD5B": false, "790983C947E30D94": false}
+			dependencies: ["1F0C175806735BEF", "15B2DC103A991428", "51A7A63C4B7282EB", "0750E73FEF1EA284", "19F1CC4F9007FD5B"]
+			dep_line_visibility: {"15B2DC103A991428": false, "51A7A63C4B7282EB": false, "0750E73FEF1EA284": false, "19F1CC4F9007FD5B": false}
 			rewards: [{"id": "1005A23F6E5FEB2F", "type": "xp_levels", "xp_levels": 20}, {"id": "1B216F74033CAB75", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "alchemists_pouch"}}, "count": 1}, {"id": "159F251E25EA97AD", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "hearthside"}}, "count": 1}, {"id": "157852B3F6D27436", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "relic_coffer"}}, "count": 1}]
 			shape: "gear"
 			tasks: [{"id": "10610D97091D6D7A", "type": "item", "item": {"id": "kubejs:pocket_spring", "count": 1}, "count": 64, "consume_items": true, "task_screen_only": true}]
@@ -37872,8 +37885,8 @@
 			x: -38.000d
 			y: -28.400d
 			size: 2.2d
-			dependencies: ["41130A86C555BC25", "4E4436F0EC50DC12", "4CCC1EE0DD6C21E0", "6F70A5AF428ED07E", "3FA1171C3B3A6FA1", "1B61AD02932585F6", "790983C947E30D94"]
-			dep_line_visibility: {"41130A86C555BC25": false, "4E4436F0EC50DC12": false, "4CCC1EE0DD6C21E0": false, "6F70A5AF428ED07E": false, "3FA1171C3B3A6FA1": false, "1B61AD02932585F6": false, "790983C947E30D94": false}
+			dependencies: ["1F0C175806735BEF", "41130A86C555BC25", "4E4436F0EC50DC12", "4CCC1EE0DD6C21E0", "6F70A5AF428ED07E", "3FA1171C3B3A6FA1", "1B61AD02932585F6"]
+			dep_line_visibility: {"41130A86C555BC25": false, "4E4436F0EC50DC12": false, "4CCC1EE0DD6C21E0": false, "6F70A5AF428ED07E": false, "3FA1171C3B3A6FA1": false, "1B61AD02932585F6": false}
 			rewards: [{"id": "1FE07C0092A82721", "type": "xp_levels", "xp_levels": 20}, {"id": "12BDEA3285209E71", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "wardens_cache"}}, "count": 1}, {"id": "1DE0C361860BE6E9", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "explorers_cache"}}, "count": 1}, {"id": "16332DF7F10B2EF8", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "relic_coffer"}}, "count": 1}]
 			shape: "gear"
 			tasks: [{"id": "196C79B27CDFA888", "type": "item", "item": {"id": "kubejs:lost_luggage", "count": 1}, "count": 64, "consume_items": true, "task_screen_only": true}]
@@ -37883,8 +37896,8 @@
 			x: -43.412d
 			y: -27.001d
 			size: 2.2d
-			dependencies: ["31D0DA3E9EE51093", "18A1FC93F53F8E68", "61BC003F71B2FF10", "6649E23995E6B1E3", "5682ED0678550FDA", "790983C947E30D94"]
-			dep_line_visibility: {"31D0DA3E9EE51093": false, "18A1FC93F53F8E68": false, "61BC003F71B2FF10": false, "6649E23995E6B1E3": false, "5682ED0678550FDA": false, "790983C947E30D94": false}
+			dependencies: ["1F0C175806735BEF", "31D0DA3E9EE51093", "18A1FC93F53F8E68", "61BC003F71B2FF10", "6649E23995E6B1E3", "5682ED0678550FDA"]
+			dep_line_visibility: {"31D0DA3E9EE51093": false, "18A1FC93F53F8E68": false, "61BC003F71B2FF10": false, "6649E23995E6B1E3": false, "5682ED0678550FDA": false}
 			rewards: [{"id": "18F613B7A436B580", "type": "xp_levels", "xp_levels": 20}, {"id": "16CE469A46B2045C", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "engineers_kit"}}, "count": 1}, {"id": "12369773FDA1ADF4", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "relic_coffer"}}, "count": 2}]
 			shape: "gear"
 			tasks: [{"id": "1910495686193F4E", "type": "item", "item": {"id": "kubejs:dawnglass", "count": 1}, "count": 256, "consume_items": true, "task_screen_only": true}]
