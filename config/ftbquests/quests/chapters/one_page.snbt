@@ -1987,6 +1987,8 @@
 		}
 		{
 			id: "77788F640BCCFE7D"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/foundry.png" } }
+			icon_scale: 1.35d
 			x: 14.313d
 			y: -19.923d
 			size: 2.8d
@@ -2403,6 +2405,8 @@
 		}
 		{
 			id: "57108B4CD2F2E490"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/assembly_line.png" } }
+			icon_scale: 1.35d
 			x: 27.201d
 			y: -4.844d
 			size: 3.4d
@@ -2434,6 +2438,8 @@
 		}
 		{
 			id: "52BF09D7F88224C3"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/mechanical_crafters.png" } }
+			icon_scale: 1.35d
 			x: 15.932d
 			y: 1.985d
 			size: 3.25d
@@ -2604,6 +2610,8 @@
 		}
 		{
 			id: "1ECB589EAC321F01"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/mechanical_bearing.png" } }
+			icon_scale: 1.35d
 			x: 33.676d
 			y: -8.126d
 			size: 2.8d
@@ -3254,6 +3262,8 @@
 		}
 		{
 			id: "2AA0868F43AD996D"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/steam_power.png" } }
+			icon_scale: 1.35d
 			x: 38.668d
 			y: -7.269d
 			size: 2.8d
@@ -3356,6 +3366,8 @@
 		}
 		{
 			id: "5682ED0678550FDA"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/energiser.png" } }
+			icon_scale: 1.35d
 			x: 42.764d
 			y: 10.353d
 			size: 2.8d
@@ -3669,6 +3681,8 @@
 		}
 		{
 			id: "6EA312692806736D"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/infusion_matrix.png" } }
+			icon_scale: 1.35d
 			x: -16.705d
 			y: 17.151d
 			size: 3.4d
@@ -3756,6 +3770,8 @@
 		}
 		{
 			id: "0D5C673247AC09D0"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/blood_altar.png" } }
+			icon_scale: 1.35d
 			x: 19.831d
 			y: -35.240d
 			size: 2.8d
@@ -3848,6 +3864,8 @@
 		}
 		{
 			id: "68368C0D429061D0"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/golemancy.png" } }
+			icon_scale: 1.35d
 			x: -23.031d
 			y: 31.288d
 			size: 2.8d
@@ -4091,6 +4109,8 @@
 		}
 		{
 			id: "5771878C469DC9A3"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/skyforged_frame.png" } }
+			icon_scale: 1.35d
 			x: 40.194d
 			y: 24.093d
 			size: 3.0d
@@ -4422,6 +4442,8 @@
 		}
 		{
 			id: "33D9C4483CB4A3FD"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/witchs_cauldron.png" } }
+			icon_scale: 1.35d
 			x: -6.900d
 			y: -35.566d
 			size: 2.8d
@@ -4453,6 +4475,8 @@
 		}
 		{
 			id: "4E4436F0EC50DC12"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/bio_forge.png" } }
+			icon_scale: 1.35d
 			x: -12.716d
 			y: -27.099d
 			size: 2.8d
@@ -4853,6 +4877,8 @@
 		}
 		{
 			id: "5A440961B9CBA561"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/elven_circuit.png" } }
+			icon_scale: 1.35d
 			x: 31.078d
 			y: 28.885d
 			size: 3.0d
@@ -28118,6 +28144,8 @@
 		}
 		{
 			id: "6C6AFDE589872B67"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/circles_and_cogs.png" } }
+			icon_scale: 1.35d
 			x: 7.098d
 			y: 11.191d
 			size: 3.4d
@@ -29273,6 +29301,8 @@
 		}
 		{
 			id: "7B13204011EF26DF"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/blaze_rods.png" } }
+			icon_scale: 1.35d
 			x: 0.264d
 			y: -17.411d
 			size: 3.0d
@@ -29518,6 +29548,8 @@
 		}
 		{
 			id: "11488E27C1FAAC27"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/crucible.png" } }
+			icon_scale: 1.35d
 			x: -19.386d
 			y: 2.361d
 			size: 3.4d
@@ -29940,6 +29972,8 @@
 		}
 		{
 			id: "64E53C2E3845EBEC"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/mana_pool.png" } }
+			icon_scale: 1.35d
 			x: 21.651d
 			y: 22.756d
 			size: 2.8d
@@ -30313,6 +30347,8 @@
 		}
 		{
 			id: "503A71163D7B23D3"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/arcane_cog.png" } }
+			icon_scale: 1.35d
 			x: 16.366d
 			y: 20.248d
 			size: 3.0d
@@ -30511,6 +30547,8 @@
 		}
 		{
 			id: "590BFAB9F5F6ED8C"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/precision_mechanism.png" } }
+			icon_scale: 1.35d
 			x: 32.646d
 			y: 5.408d
 			size: 2.95d
@@ -31059,6 +31097,8 @@
 		}
 		{
 			id: "500B4B13EE262E79"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/first_wand.png" } }
+			icon_scale: 1.35d
 			x: -7.426d
 			y: -0.474d
 			size: 2.8d
@@ -31185,6 +31225,8 @@
 		}
 		{
 			id: "16C21FAD171ABEB1"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/sky_door.png" } }
+			icon_scale: 1.35d
 			x: 33.148d
 			y: 25.680d
 			size: 3.0d
@@ -31848,6 +31890,8 @@
 		}
 		{
 			id: "5B16A0DC4327EC99"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/maiden_voyage.png" } }
+			icon_scale: 1.35d
 			x: 46.574d
 			y: 29.189d
 			size: 2.8d
@@ -32227,6 +32271,8 @@
 		}
 		{
 			id: "1B61AD02932585F6"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/alfheim_portal.png" } }
+			icon_scale: 1.35d
 			x: 28.797d
 			y: 36.582d
 			size: 2.8d
@@ -33240,7 +33286,8 @@
 		}
 		{
 			id: "5221BDE2732FD4AB"
-			icon: { count: 1, id: "the_deep_void:gravekeeper_spawn_egg" }
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/pit_opens.png" } }
+			icon_scale: 1.35d
 			x: -1.855d
 			y: -11.485d
 			size: 2.8d
@@ -33440,6 +33487,8 @@
 		}
 		{
 			id: "2B979F2C1FDBF24C"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/void_core.png" } }
+			icon_scale: 1.35d
 			x: -28.463d
 			y: -1.996d
 			size: 3.0d
@@ -33777,6 +33826,8 @@
 		}
 		{
 			id: "090E1A110B1C5AD5"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/philosophers_stone.png" } }
+			icon_scale: 1.35d
 			x: -27.873d
 			y: -14.796d
 			size: 3.4d

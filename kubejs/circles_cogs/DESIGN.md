@@ -837,3 +837,8 @@ The server gains about 1%, too little to see in tick times.
   as text (90 microseconds a search on five vanilla items, now 0.2), and gave outdated answers for the rest of a tick in which a slot changed.
 - "Is it on fire": asks whether it burns before asking whether it is immune, because Create reads saved data for the second question.
 - Alconautics: skips four of its five size attributes for mobs of normal size.
+
+## Art for the biggest quests (0.3.50, compat mod 0.1.23)
+- The 26 quests of size 2.8 and up have their own 48x48 pictures in `textures/quests/art/`, set as quest icons (`ftbquests:custom_icon`), so they show on
+  the graph, on FTB Quests' page, in search and in notices. Drawn by script in the style of the item icons; rebuilding the quest page needs them applied again.
+- The graph keeps all pictures in one texture (`GraphArt.makePictures`), so they cost one draw call. They fill the quest's shape, and are darker while it is locked.
