@@ -937,6 +937,8 @@ Every quest was traced to what its items really need: recipes, the machine that 
 - Order in witchcraft: oven, clay jars, exhale, cauldron, mutandis, rowan, then the altar and the distillery. Tears need altar power, so they come after the altar.
 - `the_deep_void:lavendite_shard` can't be obtained. The ore drops `the_deep_void:lavendite`.
 - The Blood Altar needs only one of its prerequisites on purpose.
+- Every Guardian of Gaia fight, the Ego included, needs four gaia pylons, so those quests wait for the mana infuser and natura pylons (0.3.74).
+- Rune rituals do nothing until the player has drunk from the Well of Mimir (full gjallarhorn from an yggdrasil branch, which takes terrasteel). Mjöllnir's center tablet drops only from the hard mode guardian after that.
 - Void Seeds waits for Closing a Rift (0.3.71). Rifts almost never collapse without a causality collapser, and the collapser's research only needs a rift to be scanned, not void seeds.
 
 ## Quests from the mods' guidebooks (0.3.59)

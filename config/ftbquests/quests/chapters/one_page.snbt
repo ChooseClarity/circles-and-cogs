@@ -9678,7 +9678,7 @@
 			x: 16.589d
 			y: 31.670d
 			size: 1.0d
-			dependencies: ["745F13139AA6D1C8", "07409FC4B1392B3D", "6E965047E59FF2D7", "590BFAB9F5F6ED8C", "2074E931C7658823", "1A9AFA1A4EF90F0F"]
+			dependencies: ["745F13139AA6D1C8", "07409FC4B1392B3D", "6E965047E59FF2D7", "590BFAB9F5F6ED8C", "2074E931C7658823", "1A9AFA1A4EF90F0F", "4DEBF64E5AD0140C"]
 			dep_line_visibility: {"07409FC4B1392B3D": false, "6E965047E59FF2D7": false, "590BFAB9F5F6ED8C": false, "2074E931C7658823": false, "1A9AFA1A4EF90F0F": false}
 			shape: "rsquare"
 			tasks: [
@@ -28205,8 +28205,8 @@
 			x: 22.281d
 			y: 44.574d
 			size: 1.0d
-			dependencies: ["1506958C40219A8D", "1ABC8F06BC2DA1B2"]
-			dep_line_visibility: {"1ABC8F06BC2DA1B2": false}
+			dependencies: ["1506958C40219A8D", "1ABC8F06BC2DA1B2", "2F8FF517DE71DC8B", "596EEB72D821A485", "7F7CE2176DD5D712"]
+			dep_line_visibility: {"1ABC8F06BC2DA1B2": false, "2F8FF517DE71DC8B": false, "596EEB72D821A485": false}
 			shape: "octagon"
 			tasks: [
 				{
@@ -33232,8 +33232,8 @@
 			x: 18.770d
 			y: 40.487d
 			size: 2.4d
-			dependencies: ["4DEBF64E5AD0140C", "1ABC8F06BC2DA1B2"]
-			dep_line_visibility: {"1ABC8F06BC2DA1B2": false}
+			dependencies: ["4DEBF64E5AD0140C", "1ABC8F06BC2DA1B2", "2F8FF517DE71DC8B", "596EEB72D821A485", "7F7CE2176DD5D712"]
+			dep_line_visibility: {"1ABC8F06BC2DA1B2": false, "2F8FF517DE71DC8B": false}
 			shape: "octagon"
 			tasks: [
 				{
@@ -35574,8 +35574,8 @@
 			x: -17.991d
 			y: -41.179d
 			size: 1.4d
-			dependencies: ["52D2EF0615C255FB", "720159E29C019824"]
-			dep_line_visibility: {"720159E29C019824": false}
+			dependencies: ["52D2EF0615C255FB", "720159E29C019824", "6895D01A8563B565"]
+			dep_line_visibility: {"720159E29C019824": false, "6895D01A8563B565": false}
 			shape: "circle"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "witchery:sunstone_pendant" }, count: 1L, id: "17BD75AB899BB5A7" }
@@ -36280,7 +36280,8 @@
 			x: 31.734d
 			y: 41.630d
 			size: 1.6d
-			dependencies: ["779D389B4E450494"]
+			dependencies: ["779D389B4E450494", "16D8E9FF60C0B241", "1620F4AEF97C522A", "1463A3D5E390FA72"]
+			dep_line_visibility: {"1620F4AEF97C522A": false, "1463A3D5E390FA72": false}
 			shape: "rsquare"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "masterfulbotany:mjoellnir" }, count: 1L, id: "1B4716B38C0DABD2" }
@@ -37704,8 +37705,8 @@
 			x: -20.558d
 			y: -20.069d
 			size: 1.3d
-			dependencies: ["18554DBCE651D15C", "6EA312692806736D", "1746AAC06BC40BDD", "5A440961B9CBA561", "500B4B13EE262E79"]
-			dep_line_visibility: {"6EA312692806736D": false, "1746AAC06BC40BDD": false, "5A440961B9CBA561": false, "500B4B13EE262E79": false}
+			dependencies: ["18554DBCE651D15C", "6EA312692806736D", "1746AAC06BC40BDD", "5A440961B9CBA561", "500B4B13EE262E79", "25053A1A5410D51A"]
+			dep_line_visibility: {"6EA312692806736D": false, "1746AAC06BC40BDD": false, "5A440961B9CBA561": false, "500B4B13EE262E79": false, "25053A1A5410D51A": false}
 			shape: "rsquare"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "the_deep_void:crawler_chestplate" }, count: 1L, id: "1A341A35B64538F1" }
