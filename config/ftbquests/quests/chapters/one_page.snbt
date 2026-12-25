@@ -32938,7 +32938,8 @@
 			x: -27.682d
 			y: 4.962d
 			size: 1.0d
-			dependencies: ["1746AAC06BC40BDD"]
+			dependencies: ["1746AAC06BC40BDD", "1D5D3D72F14F5A0B"]
+			dep_line_visibility: {"1D5D3D72F14F5A0B": false}
 			shape: "circle"
 			tasks: [
 				{
@@ -36604,8 +36605,8 @@
 			x: -7.225d
 			y: -3.104d
 			size: 1.5d
-			dependencies: ["25053A1A5410D51A", "257F4CCA03145D0D", "6CC1069B901BAB6A"]
-			dep_line_visibility: {"25053A1A5410D51A": false, "257F4CCA03145D0D": false}
+			dependencies: ["257F4CCA03145D0D", "6CC1069B901BAB6A"]
+			dep_line_visibility: {"257F4CCA03145D0D": false}
 			shape: "circle"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "thaumaturge:causality_collapser" }, count: 1L, id: "142EE7691927603A" }

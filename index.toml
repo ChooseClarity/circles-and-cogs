@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "a68925766f29c595465a2cacde195be982ea018a475c14a45ebbf34515d23b09"
+hash = "e94586007f443ba362a53b03aef346cb2193c0fe5dbfb26cd187a047e226bb23"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1419,7 +1419,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "484fbd2f7aaa6b486ae5778db95005e98e807850ce55c419f9028fd431936369"
+hash = "55f56e93d28d59e608e7314c10e9be3525af130eee2b5e04f070f48447196006"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"

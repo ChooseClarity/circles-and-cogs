@@ -937,6 +937,7 @@ Every quest was traced to what its items really need: recipes, the machine that 
 - Order in witchcraft: oven, clay jars, exhale, cauldron, mutandis, rowan, then the altar and the distillery. Tears need altar power, so they come after the altar.
 - `the_deep_void:lavendite_shard` can't be obtained. The ore drops `the_deep_void:lavendite`.
 - The Blood Altar needs only one of its prerequisites on purpose.
+- Void Seeds waits for Closing a Rift (0.3.71). Rifts almost never collapse without a causality collapser, and the collapser's research only needs a rift to be scanned, not void seeds.
 
 ## Quests from the mods' guidebooks (0.3.59)
 
