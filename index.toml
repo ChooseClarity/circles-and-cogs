@@ -119,7 +119,7 @@ hash = "2fe9378394a3a325710f70c93944d15a89cd6b36b1f8527a017a8bbf5f2bdabb"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/ponder/altar.nbt"
-hash = "1991510b156da39c6b2604e8a1fb944a7c82238e8c878a2acc5c03194c1ea962"
+hash = "065a183d712bacef18d25498dce20f0617eb57d406a92625a34ad8b1f6b54a85"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/ponder/cobble.nbt"
@@ -131,7 +131,7 @@ hash = "ba345965471f62415867cdec52124b4d3d5478737b90fdffcf8f878bd6466154"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/ponder/field.nbt"
-hash = "63d31a436ccb09003a6b96e9c52c473c98873704922c57bd31e5e84274e941a3"
+hash = "db2d1e947a916fe352879d9a0497be1882ad19020fa9526f0c1944e06d03a9d8"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/ponder/order.nbt"
@@ -1415,7 +1415,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "8061b0194fd47651d7334cc52cfcfd37583bc16a206bb7938cdc250145b3a75f"
+hash = "15131389912ed6de5a1021add3340002467f4d8d6e27ec0427b95e779390bc2c"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1451,7 +1451,7 @@ hash = "e48ed1dc1765fae0baecc645fd06039351a2902624323e55bbd5e5a3d96efa1b"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/ponder_scenes.js"
-hash = "ca31f67700985207a29cf88f08bb2f8e9a10dbc19c0d291d8bf096bad7919bd0"
+hash = "0dd91f3783cf36a7a5568f70dfdc6ba49c83dea592856cf24e8acacbe8f59984"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/projecte_info.js"
@@ -2262,8 +2262,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.34.jar"
-hash = "28cc471b07c9175c3f0b91df81986771a4a02e0f016e08823902e69caff85cef"
+file = "mods/circles_cogs_compat-0.1.35.jar"
+hash = "d8bc304791344820472f04708710aaf8ab4aa677234499d79f6f7c6998ad1b17"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"

@@ -127,8 +127,8 @@ Ponder.registry(event => {
     const cells = []
     for (let x = 0; x < 5; x++) for (let z = 0; z < 5; z++) if (z != 2) cells.push([x, z])
     const crop = (x, z, age) => w.setBlock(g.at(x, 2, z), Block.getBlock('thaumaturgicbases:metalleat').defaultBlockState().setValue(BlockProperties.AGE_7, Java.loadClass('java.lang.Integer').valueOf(age)), false)
-    const armCells = { '0,1': 1, '1,1': 1, '3,3': 1, '4,3': 1 }
-    const arm = w.showIndependentSection(sel.fromTo(0, 2, 2, 4, 3, 2).add(sel.fromTo(0, 2, 1, 1, 2, 1)).add(sel.fromTo(3, 2, 3, 4, 2, 3)), Dir.DOWN)
+    const armCells = { '0,1': 1, '1,1': 1, '2,1': 1, '2,3': 1, '3,3': 1, '4,3': 1 }
+    const arm = w.showIndependentSection(sel.fromTo(0, 2, 2, 4, 3, 2).add(sel.fromTo(0, 2, 1, 2, 2, 1)).add(sel.fromTo(2, 2, 3, 4, 2, 3)), Dir.DOWN)
     w.moveSection(arm, at.of(0, 30, 0), 0)
     w.showSection(sel.layer(1), Dir.UP)
     s.idle(20)
@@ -144,14 +144,16 @@ Ponder.registry(event => {
     o.showText(100).text('Harvesters on a bearing sweep the field, cut what is ripe, and replant it').placeNearTarget().attachKeyFrame().pointAt(at.topOf(2, 3, 2))
     s.idle(20)
     w.configureCenterOfRotation(arm, at.centerOf(2, 2, 2))
-    w.rotateBearing(g.at(2, 1, 2), 180, 90)
-    w.rotateSection(arm, 0, 180, 0, 90)
+    // Harvesters only cut when they move blade first, so the arm has to turn clockwise.
+    w.rotateBearing(g.at(2, 1, 2), -180, 90)
+    w.rotateSection(arm, 0, -180, 0, 90)
     const angle = c => { let a = Math.atan2(c[0] - 2, c[1] - 2) * 180 / Math.PI; return ((a % 180) + 180) % 180 }
     const start = 90
-    const order = field.map(c => ({ c: c, t: ((angle(c) - start) + 180) % 180 })).sort((p, q) => p.t - q.t)
+    const order = field.map(c => ({ c: c, t: ((start - angle(c)) + 180) % 180 })).sort((p, q) => p.t - q.t)
     let now = 0
     order.forEach(e => { let t = Math.round(e.t / 2); if (t > now) { s.idle(t - now); now = t } crop(e.c[0], e.c[1], 0) })
     s.idle(Math.max(1, 95 - now))
+    say(s, 70, 'They only cut while moving blade first. If nothing is harvested, reverse the bearing', at.topOf(2, 3, 2))
     say(s, 80, 'The harvest goes into a chest on the arm. A portable storage interface empties it', at.topOf(2, 3, 2))
     say(s, 70, 'Lazullia grows lapis and Lucrite grows gold the same way', at.topOf(1, 1, 0))
     s.markAsFinished()
@@ -187,8 +189,13 @@ Ponder.registry(event => {
     w.showSection(sel.position(altar), Dir.DOWN); s.idle(5)
     w.showSection(sel.position(2, 1, 4), Dir.DOWN); s.idle(15)
     o.showText(80).text('Anything dropped on the altar lands in it, so a belt, a chute, or a dropper can load it').placeNearTarget().attachKeyFrame().pointAt(at.topOf(altar))
-    for (let i of ['botania:manasteel_ingot', 'botania:manasteel_ingot', 'botania:mana_pearl']) { let e = w.createItemEntity(at.of(2.5, 3.6, 2.5), at.of(0, -0.1, 0), i); s.idle(16); w.modifyEntity(e, x => x.discard()) }
-    s.idle(45)
+    const load = i => { let e = w.createItemEntity(at.of(2.5, 3.6, 2.5), at.of(0, -0.1, 0), i); s.idle(16); w.modifyEntity(e, x => x.discard()) }
+    load('botania:mana_pearl')
+    s.idle(75)
+    // Two manasteel alone already make shears, and the altar takes nothing more once a recipe fits.
+    o.showText(100).text('It starts on the first recipe that fits. Two Manasteel Ingots make shears, so for a Mana Rune the pearl goes in first').placeNearTarget().attachKeyFrame().pointAt(at.topOf(altar))
+    for (let i = 0; i < 5; i++) load('botania:manasteel_ingot')
+    s.idle(35)
     w.showSection(sel.fromTo(2, 1, 0, 2, 1, 1), Dir.SOUTH); s.idle(15)
     o.showText(80).text('A comparator reads 1 while the altar drinks mana, and 2 when it has had enough').placeNearTarget().attachKeyFrame().pointAt(at.topOf(2, 0, 1))
     s.idle(45)
