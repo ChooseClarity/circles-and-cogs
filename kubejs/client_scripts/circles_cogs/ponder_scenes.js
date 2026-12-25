@@ -179,7 +179,7 @@ Ponder.registry(event => {
     w.modifyEntity(ingot, e => e.discard()); fx.indicateSuccess(chest)
     o.showControls(at.topOf(chest), Pointing.DOWN, 90).withItem('minecraft:item_frame')
     say(s, 90, 'An item frame on the chest, holding manasteel, makes the flower leave the iron alone', at.topOf(chest))
-    say(s, 80, 'Do not put a hopper under the pool. It takes the iron before the mana can', at.topOf(pool))
+    say(s, 80, 'A chute above the pool and a hopper below it work too. Only what is infused comes out', at.topOf(pool))
     s.markAsFinished()
   })
 
