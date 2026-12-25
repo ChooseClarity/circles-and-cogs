@@ -1,13 +1,52 @@
 # Circles & Cogs
 
-A NeoForge 1.21.1 modpack for two. This repository is the pack in [packwiz](https://packwiz.infra.link/) form: Prism Launcher
-reads `pack.toml` here on every launch and brings the instance up to date (mods from CurseForge and Modrinth, scripts and configs from here).
+A Minecraft 1.21.1 NeoForge modpack for two, with about 250 mods. Cogs are Create and its addons. Circles are the magic mods: Thaumaturge, Botania, Neo Vitae and Witchery. Their recipes are woven together, so getting far in one takes a little of the others.
 
-## Playing it (Prism Launcher)
+## What's in it
+
+- **Machines:** Create with trains, airships, big cannons, steel and oil, electricity and nuclear reactors.
+- **Magic:** thaumaturgy and its many addons, flower magic, blood magic, witchcraft, and Biomancy's living machines.
+- **Places:** the Aether, the Otherside, the Deep Void and Infinite Dimensions, among others.
+- **Home:** farming, cooking, brewing, a lot of building blocks and a lot of animals.
+- **Alchemy:** ProjectE sits at the far end of the pack. Its recipes use the best things the other mods make.
+
+## What the pack adds
+
+- **Rewritten recipes.** Many things leave the crafting table for a machine or a ritual, often one from another mod. JEI shows the current recipe for everything.
+- **A quest book on one page.** About 1,200 quests in 26 areas, linked by what their recipes need. It opens as a live graph with search, filters and color groups. Each player has their own progress, even in a shared party.
+- **Orders.** 37 quests that ask for goods in bulk, from cobblestone to the Grand Orders, which each run through six or more mods. There is no final quest.
+- **Hordes.** 17 milestone quests each bring a themed horde at the next sundown, and each horde has its own trophy.
+- **Research.** The Thaumonomicon has a Circles & Cogs tab with 71 entries.
+- **Ponder scenes.** Over 800 of them, for rites, rituals, infusions and machines whose mods have none.
+- **Its own mod,** `circles_cogs_compat`. It holds the quest graph, bundles that go up to netherite, and fixes that let mods work together, such as mechanical arms on blood altars.
+
+## Installing (Prism Launcher)
+
 1. Add Instance > Minecraft 1.21.1, then Edit > Version > Install Loader > NeoForge 21.1.268.
-2. Put `packwiz-installer-bootstrap.jar` (from github.com/packwiz/packwiz-installer-bootstrap/releases) in the instance's `minecraft` folder.
-3. Edit > Settings > Custom commands > Pre-launch command:
-   `"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/ChooseClarity/circles-and-cogs/main/pack.toml`
-4. Launch. The first launch downloads everything. Two mods (Create: Structures Arise and Farmer's O' Plenty) do not allow automatic downloads; the installer lists them with links.
+2. Edit > Settings > Java: set the maximum memory to 10 GB (10240 MiB).
+3. Put `packwiz-installer-bootstrap.jar` from [its releases page](https://github.com/packwiz/packwiz-installer-bootstrap/releases) in the instance's `minecraft` folder.
+4. Edit > Settings > Custom commands > Pre-launch command:
+   ```
+   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/ChooseClarity/circles-and-cogs/main/pack.toml
+   ```
+5. Launch. The first launch downloads everything except Create: Structures Arise and Farmer's O' Plenty, which don't allow automatic downloads. The installer lists both with links.
 
-Spoilers: everything under `kubejs/` and `config/ftbquests/` gives the progression away.
+After that, every launch updates the pack to the newest version here.
+
+Sodium and Iris are included. Shader packs are not, so add your own.
+
+To play together, open a singleplayer world to LAN. e4mc gives you an address the other player can join from anywhere.
+
+## What's in this repository
+
+The pack is in [packwiz](https://packwiz.infra.link/) form. **Everything under `kubejs/` and `config/ftbquests/` is a spoiler.**
+
+| Path | Contents |
+|---|---|
+| `pack.toml`, `index.toml` | Pack version and the list of files with their hashes |
+| `mods/` | Download details for each mod, plus the jars that ship with the pack |
+| `config/` | Mod settings, and the quest book in `config/ftbquests/` |
+| `kubejs/` | Recipes, items, research, textures and scripts |
+| `kubejs/circles_cogs/DESIGN.md` | Design notes, with every recipe change |
+
+A push to `main` reaches players at their next launch.
