@@ -997,9 +997,7 @@ A closer look at the mods that 0.3.59 only skimmed: Biomancy, the Deep Void, the
   - A basin pours into a basin or depot one step lower and right beside it.
   - An encased fan facing west or north blows at negative speed. It washes only the first depot at its own height.
   - The essentia smelter takes fuel at its left and right sides and items at the front, back and top.
-  - These work with vanilla hoppers only, not with funnels, chutes or arms: cooking pot, roaster, stove, mincer, crafting bowl, chicken coop,
-    apple press, cheese form, tea kettle, brewing station, Witchery cauldron, distillery and spinning wheel, Aether altar and freezer.
-    Items that drop into the open top of the Witchery cauldron count as thrown in.
+  - Machines that once worked with vanilla hoppers only take funnels, chutes and arms since 0.3.75, see "Create links".
   - The hellfire forge fills one ingredient slot from each side, gems from above, results below. Four ingredients need four hoppers.
   - Hoppers put a jar in the distillery's ingredient slots if one is free, so the stock barrel holds ingredients first and jars last.
   - The runic altar takes nothing more once its items fit any recipe. Two manasteel are shears, so the pearl of a mana rune goes in first.
@@ -1047,3 +1045,19 @@ A closer look at the mods that 0.3.59 only skimmed: Biomancy, the Deep Void, the
   to the area its machines come from. A new area always needs a quest that ties it together (`hub.py`).
 - Also run for real since: both infusions (530 and 495 ticks in ordinary jars), all three mana pool steps, the blood altar at tier 3 (one item at a time, tier 2 refuses).
   Dawnglass placed: light 15, survives a TNT-sized blast beside it. Icons, Dawnglass and the quest map were looked at in the full pack client.
+
+## Create links (0.3.75, compat mod 0.1.36)
+- Packages `createlink` and `createmixin`, mixin config `circles_cogs_create.mixins.json`. Everything Create moves items with (funnels, chutes, arms, packagers) reaches
+  the machines and storage of Let's Do, Witchery, the Aether, ExtraBotany and four furniture mods. Loot chests and cannons stay closed on purpose.
+- `Machines.java` says what each slot is for. Any side takes ingredients that still lead to a recipe with what is inside, and only results and empty buckets come out.
+  Our handler is asked last: a machine's own handler always wins.
+- Arms use the block tag `circles_cogs_compat:arm_targets`. They take only results. Plain storage is no arm target, as in Create.
+- A package goes in only if all of it fits together. Create's own rule tests each item alone and loses what doesn't fit in the end.
+- A shaft that ends at the mincer, crafting bowl, cheese form or fondue pot turns it; 64 rpm is a player's pace. It also speeds up the apple press and spinning wheel.
+  The bowl and cheese form wait 4 seconds after the last ingredient if more could follow.
+- The mincer hands its result to a belt, depot or container at its mouth, or keeps it for a funnel or an arm.
+- Pipes fill the tea kettle and Meadow's cooking pot. That pot also takes bowls for soup.
+- Witchery cauldron: takes only what the brew needs next, so an arm with every ingredient in reach finds the order by itself, unless two brews start alike.
+  Glass bottles go in, brews come out. Results wait inside if something collects them.
+- Not possible: beer from the brewing station, since it is lit and filled by hand for every batch.
+- Tested on the full pack server with real chutes, funnels, arms, pipes and packagers on 19 machines (`create link tests` in the project files).
