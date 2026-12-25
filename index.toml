@@ -1415,7 +1415,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "95bf8e91f1cfe43ebc350bb7161a7bb20d6f062263a3f5a9176851a0aa43f0ba"
+hash = "6e56791277621e365ce42dbf921413b8444ab1e9195d40a28d97d32f2cc23dc6"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -2262,8 +2262,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.36.jar"
-hash = "5164fb2de571277e97ba6dcb862103278f111895d83713cf48e7c892018cd3b0"
+file = "mods/circles_cogs_compat-0.1.37.jar"
+hash = "101c5ea553479dc7eb800a95e6ff0f5b40e6fd81b0ff6498f89149b6f922c153"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
