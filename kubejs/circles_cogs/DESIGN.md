@@ -774,6 +774,7 @@ Headings below keep their old 1.0.x labels. 0.2.x is for fixes, and 0.3.0 is the
   Pushes act on every quest, pulls only along links (Sophie, 0.3.66): "Big quests pull harder" strengthens a big quest's own links, and links
   between areas get as much of that as "Links between areas" lets through. "Big quests push harder" pushes
   every quest on the map. "Link length force scale" is how the pull of a stretched link grows with its length: 1 in proportion, 0 the same at any length, below 0 weaker when long.
+- Area names are for the overview. They fade out as you zoom in, on the graph and on FTB's page (0.3.70, `QuestNameFadeMixin`), except for whoever edits the page.
 - A quest's lists of dependencies and dependents (FTB's own, on both pages) stay on the screen and scroll by themselves (0.3.65, `QuestSideListMixin`, `QuestSideScrollMixin`).
 
 ## Bundle controls, tiers and stack upgrades (0.3.37, compat mod 0.1.13)
