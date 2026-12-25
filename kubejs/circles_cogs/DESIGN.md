@@ -1062,3 +1062,21 @@ A closer look at the mods that 0.3.59 only skimmed: Biomancy, the Deep Void, the
   Glass bottles go in, brews come out. Results wait inside if something collects them.
 - Not possible: beer from the brewing station, since it is lit and filled by hand for every batch.
 - Tested on the full pack server with real chutes, funnels, arms, pipes and packagers on 19 machines (`create link tests` in the project files).
+
+## Create links at altars, magic fans and displays (0.3.77, compat mod 0.1.39)
+- `AltarHandler` with `BotaniaAltars`: funnels, chutes, arms and packages at mana pools, the runic altar, petal apothecaries, the terra plate, the mana infuser,
+  the brewery and the elven portal. They hand over only what the recipe still needs, and only when the altar is ready: mana for a pool, water for an apothecary,
+  full mana before the livingrock. Results come back out, and nothing else.
+- A result under a chute stays on the altar, and it doesn't jump aside while an arm or funnel waits for it. Without automation everything behaves as Botania made it.
+- The runic altar still wants the Wand of the Forest (a deployer can hold it). Tablets go into a pool and come out full, or empty if the pool is set to take mana.
+- A package with a whole recipe, seeds or livingrock included, goes in at once. If it doesn't fit exactly, it isn't opened.
+- The elven portal gets only what a trade takes, at most 64 of a kind waiting. Bread is refused.
+- The Thaumaturge crucible stays manual, since it only works for the player who threw the item. The pressure crucible is its automatic version.
+- Fans: a stream through a mana pool infuses items at the usual price, with the catalyst under the pool, and waits when the pool is dry.
+  Players in the stream get mana in their tablets. A stream past a pure daisy converts blocks. Nitor counts as a smoking flame.
+- Heat: Let's Do's pots, the roaster, fondue pot and tea kettle cook on blaze burners and on anything that heats a boiler. Pot and roaster run twice as fast on a fed blaze
+  and four times on a seething one. A fed blaze replaces the blaze powder in a kettle.
+- 287 cabinets, drawers, barrels, racks and urns work as storage on contraptions (`create:simple_mounted_storage`). Safes, lootr and bound chests stay out.
+- Arms also reach the Neo Vitae forge, athanor, alchemy table and sanguine crafter, the soul forge, decomposer, digester, smelters, thaumatorium and auto trader.
+- Display Links: mana, blood, infusion progress, altar power, and progress of furnaces, pots, ovens, distillery, spinning wheel and more (`Meters.java`).
+- Tested on the full pack server with real arms, chutes, packages, fans and links, and looked at in the full game. Pots used to break on a burner; that only showed in the game.
