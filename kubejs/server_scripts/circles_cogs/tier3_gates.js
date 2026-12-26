@@ -18,6 +18,10 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'neovitae:ara_vitae' })
   event.custom({"type": "minecraft:crafting_shaped", "category": "misc", "key": {"f": {"item": "minecraft:furnace"}, "g": {"tag": "c:ingots/gold"}, "s": {"tag": "neovitae:vitae_stone"}, "T": [{"item": "thaumaturge:ingot_thaumium"}, {"item": "tfmg:steel_ingot"}]}, "pattern": ["s s", "sfs", "gTg"], "result": {"count": 1, "id": "neovitae:ara_vitae"}}).id("neovitae:ara_vitae")
 
+  // Thaumostatic Harness: flight is braced with skyforged frames, enchanted gravitite, a precision mechanism and thaumium plates
+  event.remove({ id: 'thaumaturge:infusion/thaumostatic_harness' })
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"aspect": "thaumaturge:volatus", "amount": 32}, {"aspect": "thaumaturge:potentia", "amount": 32}, {"aspect": "thaumaturge:machina", "amount": 32}, {"aspect": "thaumaturge:motus", "amount": 16}], "catalyst": {"item": "minecraft:leather_chestplate"}, "components": [{"item": "kubejs:skyforged_frame"}, {"item": "aether:enchanted_gravitite"}, {"item": "thaumaturge:plate_thaumium"}, {"type": "neoforge:components", "items": "thaumaturge:essentia_crystal", "components": {"thaumaturge:crystal_aspect": {"aspect": "thaumaturge:aer"}}}, {"item": "create:precision_mechanism"}, {"type": "neoforge:components", "items": "thaumaturge:essentia_crystal", "components": {"thaumaturge:crystal_aspect": {"aspect": "thaumaturge:aer"}}}, {"item": "thaumaturge:plate_thaumium"}, {"item": "aether:enchanted_gravitite"}, {"item": "kubejs:skyforged_frame"}], "instability": 6, "research": {"entry": "thaumaturge:thaumostatic_harness"}, "result": {"id": "thaumaturge:thaumostatic_harness", "count": 1}}).id("thaumaturge:infusion/thaumostatic_harness")
+
   // End stone powder is milled from end stone (it had no recipe)
   event.custom({"type": "create:milling", "ingredients": [{"item": "minecraft:end_stone"}], "processing_time": 150, "results": [{"id": "aeronautics:end_stone_powder"}]}).id("circles_cogs:tier3/end_stone_powder_milling")
 

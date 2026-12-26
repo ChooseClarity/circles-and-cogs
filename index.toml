@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "139f66b55222baebd6c83d72d8e230897e0e0fe328dcf864bcc0767dd035cd93"
+hash = "47c0dc53b1352257465ed1ad8cca5072e7b5147f29891254e2a40b490fe48a18"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1415,7 +1415,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "e4813bad558a1826ff54e92488c39d9364d0a26f50d383eb8cfd3f6e460c83ad"
+hash = "ef2d0572633147ce3f36adf582c95c67e9112f23649792b6e69b5f655ccecc5e"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1423,7 +1423,7 @@ hash = "e3f4fb7530e018bb11e867565c680d4f061676cb482ea666e1582415f98e88ff"
 
 [[files]]
 file = "kubejs/circles_cogs/emc_values.csv"
-hash = "629b3b20e27172ef774b5f810ca4ccb9e046d3dc90480e1e8132f02f22464fc7"
+hash = "23c306e8d03e834c004ebf50a9d5871302f3e9e1385c8eed078d3dde920b7d5e"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/aether_gate_info.js"
@@ -1711,7 +1711,7 @@ hash = "2147a23bf87c43ccee12d173d92267a73ed2fcb735f02cd3df5d4b85c90f4527"
 
 [[files]]
 file = "kubejs/data/projecte/pe_custom_conversions/zz_circles_cogs_emc.json"
-hash = "614a898d487cf7d54f279cc82128bce2ef30e8d747590270a09871b7923b1485"
+hash = "a996e168b8061f34ce414e3c91d279252f5644dd2c60bf5784a3a97e110fe9ee"
 
 [[files]]
 file = "kubejs/data/projecte/pe_custom_conversions/zzz_circles_cogs_endgame.json"
@@ -1895,7 +1895,7 @@ hash = "704f90f490c41928975429815ecf8758eabaac19409d832936875dab8a0bc5d1"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/tier3_gates.js"
-hash = "88adfbfe203dac35e30477982b22ae6786360fc6c7ec9aba9071a7cd86a85cba"
+hash = "d3d351923b315ed73fb498b2d73ce0b8e4cd79861bf6bb7adaa284c5466b7be3"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/tier4_gates.js"

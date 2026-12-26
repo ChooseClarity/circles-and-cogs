@@ -24118,7 +24118,7 @@ thaumaturge:thaumometer,Thaumometer,8616,recipe: thaumaturge:arcane_workbench/th
 thaumaturge:thaumonomicon,Thaumonomicon,192,judgement (raw material)
 thaumaturge:thaumonomicon_linking,Thaumonomicon of Binding,29884,recipe: thaumaturge:infusion/thaumonomicon_linking
 thaumaturge:thaumonomicon_sharing,Thaumonomicon of Sharing,19420,recipe: thaumaturge:arcane_workbench/thaumonomicon_sharing
-thaumaturge:thaumostatic_harness,Thaumostatic Harness,7251,recipe: thaumaturge:infusion/thaumostatic_harness
+thaumaturge:thaumostatic_harness,Thaumostatic Harness,16500,recipe: thaumaturge:infusion/thaumostatic_harness
 thaumaturge:trapdoor_greatwood,Greatwood Trapdoor,16,recipe: sawmill:thaumaturge_trapdoor_greatwood_0
 thaumaturge:trapdoor_silverwood,Silverwood Trapdoor,16,recipe: sawmill:thaumaturge_trapdoor_silverwood_0
 thaumaturge:traveller_boots,Boots of the Traveller,3543,recipe: thaumaturge:infusion/traveller_boots

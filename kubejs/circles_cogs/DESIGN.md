@@ -36,6 +36,7 @@ Gates that replace a recipe keep its original ID, so mod guidebooks show the new
 - Blast furnace output is warded with a thaumium plate - `tfmg:crafting/materials/blast_furnace_output`
 - Levitite blend needs sky-stuff: an ambrosium shard and an Aer crystal - `aeronautics:mixing/levitite_blend`
 - Blood altar base needs thaumium OR steel (two roads) - `neovitae:ara_vitae`
+- Thaumostatic Harness needs 2 skyforged frames, 2 enchanted gravitite, a precision mechanism and 2 thaumium plates - `thaumaturge:infusion/thaumostatic_harness`
 
 ### Tier 4 - Bark, Blood & Alfheim
 
