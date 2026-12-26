@@ -210,7 +210,7 @@ Test with /cc_horde <1-17> [hand|sentries|guns <level>].
 
 Each horde has one trophy. The leader (the first kind in the last wave, bombers aside) carries it and does not despawn. When it dies, by any cause, everyone who fought that horde or has finished its quest gets their own, once per player: on the ground next to the leader, for its owner only, or straight into the inventory if they are far away. A player who finishes the quest later, or was offline, gets it then. Hordes beaten before trophies existed count.
 
-The horde bell (iron, bone, slimy rotten flesh) calls, at night, the easiest horde whose quest somebody online has finished but whose leader was never killed. It covers quests finished before hordes existed and leaders that got away. It is not used up.
+The horde bell (iron, bone, slimy rotten flesh) calls, at night, the easiest horde whose quest somebody online has finished but whose leader was never killed, and a raid (below) when there are none. It covers quests finished before hordes existed and leaders that got away. It is not used up.
 
 | Horde | Trophy | Does |
 |---|---|---|
@@ -233,6 +233,50 @@ The horde bell (iron, bone, slimy rotten flesh) calls, at night, the easiest hor
 | 17 | Door Ajar | +3 block reach, +1.5 hitting reach |
 
 Worn trophies go in two trophy slots of their own (data/circles_cogs/curios, item tag curios:trophy), so they compete with each other and not with other mods' trinkets. Worn ones stay on when you die. Effects: server_scripts/circles_cogs/trophies.js. Falling out of the bottom of the Overworld still leads to the Deep Void; the tether does not stop that.
+
+### Raids: hordes that keep coming
+
+Sophie (2026-12-26): custom, varied hordes with rng twists, for ever; no ending. server_scripts/circles_cogs/raids.js, hand-written. "Raid" is only the name in the code, to tell them from the milestone hordes; the game calls both hordes.
+
+They start once the first milestone horde is beaten, 3 to 6 days apart. Each is made up in the morning and announced (leader and armies), so its twists exist before it arrives. Milestone hordes go first. The horde bell calls one at any night once no milestone horde is left to call.
+
+- Armies: one or two of the hordes this world has beaten, mixed; the crowd comes from the first.
+- Leader: a name, a title and a trait of their own. If they get away (12 minutes, or a wipe) they hold a grudge, gain a trait and lead a later raid (40% while anyone holds one). The five latest grudges are kept.
+- Rank: starts at 1, up one for a win, down one when the leader gets away, no top. Each rank adds 6% health and 5% crowd (crowd stops at double, 45 a wave and 80 standing). Every five ranks raise the Undead Nights level by one above what the gear says, to 5. Two twists from rank 4, three from rank 9.
+
+| Plan | How it goes |
+|---|---|
+| storm | waves over land, like the milestone hordes |
+| ring | two big waves from eight sides |
+| siege | a camp 50 blocks out with a drummer; small waves every 45 s until the drummer dies, then the leader. After eight waves the leader comes anyway, half again as strong |
+| rite | a camp with three chanters around the leader, who grows for three minutes. Kill the chanters and the leader wakes as small as they are |
+| duel | one to three champions from other armies, one by one, then the leader, with a small crowd |
+| drop | they fall from the sky onto the base |
+
+| Twist | Does |
+|---|---|
+| Giants | half as many, half again as tall, nearly double health |
+| Knee-High | 70% more, small, half health |
+| In a Hurry | 30% faster |
+| Thin Air | low gravity for them and the players near them |
+| Short Fuses | they explode a moment after dying; blocks are safe |
+| Twice Dead | four in ten get up once |
+| Thirsty | their hits heal them |
+| Stormcalled | thunderstorm; every 5 s lightning speeds up and strengthens a few |
+| Unseen | invisible until close or hurt |
+| Cold Hands | hits slow and freeze |
+| Under the Banner | those near a banner carrier take 40% less |
+| Bad Blood | half as many again, and the two armies fight each other |
+| Overloaded | slower, double supplies |
+| Skipping | three in ten hits make them teleport |
+
+Everyone who was there gets a war chest (a barrel with supplies of the armies that marched, horde spoils, and a relic coffer from a returning leader or every fifth rank) and the horde's own banner with its name, armies, twists, rank and night. Supplies are things the players could already make, never conveniences (Sophie: early ones water down the late upgrades).
+
+Camps are display entities and mobs that stand still, so nothing in the world is changed. The leader's health is kept between 40 + 40 per level and three times that, because some leaders are ordinary mobs. The gravekeeper leads The Pit Opens here, because the executioner can only be hurt after a sprinting hit stuns it and no gun would ever stop it.
+
+Next idea, agreed by Sophie: a camp out in the world that can be attacked before the horde comes, to strip one of its twists. A planned raid is in persistentData cc_raid with its `twists` list; removing an entry before it starts is enough.
+
+Test: /cc_raid start <storm|ring|siege|rite|duel|drop|any> <rank> [twist,twist], /cc_raid end, /cc_raid show. This changes the real rank and grudges.
 
 Thaumaturgic Concilium mobs no longer spawn naturally (its nine biome modifiers are overridden with neoforge:none in kubejs/data; the tainted-lands spawns stay). Some join the hordes instead (2, 4, 5 and 7).
 

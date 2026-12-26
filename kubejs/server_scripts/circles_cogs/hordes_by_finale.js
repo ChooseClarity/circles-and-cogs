@@ -11,6 +11,7 @@
 // Trophies: the leader (the first kind in the last wave, bombers aside) carries the horde's trophy. When it dies, everyone who fought or who has
 // finished the quest gets their own, at once or whenever they next can. A horde whose leader got away, or whose quest was finished before hordes
 // existed, can be called with the horde bell. What trophies do is in trophies.js.
+// Once the first horde is beaten, raids keep coming for good: raids.js.
 // Hand-written, not generated. Test with: /cc_horde <horde 1-17> <hand|sentries|guns> <level 1-5>
 
 let $CCSpawn = Java.loadClass('net.petemc.undeadnights.util.SpawnProcess')
@@ -267,6 +268,17 @@ function ccGround(level, player, angle) {
   return null
 }
 
+// The command answers in the chat of whoever runs it, so a marker that is never placed in the world runs it.
+function ccDifficulty(server, hordeLevel) {
+  let source = server.createCommandSourceStack().withEntity(server.overworld().createEntity('minecraft:marker')).withSuppressedOutput()
+  server.getCommands().performPrefixedCommand(source, 'undeadnights difficulty set ' + hordeLevel)
+}
+
+function ccCapHit(mob, hordeLevel) {
+  let hit = mob.getAttribute($CCAttributes.ATTACK_DAMAGE)
+  if (hit && hit.getValue() > CC_HIT_CAP[hordeLevel]) hit.addPermanentModifier(new $CCModifier('kubejs:cc_horde_hit_cap', CC_HIT_CAP[hordeLevel] / hit.getValue() - 1, 'add_multiplied_total'))
+}
+
 // one wave for one group of players; false if there was nowhere to put it
 function ccSpawnWave(server, info, style, hordeLevel, wave, last, group) {
   let level = server.overworld()
@@ -280,7 +292,7 @@ function ccSpawnWave(server, info, style, hordeLevel, wave, last, group) {
     if (spot) spots.push(spot)
   }
   if (spots.length == 0) return false
-  server.runCommandSilent('execute as ' + group[0].username + ' run undeadnights difficulty set ' + hordeLevel)
+  ccDifficulty(server, hordeLevel)
   let random = new $CCRandom()
   let turn = 0
   let fodder = info.mobs[0][0]
@@ -305,8 +317,7 @@ function ccSpawnWave(server, info, style, hordeLevel, wave, last, group) {
     mob.addTag('cc_horde')
     if (style == 2 && String(mob.type) == fodder) mob.getAttribute($CCAttributes.MAX_HEALTH).setBaseValue(mob.getAttributeBaseValue($CCAttributes.MAX_HEALTH) * (1 + CC_GUN_FODDER_HEALTH))
     mob.health = mob.maxHealth
-    let hit = mob.getAttribute($CCAttributes.ATTACK_DAMAGE)
-    if (hit && hit.getValue() > CC_HIT_CAP[hordeLevel]) hit.addPermanentModifier(new $CCModifier('kubejs:cc_horde_hit_cap', CC_HIT_CAP[hordeLevel] / hit.getValue() - 1, 'add_multiplied_total'))
+    ccCapHit(mob, hordeLevel)
   })
   group.forEach(p => server.runCommandSilent('execute at ' + p.username + ' run playsound undeadnights:horde_scream hostile ' + p.username + ' ~ ~ ~ 2 1'))
   return true
@@ -407,10 +418,13 @@ ItemEvents.rightClicked('kubejs:horde_bell', event => {
   player.swing(event.hand, true)
   ccMigrate(data)
   let t = server.overworld().dayTime() % 24000
-  if (data.getInt('cc_horde_now') > 0) { player.setStatusMessage(Text.red('A horde is already on its way.')); return }
+  if (data.getInt('cc_horde_now') > 0 || ccRaidActive(data)) { player.setStatusMessage(Text.red('A horde is already on its way.')); return }
   if (String(player.level.dimension) != 'minecraft:overworld' || t < 12000 || t > 21000) { player.setStatusMessage(Text.red('Nothing answers.')); return }
   let info = ccUnbeaten(server, data)
-  if (!info) { player.setStatusMessage(Text.red('There is no one left to call.')); return }
+  if (!info) { // every horde they could call is beaten: call a raid
+    if (!ccRaidCall(server, data)) player.setStatusMessage(Text.red('Nothing answers.'))
+    return
+  }
   data.putBoolean('cc_horde_done_' + info.n, true)
   data.putInt('cc_horde_night', Math.floor(server.overworld().dayTime() / 24000) + 1)
   ccStart(data, info.n, 0, 0)
@@ -492,6 +506,7 @@ ServerEvents.tick(event => {
   ccMigrate(data)
   ccTrophies(server, null)
   if (data.getInt('cc_horde_now') > 0) { ccRunWave(server, data); return }
+  if (ccRaidActive(data)) return
   let queue = ccQueue(data)
   if (queue.length == 0) return
   let wait = data.getInt('cc_horde_wait')
@@ -510,7 +525,7 @@ ServerEvents.tick(event => {
 // no sleeping through a horde that is on its way
 BlockEvents.rightClicked(event => {
   let data = event.server.persistentData
-  if (data.getInt('cc_horde_now') <= 0 && (ccQueue(data).length == 0 || !ccDue(event.server, data))) return
+  if (!ccRaidTonight(event.server, data) && data.getInt('cc_horde_now') <= 0 && (ccQueue(data).length == 0 || !ccDue(event.server, data))) return
   if (!event.block.hasTag('minecraft:beds')) return
   event.player.setStatusMessage(Text.red('A horde is coming. You cannot sleep.'))
   event.cancel()

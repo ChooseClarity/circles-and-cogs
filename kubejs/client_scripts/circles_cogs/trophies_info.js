@@ -18,5 +18,5 @@ RecipeViewerEvents.addInformation('item', event => {
   event.add('kubejs:trophy_way_back', ['You wake up in your own bed. Ten minutes between uses.'])
   event.add('kubejs:trophy_heirless_pearl', ["An ender pearl that is never used up, and landing doesn't hurt."])
   event.add('kubejs:trophy_door_ajar', [worn + 'You reach three blocks further, and hit from one and a half blocks further.'])
-  event.add('kubejs:horde_bell', ["Rung at night in the Overworld, it calls a horde whose quest you've finished but whose trophy nobody has won. The bell isn't used up."])
+  event.add('kubejs:horde_bell', ["Rung at night in the Overworld, it calls a horde whose quest you've finished but whose trophy nobody has won. Once there are none of those left, it calls a new horde with a leader of its own. The bell isn't used up."])
 })
