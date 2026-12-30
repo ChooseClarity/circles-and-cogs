@@ -975,7 +975,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "fba7ea7c23c6c2e9e963788892ef7c7c03300ef61a947ae5c782dd56ae45aff5"
+hash = "18510a5caa15f75aff1c549a15b004a6f6e0bf99818f8b9937a72bb1adc829b6"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1825,6 +1825,10 @@ metafile = true
 file = "mods/chunky-pregenerator-forge.pw.toml"
 hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
+
+[[files]]
+file = "mods/circles_cogs_frame-1.2.0.jar"
+hash = "961feed47f6627ab66d7701b4a73669af247b93a72157e66c3e2521733b06513"
 
 [[files]]
 file = "mods/circles_cogs_jei_groups-1.0.2.jar"

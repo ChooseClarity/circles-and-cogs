@@ -1315,3 +1315,17 @@ The ten parts of "Custom components" used to exist only in recipes. Using one on
 - **Quests.** Off the Shelf, Wall Music, Good Company, The Whole Works, and one line in each part's own quest.
 - **Models.** `gen/mesh.py` is a small modelling kit (boxes, prisms, balls, each face painted on a shared pixel-art sheet), `gen/parts.py` builds the ten parts from it and exports OBJ files. Pieces that never move are in the block model, the rest is drawn by the renderer. The items use the same models (`kubejs/assets/kubejs/models/item`), so quests and JEI show them too. Wheels follow the clock and odd positions turn the other way half a tooth on, so neighbours always mesh.
 - **Ponder.** Each part has a scene for its own job, then the two shared ones: driving a wall, and mixing kinds.
+
+## Performance: work nobody sees in a frame (0.3.102)
+Own mod `circles_cogs_frame` (package `com.circlescogs.frame`), kept apart from the compat mod. Found by counting every OpenGL call of a
+frame and with a profile from ALEX (Unbound on, big Create base).
+- `IdleOutlineMixin`, `IdleKubeHighlightMixin`, `IdleEstrogenLayerMixin`: the glowing outline, KubeJS's highlight and Estrogen's dream
+  layer cleared, copied and blended the whole screen every frame, also with nothing to show. Now only while in use.
+- `Switch*Mixin` with `SurfaceSwitch`: Iris returned to the main surface after every small draw and back again for the next. Within one
+  batch of entities or particles that return now waits until something needs it. Any other bind, clear, copy, read or foreign shader
+  settles it first.
+- `BackpackInfoMixin`, `BackpackLayerInfoMixin`: a worn backpack decoded its saved looks at every draw, shadows included. Now once per
+  change.
+- `CastingMemoMixin`, `CastingSearchMixin`: every casting depot with an item under a filled spout searched and sorted all casting recipes
+  each tick, on both sides. Now remembered per item until recipes reload.
+- Compared with and without, Unbound on and off: day, night, glowing cow, dream block, backpack changing its shown item, 20 kinds of mobs.
