@@ -1818,8 +1818,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_jei_groups-1.0.1.jar"
-hash = "b60c0163fe2398fe0a558b3b3e5c918e739c167bf62614a835913415cce8d205"
+file = "mods/circles_cogs_jei_groups-1.0.2.jar"
+hash = "603f2d3ad91239b55cbcc52ea4a211d04fa30ee495b024ad6a364bbb59f73a1d"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
