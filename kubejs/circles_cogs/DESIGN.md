@@ -1136,7 +1136,7 @@ Sophie asked for AE2-style craft requests in Create's stock link system. Create:
 - Tested: the full pack on a server and in a client; two players ordering at once on a small server, one of them with shaders. Packages were carried by test code, not frogports.
 
 ## JEI groups (0.3.82)
-- `mods/circles_cogs_jei_groups-1.0.0.jar` holds 1,026 groups for Collapsible Groups and no code. JEI shows about 5,100 entries instead of 19,900.
+- `mods/circles_cogs_jei_groups-*.jar` holds about 1,070 groups for Collapsible Groups and no code. JEI shows about 5,100 entries instead of 19,900.
 - One jar instead of 1,026 loose files, because packwiz downloads every file separately.
 - Grouped: variants of one item, wood, block and gear sets, colors, and series such as runes or upgrades. Machines, ingots, ores and common materials stay in the open.
 - Each group is a list of item ids, made by a script from a dump of the running game. New items show ungrouped until it runs again (`jei groups` in the project files).
