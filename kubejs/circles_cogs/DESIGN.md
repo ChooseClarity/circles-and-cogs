@@ -1202,3 +1202,23 @@ Every block in the pack was placed with items in it and turned into a moving str
 - Forsaken Magic, Thaumaturgic Wonders and Create already had recipes waiting for this mod: dragon bone and dreadwood wand rods, dragonsteel wand caps, dragon heart smelters, silver from washing and crushing.
 - Pixie jars and hovels let their pixie out and kept it too when a Sable structure started moving, so they are in `silent_assembly_removal.json`.
 - Tested on the full pack: three grown dragons fought iron golems around a wooden and cobblestone building and changed none of 29,768 blocks (with the default settings all three broke blocks); no recipe clashes; dragons, armor and a roost looked at in the game client. Not tested: fighting, taming or riding as a player, the dragonforge. Dragons look right with Complementary shaders on in a smaller set of mods.
+
+## Title screen (0.3.90, compat mod 0.1.42)
+- Package `title`, mixin in `titlemixin`, config `circles_cogs_title.mixins.json`. The pictures are rendered in Blender ahead of time and lie in one file, `kubejs/assets/circles_cogs/title/island.bin`:
+  a JSON header, then JPEGs. Layers (premultiplied, alpha stacked below the picture): `sky`, `gear1/2`, `land`, `train`, `s0` to `s4` the island at the five stops, `t` the turns between them (30 steps each), `signs`.
+  Opaque: `w` the rippling water, `c` the light a chosen sign adds. `i` is the moving part of a stop (48 steps, 4 seconds).
+- Drawn live between the layers: stars, clouds, the train on the viaduct, clock hands (the player's own time), smoke, fireflies, words, logo and splash. Layers slide a little with the pointer.
+- The signs hang on a spring: they come down with the title screen and go up when another menu opens. They always fit the height of the window; the scene behind them fills it.
+- Frames are decoded on side threads, at most 30 are kept, and everything is let go five seconds after a world is entered.
+- The signs are invisible buttons that carry out the game's own ones, so keyboard and narrator work. Square icon buttons from any mod go in one row under the signs.
+  Left out on purpose: Realms, the Aether's menu picker, the version lines.
+- Without `island.bin` the game shows its own title screen. The scene stands behind the world list, options and loading screens too. The accessibility setting for the panorama's speed slows or stops the idle motion.
+- The place must not look like a skyblock: the island turns in a lake, with land all round.
+- Splash lines: `kubejs/assets/minecraft/texts/splashes.txt`. Other mods still add their own.
+- `kubejs/assets/minecraft/font/default.json` adds the narrow space that newer Java versions put before AM and PM; the game drew a box for it.
+
+## Pause menu (0.3.90, compat mod 0.1.42)
+- Same package: `DialPauseScreen` and `Dial`. Its parts are in `kubejs/assets/circles_cogs/title/dial.bin`, packed like the title scene, seen from the front without perspective: rim, runes, star, small cog, seven plates and their light, 60 frames of the matrix.
+- The dial hangs over the paused world. The star points at the chosen plate, the rim turns one tooth per plate, motes run from the matrix to it.
+- Plates carry out the game's own buttons, plus Quests. The square icon buttons of other mods sit under the dial. Feedback and bug report links are left out.
+- Without `dial.bin` the game shows its own pause menu.

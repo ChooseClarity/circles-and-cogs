@@ -115,7 +115,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/lang/en_us.json"
-hash = "d945cd99754502c40e7cb492c31369b6bc6e3bc9280df9539a9a66f0fb4382e2"
+hash = "84f3a19cd3b47caf22f40c8498055d5dab8ba7e65faca784b280a773c9c1be86"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/ponder/altar.nbt"
@@ -971,7 +971,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "26d24025f5c63e231397a6e3dab7f2e8e90ea272a91afba82a34e4460b9c858e"
+hash = "a6c4c674fdae4be8e6cb2c97a83cf884438f1eba110304c412901823fcf383c4"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -3278,8 +3278,8 @@ hash = "486e63bcd7f32c632a67dc903cd42fc7ceb51045d525a08cafe7d081b420661e"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.41.jar"
-hash = "e330d2d4786ccb2e6fdca1829770bb8f5e7bb3729a90a88894c7e36a3e7b43c6"
+file = "mods/circles_cogs_compat-0.1.42.jar"
+hash = "fdc2d569bd3453a47504648faf8b4047dbf9a25ea82143bc1027026723863552"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/research/field_notes/background.png"
@@ -4438,3 +4438,19 @@ metafile = true
 file = "mods/uranus.pw.toml"
 hash = "e648a04b3c7922cabe24edae9473530fa9796aa3a4bfd82ae3de073110e33a50"
 metafile = true
+
+[[files]]
+file = "kubejs/assets/circles_cogs/title/dial.bin"
+hash = "17e84f29fcadab30cb7779b1036d45b1614b48ee8adc3e75e3afbb89465f8441"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/title/island.bin"
+hash = "b0cd1452c11e7cdf9e10acbee86b0eaf2cf1b7b8f34ca2bff61a5f72c54053d2"
+
+[[files]]
+file = "kubejs/assets/minecraft/font/default.json"
+hash = "6e64f8f5d6c2c4d11c9bf38306016b9591d39ec4b3acab4654cb7030ada65d49"
+
+[[files]]
+file = "kubejs/assets/minecraft/texts/splashes.txt"
+hash = "998b43235fdf652074eee6f8e9e9396c53c53134c13897e29196d0afa9f12bdc"
