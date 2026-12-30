@@ -1341,3 +1341,11 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - MC FSR shrinks full-screen effects into the corner, which hid glowing outlines. `EffectSizeMixin` in `circles_cogs_frame` 1.3.0 lays them
   out for the size they are given.
 - Checked: glowing, dream blocks, backpacks, menus, five window sizes, shaders off and on, Nether, End, 12 resizes with level memory.
+
+## Performance: shadows every second frame (0.3.105, off by default)
+- `/shadowpace half` (back with `/shadowpace full`, kept in `config/circles_cogs_frame.txt`, not part of the pack). `ShadowPace` in
+  `circles_cogs_frame` 1.4.0, mixins `PacePipelineMixin` and `PaceShadowMixin`.
+- Every second frame keeps the shadow map and the colored light's voxels of the frame before and moves the map's matrix along with the
+  camera. The light still spreads every frame. A new map is drawn at once when the camera enters another block, or on a reload.
+- Only for Complementary packs, because only those were checked. In the cloud the average frame took about 30% less processor time, but
+  frames alternate between long and short, so whether it feels smoother has to be judged on a real PC.

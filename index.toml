@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "602e10a87c8d1f8a870f1a5559d54aac907d73578e34ac784a1e3e612b46031c"
+hash = "00bd34fb47265db511621b682a2379715adb4bb23cf74e4bda00125ceb1380a0"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1832,8 +1832,8 @@ hash = "7be63eaec6a70605f2f21cc30f0889fb27978c2e2fe62ee4584210502289e77d"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_frame-1.3.0.jar"
-hash = "97830ae2d9ea6b7d185a25513958f2d67f985cf7e5f4bf4c9be9021772e0bf57"
+file = "mods/circles_cogs_frame-1.4.0.jar"
+hash = "d08a1f8580701eb23e9e84396a9db5feee2b99fc1d161b09da9c282b364bab4c"
 
 [[files]]
 file = "mods/circles_cogs_jei_groups-1.0.2.jar"
