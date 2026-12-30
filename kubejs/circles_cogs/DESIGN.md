@@ -1258,6 +1258,15 @@ Known gaps: a flower in the world loses its pool when only the pool flies off. N
 - Plates carry out the game's own buttons, plus Quests. The square icon buttons of other mods sit under the dial. Feedback and bug report links are left out.
 - Without `dial.bin` the game shows its own pause menu.
 
+## Options menu (0.3.106, compat mod 0.1.45)
+- Same package: `OptionsDesk` (the screen), `Desk` (drawing), `Lines` (where the settings come from), `Setting`, `Knob`, `SodiumPages`. Parts are in `kubejs/assets/circles_cogs/title/desk.bin`; without that file the game shows its own options.
+- One screen instead of a dozen: ten pages on the left, their settings on the right, one search through all of them (Ctrl+F, or just type).
+- `Lines` opens the game's own option screens unseen and works through their buttons, so options that mods add to those screens turn up by themselves. With Sodium, the Video page shows Sodium's settings and those other mods register with it, and Iris's shader list opens from the top.
+- Changes apply at once. Language, resource packs and anything that reloads textures or the screen mode wait until the options are closed.
+- Two keys clash when key, modifier and context are the same. The game also counts Ctrl + click against a plain click; we don't.
+- No explaining texts, also none of Sodium's on hover. Only a clashing key names the others that use it.
+- The size follows the window, not the GUI scale.
+
 ## Order Window (0.3.93, circles_cogs_orders 1.0.0)
 Replaces FTB's Task Screens. Before: every order ended in a grey cube, nobody had asked for the goods, and a finished line had no more purpose.
 - Own jar, `circles_cogs_orders`. 3 wide, 3 high, 2 deep. One block (bottom middle, front) holds the block entity, any side takes items, fluid and energy.

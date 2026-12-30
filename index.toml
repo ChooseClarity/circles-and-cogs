@@ -124,7 +124,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/lang/en_us.json"
-hash = "84f3a19cd3b47caf22f40c8498055d5dab8ba7e65faca784b280a773c9c1be86"
+hash = "7c27337ee222c28bcddfb240a1e8d3e27f8aaa70df51096a1fb2cd38e7f9fa90"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/ponder/altar.nbt"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "00bd34fb47265db511621b682a2379715adb4bb23cf74e4bda00125ceb1380a0"
+hash = "eeb51431856d497320643eacb828b53fd1ac997bcf267ea8631bca5653fd9d33"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -3301,8 +3301,8 @@ hash = "486e63bcd7f32c632a67dc903cd42fc7ceb51045d525a08cafe7d081b420661e"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.44.jar"
-hash = "72dce940997624416ebb7aa6494f10e45f8848c87f9c28c17626701cd5f53ab5"
+file = "mods/circles_cogs_compat-0.1.45.jar"
+hash = "e6bab6edbb97fac669796bbc9727b6d870a288a26fd9f6892f0f98df95a339d2"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/research/field_notes/background.png"
@@ -4457,6 +4457,10 @@ metafile = true
 file = "mods/uranus.pw.toml"
 hash = "e648a04b3c7922cabe24edae9473530fa9796aa3a4bfd82ae3de073110e33a50"
 metafile = true
+
+[[files]]
+file = "kubejs/assets/circles_cogs/title/desk.bin"
+hash = "fb9c60b83b813b1383b01127b786f9edaf93ff76988c90f652e536f403091d79"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/title/dial.bin"
