@@ -1415,7 +1415,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "ef2d0572633147ce3f36adf582c95c67e9112f23649792b6e69b5f655ccecc5e"
+hash = "b521e486a055745e0d8da7fa4a2accd128f59197cbacc63e6421081a6b911b46"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1463,7 +1463,7 @@ hash = "573f0bdf5f7d18a2bf8b66cc17a501f83360ef3472eba6af4192ce27350995ac"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/trophies_info.js"
-hash = "a446330aa4cdc854578a9f145335f76b23347447286bcc93b945123f548a0e06"
+hash = "cb2b1628873c2986df449961de4f55a6e6382bc0ad9ded701f5ab16f7aa508e7"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
@@ -1831,7 +1831,7 @@ hash = "251de412babd16e471af799d6d55c84083b4d2d7413ba939f49fa8232af2a03d"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/hordes_by_finale.js"
-hash = "70631dfe78d26e7e40279ac2ce0826ec8d85b1628e1d728571c1867c34f598c7"
+hash = "a02d071da708b171268c489e917ec430b5ff59c1089885da1ca37388d1588a8d"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/levitite.js"
@@ -3432,3 +3432,7 @@ hash = "36079f5122b2fa2dca8796864c7841b9c0e4cb0475ee91c32d844612b2a7a3ad"
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/art/the_pit.png"
 hash = "755b612e8f41fb5e215a966f0517424284a0876736187d01bf4e373cb01ccd82"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/raids.js"
+hash = "b36c21bd3b775fcf6aae0c2593e4be8895783bb696775a5d024ac4bd48ef504b"
