@@ -971,7 +971,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "2eecb7a725054d4ac72ed4745112e5d7df93a7b4174e98da9a5f524834626a45"
+hash = "fdaa48fa9f95f4b8cb642b2dbb2363f49731f3dfe4223d430f72d88e3db93103"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4392,3 +4392,6 @@ hash = "bd292a779f728277982dee6ae5276986c3e11171840a585ad0f27cc8c8294494"
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/field_notes.js"
 hash = "a9c381c5cd532b4420b6a8f38340b744c42a8393b058266ed2be8909ac1a0be2"
+[[files]]
+file = "kubejs/data/sable/tags/block/silent_assembly_removal.json"
+hash = "7eebccde217de1b310669a699d73596a085ef6f8f142217b9bb8d3321e3972f8"

@@ -1184,3 +1184,9 @@ Sophie asked for AE2-style craft requests in Create's stock link system. Create:
   picture fills the first page, and `<PAGE>` there would leave an empty one.
 - Cut from 0.3.83: reaching level 30 for Memory You Can Hold. It was only waiting. A grindstone replaces it.
 - `field_notes.js` (recipes), the entries and the pictures are generated: "research discoveries/field notes" in the project files.
+
+## Sable across the pack (from 0.3.88)
+Every block in the pack was placed with items in it and turned into a moving structure on a test server (4,287 with a block entity, 20,000 without).
+- 89 of them dropped their contents and kept them too, so starting or stopping a ship duplicated items: ProjectE chests and condensers, Biomancy
+  machines, millstones, item drains, Neo Vitae altars and more. They are in `kubejs/data/sable/tags/block/silent_assembly_removal.json`, which makes
+  Sable take the old block away without its drops. New container mods need the same check.

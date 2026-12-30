@@ -1,0 +1,361 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "alconautics:coil_condenser",
+      "required": false
+    },
+    {
+      "id": "alconautics:condenser_base",
+      "required": false
+    },
+    {
+      "id": "alconautics:dry_chamber",
+      "required": false
+    },
+    {
+      "id": "alconautics:shot_glasses",
+      "required": false
+    },
+    {
+      "id": "aromara:arcane_brazier",
+      "required": false
+    },
+    {
+      "id": "aromara:pressing_stone",
+      "required": false
+    },
+    {
+      "id": "biomancy:bio_forge",
+      "required": false
+    },
+    {
+      "id": "biomancy:bio_lab",
+      "required": false
+    },
+    {
+      "id": "biomancy:decomposer",
+      "required": false
+    },
+    {
+      "id": "biomancy:digester",
+      "required": false
+    },
+    {
+      "id": "biomancy:fleshkin_chest",
+      "required": false
+    },
+    {
+      "id": "biomancy:maw_hopper",
+      "required": false
+    },
+    {
+      "id": "biomancy:tongue",
+      "required": false
+    },
+    {
+      "id": "botania:cacophonium_block",
+      "required": false
+    },
+    {
+      "id": "brewery:beer_mug",
+      "required": false
+    },
+    {
+      "id": "create:millstone",
+      "required": false
+    },
+    {
+      "id": "create_integrated_farming:vacuum_harvester",
+      "required": false
+    },
+    {
+      "id": "create_thaumaturgy:pressure_crucible",
+      "required": false
+    },
+    {
+      "id": "create_thaumaturgy:warded_drain",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:bronze_autocannon_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:cast_iron_autocannon_breech",
+      "required": false
+    },
+    {
+      "id": "createbigcannons:steel_autocannon_breech",
+      "required": false
+    },
+    {
+      "id": "createcasing:andesite_item_drain",
+      "required": false
+    },
+    {
+      "id": "createcasing:brass_item_drain",
+      "required": false
+    },
+    {
+      "id": "createcasing:zinc_item_drain",
+      "required": false
+    },
+    {
+      "id": "createoreexcavation:drilling_machine",
+      "required": false
+    },
+    {
+      "id": "createoreexcavation:extractor",
+      "required": false
+    },
+    {
+      "id": "dndecor:amethyst_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:asurine_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:calcite_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:crimsite_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:deepslate_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:diorite_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:dolomite_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:dripstone_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:granite_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:limestone_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:netherrack_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:ochrum_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:packed_mud_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:scoria_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:stone_millstone",
+      "required": false
+    },
+    {
+      "id": "dndecor:tuff_millstone",
+      "required": false
+    },
+    {
+      "id": "extrabotany:mana_charger",
+      "required": false
+    },
+    {
+      "id": "forsakenmagic:sin_censer",
+      "required": false
+    },
+    {
+      "id": "forsakenmagic:wrath_cage",
+      "required": false
+    },
+    {
+      "id": "furniture:cash_register",
+      "required": false
+    },
+    {
+      "id": "masterfulbotany:central_rune_holder",
+      "required": false
+    },
+    {
+      "id": "meadow:camera",
+      "required": false
+    },
+    {
+      "id": "meadow:photo_frame",
+      "required": false
+    },
+    {
+      "id": "meadow:woodcutter",
+      "required": false
+    },
+    {
+      "id": "neovitae:alchemy_array",
+      "required": false
+    },
+    {
+      "id": "neovitae:ara_vitae",
+      "required": false
+    },
+    {
+      "id": "neovitae:orb_filling_link",
+      "required": false
+    },
+    {
+      "id": "neovitae:sanguine_crafter",
+      "required": false
+    },
+    {
+      "id": "neovitae:tabula_vitae",
+      "required": false
+    },
+    {
+      "id": "neovitae:vitae_link",
+      "required": false
+    },
+    {
+      "id": "projecte:alchemical_chest",
+      "required": false
+    },
+    {
+      "id": "projecte:collector_mk1",
+      "required": false
+    },
+    {
+      "id": "projecte:collector_mk2",
+      "required": false
+    },
+    {
+      "id": "projecte:collector_mk3",
+      "required": false
+    },
+    {
+      "id": "projecte:condenser_mk1",
+      "required": false
+    },
+    {
+      "id": "projecte:condenser_mk2",
+      "required": false
+    },
+    {
+      "id": "projecte:dm_furnace",
+      "required": false
+    },
+    {
+      "id": "projecte:dm_pedestal",
+      "required": false
+    },
+    {
+      "id": "projecte:relay_mk1",
+      "required": false
+    },
+    {
+      "id": "projecte:relay_mk2",
+      "required": false
+    },
+    {
+      "id": "projecte:relay_mk3",
+      "required": false
+    },
+    {
+      "id": "projecte:rm_furnace",
+      "required": false
+    },
+    {
+      "id": "projectextended:alchemical_barrel",
+      "required": false
+    },
+    {
+      "id": "rechiseledcreate:mechanical_chisel",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:advanced_alchemical_furnace",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:item_grate",
+      "required": false
+    },
+    {
+      "id": "thaumaturge:potion_sprayer",
+      "required": false
+    },
+    {
+      "id": "thaumaturgicbases:entity_deconstructor",
+      "required": false
+    },
+    {
+      "id": "thaumaturgicbases:node_manipulator",
+      "required": false
+    },
+    {
+      "id": "thaumaturgicconcilium:lithographer",
+      "required": false
+    },
+    {
+      "id": "thaumaturgicexploration:think_tank",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:animation_tablet",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:aspect_analyzer",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:enchanter",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:kinetic_magnet",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:mob_magnet",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:mobilizer",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:mobilizer_relay",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:remote_placer",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:repairer",
+      "required": false
+    },
+    {
+      "id": "thaumaturgictinkerer:transvector_interface",
+      "required": false
+    },
+    {
+      "id": "vinery:grapevine_pot",
+      "required": false
+    }
+  ]
+}
