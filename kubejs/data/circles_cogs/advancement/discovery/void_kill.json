@@ -1,0 +1,46 @@
+{
+  "criteria": {
+    "kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "dimension": "the_deep_void:deep_void"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "kill_pit": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "dimension": "the_deep_void:the_pit"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "kill",
+      "kill_pit"
+    ]
+  ],
+  "rewards": {
+    "function": "circles_cogs:discovery/void_kill"
+  },
+  "sends_telemetry_event": false
+}

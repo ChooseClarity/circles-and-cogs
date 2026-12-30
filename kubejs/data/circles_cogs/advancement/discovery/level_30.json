@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "level": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type_specific": {
+                "type": "minecraft:player",
+                "level": {
+                  "min": 30
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "level"
+    ]
+  ],
+  "rewards": {
+    "function": "circles_cogs:discovery/level_30"
+  },
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,7 @@
+{
+  "key": "circles_cogs:f_guardian",
+  "entities": [
+    "minecraft:guardian",
+    "minecraft:elder_guardian"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "strike": {
+      "trigger": "minecraft:lightning_strike",
+      "conditions": {
+        "lightning": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "distance": {
+                "horizontal": {
+                  "max": 40
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "strike"
+    ]
+  ],
+  "rewards": {
+    "function": "circles_cogs:discovery/lightning"
+  },
+  "sends_telemetry_event": false
+}

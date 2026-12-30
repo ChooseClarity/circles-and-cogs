@@ -1140,3 +1140,14 @@ Sophie asked for AE2-style craft requests in Create's stock link system. Create:
 - One jar instead of 1,026 loose files, because packwiz downloads every file separately.
 - Grouped: variants of one item, wood, block and gear sets, colors, and series such as runes or upgrades. Machines, ingots, ores and common materials stay in the open.
 - Each group is a list of item ids, made by a script from a dump of the running game. New items show ungrouped until it runs again (`jei groups` in the project files).
+
+## Research discoveries (0.3.83)
+- 42 of the 71 entries also ask for a discovery: 32 thaumometer scans and 10 deeds. They sit in `required_research` of the first stage, so
+  finished entries stay finished and recipe gates are unchanged.
+- Scans: `data/circles_cogs/thaumaturge/scan/f_*.json`. Deeds: hidden advancements in `advancement/discovery/`, whose reward function calls
+  `cc_discovery` from `research_discoveries.js` (KubeJS isn't told about advancements without a display). The key names matter: the
+  Thaumonomicon draws a flask for `f_` and a map for `m_`, and takes the tooltip from `research.circles_cogs.<key>.title`.
+- At login, scans the player had already made count. So do earlier trades, eaten rotten flesh and Return to Sender.
+- Rule for a target: it must be reachable with what the entry already asks for. Never scan something its own research unlocks.
+- A thaumometer reaches about 3 blocks, so no target is something that only flies high.
+- Generator: `discoveries.py` in the project's "research discoveries" folder.

@@ -1,0 +1,8 @@
+{
+  "key": "circles_cogs:f_mana_pool",
+  "blocks": [
+    "botania:mana_pool",
+    "botania:diluted_pool",
+    "botania:fabulous_pool"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "key": "circles_cogs:f_many_eyes",
+  "entities": [
+    "the_deep_void:eyekin",
+    "the_deep_void:eyekin_flying",
+    "the_deep_void:beholder",
+    "the_deep_void:centigaze",
+    "the_deep_void:overseer",
+    "the_deep_void:seeker"
+  ]
+}

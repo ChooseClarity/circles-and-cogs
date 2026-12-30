@@ -1,0 +1,7 @@
+{
+  "key": "circles_cogs:f_redstone_ore",
+  "blocks": [
+    "minecraft:redstone_ore",
+    "minecraft:deepslate_redstone_ore"
+  ]
+}

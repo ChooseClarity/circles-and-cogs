@@ -26,6 +26,9 @@
           ],
           "amount": 1
         }
+      ],
+      "required_research": [
+        "circles_cogs:f_elven_portal"
       ]
     },
     {

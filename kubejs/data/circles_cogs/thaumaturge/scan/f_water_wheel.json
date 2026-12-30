@@ -1,0 +1,7 @@
+{
+  "key": "circles_cogs:f_water_wheel",
+  "blocks": [
+    "create:water_wheel",
+    "create:large_water_wheel"
+  ]
+}

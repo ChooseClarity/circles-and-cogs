@@ -1,0 +1,7 @@
+{
+  "key": "circles_cogs:f_spider",
+  "entities": [
+    "minecraft:spider",
+    "minecraft:cave_spider"
+  ]
+}
