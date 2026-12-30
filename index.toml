@@ -975,7 +975,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "33043bab26ff60832612836ca1b3485b91c6b0bec89ebf29d6136241ce486dcc"
+hash = "74afd5849744a4c633e94b7b81f0179612494e663c9ac80c75dd782e6bd669f4"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1347,7 +1347,7 @@ hash = "ecf18d22ba91650212b03c1cbfa40e94ea16a7fe712d6d5673fd7d5a13ffe94b"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/consumers_t2.js"
-hash = "94cfb1dbee4d318ffb7996931269c7f44260340be31f7d9068660d7429bd91e4"
+hash = "e8a93d3dd2262a3eb2064c41048d9980c9e5537dae92a66cee23540773507975"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/consumers_t3.js"
@@ -1431,7 +1431,7 @@ hash = "e72c083f5a7ec9caf80e6cef3e48d5f99aa991bbe8631e3495cc4a8fdda23040"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_magic.js"
-hash = "a81b578f2deff3280fcc750218e3e6a2326c7f0e88a138b4d3dbb2b7dbef7c69"
+hash = "2cd9c2014ea1d41fd78ebf86171c2b3125647c7b954103ba1e78787884119acb"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_storage.js"
@@ -3287,8 +3287,8 @@ hash = "486e63bcd7f32c632a67dc903cd42fc7ceb51045d525a08cafe7d081b420661e"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.42.jar"
-hash = "fdc2d569bd3453a47504648faf8b4047dbf9a25ea82143bc1027026723863552"
+file = "mods/circles_cogs_compat-0.1.43.jar"
+hash = "782b217b16e04c88fb8a7d0437fdc772aa723582891b5a99e5ff1b047b68db33"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/research/field_notes/background.png"

@@ -1292,3 +1292,13 @@ Replaces FTB's Task Screens. Before: every order ended in a grey cube, nobody ha
 - The crate item has no EMC: one price for all six kinds was wrong either way. JEI still lists the odds of the reward tables, which is only part of what a crate can hold.
 - Torches, bread, beef, walls and iron bars are out of the tables.
 - `/crates pack KIND` lists what a crate would hold now, `/crates click POS SLOT` clicks one.
+
+## The runic altar and the brewery stay open (0.3.99, compat mod 0.1.43)
+Sophie couldn't make the manasteel hammer: the runic altar closed at the first recipe that matched, so 2 ingots were shears for good. 23 altar recipes and 3 brews could get stuck that way, 10 of them in every order.
+- `RunicAltarMixin`: an item still goes in when it leads to a bigger recipe. Thrown items go in together when, with what the altar holds, they make exactly one recipe; a surplus stays lying there as before. Mana is kept in between.
+- `RunicAltarBlockMixin`: an empty hand takes the last item back out at any time, unless the other hand holds the wand.
+- `BreweryMixin`: the same for the botanical brewery (vigor, overload, all in one).
+- Funnels and arms still stop at the first complete recipe, so a line for shears keeps making shears. Send bigger recipes as packages.
+- The altar never takes livingrock as an ingredient, it only finishes with it. Mana tablet, mana motor, mana pump and livingrock barrel now ask for polished livingrock. Never use plain livingrock in a runic altar recipe.
+- Factory Controller (0.3.81) answers for packages at every block, which switched off our own unpacking at altars and kitchen machines. Ours is registered for the exact blocks again (`CreateLinkEvents.opens`).
+- Tested on the full pack server: all 153 altar recipes and 29 brews by hand in 8 and 6 orders, thrown items, and the hammer by hand and by package.

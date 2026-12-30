@@ -136,7 +136,7 @@ ServerEvents.recipes(event => {
 
   // mana_gear -> botania:pump (re-made as botania:runic_altar)
   event.remove({ id: 'botania:pump' })
-  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "kubejs:mana_gear"}, {"item": "minecraft:bucket"}, {"item": "botania:rune_water"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}, {"item": "botania:livingrock"}], "mana": 15000, "output": {"count": 1, "id": "botania:pump"}}).id("circles_cogs:wrapped/mana_pump_runic")
+  event.custom({"type": "botania:runic_altar", "ingredients": [{"item": "kubejs:mana_gear"}, {"item": "minecraft:bucket"}, {"item": "botania:rune_water"}, {"item": "botania:polished_livingrock"}, {"item": "botania:polished_livingrock"}, {"item": "botania:polished_livingrock"}, {"item": "botania:polished_livingrock"}], "mana": 15000, "output": {"count": 1, "id": "botania:pump"}}).id("circles_cogs:wrapped/mana_pump_runic")
 
   // mana_gear -> botania:mana_fluxfield (re-made as masterfulbotany:infuser)
   event.remove({ id: 'botania:mana_fluxfield' })
