@@ -1215,7 +1215,14 @@ Known gaps: a flower in the world loses its pool when only the pool flies off. N
 - `mods/circles_cogs_serpents-1.0.0.jar`: a sea serpent on a Sable ship leaps toward the water instead of searching for a path (ryanhcode/sable#1588, a server hang). The hang never happened in our tests, but the biggest serpents got stuck on deck without the patch and leave within seconds with it. Source: project files, `new mods/sea serpent patch/`.
 - Forsaken Magic, Thaumaturgic Wonders and Create already had recipes waiting for this mod: dragon bone and dreadwood wand rods, dragonsteel wand caps, dragon heart smelters, silver from washing and crushing.
 - Pixie jars and hovels let their pixie out and kept it too when a Sable structure started moving, so they are in `silent_assembly_removal.json`.
-- Tested on the full pack: three grown dragons fought iron golems around a wooden and cobblestone building and changed none of 29,768 blocks (with the default settings all three broke blocks); no recipe clashes; dragons, armor and a roost looked at in the game client. Not tested: fighting, taming or riding as a player, the dragonforge. Dragons look right with Complementary shaders on in a smaller set of mods.
+- Tested on the full pack: three grown dragons fought iron golems around a wooden and cobblestone building and changed none of 29,768 blocks (with the default settings all three broke blocks); no recipe clashes; dragons, armor and a roost looked at in the game client. Not tested: fighting or taming as a player. Dragons look right with Complementary shaders on in a smaller set of mods.
+
+### Quests and hippogryph flight (0.3.94)
+
+- 15 quests in their own area, Dragons and Beasts, on the right edge of the page. The bestiary opens the fights. The dragon waits for Netherite or Better, the other fights for Diamond or Better, the wand caps for Thaumium Caps and The Crimson Rites.
+- Quests that accept any color or element use advancements in `kubejs/data/circles_cogs/advancement/quests/`.
+- Hippogryphs can be tamed as early as horses, so the mod's own flight stamina is on, tuned to stay near a horse's pace: 20 seconds in the air, less when climbing, then 20 seconds on the ground. Flown in the game client: up 80 blocks, then about 170 forward before it glided down. Amphitheres and dragons have no limit.
+- Tested on the full pack server: the dragonforge makes dragonsteel from a tame dragon's breath and from a Wyrmheart Brazier, and the brazier uses up its hearts' fuel. A big dragon standing right against the aperture doesn't breathe on it; one 12 or 16 blocks away does.
 
 ## Title screen (0.3.90, compat mod 0.1.42)
 - Package `title`, mixin in `titlemixin`, config `circles_cogs_title.mixins.json`. The pictures are rendered in Blender ahead of time and lie in one file, `kubejs/assets/circles_cogs/title/island.bin`:

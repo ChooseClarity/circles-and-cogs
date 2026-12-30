@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forsakenmagic:wyrmheart_brazier_fire",
+       "forsakenmagic:wyrmheart_brazier_ice",
+       "forsakenmagic:wyrmheart_brazier_lightning"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

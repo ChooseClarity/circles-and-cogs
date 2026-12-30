@@ -13,7 +13,7 @@ A Minecraft 1.21.1 NeoForge modpack for two, with about 260 mods. Cogs are Creat
 ## What the pack adds
 
 - **Rewritten recipes.** Many things leave the crafting table for a machine or a ritual, often one from another mod. JEI shows the current recipe for everything.
-- **A quest book on one page.** About 1,200 quests in 26 areas, linked by what their recipes need. It opens as a live graph with search, filters and color groups. Each player has their own progress, even in a shared party.
+- **A quest book on one page.** About 1,200 quests in 27 areas, linked by what their recipes need. It opens as a live graph with search, filters and color groups. Each player has their own progress, even in a shared party.
 - **Orders.** 37 quests that ask for goods in bulk, from cobblestone to the Grand Orders, which each run through six or more mods. There is no final quest.
 - **The Order Window.** Sixteen customers from all over the pack come to a counter and order what your factory can already make, for as long as you play. They pay in their own goods, bring presents once they know you, and have things to tell you.
 - **Hordes.** 17 milestone quests each bring a themed horde at the next sundown, and each horde has its own trophy. After the last of them, new hordes keep coming every few days, each put together at random: mixed armies, a named leader, a plan of attack and one to three twists. Leaders who get away come back.

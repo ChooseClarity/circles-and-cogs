@@ -57,12 +57,12 @@
     "spawn": true,
     "spawnWeight": 2,
     "fightSpeedMod": 1.0,
-    "flightStamina": false,
+    "flightStamina": true,
     "maxStamina": 200.0,
-    "staminaDrainIdlePerTick": 0.25,
-    "staminaDrainPerClimbUnit": 2.0,
+    "staminaDrainIdlePerTick": 0.5,
+    "staminaDrainPerClimbUnit": 1.0,
     "staminaRefundPerFallUnit": 1.0,
-    "staminaRegenGrounded": 4.0
+    "staminaRegenGrounded": 0.5
   },
   "pixie": {
     "size": 5,

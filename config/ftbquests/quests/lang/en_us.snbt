@@ -3413,4 +3413,50 @@
 	quest.3357064AF4BC6B81.title: "&6&lEverybody Knows Your Name"
 	quest.3357064AF4BC6B81.quest_subtitle: "And your opening hours"
 	quest.3357064AF4BC6B81.quest_desc: ["A full loyalty card for all sixteen."]
+	quest.1DDEE76AA9C800AF.title: "&dBestiary"
+	quest.1DDEE76AA9C800AF.quest_subtitle: "Here be dragons, see page 4"
+	quest.1DDEE76AA9C800AF.quest_desc: ["Village scribes, graveyards and dragon nests keep manuscripts. A new bestiary has only a few pages, and its lectern adds more."]
+	quest.13879E8F3CBF2A91.title: "&dHippogryph"
+	quest.13879E8F3CBF2A91.quest_subtitle: "Half horse, all beak"
+	quest.13879E8F3CBF2A91.quest_desc: ["Hippogryphs live in the mountains and won't take anything from your hand. They do eat rabbit's feet off the ground. In the air they tire, and then they glide down whether you like it or not."]
+	quest.127F6D2FAB93D105.title: "&dAmphithere"
+	quest.127F6D2FAB93D105.quest_subtitle: "Rodeo rules"
+	quest.127F6D2FAB93D105.quest_desc: ["Amphitheres nest in jungles. One is yours after you've stayed on its back for 20 seconds, and it bites you the whole time."]
+	quest.1531885CF8C93F4A.title: "&cSlay a Dragon"
+	quest.1531885CF8C93F4A.quest_subtitle: "It has kept your gold warm"
+	quest.1531885CF8C93F4A.quest_desc: ["Dragons sleep in nests on the surface and in caves below it, far from spawn. Cut up the corpse by hand. Blood goes in glass bottles, and only while the body is fresh."]
+	quest.190634CA38A73C66.title: "&dDragon Egg"
+	quest.190634CA38A73C66.quest_subtitle: "Do not make an omelette"
+	quest.190634CA38A73C66.quest_desc: ["Only a grown female carries an egg, and those live in the caves. It comes out of the body together with the heart."]
+	quest.119FA954DDF21F81.title: "&eRaise a Dragon"
+	quest.119FA954DDF21F81.quest_subtitle: "They grow up so fast"
+	quest.119FA954DDF21F81.quest_desc: ["Fire dragons hatch in fire, ice dragons in water, and lightning dragons in the rain. Dragon meal ages them. The command staff tells them to sit or follow, and a big one lets you ride it."]
+	quest.16CDF7888105B704.title: "&dDragon Horn"
+	quest.16CDF7888105B704.quest_subtitle: "Fits in a pocket, somehow"
+	quest.16CDF7888105B704.quest_desc: ["The horn holds one of your dragons until you let it out."]
+	quest.1AF4989823BAF7CF.title: "&6Dragonforge"
+	quest.1AF4989823BAF7CF.quest_subtitle: "Some smiths have bellows"
+	quest.1AF4989823BAF7CF.quest_desc: ["The bestiary shows how to build it. The forge works only while a dragon of its own kind breathes into the aperture. The dragon can be tame, or wild and on a chain."]
+	quest.1D624CC5F100F63E.title: "&6Wyrmheart Brazier"
+	quest.1D624CC5F100F63E.quest_subtitle: "Breath without the dragon"
+	quest.1D624CC5F100F63E.quest_desc: ["Beside the aperture, the brazier breathes for the dragon. It burns dragon hearts and drains the aura."]
+	quest.180D462F12EE586A.title: "&eDragonsteel"
+	quest.180D462F12EE586A.quest_subtitle: "Iron, with a temper"
+	quest.180D462F12EE586A.quest_desc: ["The forge turns iron and dragon blood into dragonsteel. It also makes blood from scales and glass bottles, and a living dragon can be brushed for scales."]
+	quest.1F004AD58C0AB47D.title: "&dDragonsteel Caps"
+	quest.1F004AD58C0AB47D.quest_subtitle: "The tip bites"
+	quest.1F004AD58C0AB47D.quest_desc: ["Every spell costs a fifth less vis, and one of the cap's own element costs two fifths less. Fire caps burn the target, ice caps freeze it, and lightning caps stun it."]
+	quest.13E795C1971B610D.title: "&cTide Guardian Armor"
+	quest.13E795C1971B610D.quest_subtitle: "Rain or shine, preferably rain"
+	quest.13E795C1971B610D.quest_desc: ["Sea serpents drop scales, and sirens drop shiny ones. A single piece lets you breathe under water. Each piece makes you stronger while you're wet."]
+	quest.1A29095797D0341A.title: "&cHydra Heart"
+	quest.1A29095797D0341A.quest_subtitle: "Two heads are worse than one"
+	quest.1A29095797D0341A.quest_desc: ["Hydras live in swamp caves and grow back every head you cut off, unless they're burning. One in ten drops its heart. In your hotbar it heals you, faster the closer you are to death."]
+	quest.160CC76DCAC93A28.title: "&cGorgon Head"
+	quest.160CC76DCAC93A28.quest_subtitle: "Don't look now"
+	quest.160CC76DCAC93A28.quest_desc: ["Gorgons live in temples on the beach, and looking at one kills you. The severed head still works, once."]
+	quest.182B036416CFCBA3.title: "&dAmbrosia"
+	quest.182B036416CFCBA3.quest_subtitle: "Shake well"
+	quest.182B036416CFCBA3.quest_desc: ["A pixie in a jar makes dust once a day. Ambrosia gives you strength, extra hearts, higher jumps and luck for three minutes."]
+	image.19498D14C29A1D59.title: "&#E98484&lDragons and Beasts"
 }

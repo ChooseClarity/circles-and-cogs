@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "forsakenmagic:wand_cap_dragonsteel_fire",
+       "forsakenmagic:wand_cap_dragonsteel_ice",
+       "forsakenmagic:wand_cap_dragonsteel_lightning"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

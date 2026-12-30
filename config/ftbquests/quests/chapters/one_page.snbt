@@ -10,6 +10,42 @@
 	}
 	id: "00460E953B9CE0DC"
 	images: [
+		{ id: "17BA5CCABAA736CA", x: 58.600d, y: -3.400d, width: 1.5000d, height: 1.5000d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "197267A2ED7DA05A", x: 62.600d, y: -3.300d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "19C8789A96395982", x: 64.400d, y: -2.100d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "10984D47907596FE", x: 58.600d, y: -6.600d, width: 3.2880d, height: 3.2880d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14700624, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "1B59B997B22F8046", x: 61.300d, y: -7.600d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "1D5E733D05FFA288", x: 63.500d, y: -6.600d, width: 2.1920d, height: 2.1920d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 15913834, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "1381D3B8F1859876", x: 64.900d, y: -5.200d, width: 1.5000d, height: 1.5000d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "18AC22F919669519", x: 55.900d, y: -7.600d, width: 2.1920d, height: 2.1920d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "1ED3C9FC8EA3504A", x: 55.300d, y: -9.600d, width: 1.5000d, height: 1.5000d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "17F7B77FF2E4BF47", x: 53.700d, y: -6.600d, width: 2.1920d, height: 2.1920d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 15913834, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "1B4116A31AFDF94D", x: 52.300d, y: -5.200d, width: 1.5000d, height: 1.5000d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "14FEDC9974DABC9D", x: 56.400d, y: -1.800d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14700624, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "1169D08760D2C652", x: 58.600d, y: -1.100d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14700624, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "11255669EC73F703", x: 60.800d, y: -1.800d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14700624, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "12D50128B8ABBDC2", x: 54.400d, y: -3.200d, width: 1.5000d, height: 1.5000d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "15053BD01CEC19AD", x: 32.849d, y: 3.896d, width: 53.529d, height: 0.16d, rotation: -15.818d, image: "circles_cogs:textures/quests/line.png", color: 15915402, alpha: 110, order: -20, dev: false, corner: false, position_locked: true }
+		{
+			id: "19498D14C29A1D59"
+			x: 58.600d
+			y: -11.400d
+			width: 17.100d
+			height: 1.805d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/blank.png"
+			color: 16777215
+			alpha: 255
+			order: 10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
 		{ id: "16A5A67821FA4124", x: 39.900d, y: 11.100d, width: 1.85d, height: 1.85d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "166B43EF55E74562", x: -30.600d, y: -24.000d, width: 3.0140d, height: 3.0140d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "11BB2A16A8C9CCBC", x: -43.412d, y: -20.999d, width: 3.0140d, height: 3.0140d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
@@ -37994,6 +38030,235 @@
 			]
 			rewards: [
 				{ type: "xp_levels", xp_levels: 100, id: "753BEA0138A0D726" }
+			]
+		}
+		{
+			id: "1DDEE76AA9C800AF"
+			x: 58.600d
+			y: -3.400d
+			size: 1.0d
+			dependencies: ["6C6AFDE589872B67"]
+			shape: "circle"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "iceandfire:bestiary" }, count: 1L, id: "140827AB6F79B8C4" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "10D1F8AF861A75BE" }
+			]
+		}
+		{
+			id: "13879E8F3CBF2A91"
+			icon: { count: 1, id: "iceandfire:spawn_egg_hippogryph" }
+			x: 62.600d
+			y: -3.300d
+			size: 1.3d
+			dependencies: ["59E14F8DAAE8AFB8"]
+			dep_line_visibility: {"59E14F8DAAE8AFB8": false}
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "iceandfire:iceandfire/tame_hippogryph", criterion: "", id: "10CB16C29B8514DD" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1D99D6A4E7BCC7E7" }
+			]
+		}
+		{
+			id: "127F6D2FAB93D105"
+			icon: { count: 1, id: "iceandfire:spawn_egg_amphithere" }
+			x: 64.400d
+			y: -2.100d
+			size: 1.3d
+			dependencies: ["11681A8B409D412C", "13879E8F3CBF2A91"]
+			dep_line_visibility: {"11681A8B409D412C": false}
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "iceandfire:iceandfire/tame_amphithere", criterion: "", id: "1213FB083E0021D7" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1FAA9B9BB85BEFE1" }
+			]
+		}
+		{
+			id: "1531885CF8C93F4A"
+			icon: { count: 1, id: "iceandfire:dragon_skull_fire" }
+			x: 58.600d
+			y: -6.600d
+			size: 2.4d
+			dependencies: ["1DDEE76AA9C800AF", "1ABC8F06BC2DA1B2"]
+			dep_line_visibility: {"1ABC8F06BC2DA1B2": false}
+			shape: "octagon"
+			tasks: [
+				{ type: "advancement", advancement: "iceandfire:iceandfire/kill_if_dragon", criterion: "", id: "1F2766462BF21F7A" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 15, id: "1AF05ED1C9EB211C" }
+				{ type: "item", item: { count: 1, id: "ftbquests:lootcrate", components: { "ftbquests:loot_crate": "relic_coffer" } }, count: 1, id: "1A005ED1C9EB211C" }
+			]
+		}
+		{
+			id: "190634CA38A73C66"
+			icon: { count: 1, id: "iceandfire:dragonegg_red" }
+			x: 61.300d
+			y: -7.600d
+			size: 1.3d
+			dependencies: ["1531885CF8C93F4A"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "iceandfire:iceandfire/dragon_egg", criterion: "", id: "113282C2971CA578" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "11C6CD312B295813" }
+			]
+		}
+		{
+			id: "119FA954DDF21F81"
+			x: 63.500d
+			y: -6.600d
+			size: 1.6d
+			dependencies: ["190634CA38A73C66"]
+			shape: "hexagon"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "iceandfire:dragon_meal" }, count: 1L, id: "116ACDEF41854261" }
+				{ type: "item", item: { count: 1, id: "iceandfire:dragon_stick" }, count: 1L, id: "1DBC83F671799B7F" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 8, id: "1FA961AE864D3807" }
+			]
+		}
+		{
+			id: "16CDF7888105B704"
+			x: 64.900d
+			y: -5.200d
+			size: 1.0d
+			dependencies: ["119FA954DDF21F81"]
+			shape: "circle"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "iceandfire:dragon_horn" }, count: 1L, id: "10132CE1369B06B6" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1906DF750AC9B879" }
+			]
+		}
+		{
+			id: "1AF4989823BAF7CF"
+			icon: { count: 1, id: "iceandfire:dragonforge_fire_core_disabled" }
+			x: 55.900d
+			y: -7.600d
+			size: 1.6d
+			dependencies: ["1531885CF8C93F4A"]
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "iceandfire:iceandfire/dragon_forge_core", criterion: "", id: "1A7D5A9E53A4C676" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 8, id: "15C72842EAC2A100" }
+			]
+		}
+		{
+			id: "1D624CC5F100F63E"
+			icon: { count: 1, id: "forsakenmagic:wyrmheart_brazier_fire" }
+			x: 55.300d
+			y: -9.600d
+			size: 1.0d
+			dependencies: ["1AF4989823BAF7CF"]
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs:quests/wyrmheart_brazier", criterion: "", id: "120EAB4A7958EF37" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1BC0B7C78CB759BF" }
+			]
+		}
+		{
+			id: "180D462F12EE586A"
+			icon: { count: 1, id: "iceandfire:dragonsteel_fire_ingot" }
+			x: 53.700d
+			y: -6.600d
+			size: 1.6d
+			dependencies: ["1AF4989823BAF7CF"]
+			shape: "hexagon"
+			tasks: [
+				{ type: "advancement", advancement: "iceandfire:iceandfire/dragonsteel", criterion: "", id: "19D17DA6ADE50CE4" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 8, id: "1B7E985CF91CE11E" }
+			]
+		}
+		{
+			id: "1F004AD58C0AB47D"
+			icon: { count: 1, id: "forsakenmagic:wand_cap_dragonsteel_fire" }
+			x: 52.300d
+			y: -5.200d
+			size: 1.0d
+			dependencies: ["180D462F12EE586A", "410EBBCC7282B439", "1746AAC06BC40BDD"]
+			dep_line_visibility: {"410EBBCC7282B439": false, "1746AAC06BC40BDD": false}
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs:quests/dragonsteel_caps", criterion: "", id: "15197F0835FC50FC" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "148943617A81C185" }
+			]
+		}
+		{
+			id: "13E795C1971B610D"
+			icon: { count: 1, id: "iceandfire:tide_blue_chestplate" }
+			x: 56.400d
+			y: -1.800d
+			size: 1.3d
+			dependencies: ["1DDEE76AA9C800AF", "11681A8B409D412C"]
+			dep_line_visibility: {"11681A8B409D412C": false}
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs:quests/tide_guardian", criterion: "", id: "1FA7B3DACC8B75A8" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1935FEFB412B710E" }
+			]
+		}
+		{
+			id: "1A29095797D0341A"
+			x: 58.600d
+			y: -1.100d
+			size: 1.3d
+			dependencies: ["1DDEE76AA9C800AF", "11681A8B409D412C"]
+			dep_line_visibility: {"11681A8B409D412C": false}
+			shape: "rsquare"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "iceandfire:hydra_heart" }, count: 1L, id: "148C359CCA1D8F88" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1FEC7475235065A7" }
+			]
+		}
+		{
+			id: "160CC76DCAC93A28"
+			x: 60.800d
+			y: -1.800d
+			size: 1.3d
+			dependencies: ["1DDEE76AA9C800AF", "11681A8B409D412C"]
+			dep_line_visibility: {"11681A8B409D412C": false}
+			shape: "rsquare"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "iceandfire:gorgon_head" }, count: 1L, id: "1CD5C14431082A09" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1A008AB1B22502B3" }
+			]
+		}
+		{
+			id: "182B036416CFCBA3"
+			x: 54.400d
+			y: -3.200d
+			size: 1.0d
+			dependencies: ["697CF317308F387C"]
+			dep_line_visibility: {"697CF317308F387C": false}
+			shape: "circle"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "iceandfire:ambrosia" }, count: 1L, id: "1D6D73C78C18A07D" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "199830623234ABBF" }
 			]
 		}
 	]

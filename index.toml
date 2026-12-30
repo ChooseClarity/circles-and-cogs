@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "217528d9ef1be4d66055933c7f74a85ac27ff10c0a892ccb4f4e53c07896e6b0"
+hash = "a47695cf745b2c2e9acdd3257b9180be1fd4af16b3f9bf8dda050af87e60e455"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -42,7 +42,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "90798d3269a2489646341e7b70f85d9fbf8f716cb6290161cafd73901125f84e"
+hash = "409c6c345716233e15dabcda25d36c87bc3dc3c5b57c1ce9d26cc8ae95c45e1f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -147,7 +147,7 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "3ca6282c10a95eed8aaff4468338669fa04df928d464793d6276abb607e84946"
+hash = "19fc0c4a3a743c600b6a10608b61140d934b4a2c6b668149201bf97503117069"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim.png"
@@ -971,7 +971,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "0d575e2bf91b6a31d62ac2bc2b2303fdcbc9ccb99d0cd15601a80faef9d1514a"
+hash = "318e899e9a3b375ba79150e489133da8aea31747cda1326700b3e9f2ea552968"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4402,7 +4402,7 @@ hash = "139c77cbd5c106862de2543f2809de827b8293a0648ec0e786887285ee63ae27"
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"
-hash = "2dceffb4aea9cd49667f60b7a674c2a4b5ecf926ec9a49f3e35ba1688b4beb9f"
+hash = "dee858aca85077e7399e7506e20cdb7c112ac8dfa918513f82dba11e23698f50"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/hidden_items.js"
@@ -4501,3 +4501,15 @@ hash = "a111967f515eb4c86a3067f945750a94f9872adda79205ba38823affd70f3b5c"
 [[files]]
 file = "mods/circles_cogs_orders-1.0.0.jar"
 hash = "50393520a795e35166ab754520992dc56efeda4e8b4cf717fca54015033d6cb5"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/quests/dragonsteel_caps.json"
+hash = "7ba37f5ae706e89417e4445ca2e70cc07b3d087640e7996da814a53e0a8afdae"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/quests/tide_guardian.json"
+hash = "eb7f2c482b9b30ccce9eed555f5b643e7c7af59b586cb10eda1226260bee370e"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/quests/wyrmheart_brazier.json"
+hash = "0b7ac276db91e9cf9370428a91f5934a0d1a02a85fe29f538930ea813a3cef14"
