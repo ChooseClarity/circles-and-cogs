@@ -3132,7 +3132,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "ftbquests:screen_1"
+						id: "circles_cogs_orders:order_window"
 					}
 					count: 1L
 					id: "724CC8EC6298D608"
@@ -37918,6 +37918,82 @@
 			]
 			rewards: [
 				{ type: "xp", xp: 100, id: "1E5FCB4A7187252B" }
+			]
+		}
+		{
+			id: "5C289359D198355A"
+			x: 20.656d
+			y: -10.927d
+			size: 1.1d
+			icon: { count: 1, id: "minecraft:bell" }
+			dependencies: ["790983C947E30D94"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_orders:served", criterion: "", id: "3F68780354A83D79" }
+			]
+			rewards: [
+				{ type: "item", item: { count: 1, id: "minecraft:emerald" }, count: 8, id: "50411BECDBD2E457" }
+			]
+		}
+		{
+			id: "147E2A7207B5FB5A"
+			x: 21.342d
+			y: -14.155d
+			size: 1.4d
+			icon: { count: 1, id: "circles_cogs_orders:figurine", components: { "circles_cogs_orders:customer": "crumb" } }
+			dependencies: ["5C289359D198355A"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_orders:regular", criterion: "", id: "1D0F54A61CD0C5F1" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 15, id: "73376FE89F6CDEB7" }
+			]
+		}
+		{
+			id: "3B16CFE689FFCE9A"
+			x: 21.768d
+			y: -7.503d
+			size: 1.4d
+			icon: { count: 1, id: "create:cardboard_package_12x12" }
+			dependencies: ["5C289359D198355A", "5EA53E558C655CEF"]
+			dep_line_visibility: {"5EA53E558C655CEF": false}
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_orders:stocked", criterion: "", id: "7C6FAEC528F86F56" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 10, id: "3D280867EC1FE12D" }
+			]
+		}
+		{
+			id: "7F72A33C05C1F4CD"
+			x: 24.135d
+			y: -13.454d
+			size: 1.7d
+			icon: { count: 1, id: "minecraft:poppy" }
+			dependencies: ["5C289359D198355A"]
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_orders:cabinet", criterion: "", id: "7CF061247564C6AB" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 40, id: "7151DADB86592FA1" }
+			]
+		}
+		{
+			id: "3357064AF4BC6B81"
+			x: 23.051d
+			y: -15.694d
+			size: 2.0d
+			icon: { count: 1, id: "circles_cogs_orders:order_window" }
+			dependencies: ["147E2A7207B5FB5A", "7F72A33C05C1F4CD"]
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_orders:everybody", criterion: "", id: "10DFB51EDAF7730F" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 100, id: "753BEA0138A0D726" }
 			]
 		}
 	]

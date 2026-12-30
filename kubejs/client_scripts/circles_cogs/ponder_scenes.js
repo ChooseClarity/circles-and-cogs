@@ -12,30 +12,37 @@ Ponder.registry(event => {
   const open = (builder, size, scale, drop) => { const s = new CSB(builder); s.configureBasePlate(0, 0, size); if (scale) s.scaleSceneView(scale); if (drop) s.setSceneOffsetY(drop); s.showBasePlate(); s.idle(10); return s }
   const say = (s, ticks, text, at) => { let t = part(s, 'overlay').showText(ticks).text(text).placeNearTarget().attachKeyFrame(); if (at) t.pointAt(at); s.idle(ticks + 15) }
 
-  event.create('ftbquests:screen_1').scene('factory_order', 'Delivering a Factory Order', 'circles_cogs:order', (builder, util) => {
-    const s = open(builder, 5), w = part(s, 'world'), o = part(s, 'overlay'), fx = part(s, 'effects'), sel = part(util, 'select'), at = part(util, 'vector')
-    const screen = part(util, 'grid').at(0, 2, 2), end = part(util, 'grid').at(1, 1, 2), belt = sel.fromTo(1, 1, 2, 4, 1, 4)
-    w.showSection(sel.fromTo(0, 1, 2, 0, 2, 2), Dir.DOWN)
-    s.idle(15)
-    say(s, 70, 'A Task Screen takes the goods for a factory order', at.blockSurface(screen, Dir.NORTH))
-    o.showControls(at.blockSurface(screen, Dir.NORTH), Pointing.RIGHT, 50).rightClick()
-    s.idle(7)
-    say(s, 60, 'Right-click it and pick the order you are working on', at.blockSurface(screen, Dir.NORTH))
-    o.showControls(at.blockSurface(screen, Dir.NORTH), Pointing.RIGHT, 260).withItem('create:andesite_alloy')
-    w.showSection(belt, Dir.DOWN)
+  // someone at the Order Window with a ticket for one item
+  const Window = Java.loadClass('com.circlescogs.orders.WindowBlockEntity')
+  const ticket = (w, at, got) => w.modifyBlockEntityNBT(at, Window, nbt => Window.ponder(nbt, 'button', 'create:andesite_alloy', 4, got))
+
+  event.create('circles_cogs_orders:order_window').scene('factory_order', 'Delivering an Order', 'circles_cogs:order', (builder, util) => {
+    const s = open(builder, 7, 0.85), w = part(s, 'world'), o = part(s, 'overlay'), fx = part(s, 'effects'), sel = part(util, 'select'), at = part(util, 'vector'), grid = part(util, 'grid')
+    const core = grid.at(1, 1, 2), counter = grid.at(1, 2, 2), end = grid.at(3, 1, 2), alloy = 'create:andesite_alloy'
+    w.showSection(sel.fromTo(0, 1, 2, 2, 3, 3), Dir.DOWN)
+    s.idle(25)
+    w.hideSection(sel.fromTo(0, 3, 2, 2, 3, 3), Dir.UP)
+    s.idle(20)
+    ticket(w, sel.position(core), 0)
+    s.idle(45)
+    say(s, 70, 'Customers come to the window and hang up a ticket', at.blockSurface(counter, Dir.NORTH))
+    w.showSection(sel.fromTo(3, 1, 2, 6, 1, 4), Dir.DOWN)
     s.idle(5)
-    w.showSection(sel.position(1, 2, 2), Dir.DOWN)
-    w.setKineticSpeed(sel.fromTo(1, 1, 2, 4, 1, 4), 32)
+    w.showSection(sel.position(3, 2, 2), Dir.DOWN)
+    w.setKineticSpeed(sel.fromTo(3, 1, 2, 6, 1, 4), 32)
     s.idle(15)
-    o.showText(80).text('A funnel at the end of a belt feeds the screen. A chute works too').placeNearTarget().attachKeyFrame().pointAt(at.topOf(1, 2, 2))
+    o.showText(80).text('Funnels, chutes, arms and packagers deliver at any side').placeNearTarget().attachKeyFrame().pointAt(at.topOf(3, 2, 2))
     for (let i = 0; i < 4; i++) {
-      w.createItemOnBelt(part(util, 'grid').at(4, 1, 2), Dir.EAST, 'create:andesite_alloy')
+      w.createItemOnBelt(grid.at(6, 1, 2), Dir.EAST, alloy)
       s.idle(24)
-      if (i > 0) { w.removeItemsFromBelt(end); w.flapFunnel(end.above(), false); fx.indicateSuccess(screen) }
+      if (i > 0) { w.removeItemsFromBelt(end); w.flapFunnel(end.above(), false); ticket(w, sel.position(core), i) }
     }
-    s.idle(16); w.removeItemsFromBelt(end); w.flapFunnel(end.above(), false); s.idle(8)
-    fx.indicateSuccess(screen)
-    say(s, 80, 'It counts what goes in, uses it up, and turns away everything else', at.blockSurface(screen, Dir.NORTH))
+    s.idle(16); w.removeItemsFromBelt(end); w.flapFunnel(end.above(), false)
+    ticket(w, sel.position(core), 4)
+    fx.indicateSuccess(counter)
+    s.idle(50)
+    w.showSection(sel.fromTo(0, 3, 2, 2, 3, 3), Dir.DOWN)
+    say(s, 80, 'The payment is left on the counter in parcels. Machines can take it from there', at.topOf(counter))
     s.markAsFinished()
   })
 

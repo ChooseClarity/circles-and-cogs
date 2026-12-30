@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "cfc39db48e4a675b16596ab2ed6284a3435c5ec26bb3c576c8531cb77e46bb18"
+hash = "217528d9ef1be4d66055933c7f74a85ac27ff10c0a892ccb4f4e53c07896e6b0"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -42,7 +42,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "298536c96b250577767b92e830e50bf6c5214c995d5780435b33358b6b1f87a7"
+hash = "90798d3269a2489646341e7b70f85d9fbf8f716cb6290161cafd73901125f84e"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -135,7 +135,7 @@ hash = "db2d1e947a916fe352879d9a0497be1882ad19020fa9526f0c1944e06d03a9d8"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/ponder/order.nbt"
-hash = "f1bbbc624f678df4c89a6d8eee4bbd99b558bf165c122ef919b4f56e34c317a7"
+hash = "ee168f27689c35460e735cc0c6c4352ea5b4fe7c2c3049851b33a7ffccc90c4d"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/ponder/pool.nbt"
@@ -147,7 +147,7 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "886166c6a4042a29e0cfc9409ab579c21334386b54eb26f2d94de3ba34e69c9b"
+hash = "3ca6282c10a95eed8aaff4468338669fa04df928d464793d6276abb607e84946"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim.png"
@@ -971,7 +971,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "d0f0258225f4716de9890441331e0f81e31f6b26c75513fe1f9cd3246dad2cde"
+hash = "0d575e2bf91b6a31d62ac2bc2b2303fdcbc9ccb99d0cd15601a80faef9d1514a"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1007,7 +1007,7 @@ hash = "e48ed1dc1765fae0baecc645fd06039351a2902624323e55bbd5e5a3d96efa1b"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/ponder_scenes.js"
-hash = "0fb2b2ad56c0e9f63993e73f3cf29005fd331a51309ae4f6141163dff5546a5f"
+hash = "bb5e8cf2bc110fb385efa9b1f3619b4d78095e2ae4790af4800d250c5ce4b1fd"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/projecte_info.js"
@@ -1399,7 +1399,7 @@ hash = "bd2c336c231abf0717f465483d7c779a79becbc414a9eb611afe8c07b574d9ab"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/orders.js"
-hash = "5bf489f398b1bec85dde9512d496299b6c5581945ac32c30d778bb28d3b6ac04"
+hash = "7572e6785af52364bb7f7782b76797bba2a16ae14ab20b90c4d2d3099336bbac"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_consistency.js"
@@ -4493,3 +4493,11 @@ hash = "42bc9cd3bdc935a18ea627acefecda2a08d35b69ed533d028f15044662a7509d"
 [[files]]
 file = "mods/circles_cogs_sable-1.0.0.jar"
 hash = "82edf222b3d9f04a800ca53259050882195edd3b2baec43f99b6c14157829273"
+
+[[files]]
+file = "kubejs/startup_scripts/circles_cogs/mod_name.js"
+hash = "a111967f515eb4c86a3067f945750a94f9872adda79205ba38823affd70f3b5c"
+
+[[files]]
+file = "mods/circles_cogs_orders-1.0.0.jar"
+hash = "50393520a795e35166ab754520992dc56efeda4e8b4cf717fca54015033d6cb5"

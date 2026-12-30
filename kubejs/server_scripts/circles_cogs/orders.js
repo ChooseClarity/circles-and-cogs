@@ -19,3 +19,15 @@ ServerEvents.recipes(event => {
     result: { id: 'biomancy:fertilizer', count: 1 }
   }).id('circles_cogs:orders/fertilizer_crafting')
 })
+
+// The Order Window takes the quest orders, so the grey Task Screens go. Screens that are already standing keep working.
+ServerEvents.recipes(event => {
+  event.remove({ output: /ftbquests:(screen_\d|task_screen_configurator)/ })
+  event.shaped('circles_cogs_orders:order_window', ['WWW', 'TPT', 'AFA'], {
+    W: '#minecraft:wool',
+    T: '#minecraft:wooden_trapdoors',
+    P: 'minecraft:paper',
+    A: 'create:andesite_casing',
+    F: 'create:andesite_funnel'
+  }).id('circles_cogs:orders/order_window')
+})

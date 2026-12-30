@@ -1236,3 +1236,19 @@ Known gaps: a flower in the world loses its pool when only the pool flies off. N
 - The dial hangs over the paused world. The star points at the chosen plate, the rim turns one tooth per plate, motes run from the matrix to it.
 - Plates carry out the game's own buttons, plus Quests. The square icon buttons of other mods sit under the dial. Feedback and bug report links are left out.
 - Without `dial.bin` the game shows its own pause menu.
+
+## Order Window (0.3.93, circles_cogs_orders 1.0.0)
+Replaces FTB's Task Screens. Before: every order ended in a grey cube, nobody had asked for the goods, and a finished line had no more purpose.
+- Own jar, `circles_cogs_orders`. 3 wide, 3 high, 2 deep. One block (bottom middle, front) holds the block entity, any side takes items, fluid and energy.
+- 16 customers. What they want, pay, say and stand in front of is in the jar: `circles_cogs_orders/customers.json`, made by `spec.py` and `stories.py`. Bosses of other mods are not customers.
+- They only ask for things whose quest somebody in the world has finished, or that anybody can make. So the window grows with the pack, and nothing new is needed when quests are added later, only to have it asked for.
+- Kinds: plain, boxes (packages that hold exactly the set), line (items in a fixed order), tasting (kinds this customer has not had before), quest (one of the 34 orders in the book with goods to deliver, counted straight into the owner's quest).
+- Orders grow 35 % a visit for six visits, then 5 %. Pay is the order's EMC plus 15 to 60 %, in the customer's own goods. Present on the 3rd visit and every 5th, a wind-up figure of the customer on every 10th.
+- Customers never leave on their own. No window means no orders, so it asks for nothing.
+- Each customer has eight story lines, told in order over the visits. Threads cross between customers.
+- Clicking with a tuned stock link: the window requests what the ticket asks from that network, never more than is missing.
+- Per world, not per player: visits, tastes and story. Per owner: which quest orders wait on the rail.
+- Task Screens: recipes gone, screens already standing keep working.
+- Commands for tests: `/orders next POS CUSTOMER KIND`, `/orders visits CUSTOMER N`.
+- Source, generators and tests: project files, `order window/`.
+- Sable: moving the window as part of a structure keeps its order and drops nothing (its own `silent_assembly_removal` tag).
