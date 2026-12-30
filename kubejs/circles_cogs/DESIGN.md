@@ -1332,3 +1332,12 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - `CastingMemoMixin`, `CastingSearchMixin`: every casting depot with an item under a filled spout searched and sorted all casting recipes
   each tick, on both sides. Now remembered per item until recipes reload.
 - Compared with and without, Unbound on and off: day, night, glowing cow, dream block, backpack changing its shown item, 20 kinds of mobs.
+
+## Performance: MC FSR (0.3.104)
+- Draws the world at two thirds of the window's width and height and scales it up with FSR 1; menus and the HUD stay sharp. On ALEX (2560x1440, Unbound)
+  about 60 fps became 90 to 103, and Sophie found the picture practically unchanged.
+- `config/mcfsr.json` is only a starting point (`preserve` in the index), so each player's own choice stays.
+- FSR 2 and 3 in this version refuse our Iris and Unbound and quietly use FSR 1. They work without shaders only.
+- MC FSR shrinks full-screen effects into the corner, which hid glowing outlines. `EffectSizeMixin` in `circles_cogs_frame` 1.3.0 lays them
+  out for the size they are given.
+- Checked: glowing, dream blocks, backpacks, menus, five window sizes, shaders off and on, Nether, End, 12 resizes with level memory.

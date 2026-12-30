@@ -1,0 +1,13 @@
+name = "MC FSR"
+filename = "mc-fsr-0.3.2+mc1.21.1-fabric.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "2eda5d3a95603ebff94b283f4a74fbe9cd619a53"
+url = "https://mediafilez.forgecdn.net/files/9107/23/mc-fsr-0.3.2%2Bmc1.21.1-fabric.jar"
+
+[update]
+[update.curseforge]
+file-id = 9107023
+project-id = 1731327
