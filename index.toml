@@ -34,7 +34,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "47c0dc53b1352257465ed1ad8cca5072e7b5147f29891254e2a40b490fe48a18"
+hash = "cc222672ee6a92a8fa3124af47b156adad44d7a98444d23d92c0d081975f247d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -42,7 +42,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6476f2f66952d84bd44bd5c38e2cd2b720e94f5a263b6167d288a548fa18e86a"
+hash = "7f44d322747223700bd2dc3bf81ff7c16694d699da5d8670583eb419bcae08c6"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -147,7 +147,7 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "b85939061295b44464bf748960c20d1baa8b23baf8bbdc16af7c8ea3c5b60dae"
+hash = "886166c6a4042a29e0cfc9409ab579c21334386b54eb26f2d94de3ba34e69c9b"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim.png"
@@ -1415,7 +1415,7 @@ hash = "6bf09fb10cda2b0981a23dba8649b19ff89a567ffac375582f8d06ca458f9a7d"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "b521e486a055745e0d8da7fa4a2accd128f59197cbacc63e6421081a6b911b46"
+hash = "8ddd1641fbf03a17900d03e74e3c00ff8e9d7443e0bab971e22e91cd897407b0"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1851,7 +1851,7 @@ hash = "417a36f7d8b864d9b3f175581b30f1e015dfc83130d760accaf218a4ff998561"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_create.js"
-hash = "1f4f91e344b514a744e63f7cd1fc1452f3d2096ace0882364412ce5ad9091ead"
+hash = "0a4e376929ff39cca56b87b26c0ca50991f57b69dd0edcbb71de228ce08066a7"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/overhaul_fixes.js"
@@ -1923,7 +1923,7 @@ hash = "3098ef5a4be0b39bb5a11d857a9965afc53a9c3b89aab6c01eb6a0d1927a2fb2"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zz_audit.js"
-hash = "1044aa2d9d24d3d45cdef1214a1befd89017773d265109077a8996d677b5986f"
+hash = "5dda52b989107aca76b0c3ab609d4674e0fac3e63f6be3da9541fc33c40d0fb1"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
@@ -3436,3 +3436,17 @@ hash = "755b612e8f41fb5e215a966f0517424284a0876736187d01bf4e373cb01ccd82"
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/raids.js"
 hash = "b36c21bd3b775fcf6aae0c2593e4be8895783bb696775a5d024ac4bd48ef504b"
+
+[[files]]
+file = "config/createfactorycontroller-client.toml"
+hash = "73a09303e662f40a0b1f732b938037a00ca501f9ad11c8a59d8ba243ab35a809"
+preserve = true
+
+[[files]]
+file = "config/createfactorycontroller-server.toml"
+hash = "ca3f1260118b9b7ffc12676770789791e5dbead840abb54583245791d31978d3"
+
+[[files]]
+file = "mods/create-factory-controller.pw.toml"
+hash = "ae1492350c1f655366fedd273de9b402fac3ac4728a2a1663068f2f5845466c4"
+metafile = true

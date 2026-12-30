@@ -3395,4 +3395,7 @@
 	quest.15C0373558C6F523.quest_subtitle: "No curtains available"
 	quest.15C0373558C6F523.quest_desc: ["Dawnglass is as bright as glowstone and as blast-proof as obsidian. A casting basin sets one gob at a time, and a gob has to be frozen before the energiser takes it."]
 	image.177A200C4B6A8301.title: "&#F2D36A&lGrand Orders"
+	quest.10ED56DB0FB21AFD.title: "&6&lFactory Controller"
+	quest.10ED56DB0FB21AFD.quest_subtitle: "Made to order"
+	quest.10ED56DB0FB21AFD.quest_desc: ["The controller holds a whole wall of gauges on one board. A gauge set to follow orders puts its item in the stock ticker, where you can order it before it exists."]
 }

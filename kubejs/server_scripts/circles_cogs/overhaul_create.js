@@ -835,4 +835,10 @@ ServerEvents.recipes(event => {
   // tfmg:steel_distillation_controller: the distillation controller is a 5x5 steel console with a vis capacitor at its heart
   event.remove({ id: 'tfmg:crafting/materials/steel_distillation_controller' })
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"S": {"item": "tfmg:heavy_plate"}, "P": {"item": "create:fluid_pipe"}, "T": {"item": "create:fluid_tank"}, "E": {"item": "create:electron_tube"}, "V": {"item": "kubejs:vis_capacitor"}}, "pattern": ["SSSSS", "SPTPS", "SEVES", "SPTPS", "SSSSS"], "result": {"id": "tfmg:steel_distillation_controller", "count": 1}}).id("circles_cogs:ov/create/clockwork/distillation_controller_showpiece")
+  // createfactorycontroller:factory_controller: Factory Controller: built on mechanical crafters, around a stock ticker
+  event.remove({ id: 'createfactorycontroller:factory_controller' })
+  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"F": {"item": "create:factory_gauge"}, "R": {"item": "create:redstone_link"}, "S": {"item": "create:sturdy_sheet"}, "P": {"item": "create:precision_mechanism"}, "B": {"item": "create:brass_casing"}, "T": {"item": "create:stock_ticker"}}, "pattern": ["FRF", "SPS", "BTB"], "result": {"id": "createfactorycontroller:factory_controller", "count": 1}}).id("circles_cogs:ov/create/clockwork/factory_controller")
+  // createfactorycontroller:controller_remote: Remote Controller Terminal: built on mechanical crafters
+  event.remove({ id: 'createfactorycontroller:controller_remote' })
+  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": false, "category": "misc", "key": {"T": {"item": "create:transmitter"}, "A": {"item": "createfactorycontroller:cut_amethyst"}, "P": {"item": "create:precision_mechanism"}, "C": {"item": "create:linked_controller"}}, "pattern": [" T ", "AAA", "PCP"], "result": {"id": "createfactorycontroller:controller_remote", "count": 1}}).id("circles_cogs:ov/create/clockwork/controller_remote")
 })

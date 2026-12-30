@@ -1126,3 +1126,11 @@ A closer look at the mods that 0.3.59 only skimmed: Biomancy, the Deep Void, the
 - Arms also reach the Neo Vitae forge, athanor, alchemy table and sanguine crafter, the soul forge, decomposer, digester, smelters, thaumatorium and auto trader.
 - Display Links: mana, blood, infusion progress, altar power, and progress of furnaces, pots, ovens, distillery, spinning wheel and more (`Meters.java`).
 - Tested on the full pack server with real arms, chutes, packages, fans and links, and looked at in the full game. Pots used to break on a burner; that only showed in the game.
+
+## Craft requests in the stock ticker (0.3.81)
+Sophie asked for AE2-style craft requests in Create's stock link system. Create: Factory Controller already does this, and Sophie chose to add it as it is, without a JEI button of ours on its board.
+- A gauge on the controller's board set to "Follow Demand and Order" shows its item in the stock ticker, even with none in stock. An order runs every step the board knows and ships the result to the address. Open orders have their own page.
+- `checkIngredientsOnSend` is on in both configs (off in the mod), so hovering Send lists what is missing.
+- Recipes: the controller is built on mechanical crafters around a stock ticker, and so is its remote terminal, around a linked controller (`overhaul_create.js`).
+- Quest: Factory Controller, after Factory Gauges, Stock Ticker and Crushing Wheels (sturdy sheets need crushed obsidian).
+- Tested: the full pack on a server and in a client; two players ordering at once on a small server, one of them with shaders. Packages were carried by test code, not frogports.

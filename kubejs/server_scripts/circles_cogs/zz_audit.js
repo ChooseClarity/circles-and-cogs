@@ -1229,6 +1229,8 @@ let EXISTS = [
   'circles_cogs:ov/create/clockwork/create_display_board',
   'circles_cogs:ov/create/clockwork/create_packager',
   'circles_cogs:ov/create/clockwork/create_repackager',
+  'circles_cogs:ov/create/clockwork/factory_controller',
+  'circles_cogs:ov/create/clockwork/controller_remote',
   'circles_cogs:ov/create/clockwork/create_linked_controller',
   'circles_cogs:ov/create/clockwork/create_clipboard',
   'circles_cogs:ov/create/clockwork/create_windmill_bearing',

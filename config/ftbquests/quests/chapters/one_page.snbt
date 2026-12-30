@@ -10,6 +10,7 @@
 	}
 	id: "00460E953B9CE0DC"
 	images: [
+		{ id: "16A5A67821FA4124", x: 39.900d, y: 11.100d, width: 1.85d, height: 1.85d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "166B43EF55E74562", x: -30.600d, y: -24.000d, width: 3.0140d, height: 3.0140d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "11BB2A16A8C9CCBC", x: -43.412d, y: -20.999d, width: 3.0140d, height: 3.0140d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "1332F53E83E6A584", x: -38.000d, y: -19.600d, width: 3.0140d, height: 3.0140d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
@@ -37903,6 +37904,21 @@
 			rewards: [{"id": "18F613B7A436B580", "type": "xp_levels", "xp_levels": 20}, {"id": "16CE469A46B2045C", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "engineers_kit"}}, "count": 1}, {"id": "12369773FDA1ADF4", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "relic_coffer"}}, "count": 2}]
 			shape: "gear"
 			tasks: [{"id": "1910495686193F4E", "type": "item", "item": {"id": "kubejs:dawnglass", "count": 1}, "count": 256, "consume_items": true, "task_screen_only": true}]
+		}
+		{
+			id: "10ED56DB0FB21AFD"
+			x: 39.900d
+			y: 11.100d
+			size: 1.35d
+			dependencies: ["631A5502FD4A8270", "59DB973A4BD2A54F", "1FC5BBE50ECEF544"]
+			dep_line_visibility: {"59DB973A4BD2A54F": false, "1FC5BBE50ECEF544": false}
+			shape: "hexagon"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "createfactorycontroller:factory_controller" }, count: 1L, id: "1C141097D0FC8B36" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1E5FCB4A7187252B" }
+			]
 		}
 	]
 }
