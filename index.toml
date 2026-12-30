@@ -971,7 +971,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "318e899e9a3b375ba79150e489133da8aea31747cda1326700b3e9f2ea552968"
+hash = "7049824e47501989d67d2246bc58cabaa2eb59f2a255a21e763028a898a625dd"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1463,7 +1463,7 @@ hash = "8e37d58bf5f25c9a8c07b0522633338833b27bac9f9ba99db19b1e98b8e3e53f"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/trophies.js"
-hash = "72658ad41776bf5971073b5c7d78e418f9177e7f279439b95ee9fcb67ea6247a"
+hash = "974cdc3bd3286a93538ed408d468d0a9fdeac1181642a3081a3946b739845463"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zx_mod_recipe_fixes.js"
@@ -2991,7 +2991,7 @@ hash = "755b612e8f41fb5e215a966f0517424284a0876736187d01bf4e373cb01ccd82"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/raids.js"
-hash = "b36c21bd3b775fcf6aae0c2593e4be8895783bb696775a5d024ac4bd48ef504b"
+hash = "32b1babbe10155208ed695b3db685a264e61de22bda9c84f8c6a697c0a12c11e"
 
 [[files]]
 file = "config/createfactorycontroller-client.toml"
@@ -4513,3 +4513,11 @@ hash = "eb7f2c482b9b30ccce9eed555f5b643e7c7af59b586cb10eda1226260bee370e"
 [[files]]
 file = "kubejs/data/circles_cogs/advancement/quests/wyrmheart_brazier.json"
 hash = "0b7ac276db91e9cf9370428a91f5934a0d1a02a85fe29f538930ea813a3cef14"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/raid_camp.js"
+hash = "def284399ffe5cc6b032afdf4aae0052c84269647cfd178d24cde208d5cef07e"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/raid_camp_looks.js"
+hash = "9638705a301917419885e0ceb4e6353b992e8c8aaa99f0289cc0744d598b02be"

@@ -239,7 +239,7 @@ Worn trophies go in two trophy slots of their own (data/circles_cogs/curios, ite
 
 Sophie (2026-12-26): custom, varied hordes with rng twists, for ever; no ending. server_scripts/circles_cogs/raids.js, hand-written. "Raid" is only the name in the code, to tell them from the milestone hordes; the game calls both hordes.
 
-They start once all seventeen milestone hordes have come, beaten or not (Sophie, 2026-12-28), then 3 to 6 days apart. Each is made up in the morning and announced (leader and armies), so its twists exist before it arrives. Milestone hordes go first. The horde bell calls one at any night after that, once no milestone horde is left to call.
+They start once all seventeen milestone hordes have come, beaten or not (Sophie, 2026-12-28), then 3 to 6 days apart. Each is made up the morning before and announced (leader and armies). Milestone hordes go first. The horde bell calls one at any night after that, once no milestone horde is left to call.
 
 - Armies: one or two of the milestone hordes, mixed; the crowd comes from the first.
 - Leader: a name, a title and a trait of their own. If they get away (12 minutes, or a wipe) they hold a grudge, gain a trait and lead a later raid (40% while anyone holds one). The five latest grudges are kept.
@@ -275,9 +275,20 @@ Everyone who was there gets a war chest (a barrel with supplies of the armies th
 
 Camps are display entities and mobs that stand still, so nothing in the world is changed. The leader's health is kept between 40 + 40 per level and three times that, because some leaders are ordinary mobs. The gravekeeper leads The Pit Opens here, because the executioner can only be hurt after a sprinting hit stuns it and no gun would ever stop it.
 
-Next idea, agreed by Sophie: a camp out in the world that can be attacked before the horde comes, to strip one of its twists. A planned raid is in persistentData cc_raid with its `twists` list; removing an entry before it starts is enough.
+#### The camp before the raid
 
-Test: /cc_raid start <storm|ring|siege|rite|duel|drop|any> <rank> [twist,twist], /cc_raid end, /cc_raid show. This changes the real rank and grudges.
+Sophie agreed on 2026-12-26: strike first, or trust your walls. Drop it if it isn't fun. raid_camp.js and raid_camp_looks.js, hand-written.
+
+- A raid is made up the morning before it comes ("tomorrow night"), and its army camps 280 to 420 blocks from the base. The chat names the direction, the coordinates and the twists; smoke shows the way.
+- One quarter per twist: about four guards who already fight by that twist, and its keeper. Killing one keeper takes that twist off the raid, and the other keepers slip away, so a camp only ever strips one. Not going costs nothing. The camp leaves when the raid starts.
+- The leader's tent holds a book of orders that gives away the plan, the leader's trait and any grudge. Two barrels hold supplies, about 40% of a war chest.
+- All 17 armies have their own timber, ground and centerpiece (a stolen locomotive, a broken infusion matrix, a giant bed, a fallen sky island and so on). A site too tight for the centerpiece goes without it.
+- Real blocks, placed when a player comes within 140 blocks. Every replaced block is recorded in cc_camp_<id> and put back after the raid starts, once the land is loaded. Never near a bed, near blocks with an inventory, or in chunks where players have spent over 10 minutes. If there is no room it moves up to three times, then the raid comes without a camp.
+- Guards can't be hurt by the camp itself or by each other, except over Bad Blood. Mobs that fly off, burn, fade or leave growths behind are kept out (CC_CAMP_NOT).
+- Any error in a camp gives up that camp, puts the land back and leaves the raid alone.
+- Building takes 0.2 to 1.1 seconds on the server, once per camp.
+
+Test: /cc_raid start <storm|ring|siege|rite|duel|drop|any> <rank> [twist,twist], /cc_raid camp <rank> [twist,twist], /cc_raid end, /cc_raid show. This changes the real rank and grudges.
 
 Thaumaturgic Concilium mobs no longer spawn naturally (its nine biome modifiers are overridden with neoforge:none in kubejs/data; the tainted-lands spawns stay). Some join the hordes instead (2, 4, 5 and 7).
 

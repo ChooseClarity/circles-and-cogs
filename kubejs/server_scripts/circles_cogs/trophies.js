@@ -101,10 +101,13 @@ PlayerEvents.loggedOut(event => {
   delete CC_NINTH[uuid]
 })
 
+// what kind of damage, such as 'inFire'. (source.type is a function here, and scripts cannot see getMsgId)
+function ccHurtBy(source) { return String(source).replace(/^.*\(/, '').replace(')', '') }
+
 EntityEvents.beforeHurt(event => {
   let hurt = event.entity, source = event.source
   if (hurt.isPlayer() && ccWears(hurt, 'banked_coal')) {
-    let type = String(source.type)
+    let type = ccHurtBy(source)
     if (type == 'onFire' || type == 'inFire' || type == 'hotFloor') { event.setDamage(0); return }
   }
   let player = source.actual, weapon = source.immediate

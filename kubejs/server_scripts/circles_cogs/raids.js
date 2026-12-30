@@ -12,6 +12,7 @@
 //
 // Raids are not milestone hordes: they never give trophies, and they wait while a milestone horde is due.
 // State: persistentData cc_raid (the raid that is planned or under way), cc_raid_rank, cc_raid_next (day), cc_raid_grudges, cc_raid_won.
+// The camp that can be visited the day before is in raid_camp.js.
 // Hand-written, not generated. Test with: /cc_raid start <plan|any> <rank> [twist,twist], /cc_raid end, /cc_raid show
 
 let $CCExplode = Java.loadClass('net.minecraft.world.level.Level$ExplosionInteraction')
@@ -161,7 +162,7 @@ function ccBannerText(raid, name) {
   if (raid.rank >= 10) layers.push(['minecraft:curly_border', dye[1]])
   let text = 'minecraft:' + dye[0] + '_banner[minecraft:banner_patterns=[' + layers.map(l => '{pattern:"' + l[0] + '",color:"' + l[1] + '"}').join(',') + ']'
   if (name) {
-    let lore = [ccArmyNames(raid), ccTwistNames(raid), 'Rank ' + raid.rank + ', night ' + name]
+    let lore = [ccArmyNames(raid), ccTwistNames(raid), 'Rank ' + raid.rank + ', night ' + name].filter(l => l.length > 0)
     text += ',minecraft:item_name=' + JSON.stringify(JSON.stringify(raid.leader.name)) + ',minecraft:lore=[' +
       lore.map(l => JSON.stringify(JSON.stringify({ text: l, color: 'gray', italic: false }))).join(',') + ']'
   }
@@ -222,6 +223,7 @@ function ccRaidCall(server, data) {
 }
 
 function ccRaidBegin(server, data, raid) {
+  ccCampStrike(server, data, raid)
   raid.on = true
   raid.t = 0
   raid.wait = 200
@@ -265,7 +267,7 @@ function ccTimes(mob, attribute, factor) {
   if (a) a.setBaseValue(a.getBaseValue() * factor)
 }
 
-// puts out one raider. kind: [army, index] or [mob id]. extra: tags (list), nbt, health (factor), at (exact place), crowd, banner, traits (bosses) and least (health it has at least)
+// puts out one raider. kind: [army, index] or [mob id]. extra: tags (list), nbt, health (factor), at (exact place), crowd, banner, traits (bosses), least (health it has at least) and most (how many times that it may have)
 function ccRaider(server, raid, target, kind, spot, turn, extra) {
   let level = server.overworld()
   let m = typeof kind[0] == 'string' ? kind : ccHordeByNumber(kind[0]).mobs[kind[1]]
@@ -294,11 +296,11 @@ function ccRaidDress(raid, mob, extra) {
   ccTimes(mob, $CCAttributes.MAX_HEALTH, health)
   // some leaders are ordinary mobs with a name, others are bosses already: keep them all between least and three times that
   if (extra.least) {
-    let least = extra.least * (1 + 0.06 * (raid.rank - 1))
+    let least = extra.least * (1 + 0.06 * (raid.rank - 1)), most = least * (extra.most || 3)
     for (let i = 0; i < 6; i++) { // a few rounds, because part of an elite zombie's health does not scale
       let now = mob.getAttributeValue($CCAttributes.MAX_HEALTH)
       if (now < least) ccTimes(mob, $CCAttributes.MAX_HEALTH, least / now)
-      if (now > least * 3) ccTimes(mob, $CCAttributes.MAX_HEALTH, least * 3 / now)
+      if (now > most) ccTimes(mob, $CCAttributes.MAX_HEALTH, most / now)
     }
   }
   if (has('giants')) {
@@ -659,13 +661,15 @@ function ccRaidLoot(server, raid, fallen) {
 EntityEvents.death(event => {
   let mob = event.entity, server = mob.server
   let raid = server ? ccRaidGet(server.persistentData) : null
-  if (!raid || !raid.on) return
+  if (!raid) return
   if (mob.isPlayer()) {
+    if (!raid.on) return
     let killer = event.source.actual
     if (killer && killer.tags.contains('cc_raid_leader')) raid.killed = String(mob.username)
     return
   }
-  if (!mob.tags.contains('cc_raid_' + raid.id)) return
+  let camper = mob.tags.contains('cc_camp_' + raid.id)
+  if (!camper && !(raid.on && mob.tags.contains('cc_raid_' + raid.id))) return
   let level = mob.level, x = mob.x, y = mob.y, z = mob.z
   if (mob.tags.contains('cc_raid_pinned')) { raid.pinned--; return }
   if (mob.tags.contains('cc_mark_fuses')) {
@@ -674,7 +678,7 @@ EntityEvents.death(event => {
   }
   let boss = mob.tags.contains('cc_raid_leader')
   // some get up again, once
-  if (mob.tags.contains('cc_mark_twice_dead') && !mob.tags.contains('cc_risen') && (boss || Math.random() < 0.4)) {
+  if (mob.tags.contains('cc_mark_twice_dead') && !mob.tags.contains('cc_risen') && (boss || mob.tags.contains('cc_keeper') || Math.random() < 0.4)) {
     mob.addTag('cc_risen')
     mob.health = mob.maxHealth / 2
     mob.clearFire()
@@ -686,11 +690,12 @@ EntityEvents.death(event => {
     return
   }
   if (boss) ccRaidOver(server, server.persistentData, raid, true, mob)
+  if (camper && raid.post && mob.tags.contains('cc_keeper')) ccCampWon(server, server.persistentData, raid, mob)
 })
 
 EntityEvents.afterHurt(event => {
   let hurt = event.entity
-  if (!ccRaid || !ccRaid.on) return
+  if (!ccRaid) return
   let by = event.source.actual
   if (hurt.isPlayer()) {
     if (!by || !by.isLiving() || !by.tags.contains('cc_raid')) return
@@ -716,10 +721,21 @@ function ccRaidWatch(server, data) {
     if (next <= day + 1) data.putInt('cc_raid_next', day + (busy ? 2 : 1))
     return
   }
-  if (next != day || ccFighters(server).length == 0) return
+  // made up the morning before, so that there is a day to visit the camp
+  if (next - day > 1 || ccFighters(server).length == 0) return
   let raid = ccRaidGet(data)
   if (!raid) {
     raid = ccRaidPlan(data, ccRaidRank(data), null)
+    if (next > day) ccCampPitch(server, raid, null)
+    raid.told = day
+    ccRaidPut(data, raid)
+    ccRaidAnnounce(server, raid, next > day ? 'tomorrow night' : 'tonight')
+    ccCampAnnounce(server, raid, false)
+    return
+  }
+  if (next != day) return
+  if (raid.told != day) {
+    raid.told = day
     ccRaidPut(data, raid)
     ccRaidAnnounce(server, raid, 'tonight')
     return
@@ -732,13 +748,23 @@ ServerEvents.tick(event => {
   let server = event.server
   if (server.tickCount % 20 != 7) return
   let data = server.persistentData
-  if (ccRaidActive(data)) { ccRaidStep(server, data); return }
+  let raid = ccRaidGet(data)
+  if (server.tickCount % 100 == 7) ccCampSweep(server, data)
+  if (raid && raid.on) { ccRaidStep(server, data); return }
+  if (raid && raid.post) {
+    try { ccCampStep(server, data, raid) } catch (e) { // a camp must never keep the raid itself from coming
+      console.error('Camp given up: ' + e)
+      ccCampStrike(server, data, raid)
+      ccRaidPut(data, raid)
+    }
+  }
   if (server.tickCount % 100 != 7) return
   ccRaidWatch(server, data)
   if (server.tickCount % 1200 != 7 || !data.getBoolean('cc_raid_sweep')) return
+  let camp = raid && raid.post ? 'cc_camp_' + raid.id : 'none'
   // raiders and camp pieces left over from a finished raid, also in places that only load now
   let left = []
-  server.overworld().getEntities().forEach(e => { if (e.tags.contains('cc_raid') || e.tags.contains('cc_raid_prop')) left.push(e) })
+  server.overworld().getEntities().forEach(e => { if (e.tags.contains(camp)) return; if (e.tags.contains('cc_raid') || e.tags.contains('cc_raid_prop')) left.push(e) })
   left.forEach(e => { if (e.isLiving()) ccVanish(e); else e.discard() })
 })
 
@@ -758,10 +784,24 @@ ServerEvents.commandRegistry(event => {
   let rank = Commands.argument('rank', Arguments.INTEGER.create(event))
     .executes(c => begin(c, Arguments.WORD.getResult(c, 'plan'), Arguments.INTEGER.getResult(c, 'rank'), ''))
     .then(Commands.argument('twists', Arguments.GREEDY_STRING.create(event)).executes(c => begin(c, Arguments.WORD.getResult(c, 'plan'), Arguments.INTEGER.getResult(c, 'rank'), String(Arguments.GREEDY_STRING.getResult(c, 'twists')))))
+  let camp = (c, twists) => {
+    let server = c.source.server, data = server.persistentData
+    if (ccRaidActive(data) || ccFighters(server).length == 0) return 0
+    let raid = ccRaidPlan(data, Math.max(1, Arguments.INTEGER.getResult(c, 'rank')), { plan: 'any', twists: twists.split(',').filter(t => CC_TWISTS[t]) })
+    if (!ccCampPitch(server, raid, null)) return 0
+    ccRaidPut(data, raid)
+    data.putInt('cc_raid_next', ccDay(server) + 1)
+    ccRaidAnnounce(server, raid, 'tomorrow night')
+    ccCampAnnounce(server, raid, false)
+    return 1
+  }
   event.register(Commands.literal('cc_raid').requires(s => s.hasPermission(2))
     .then(Commands.literal('start').then(Commands.argument('plan', Arguments.WORD.create(event)).then(rank)))
+    .then(Commands.literal('camp').then(Commands.argument('rank', Arguments.INTEGER.create(event)).executes(c => camp(c, ''))
+      .then(Commands.argument('twists', Arguments.GREEDY_STRING.create(event)).executes(c => camp(c, String(Arguments.GREEDY_STRING.getResult(c, 'twists')))))))
     .then(Commands.literal('end').executes(c => {
       let server = c.source.server, raid = ccRaidGet(server.persistentData)
+      if (raid && !raid.on) { ccCampStrike(server, server.persistentData, raid); ccRaidPut(server.persistentData, null); ccRaidRest(server, server.persistentData); return 1 }
       if (!raid || !raid.on) return 0
       ccRaidOver(server, server.persistentData, raid, false, null)
       return 1
