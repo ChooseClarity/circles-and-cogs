@@ -14252,7 +14252,6 @@ forsakenmagic:sloth_shard,Shard of Sloth,2048,judgement (raw material)
 forsakenmagic:smog_censer,Smog Censer,16,judgement (rarity fallback)
 forsakenmagic:staff_rod_blood,Blood Staff Core,32117,recipe: forsakenmagic:arcane/staff_rod_blood
 forsakenmagic:staff_rod_dreamwood,Dreamwood Staff Core,41886,recipe: forsakenmagic:arcane/staff_rod_dreamwood
-forsakenmagic:staff_rod_witchwood,Witchwood Staff Core,8192,judgement (rarity fallback)
 forsakenmagic:star_block,Block of Nether Star,1253376,recipe: forsakenmagic:star_block
 forsakenmagic:stripped_taint_log,Stripped Tainted Log,32,ProjectE default
 forsakenmagic:stripped_taint_wood,Stripped Tainted Wood,32,ProjectE default
@@ -14297,12 +14296,10 @@ forsakenmagic:wand_cap_shadow,Shadow Wand Cap,1024,judgement (rarity fallback)
 forsakenmagic:wand_cap_sinwoven,Sinwoven Wand Cap,103909,recipe: forsakenmagic:infusion/wand_cap_sinwoven
 forsakenmagic:wand_cap_soul_stained_steel,Soul-Stained Steel Wand Cap,1024,judgement (rarity fallback)
 forsakenmagic:wand_cap_steeleaf,Steeleaf Wand Cap,1024,judgement (rarity fallback)
-forsakenmagic:wand_cap_sunstone,Sunstone Wand Cap,1024,judgement (rarity fallback)
 forsakenmagic:wand_cap_terminite,Terminite Wand Cap,1024,judgement (rarity fallback)
 forsakenmagic:wand_cap_terrasteel,Terrasteel Wand Cap,8145,recipe: forsakenmagic:wand_cap_terrasteel
 forsakenmagic:wand_cap_thallasium,Thallasium Wand Cap,1024,judgement (rarity fallback)
 forsakenmagic:wand_cap_utherium,Utherium Wand Cap,1024,judgement (rarity fallback)
-forsakenmagic:wand_cap_vinteum,Vinteum Wand Cap,1024,judgement (rarity fallback)
 forsakenmagic:wand_cap_voidic,Voidic Wand Cap,1024,judgement (rarity fallback)
 forsakenmagic:wand_cap_volucite,Volucite Wand Cap,1024,judgement (rarity fallback)
 forsakenmagic:wand_cap_zanite,Zanite Wand Cap,1024,judgement (rarity fallback)
@@ -14339,7 +14336,6 @@ forsakenmagic:wand_rod_undead,Undead Wand Core,64,judgement (rarity fallback)
 forsakenmagic:wand_rod_void_worm,Void Worm Wand Core,8192,judgement (rarity fallback)
 forsakenmagic:wand_rod_wildwood,Wildwood Wand Core,1024,judgement (rarity fallback)
 forsakenmagic:wand_rod_wisproot,Wisproot Wand Core,8,judgement (raw material)
-forsakenmagic:wand_rod_witchwood,Witchwood Wand Core,1024,judgement (rarity fallback)
 forsakenmagic:wand_rod_wither_bone,Wither Bone Wand Core,16,judgement (raw material)
 forsakenmagic:wand_rod_zombie,Zombie Wand Core,1024,judgement (rarity fallback)
 forsakenmagic:warp_pact,Warp Pact,9052,recipe: circles_cogs:ov/magic/bloodcraft/forsakenmagic_warp_pact

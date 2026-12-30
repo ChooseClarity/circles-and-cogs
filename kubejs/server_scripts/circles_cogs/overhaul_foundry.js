@@ -345,7 +345,6 @@ ServerEvents.recipes(event => {
   event.custom({"type": "create:mixing", "heat_requirement": "heated", "ingredients": [{"tag": "c:plates/copper"}], "processing_time": 600, "results": [{"amount": 90, "id": "blazinghot:molten_copper"}]}).id("circles_cogs:ov/foundry/reheat/plates_copper_mixer_only")
   // blazinghot:molten_iron: plain heat melts metal; superheat is kept for hard alloys
   event.remove({ id: 'blazinghot:mixing/melting/plates/iron_mixer_only' })
-  event.custom({"type": "create:mixing", "heat_requirement": "heated", "ingredients": [{"tag": "c:plates/iron"}], "processing_time": 600, "results": [{"amount": 90, "id": "blazinghot:molten_iron"}]}).id("circles_cogs:ov/foundry/reheat/plates_iron_mixer_only")
   // blazinghot:molten_blaze_gold: plain heat melts metal; superheat is kept for hard alloys
   event.remove({ id: 'blazinghot:mixing/melting/rods/blaze_gold_mixer_only' })
   event.custom({"type": "create:mixing", "heat_requirement": "heated", "ingredients": [{"tag": "c:rods/blaze_gold"}], "processing_time": 375, "results": [{"amount": 45, "id": "blazinghot:molten_blaze_gold"}]}).id("circles_cogs:ov/foundry/reheat/rods_blaze_gold_mixer_only")
@@ -659,6 +658,12 @@ ServerEvents.recipes(event => {
   // thaumaturgictinkerer:ichorium_nugget: Ichorium Nugget is sliced from its larger form on a mechanical saw
   event.remove({ id: 'thaumaturgictinkerer:ichorium_nugget' })
   event.custom({"type": "create:cutting", "ingredients": [{"item": "thaumaturgictinkerer:ichorium_ingot"}], "processing_time": 100, "results": [{"id": "thaumaturgictinkerer:ichorium_nugget", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/thaumaturgictinkerer_ichorium_nugget")
+  // thaumaturgictinkerer:ichorium_block: Block of Ichorium is packed in a compactor
+  event.remove({ id: 'thaumaturgictinkerer:ichorium_block' })
+  event.custom({"type": "create:compacting", "ingredients": [{"item": "thaumaturgictinkerer:ichorium_ingot"}, {"item": "thaumaturgictinkerer:ichorium_ingot"}, {"item": "thaumaturgictinkerer:ichorium_ingot"}, {"item": "thaumaturgictinkerer:ichorium_ingot"}, {"item": "thaumaturgictinkerer:ichorium_ingot"}, {"item": "thaumaturgictinkerer:ichorium_ingot"}, {"item": "thaumaturgictinkerer:ichorium_ingot"}, {"item": "thaumaturgictinkerer:ichorium_ingot"}, {"item": "thaumaturgictinkerer:ichorium_ingot"}], "results": [{"id": "thaumaturgictinkerer:ichorium_block"}]}).id("circles_cogs:ov/foundry/pack/thaumaturgictinkerer_ichorium_block")
+  // thaumaturgictinkerer:ichorium_ingot: Ichorium Ingot is sliced from its larger form on a mechanical saw
+  event.remove({ id: 'thaumaturgictinkerer:ichorium_ingot_from_block' })
+  event.custom({"type": "create:cutting", "ingredients": [{"item": "thaumaturgictinkerer:ichorium_block"}], "processing_time": 100, "results": [{"id": "thaumaturgictinkerer:ichorium_ingot", "count": 9}]}).id("circles_cogs:ov/foundry/unpack/thaumaturgictinkerer_ichorium_ingot")
   // createdeco:industrial_iron_ingot: Industrial Iron Ingot is packed in a compactor
   event.remove({ id: 'createdeco:industrial_iron_ingot' })
   event.custom({"type": "create:compacting", "ingredients": [{"item": "createdeco:industrial_iron_nugget"}, {"item": "createdeco:industrial_iron_nugget"}, {"item": "createdeco:industrial_iron_nugget"}, {"item": "createdeco:industrial_iron_nugget"}, {"item": "createdeco:industrial_iron_nugget"}, {"item": "createdeco:industrial_iron_nugget"}, {"item": "createdeco:industrial_iron_nugget"}, {"item": "createdeco:industrial_iron_nugget"}, {"item": "createdeco:industrial_iron_nugget"}], "results": [{"id": "createdeco:industrial_iron_ingot"}]}).id("circles_cogs:ov/foundry/pack/createdeco_industrial_iron_ingot")
@@ -911,7 +916,6 @@ ServerEvents.recipes(event => {
   event.custom({"type": "create:mixing", "ingredients": [{"item": "create:andesite_tunnel"}], "results": [{"id": "blazinghot:molten_andesite", "amount": 40}], "heat_requirement": "heated", "processing_time": 40}).id("circles_cogs:ov/foundry/melt_down/create_andesite_tunnel")
   event.custom({"type": "create:mixing", "ingredients": [{"item": "create:basin"}], "results": [{"id": "blazinghot:molten_andesite", "amount": 450}], "heat_requirement": "heated", "processing_time": 400}).id("circles_cogs:ov/foundry/melt_down/create_basin")
   event.custom({"type": "create:mixing", "ingredients": [{"item": "create:clutch"}], "results": [{"id": "blazinghot:molten_andesite", "amount": 90}], "heat_requirement": "heated", "processing_time": 80}).id("circles_cogs:ov/foundry/melt_down/create_clutch")
-  event.custom({"type": "create:mixing", "ingredients": [{"item": "create:cogwheel"}], "results": [{"id": "blazinghot:molten_andesite", "amount": 10}], "heat_requirement": "heated", "processing_time": 40}).id("circles_cogs:ov/foundry/melt_down/create_cogwheel")
   event.custom({"type": "create:mixing", "ingredients": [{"item": "create:crushing_wheel"}], "results": [{"id": "blazinghot:molten_andesite", "amount": 720}], "heat_requirement": "heated", "processing_time": 400}).id("circles_cogs:ov/foundry/melt_down/create_crushing_wheel")
   event.custom({"type": "create:mixing", "ingredients": [{"item": "create:deployer"}], "results": [{"id": "blazinghot:molten_andesite", "amount": 90}], "heat_requirement": "heated", "processing_time": 80}).id("circles_cogs:ov/foundry/melt_down/create_deployer")
   event.custom({"type": "create:mixing", "ingredients": [{"item": "create:depot"}], "results": [{"id": "blazinghot:molten_andesite", "amount": 90}], "heat_requirement": "heated", "processing_time": 80}).id("circles_cogs:ov/foundry/melt_down/create_depot")

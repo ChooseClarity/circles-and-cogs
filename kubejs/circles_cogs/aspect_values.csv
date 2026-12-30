@@ -8605,7 +8605,6 @@ forsakenmagic:rotten_sloth_crystal,desidia:6 vitreus:4,judged:sloth
 forsakenmagic:rotten_wrath_crystal,ira:6 vitreus:4,judged:wrath
 forsakenmagic:sin_log_core,potentia:5 praecantatio:4,judged:core
 forsakenmagic:smog_censer,praecantatio:7 vitreus:4 metallum:3,ns-average
-forsakenmagic:staff_rod_witchwood,praecantatio:6 herba:4 potentia:2,judged:wand_rod
 forsakenmagic:trophy_charge_hydra,alienis:6 tenebrae:4,judged:eldritch
 forsakenmagic:trophy_charge_lich,fabrico:4 herba:2 ordo:1,judged:chair
 forsakenmagic:trophy_charge_naga,fabrico:4 herba:2 ordo:1,judged:chair
@@ -8625,9 +8624,7 @@ forsakenmagic:wand_cap_lunatic,metallum:5 praecantatio:4,judged:wand_cap
 forsakenmagic:wand_cap_shadow,metallum:5 praecantatio:4 tenebrae:3 vacuos:1,judged:wand_cap
 forsakenmagic:wand_cap_soul_stained_steel,metallum:9 praecantatio:4 ordo:1,judged:wand_cap
 forsakenmagic:wand_cap_steeleaf,metallum:5 praecantatio:4,judged:wand_cap
-forsakenmagic:wand_cap_sunstone,metallum:5 praecantatio:4,judged:wand_cap
 forsakenmagic:wand_cap_utherium,metallum:5 praecantatio:4,judged:wand_cap
-forsakenmagic:wand_cap_vinteum,metallum:5 praecantatio:4,judged:wand_cap
 forsakenmagic:wand_cap_voidic,metallum:5 praecantatio:4,judged:wand_cap
 forsakenmagic:wand_cap_volucite,metallum:5 praecantatio:4,judged:wand_cap
 forsakenmagic:wand_cap_zanite,metallum:5 praecantatio:4 aer:1 desiderium:1 lux:1,judged:wand_cap
@@ -8653,7 +8650,6 @@ forsakenmagic:wand_rod_undead,praecantatio:6 herba:4 potentia:2,judged:wand_rod
 forsakenmagic:wand_rod_void_worm,praecantatio:6 herba:4 tenebrae:3 potentia:2 vacuos:1,judged:wand_rod
 forsakenmagic:wand_rod_wildwood,praecantatio:6 herba:4 potentia:2,judged:wand_rod
 forsakenmagic:wand_rod_wisproot,praecantatio:6 herba:4 potentia:2,judged:wand_rod
-forsakenmagic:wand_rod_witchwood,praecantatio:6 herba:4 potentia:2,judged:wand_rod
 forsakenmagic:wand_rod_wither_bone,mortuus:3 victus:3,name:suffix
 forsakenmagic:wand_rod_zombie,praecantatio:6 herba:4 potentia:2,judged:wand_rod
 forsakenmagic:warp_pact,victus:8 vitium:3 ignis:2,partial:circles_cogs:ov/magic/bloodcraft/forsakenmagic_warp_pact

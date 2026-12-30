@@ -1,13 +1,13 @@
 name = "Undead Nights - Zombie Horde Nights / Hordes"
-filename = "UndeadNights-2.3.1-NeoForge-mc1.21.jar"
+filename = "UndeadNights-3.0.1-NeoForge-mc1.21.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "1ed5609ebf0a35df2367c16d8034bb266eed8d32"
+hash = "d834ebada4d7588e1a465f4eef33adabb2ac38e7"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9022159
+file-id = 10637939
 project-id = 1166914

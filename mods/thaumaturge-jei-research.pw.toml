@@ -1,13 +1,13 @@
 name = "Thaumaturge JEI Research"
-filename = "thaumaturge_jei-1.21.1-neoforge-0.1.0.jar"
+filename = "thaumaturge_jei-1.21.1-neoforge-0.2.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "aa95ddaffbdebc60a8e6eb18baff410df08a3c2b"
+hash = "2fff6a41986f410f7756e6039ba779c641358d23"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9867151
+file-id = 10590135
 project-id = 1837090

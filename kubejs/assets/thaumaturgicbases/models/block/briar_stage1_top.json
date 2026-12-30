@@ -1,8 +1,0 @@
-{
- "render_type": "minecraft:cutout",
- "parent": "minecraft:block/cross",
- "textures": {
-  "cross": "thaumaturgicbases:block/briar_empty",
-  "particle": "thaumaturgicbases:block/briar_stage1_bot"
- }
-}

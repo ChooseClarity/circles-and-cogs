@@ -1678,9 +1678,9 @@
 	quest.657F6F72207972C4.quest_subtitle: "Aged like it"
 	quest.657F6F72207972C4.quest_desc: ["Wine gets better with age. A rack is the place for that."]
 	quest.6221B0398D69ADF9.quest_subtitle: "Still going"
-	quest.6221B0398D69ADF9.quest_desc: ["[\"\", {\"text\": \"Distilling\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" boils a drink and catches the strong part. The still is several blocks tall and needs heat below.\"}]"]
+	quest.6221B0398D69ADF9.quest_desc: ["[\"\", {\"text\": \"Distilling\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" boils a drink and catches the strong part. The controller goes on a Fluid Tank two blocks tall, over a Blaze Burner. The coils stack two high beside it.\"}]"]
 	quest.0A2517694E37072A.quest_subtitle: "Bathtub not included"
-	quest.0A2517694E37072A.quest_desc: ["Moonshine is distilled from fruit mash. It doubles as something you can set on fire."]
+	quest.0A2517694E37072A.quest_desc: ["Moonshine is distilled from grain mash. It doubles as something you can set on fire."]
 	quest.56975CCC9C8910E4.quest_subtitle: "Hop to it"
 	quest.56975CCC9C8910E4.quest_desc: ["Hops give beer its strength. They climb whatever they grow beside."]
 	quest.19F1CC4F9007FD5B.quest_subtitle: "Dry humor"
@@ -3205,12 +3205,12 @@
 	quest.1D2692DD3335CFB7.title: "&dTobacco"
 	quest.1D2692DD3335CFB7.quest_subtitle: "Pipe dreams"
 	quest.1D2692DD3335CFB7.quest_desc: ["Each blend does something else when you smoke it: Strength, Haste, a full stomach, or a sudden insight. The wood of the pipe matters."]
-	quest.1533C79BFEAA84F7.title: "&cAwakened Ichorium Pickaxe"
+	quest.1533C79BFEAA84F7.title: "&cIchorium Pickaxe of the Tunneler"
 	quest.1533C79BFEAA84F7.quest_subtitle: "Wide awake"
-	quest.1533C79BFEAA84F7.quest_desc: ["This pickaxe digs a 5 by 5 square or a ten block tunnel, and it can pry bedrock out of the ground."]
+	quest.1533C79BFEAA84F7.quest_desc: ["This pickaxe digs a 5 by 5 square, or a tunnel up to 7 wide and 15 deep that charges while you hold it. It can also pry bedrock out of the ground."]
 	quest.1D4AD0D2D3A4C678.title: "&bThe Bedrock Dimension"
 	quest.1D4AD0D2D3A4C678.quest_subtitle: "Rock bottom"
-	quest.1D4AD0D2D3A4C678.quest_desc: ["Use the awakened pickaxe on the lowest bedrock in the overworld and it opens a way down. The world below is solid bedrock, full of every ore."]
+	quest.1D4AD0D2D3A4C678.quest_desc: ["Sneak and use the Tunneler on the lowest bedrock in the overworld and it opens a way down. The world below is solid bedrock, full of every ore."]
 	quest.1D770948A705436B.title: "&dWarp Gates"
 	quest.1D770948A705436B.quest_subtitle: "Next stop"
 	quest.1D770948A705436B.quest_desc: ["A warp gate takes you to any gate whose sky pearl it holds. Both have to be in the same dimension."]

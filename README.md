@@ -1,6 +1,6 @@
 # Circles & Cogs
 
-A Minecraft 1.21.1 NeoForge modpack for two, with about 250 mods. Cogs are Create and its addons. Circles are the magic mods: Thaumaturge, Botania, Neo Vitae and Witchery. Their recipes are woven together, so getting far in one takes a little of the others.
+A Minecraft 1.21.1 NeoForge modpack for two, with about 260 mods. Cogs are Create and its addons. Circles are the magic mods: Thaumaturge, Botania, Neo Vitae and Witchery. Their recipes are woven together, so getting far in one takes a little of the others.
 
 ## What's in it
 

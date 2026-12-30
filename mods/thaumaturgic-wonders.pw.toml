@@ -1,13 +1,13 @@
 name = "Thaumaturgic Wonders"
-filename = "thaumaturgicwonders-1.21.1-0.3.7.2.jar"
+filename = "thaumaturgicwonders-1.21.1-0.3.8.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "62778eb1f7b6368f067907feb30f2800d62125dc"
+hash = "0f64060c1b55ec9fd1bb74ef219c556b5d75da88"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10298439
+file-id = 10573387
 project-id = 1806408

@@ -16742,16 +16742,16 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "alconautics:condenser_base"
+						id: "alconautics:coil_condenser"
 					}
-					count: 1L
+					count: 2L
 					id: "22F10D9975640283"
 				}
 				{
 					type: "item"
 					item: {
 						count: 1
-						id: "alconautics:distillation_head"
+						id: "alconautics:distillation_controller"
 					}
 					count: 1L
 					id: "31AF88263F9FEEA5"
@@ -16781,7 +16781,7 @@
 					type: "item"
 					item: {
 						count: 1
-						id: "alconautics:fruit_moonshine"
+						id: "alconautics:grain_moonshine"
 					}
 					count: 1L
 					id: "0AFC93962493F9D3"

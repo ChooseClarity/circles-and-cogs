@@ -1,13 +1,13 @@
 name = "[Let's Do] Meadow"
-filename = "letsdo-meadow-neoforge-1.4.12.jar"
+filename = "letsdo-meadow-neoforge-1.4.13.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "53eb2e15f552cf5f672034edd0b428eda4eabc38"
+hash = "85e433cf4fec552eaec1ecd01ccd230854e138a9"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10286014
+file-id = 10485441
 project-id = 821483

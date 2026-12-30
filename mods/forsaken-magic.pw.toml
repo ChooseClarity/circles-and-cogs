@@ -1,13 +1,13 @@
 name = "Forsaken Magic"
-filename = "forsakenmagic-1.21.1-0.17.0.jar"
+filename = "forsakenmagic-1.21.1-0.21.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3fd2d49992958dce36e7a32af3822b32c370fe02"
+hash = "d275b40ecdd5f8747f736ca4abb22d41a4665ac5"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10131665
+file-id = 10597537
 project-id = 1802941

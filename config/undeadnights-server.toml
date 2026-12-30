@@ -31,7 +31,7 @@ ignoreDoMobSpawningGamerule = true
 hordeWavesCanSpawnInWater = false
 #If true, horde waves can spawn on trees | default: false
 hordeWavesCanSpawnOnTrees = false
-#If true, horde waves can spawn in caves [EXPERIMENTAL]| default: false
+#If true, a player in a cave gets the horde in the cave, at a spot from where the zombies can walk to the player | default: true
 hordeWavesCanSpawnInCaves = false
 #Distance a horde will spawn away from the player when in a cave | default: 50
 # Default: 50
@@ -75,3 +75,46 @@ maxHealthDemolitionZombies = 40.0
 printDebugMessages = false
 #If true, horde mods that are added with a horde glow (for debug) | default: false
 debugMakeHordeMobsGlow = false
+#Only used if chanceForHordeNight is below 100.
+#If true and the night after the countdown does not become a horde night (chanceForHordeNight),
+#the countdown starts again and the next chance comes after daysBetweenHordeNights days.
+#If false, the chance is rolled again every night until a horde night happens | default: true
+restartCountdownWhenHordeNightChanceFails = true
+#If true, a message will be sent to the players when a Horde Night starts and when it is over | default: true
+sendHordeNightMessages = true
+#Only used if hordeSpawnedMessageAndSound is true.
+#If true, the horde has spawned message tells the direction of the horde (north, north-east, ...) | default: false
+hordeSpawnedMessageShowsDirection = false
+#Dimensions with horde nights, waves, random hordes and lure hordes, e.g. ["minecraft:overworld", "minecraft:the_nether"].
+#Vanilla: minecraft:overworld, minecraft:the_nether, minecraft:the_end. Dimensions of other mods: their id (in game: type /execute in and look at the suggestions).
+#The horde nights follow the time of the Overworld. In dimensions with a ceiling (like the Nether) hordes always use the cave spawn search.
+#Default: ["minecraft:overworld"]
+hordeDimensions = ["minecraft:overworld"]
+#If true, surface hordes don't spawn on blocks that players build with (block tag undeadnights:no_horde_spawns_on: planks, slabs, stairs, bricks, glass, wool, concrete, ...), e.g. not on the roof of a base | default: true
+hordesAvoidBuiltBlocks = false
+#Minimum horizontal distance in blocks between surface horde mobs and the other players (not the one the horde is for), 0 = off | default: 24
+# Default: 24
+# Range: 0 ~ 256
+hordeMinDistanceToOtherPlayers = 0
+#No surface horde mobs within this horizontal distance in blocks of the respawn point (bed, respawn anchor) of a player who is online, 0 = off. Keep it clearly below distanceMin | default: 0
+# Default: 0
+# Range: 0 ~ 256
+noHordeSpawnRadiusAroundRespawnPoints = 0
+#No surface horde mobs within this horizontal distance in blocks of the world spawn (Overworld), 0 = off | default: 0
+# Default: 0
+# Range: 0 ~ 256
+noHordeSpawnRadiusAroundWorldSpawn = 0
+#Only used if dynamicScalingEnabled is true in the difficulty config.
+#If true, every day of the world counts for the day-based dynamic scaling, also days without players
+#and days skipped with the time command.
+#If false, only days on which a living player was in the Overworld count | default: true
+dynamicScalingCountsWorldDays = true
+#Seconds after which horde mobs whose player logged out, died or left the dimension attack the nearest
+#other player within 128 blocks instead. 0 = never | default: 60
+# Default: 60
+# Range: 0 ~ 3600
+hordeRetargetDelaySeconds = 60
+#If false, horde mobs only break blocks and the TNT of Demolition Zombies only destroys blocks
+#when the mobGriefing gamerule allows it (claim mods can forbid it too).
+#If true, they ignore the mobGriefing gamerule | default: false
+hordeMobsIgnoreMobGriefing = false

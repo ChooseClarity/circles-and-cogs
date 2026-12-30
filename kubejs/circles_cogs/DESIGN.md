@@ -1160,3 +1160,14 @@ Sophie asked for AE2-style craft requests in Create's stock link system. Create:
 - Two tiny flowers belong to a newer Biomes O' Plenty and had no texture. They are switched off in `kubejs/data/biomesoplenty`.
 - Paintings with Dragons is left out on purpose: its author allows modpacks only within CurseForge.
 - Tested on the full server and in the full game: sitting on a turning contraption, the easel, notes, leaf decay. Furniture also looked at with shaders on.
+
+## Mod updates of 2026-12-30 (0.3.85, compat mod 0.1.41)
+55 mods moved to their newest finished 1.21.1 versions, and Better Horses brought a new library, Icy's Lib.
+- Held back on purpose: Botania Revived stays at 3.0.10, because 3.0.11 removed a block Masterful Botany 1.0.3 needs. Mods whose newer versions are only betas also wait.
+- Alconautics rebuilt its still. The Coil Condenser and Copper Distillation Controller replace the Condenser Base and Distillation Head: hand recipes, The Still and Moonshine changed to match.
+- Farm & Charm now opens its machines to pipes and Create itself, but puts fuel into food slots and never hands over a mincer's flour. For the machines we know, our handler is asked first (`CreateLinkEvents.machines`). Everything else in that mod uses its own.
+- Farm & Charm recipes can set their own cooking time, so the blaze burner speed-up reads it instead of 900 ticks. A campfire under a pot has to burn.
+- Undead Nights can keep hordes off built blocks and 24 blocks away from other players. Both are off, or base raids would lose raiders.
+- Thaumaturgic Bases and Thaumaturgic Wonders now ship the item models we had patched in, so ours are gone.
+- Ichorium has a block: it's packed and cut like the other metals.
+- Tested on the full pack server: hordes and raids, the Create link machines, recipe clashes, EMC, every item the pack names. Then the full game: a world, the quest page, the cooking pot, JEI, and shaders on.
