@@ -38291,5 +38291,65 @@
 				{ type: "xp_levels", xp_levels: 60, id: "3BE54C6BDBF84934" }
 			]
 		}
+		{
+			id: "5D92049F013C5514"
+			x: 13.766d
+			y: 20.248d
+			size: 1.0d
+			icon: { count: 1, id: "kubejs:arcane_cog" }
+			dependencies: ["503A71163D7B23D3"]
+			shape: "square"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_fittings:driven", criterion: "", id: "7EF2737F33C96378" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 5, id: "37DCCDCF47332A54" }
+			]
+		}
+		{
+			id: "71CD9A480A55408B"
+			x: 12.266d
+			y: 20.248d
+			size: 1.0d
+			icon: { count: 1, id: "kubejs:glyphed_plate" }
+			dependencies: ["5D92049F013C5514", "4418C86616BF1FA6"]
+			shape: "square"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_fittings:tune", criterion: "", id: "3D9F9CCD4BAD4606" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 10, id: "7E1817CF5D795282" }
+			]
+		}
+		{
+			id: "7B92D503404B49DA"
+			x: 13.016d
+			y: 18.949d
+			size: 1.0d
+			icon: { count: 1, id: "kubejs:elven_circuit" }
+			dependencies: ["5D92049F013C5514"]
+			shape: "square"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_fittings:mosaic", criterion: "", id: "10329A35A6B93749" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 20, id: "1176A5B3DC3751B7" }
+			]
+		}
+		{
+			id: "79424B9106AB5A92"
+			x: 14.192d
+			y: 17.331d
+			size: 2.0d
+			icon: { count: 1, id: "kubejs:void_core" }
+			dependencies: ["7B92D503404B49DA", "2B979F2C1FDBF24C"]
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_fittings:all_ten", criterion: "", id: "169AC9896D61AC0A" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 40, id: "3F68149871F218C7" }
+			]
+		}
 	]
 }

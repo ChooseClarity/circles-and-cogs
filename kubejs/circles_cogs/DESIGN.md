@@ -1302,3 +1302,14 @@ Sophie couldn't make the manasteel hammer: the runic altar closed at the first r
 - The altar never takes livingrock as an ingredient, it only finishes with it. Mana tablet, mana motor, mana pump and livingrock barrel now ask for polished livingrock. Never use plain livingrock in a runic altar recipe.
 - Factory Controller (0.3.81) answers for packages at every block, which switched off our own unpacking at altars and kitchen machines. Ours is registered for the exact blocks again (`CreateLinkEvents.opens`).
 - Tested on the full pack server: all 153 altar recipes and 29 brews by hand in 8 and 6 orders, thrown items, and the hammer by hand and by package.
+
+## Mounted parts (0.3.100, circles_cogs_fittings 1.0.0)
+
+The ten parts of "Custom components" used to exist only in recipes. Using one on a face now mounts it there. Item ids, recipes and tiers are unchanged. Deployers and other fake players never mount a part, because machines craft with them.
+
+- **Drive.** An arcane cog takes rotation from a shaft behind it and drives every part joined to it side by side on the same wall, 96 at most. A mana-tempered gear carries the drive around inner and outer corners. The cog costs 1 stress plus 0.5 per part. With several cogs on one train the fastest leads, then the nearest.
+- **Beat.** Every 2560 / RPM ticks, between 10 and 160. A beat leaves the cog and needs two ticks per part, so distance sets the rhythm.
+- **Reach.** 2 blocks, plus 1 for each different other kind among the eight neighbours, up to 10.
+- **Jobs.** Hexwrought plate: 3 magic damage to monsters. Sanguine ingot: heals players half a heart, at most once a second however many there are. Skyforged frame: jump boost and slow falling. Vital gel: grows up to three plants a beat. Elven circuitry: puts items lying around into the inventory behind it. Void-laced core: no natural monster spawns within six times its reach; hordes, raids and spawners go on. Vis capacitor: holds a minute of turning. Glyphed plate: light, a redstone pulse, and a note. Its height above the cog picks the note from a pentatonic scale, the block behind picks the instrument like under a note block, and an empty hand hushes it.
+- **On moving structures** everything goes on working. The void-laced core asks Sable where it really is.
+- **Quests.** Off the Shelf, Wall Music, Good Company, The Whole Works, and one line in each part's own quest. Two Ponder scenes on every part.
