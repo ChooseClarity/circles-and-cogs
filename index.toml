@@ -38,7 +38,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "eb7c962692c425b283188463ee506567c8f1491d05cd08288dfbe7f4224da11b"
+hash = "1415316cd09d2611551e7b81afb4dd0fdc0d2bbc93dfd94685dbb422cd0786f7"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6d503da6979c620328c86b7ca8ea15744282c54960199dbb56d4d56eb679c93d"
+hash = "ee1c2e491c60a4e6ae9a543ff03442019a6c11149773cf76dbc5b474843f4ce6"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -156,7 +156,7 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "cb8afc0315b72b18142c178412c56c963cc1ffbf40cba8286f8a99ef3056c4d2"
+hash = "0c06f8431b031055edd147eb05f854a45fa7aa4dcf84595e08cbc1cfd44b3545"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim.png"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "eeb51431856d497320643eacb828b53fd1ac997bcf267ea8631bca5653fd9d33"
+hash = "4dfebab45690228ae34ebf1260d2f89dfcd956409cdc8a0807cd834da9367e88"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4596,3 +4596,15 @@ hash = "260d23a7e4a0d40d51c6701d10895f89bb759590303473138184e91e27fde962"
 [[files]]
 file = "mods/circles_cogs_fittings-1.1.0.jar"
 hash = "69a9b69a4de9549ff184738e1876580ebfcf23d7345528d5b6bd7c49f6af4b0c"
+
+[[files]]
+file = "config/streamsreflowing.properties"
+hash = "4021b1e31cdc5dc6dcdee68a0e8c4eb2ab637a7063fed341166cd97de5da4f93"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/great_cog.js"
+hash = "f26d4c07b687399dd155fc6f4662f50580bd67a62c724c67db7f30316050ba7c"
+
+[[files]]
+file = "mods/circles_cogs_wheel-1.0.0.jar"
+hash = "7055d3384ecea0d89b4e605c1aba51398e9b3efa06ef5a1ff204c6133dba9abb"

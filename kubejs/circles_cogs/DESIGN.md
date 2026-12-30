@@ -1358,3 +1358,13 @@ frame and with a profile from ALEX (Unbound on, big Create base).
   camera. The light still spreads every frame. A new map is drawn at once when the camera enters another block, or on a reload.
 - Only for Complementary packs, because only those were checked. In the cloud the average frame took about 30% less processor time, but
   frames alternate between long and short, so whether it feels smoother has to be judged on a real PC.
+
+## The Great Cog (0.3.106, mods/circles_cogs_wheel)
+
+- What it is for: a new world used to look like any other until the first horde. Now a new player wakes up facing something that belongs to this pack, and its first wish can be met in ten minutes. It hands out no conveniences (levels, and one crate per full circle), and it never ends.
+- Placement: at the very first start of a normal overworld (game time 0, not flat, structures on). `Site.find` compares terrain heights within 72 blocks of the spawn and takes the flattest dry spot, `Site.prepare` levels it and fells the trees, then the spawn moves to its south side, looking north. **A world that has been played is never touched.** There a player crafts the Great Cog and uses it on flat ground; it refuses and names the block that is in the way.
+- Parts: `hub` (the axle, holds all progress, drawn as the whole wheel), `rim` (invisible, solid), `stone` (three blocks each, `stone` 0 to 7). Stones and rim cannot be broken. Breaking the hub with a pickaxe takes everything along; the item keeps the progress. No contraption or physics assembler takes any of it along (`create:non_movable`, `simulated:non_movable`).
+- Offerings: by hand, or any item transport into a stone. A comparator reads a stone from 0 to 15. Lists are in `Asks.java`, one per stone and one entry per circle: building, machines, thaumaturgy, botany, kitchen, blood, guns, journeys. When a list is used up its entries come back in random order and in larger numbers, up to seven times.
+- What shows: an eighth of the wheel per stone, plated in the next metal of rust, copper, brass, blue, blood, gold, void; a ray on the ground per lit stone; rings on the ground after the first and second circle and a star after the third. From the first circle on the wheel turns, faster with each one.
+- Models are generated (`wheel.py`, OBJ). The Ponder scene is built in code, and its texts are taken from there into the language file.
+- Streams Reflowing's notice in the chat is off (`config/streamsreflowing.properties`, `welcomeMessage`), because it covered the first sight of the world.

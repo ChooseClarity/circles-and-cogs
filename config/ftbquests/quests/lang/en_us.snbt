@@ -3477,4 +3477,13 @@
 	quest.79424B9106AB5A92.title: "&6&lThe Whole Works"
 	quest.79424B9106AB5A92.quest_subtitle: "Ten parts, one shaft"
 	quest.79424B9106AB5A92.quest_desc: ["Drive all ten kinds from the same cog."]
+	quest.3A9430DF6605CF85.title: "&eA Tooth for a Tooth"
+	quest.3A9430DF6605CF85.quest_subtitle: "It was here before you"
+	quest.3A9430DF6605CF85.quest_desc: ["Eight standing stones around a rusted wheel each want something, and it starts with cobblestone and bread. Give one stone all it asks for.", "", "An older world has no wheel until you craft one and set it on flat ground."]
+	quest.74BA9CA1577CD57A.title: "&6&lFull Circle"
+	quest.74BA9CA1577CD57A.quest_subtitle: "Then it asks again"
+	quest.74BA9CA1577CD57A.quest_desc: ["Light all eight stones. Each one belongs to a branch of the pack, so this takes a bit of everything. After that the wheel turns for good, and every stone wants something harder."]
+	quest.59ABA9DF148C8DDA.title: "&6&lThird Time Around"
+	quest.59ABA9DF148C8DDA.quest_subtitle: "Still counting"
+	quest.59ABA9DF148C8DDA.quest_desc: ["Bring the wheel around three times."]
 }

@@ -38351,5 +38351,50 @@
 				{ type: "xp_levels", xp_levels: 40, id: "3F68149871F218C7" }
 			]
 		}
+		{
+			id: "3A9430DF6605CF85"
+			x: 4.164d
+			y: 11.815d
+			size: 1.25d
+			icon: { count: 1, id: "circles_cogs_wheel:great_cog" }
+			dependencies: ["6C6AFDE589872B67"]
+			shape: "square"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_wheel:first", criterion: "", id: "74003869927DC233" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 5, id: "12CF1E554EED1E62" }
+			]
+		}
+		{
+			id: "74BA9CA1577CD57A"
+			x: 8.754d
+			y: 14.465d
+			size: 2.0d
+			icon: { count: 1, id: "circles_cogs_wheel:great_cog" }
+			dependencies: ["3A9430DF6605CF85"]
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_wheel:circle", criterion: "", id: "3325D7865B2901C7" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 20, id: "7811AE2C8E244403" }
+			]
+		}
+		{
+			id: "59ABA9DF148C8DDA"
+			x: 10.282d
+			y: 12.362d
+			size: 2.0d
+			icon: { count: 1, id: "circles_cogs_wheel:great_cog" }
+			dependencies: ["74BA9CA1577CD57A"]
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_wheel:thrice", criterion: "", id: "324AC29C3C9353AC" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 40, id: "1E37DC7CD4B1EBF6" }
+			]
+		}
 	]
 }
