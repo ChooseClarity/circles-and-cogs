@@ -59,10 +59,10 @@
     "fightSpeedMod": 1.0,
     "flightStamina": true,
     "maxStamina": 200.0,
-    "staminaDrainIdlePerTick": 0.5,
-    "staminaDrainPerClimbUnit": 1.0,
+    "staminaDrainIdlePerTick": 0.16667,
+    "staminaDrainPerClimbUnit": 0.25,
     "staminaRefundPerFallUnit": 1.0,
-    "staminaRegenGrounded": 0.5
+    "staminaRegenGrounded": 1.0
   },
   "pixie": {
     "size": 5,

@@ -975,7 +975,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "2291d68ab37f399dea14eaf228b20a60447fc25f8fc5be2d2ceb7ec65512686c"
+hash = "33043bab26ff60832612836ca1b3485b91c6b0bec89ebf29d6136241ce486dcc"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4411,7 +4411,7 @@ hash = "139c77cbd5c106862de2543f2809de827b8293a0648ec0e786887285ee63ae27"
 
 [[files]]
 file = "config/iceandfire/iaf-common.json"
-hash = "dee858aca85077e7399e7506e20cdb7c112ac8dfa918513f82dba11e23698f50"
+hash = "8a889ee538ac8d9fb20b78b714dae4a169910603a740f31c802c0b5f680f63a2"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/hidden_items.js"
@@ -4428,10 +4428,6 @@ hash = "60cd172f54271b4b370074c56a4be342753d9d57480c57dfbcdc9fd8345357cc"
 [[files]]
 file = "kubejs/data/projecte/pe_custom_conversions/zz_iceandfire_emc.json"
 hash = "43204d3c4125f711645aa00c8ac48ee9452d1f02b88583b54a6c50710d6ecf1d"
-
-[[files]]
-file = "mods/circles_cogs_serpents-1.0.0.jar"
-hash = "895245a98797d67fde23527234887b707724b6777ec4c7ede04311ac4a855e42"
 
 [[files]]
 file = "mods/iceandfire-ce.pw.toml"
@@ -4534,3 +4530,7 @@ hash = "9638705a301917419885e0ceb4e6353b992e8c8aaa99f0289cc0744d598b02be"
 [[files]]
 file = "mods/circles_cogs_crates-1.0.0.jar"
 hash = "c91c1adba3ce78893c99f6b53b77993e441529a78c434c9592c1abe4f0e14eb8"
+
+[[files]]
+file = "mods/circles_cogs_serpents-1.1.0.jar"
+hash = "977bbd453ed6bb5bd7060698fb810ac30be667b83e0cef22d54c51a46e8f5d3e"
