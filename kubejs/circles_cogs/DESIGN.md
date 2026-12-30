@@ -1280,3 +1280,15 @@ Replaces FTB's Task Screens. Before: every order ended in a grey cube, nobody ha
 - `failBehavior` is `MARK_AS_SYNC`: a particle that fails on another core goes back to the drawing thread instead of closing the game.
 - Tried and left out: BadOptimizations and MoreCulling (no gain here), Create Better FPS 1.1.6 (gain within noise), ScalableLux (Sable
   doesn't allow it).
+
+## Crates and curios (0.3.97, circles_cogs_crates 1.0.0)
+`mods/circles_cogs_crates-1.0.0.jar`, own small mod, source in the project files under `loot crates/`.
+- FTB's crate item (`ftbquests:lootcrate`) is still what quests, mobs, raid camps and bosses give, so older crates work the same. Using it sets down a crate block; using it in the air does nothing.
+- Six kinds, one model and one way of opening each. A click opens the crate, a click on one of the three things takes it, and the crate is gone.
+- What lies in it (`Packer`): sometimes a curio (12%, Relic Coffer 35%, mostly one the player has never held), up to two piles of goods out of item quests somebody in this world finished,
+  sized by EMC (the worth grows with the number of finished quests, up to six times, four for the Relic Coffer; at most 32, and 3 of anything with a block entity), and the crate's own reward table for the rest. Nothing a player has not made yet, except from the tables.
+- The three are rolled when the crate is first opened and stay with it: breaking an opened crate gives it back with the same three (component `circles_cogs_crates:offers`).
+- Ten curios, one block with the component `circles_cogs_crates:curio`. What each one shows is also what a comparator reads.
+- The crate item has no EMC: one price for all six kinds was wrong either way. JEI still lists the odds of the reward tables, which is only part of what a crate can hold.
+- Torches, bread, beef, walls and iron bars are out of the tables.
+- `/crates pack KIND` lists what a crate would hold now, `/crates click POS SLOT` clicks one.

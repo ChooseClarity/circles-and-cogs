@@ -38261,5 +38261,35 @@
 				{ type: "xp", xp: 100, id: "199830623234ABBF" }
 			]
 		}
+		{
+			id: "5E1C35363E1C3E4C"
+			x: 0.601d
+			y: 9.938d
+			size: 1.0d
+			icon: { count: 1, id: "circles_cogs_crates:curio", components: { "circles_cogs_crates:curio": "snail" } }
+			dependencies: ["7E24785B2857A381"]
+			shape: "square"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_crates:curio", criterion: "", id: "14528745F9BCECDF" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 5, id: "5940F093DFC85D31" }
+			]
+		}
+		{
+			id: "138CC9538888144F"
+			x: 4.181d
+			y: 9.562d
+			size: 2.0d
+			icon: { count: 1, id: "circles_cogs_crates:curio", components: { "circles_cogs_crates:curio": "orrery" } }
+			dependencies: ["5E1C35363E1C3E4C"]
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_crates:all_curios", criterion: "", id: "799A30832DD247A8" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 60, id: "3BE54C6BDBF84934" }
+			]
+		}
 	]
 }

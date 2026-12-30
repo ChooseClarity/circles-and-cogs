@@ -26,26 +26,6 @@
 			weight: 6.0f
 		}
 		{
-			id: "5AB13F98B68AAF93"
-			type: "item"
-			item: {
-				count: 1
-				id: "minecraft:torch"
-			}
-			count: 32
-			weight: 6.0f
-		}
-		{
-			id: "4B2211C7CB19199D"
-			type: "item"
-			item: {
-				count: 1
-				id: "minecraft:cobblestone_wall"
-			}
-			count: 32
-			weight: 5.0f
-		}
-		{
 			id: "4FF08E5085374DD0"
 			type: "item"
 			item: {
@@ -64,16 +44,6 @@
 			}
 			count: 1
 			weight: 2.0f
-		}
-		{
-			id: "7CCAF83AA75325BF"
-			type: "item"
-			item: {
-				count: 1
-				id: "minecraft:iron_bars"
-			}
-			count: 16
-			weight: 5.0f
 		}
 		{
 			id: "0A228B9EC236FFB8"
@@ -106,16 +76,6 @@
 			weight: 5.0f
 		}
 		{
-			id: "35926E71AB231B20"
-			type: "item"
-			item: {
-				count: 1
-				id: "minecraft:cooked_beef"
-			}
-			count: 12
-			weight: 5.0f
-		}
-		{
 			id: "6A8762E6D6C82A82"
 			type: "item"
 			item: {
@@ -124,6 +84,36 @@
 			}
 			count: 4
 			weight: 3.0f
+		}
+		{
+			id: "5548BF13AE9C73ED"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:obsidian"
+			}
+			count: 8
+			weight: 5.0f
+		}
+		{
+			id: "5E1EA3AC6F194B85"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:golden_carrot"
+			}
+			count: 12
+			weight: 5.0f
+		}
+		{
+			id: "5548E7FE19E5E862"
+			type: "item"
+			item: {
+				count: 1
+				id: "minecraft:ender_pearl"
+			}
+			count: 3
+			weight: 4.0f
 		}
 	]
 	loot_crate: {

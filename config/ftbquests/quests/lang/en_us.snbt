@@ -795,7 +795,7 @@
 	quest.3C2B4ED7898F52BD.quest_subtitle: "No refunds, no rain checks"
 	quest.3C2B4ED7898F52BD.quest_desc: ["[\"\", {\"text\": \"Seventeen milestones each bring a \"}, {\"text\": \"horde\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" at sundown. Two quiet nights follow each one, unless three or more are waiting. You can't sleep through a horde.\"}]"]
 	quest.7E24785B2857A381.quest_subtitle: "Finders keepers"
-	quest.7E24785B2857A381.quest_desc: ["Monsters sometimes drop crates, and bosses always do. Some quests let you choose between crates as a reward."]
+	quest.7E24785B2857A381.quest_desc: ["Monsters sometimes drop crates, and bosses always do. Set one down and open it. Take one of the three things inside, and the rest goes with the crate."]
 	quest.0B7D181DCBB419BF.quest_subtitle: "Higher than you'd think"
 	quest.0B7D181DCBB419BF.quest_desc: ["[\"\", {\"text\": \"The \"}, {\"text\": \"Aether\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Skyborn water lights the portal to the Aether.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"16C21FAD171ABEB1\"}}, {\"text\": \" is reached through a glowstone frame, but plain water won't light it. The Sky Door quest makes the water that will.\"}]"]
 	quest.5143C1D74C011B98.quest_subtitle: "All of them optional, none of them short"
@@ -3459,4 +3459,10 @@
 	quest.182B036416CFCBA3.quest_subtitle: "Shake well"
 	quest.182B036416CFCBA3.quest_desc: ["A pixie in a jar makes dust once a day. Ambrosia gives you strength, extra hearts, higher jumps and luck for three minutes."]
 	image.19498D14C29A1D59.title: "&#E98484&lDragons and Beasts"
+	quest.5E1C35363E1C3E4C.title: "&eConversation Piece"
+	quest.5E1C35363E1C3E4C.quest_subtitle: "It does what, exactly?"
+	quest.5E1C35363E1C3E4C.quest_desc: ["Now and then one of the three things in a crate is a curio. Each does one small thing, and a comparator can read it."]
+	quest.138CC9538888144F.title: "&6&lCabinet of Curiosities"
+	quest.138CC9538888144F.quest_subtitle: "Please do not tap the snail"
+	quest.138CC9538888144F.quest_desc: ["There are ten. Relic Coffers hold them most often."]
 }

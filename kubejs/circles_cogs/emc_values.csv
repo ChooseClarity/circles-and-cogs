@@ -14383,7 +14383,6 @@ friendsandfoes:wildfire_crown,Wildfire Crown,20480,recipe: friendsandfoes:wildfi
 friendsandfoes:wildfire_crown_fragment,Wildfire Crown Fragment,4096,judgement (raw material)
 ftbquests:book,Quest Book,12,recipe: ftbquests:book
 ftbquests:detector,Quest Detector,16,judgement (rarity fallback)
-ftbquests:lootcrate,Loot Crate,1024,judgement (rarity fallback)
 ftbquests:missing_item,Missing Item,1024,judgement (rarity fallback)
 ftbquests:screen_1,Task Screen (1x1),19,recipe: ftbquests:screen_1
 ftbquests:screen_3,Task Screen (3x3),179,recipe: ftbquests:screen_3

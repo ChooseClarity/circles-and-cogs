@@ -86,16 +86,6 @@
 			weight: 6.0f
 		}
 		{
-			id: "3B5F8B7E304C35CB"
-			type: "item"
-			item: {
-				count: 1
-				id: "minecraft:cooked_beef"
-			}
-			count: 16
-			weight: 6.0f
-		}
-		{
 			id: "79910B76337D1BF2"
 			type: "item"
 			item: {

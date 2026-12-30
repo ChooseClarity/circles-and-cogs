@@ -38,7 +38,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "a47695cf745b2c2e9acdd3257b9180be1fd4af16b3f9bf8dda050af87e60e455"
+hash = "95bdc3d0c9eec2364369c10ffc815cd2f3b62501c2045ca5dda110eafd624584"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "409c6c345716233e15dabcda25d36c87bc3dc3c5b57c1ce9d26cc8ae95c45e1f"
+hash = "26498e760542e460868b8cfd19cddd56ed9acf480353d215bb1294651629c1a3"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -62,7 +62,7 @@ hash = "847671771d5e0c6d25d0feb50ea60c09e69915743f2951ca7ed11a07427ed453"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/explorers_cache.snbt"
-hash = "3d835065f4fc5545acfca6a7266705bd144e0fa4facc210b4b24fc4bfef51072"
+hash = "d3404ad44f044725d08f7f6586da6dd1baeaf66b7d183b2685044eb1218eabae"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/hearthside.snbt"
@@ -78,7 +78,7 @@ hash = "fa311c2dc8ded70f38221d432fa06959f3ddf756a7d048ef5917d76911215847"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/tinkers_satchel.snbt"
-hash = "0fefb45ffbba456740a876dc39f2c6931154f299fb8f1a6d9cc3f73bcf4c3387"
+hash = "ee8b0194ef72085385e93d255bb94c1877de2d7467a97a278d425a809b2d6d5f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/travel_aids.snbt"
@@ -86,7 +86,7 @@ hash = "2a8b9183735bf6b41302f23384f5e9d14d33312a1e4cbe14e30ead75af507d0f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/wardens_cache.snbt"
-hash = "4d97c63ed6dc697b5b7ab657a670c40f49462b07125fb025ef33bcd64c19fed3"
+hash = "1fb341a9cf812c71f9364c858b40c80461e2c715c59c132cff6329b72cc39793"
 
 [[files]]
 file = "config/lithium.properties"
@@ -151,7 +151,7 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "19fc0c4a3a743c600b6a10608b61140d934b4a2c6b668149201bf97503117069"
+hash = "fc5fa5fb99f6a0cacfc92447bdc90925c7d014a4b00ab393eb1cb1d99b983f6f"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim.png"
@@ -975,7 +975,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "89f8034548615b9037a2cdf78582e10fc5503eaa05457dba25495d9b3eaab237"
+hash = "2291d68ab37f399dea14eaf228b20a60447fc25f8fc5be2d2ceb7ec65512686c"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -983,7 +983,7 @@ hash = "ebec50b845064a5dc762c7cb9dfd5e3ba1eef2fa2a623251dde7527826cad929"
 
 [[files]]
 file = "kubejs/circles_cogs/emc_values.csv"
-hash = "35c4ce4f6c37c25dd8d304719bfe6a874f3e33793501f2b5f8a8226ad5b4d591"
+hash = "6892205d2109627af000451a66d37c61fa8746b6e61331742d02a8ec79996924"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/aether_gate_info.js"
@@ -1271,7 +1271,7 @@ hash = "2147a23bf87c43ccee12d173d92267a73ed2fcb735f02cd3df5d4b85c90f4527"
 
 [[files]]
 file = "kubejs/data/projecte/pe_custom_conversions/zz_circles_cogs_emc.json"
-hash = "95ecd5756c926df11e1674945fb0caafbfa28ed6edb022ea81888a25afda8964"
+hash = "43ef701dbc679c5320f37014a6f78628e28d9a0d2aa8c6dbadea0fd395e191f3"
 
 [[files]]
 file = "kubejs/data/projecte/pe_custom_conversions/zzz_circles_cogs_endgame.json"
@@ -4530,3 +4530,7 @@ hash = "def284399ffe5cc6b032afdf4aae0052c84269647cfd178d24cde208d5cef07e"
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/raid_camp_looks.js"
 hash = "9638705a301917419885e0ceb4e6353b992e8c8aaa99f0289cc0744d598b02be"
+
+[[files]]
+file = "mods/circles_cogs_crates-1.0.0.jar"
+hash = "c91c1adba3ce78893c99f6b53b77993e441529a78c434c9592c1abe4f0e14eb8"
