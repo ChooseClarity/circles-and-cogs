@@ -1,0 +1,13 @@
+name = "Furniture Mods x Create/Sable"
+filename = "createfurnitureseats-6.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ba5db6561590b20518a3c908e9af632bf95643b0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10544684
+project-id = 1528288

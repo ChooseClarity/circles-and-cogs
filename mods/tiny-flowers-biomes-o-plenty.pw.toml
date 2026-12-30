@@ -1,0 +1,13 @@
+name = "Tiny Flowers for Biomes O' Plenty"
+filename = "tiny_biomesoplenty_1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c6e45e095b6e4edc15c249fcd89b182ca91a3d9e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10544957
+project-id = 1896606

@@ -91,4 +91,10 @@ ServerEvents.recipes(event => {
   event.custom({"ingredients": [{"item": "create:cogwheel"}], "results": [{"id": "blazinghot:molten_andesite", "amount": 10}], "processing_time": 40, "heat_requirement": "superheated", "type": "create:mixing"}).id("circles_cogs:ov/foundry/melt_down/create_cogwheel")
   event.remove({ id: 'circles_cogs:ov/foundry/reheat/plates_iron_mixer_only' })
   event.custom({"ingredients": [{"tag": "c:plates/iron"}], "results": [{"id": "blazinghot:molten_iron", "amount": 90}], "processing_time": 600, "heat_requirement": "superheated", "type": "create:mixing"}).id("circles_cogs:ov/foundry/reheat/plates_iron_mixer_only")
+
+  // Valhelsia's stool already uses three slabs on two sticks, so the Unusual Furniture ledge hangs its slabs under the sticks.
+  ;['acacia', 'birch', 'cherry', 'crimson', 'dark_oak', 'jungle', 'mangrove', 'oak', 'spruce', 'warped'].forEach(wood => {
+    event.remove({ id: `unusual_furniture:${wood}_ledge` })
+    event.shaped(`unusual_furniture:${wood}_ledge`, ['S S', 'AAA'], { A: `minecraft:${wood}_slab`, S: 'minecraft:stick' }).id(`circles_cogs:clash/${wood}_ledge`)
+  })
 })

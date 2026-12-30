@@ -1,0 +1,13 @@
+name = "Unusual Furniture"
+filename = "unusual_furniture-neoforge-2.1.4-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d67428f045882ea4a06b15685105d1530cf17169"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10562865
+project-id = 1278034

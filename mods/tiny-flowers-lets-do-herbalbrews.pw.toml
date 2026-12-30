@@ -1,0 +1,13 @@
+name = "Tiny Flowers for [Let's Do] HerbalBrews"
+filename = "tiny_herbalbrews_1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d0491cb6a8844fb50c860f009dc7ee114c0d9833"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10545171
+project-id = 1896656

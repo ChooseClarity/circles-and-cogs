@@ -1,0 +1,13 @@
+name = "Tiny Flowers for [Let's Do] Meadow"
+filename = "tiny_meadow_1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fef1d82764ae55b72979753a2976d9b7f3eb6de4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10664404
+project-id = 1896656

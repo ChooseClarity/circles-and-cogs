@@ -1,0 +1,13 @@
+name = "Joy of Painting"
+filename = "xercapaint-neoforge-1.21.1-3.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ec472e22adadc2ea6dcf5bbba621096ca7e078a1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10420313
+project-id = 350727

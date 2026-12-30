@@ -1151,3 +1151,12 @@ Sophie asked for AE2-style craft requests in Create's stock link system. Create:
 - Rule for a target: it must be reachable with what the entry already asks for. Never scan something its own research unlocks.
 - A thaumometer reaches about 3 blocks, so no target is something that only flies high.
 - Generator: `discoveries.py` in the project's "research discoveries" folder.
+
+## New mods from Sophie's list (0.3.84)
+- Added: Cool Rain Reforged with its Sable add-on, Leaves Be Gone, Unusual Furniture, Furniture Mods x Create/Sable, Joy of Painting, Notely,
+  and Tiny Flowers for Biomes O' Plenty, Meadow and HerbalBrews.
+- Unusual Furniture's ledge used the same recipe as Valhelsia's stool in 10 woods. The ledge now has its sticks on top (`zx_recipe_clashes.js`).
+- N already opens the Thaumonomicon, so Notely opens with Ctrl+N unless a player has picked a key (`notely_key.js`).
+- Two tiny flowers belong to a newer Biomes O' Plenty and had no texture. They are switched off in `kubejs/data/biomesoplenty`.
+- Paintings with Dragons is left out on purpose: its author allows modpacks only within CurseForge.
+- Tested on the full server and in the full game: sitting on a turning contraption, the easel, notes, leaf decay. Furniture also looked at with shaders on.
