@@ -1270,3 +1270,13 @@ Replaces FTB's Task Screens. Before: every order ended in a grey cube, nobody ha
 - Commands for tests: `/orders next POS CUSTOMER KIND`, `/orders visits CUSTOMER N`.
 - Source, generators and tests: project files, `order window/`.
 - Sable: moving the window as part of a structure keeps its order and drops nothing (its own `silent_assembly_removal` tag).
+
+## Performance: particles off the drawing thread (0.3.96)
+- AsyncParticles moves the particles' own update to other processor cores. Measured on 0.3.85 in a factory scene: the game's 20 updates a
+  second take 12 to 24% less time on the drawing thread. Frames between updates are unchanged.
+- Three of its parts are off in `config/asyncparticles/asyncparticles.json`, keep them off:
+  `gpuAcceleration` (campfire smoke disappeared with Unbound on, seen on a software renderer only), `animationTickMode` (Subtle Effects
+  looks for entities in the same place, which it refuses) and `tickWeatherAsync` (Better Horses does the same in rain).
+- `failBehavior` is `MARK_AS_SYNC`: a particle that fails on another core goes back to the drawing thread instead of closing the game.
+- Tried and left out: BadOptimizations and MoreCulling (no gain here), Create Better FPS 1.1.6 (gain within noise), ScalableLux (Sable
+  doesn't allow it).

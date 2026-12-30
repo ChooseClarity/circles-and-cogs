@@ -17,6 +17,10 @@ file = "config/almostunified/unification/materials.json"
 hash = "9e4bef9b2a8f3666875c9e8b61b5dea02a36a0d33fc9027f90aee1ae098f985f"
 
 [[files]]
+file = "config/asyncparticles/asyncparticles.json"
+hash = "1b1f557783349b334013d386b0ef739d47f30a351d5217dbe385679ef70463d5"
+
+[[files]]
 file = "config/circles_cogs_void_sky.json"
 hash = "4875f6eb7c1d73001cd8b0027057a0d00b15f11ea4b197106d65df82e9cf7b88"
 
@@ -971,7 +975,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "7049824e47501989d67d2246bc58cabaa2eb59f2a255a21e763028a898a625dd"
+hash = "89f8034548615b9037a2cdf78582e10fc5503eaa05457dba25495d9b3eaab237"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1730,6 +1734,11 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
+metafile = true
+
+[[files]]
+file = "mods/asyncparticles.pw.toml"
+hash = "0f16088b6808cd3c50f892802071c6baacd18ec66edf16b56392af337b990484"
 metafile = true
 
 [[files]]

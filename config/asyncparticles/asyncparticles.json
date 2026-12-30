@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "particle": {
+    "particleLimit": 16384,
+    "cleanupStrategy": "PARALLEL_WITH_TICK",
+    "parallelQueueRemoval": false,
+    "parallelQueueEviction": false,
+    "particleLightCache": true,
+    "cullUnderwaterParticleType": true
+  },
+  "tick": {
+    "animationTickMode": false,
+    "particleAsyncMode": "SEQUENTIAL",
+    "gpuOnlyAsyncParticleTick": false,
+    "tickWeatherAsync": false,
+    "deferredTextureTick": true,
+    "failPerSecLimit": 5,
+    "failBehavior": "MARK_AS_SYNC",
+    "suppressCME": false,
+    "syncAnimationClasses": [],
+    "syncParticleClasses": [
+      "pigcart.particlerain.particle.BlockDisplayParticle"
+    ]
+  },
+  "rendering": {
+    "particleCulling": "SPHERE",
+    "gpuAcceleration": false,
+    "appendNewParticlesToRenderer": true,
+    "computeExecutionStage": "LEVEL_RENDERING",
+    "tickRendererOnMainThread": false,
+    "cullWeathers": true
+  },
+  "valkyrienSkies": {
+    "rainEffect": "STATIONARY",
+    "fixParticleLights": true
+  },
+  "sable": {
+    "fixParticleLights": true
+  },
+  "create": {
+    "rainEffect": "ALWAYS",
+    "tickRainBlockingRange": 16
+  },
+  "mobile": {
+    "multiDrawWorkaround": true
+  }
+}
