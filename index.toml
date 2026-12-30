@@ -971,7 +971,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "a6c4c674fdae4be8e6cb2c97a83cf884438f1eba110304c412901823fcf383c4"
+hash = "d0f0258225f4716de9890441331e0f81e31f6b26c75513fe1f9cd3246dad2cde"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4454,3 +4454,42 @@ hash = "6e64f8f5d6c2c4d11c9bf38306016b9591d39ec4b3acab4654cb7030ada65d49"
 [[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
 hash = "998b43235fdf652074eee6f8e9e9396c53c53134c13897e29196d0afa9f12bdc"
+[[files]]
+file = "kubejs/data/sable/tags/block/half_volume.json"
+hash = "cd4f563b570c92b28410d1f54cadbad48df4de75680c4c4fad3e6f3c42c88d92"
+
+[[files]]
+file = "kubejs/data/sable/tags/block/heavy.json"
+hash = "8cf0c1864127d7ced0717a705fe4b9a0623b91da7ac842fafa21dd4b318d9cbd"
+
+[[files]]
+file = "kubejs/data/sable/tags/block/light.json"
+hash = "6362e232399fe053e592c36d5ff21e99a2898574ccaf3062ce0962f84bf8f0d3"
+
+[[files]]
+file = "kubejs/data/sable/tags/block/quarter_volume.json"
+hash = "0fd24b8c63bfa1e0b7caf15d48a373cae557e391d2e474fa2a9758991063f6c1"
+
+[[files]]
+file = "kubejs/data/sable/tags/block/super_heavy.json"
+hash = "0b228e55639fa4fab28df0e15c39e98d810f2d3d5218e024624879d174e44b62"
+
+[[files]]
+file = "kubejs/data/sable/tags/block/super_light.json"
+hash = "c7b1623f12e8f00963a7c62272cbfe6068e030d827aff3a3c0aef4ea66599638"
+
+[[files]]
+file = "kubejs/data/sable/tags/entity_type/destroy_when_leaving_plot.json"
+hash = "ed930eaeee2ade96d141fdf7211c971c05eb6cd427d9357eef3da80c4f151a43"
+
+[[files]]
+file = "kubejs/data/sable/tags/entity_type/retain_in_sub_level.json"
+hash = "91501eae40b1f9637f6a36493b7d7f297fb7a016e0119c0129c8c25df66f3391"
+
+[[files]]
+file = "kubejs/data/sable/tags/entity_type/wall_entities.json"
+hash = "42bc9cd3bdc935a18ea627acefecda2a08d35b69ed533d028f15044662a7509d"
+
+[[files]]
+file = "mods/circles_cogs_sable-1.0.0.jar"
+hash = "82edf222b3d9f04a800ca53259050882195edd3b2baec43f99b6c14157829273"

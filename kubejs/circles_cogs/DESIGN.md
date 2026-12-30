@@ -1191,6 +1191,20 @@ Every block in the pack was placed with items in it and turned into a moving str
   machines, millstones, item drains, Neo Vitae altars and more. They are in `kubejs/data/sable/tags/block/silent_assembly_removal.json`, which makes
   Sable take the old block away without its drops. New container mods need the same check.
 
+`mods/circles_cogs_sable-1.0.0.jar` (0.3.92, own small mod, source in the project files) does what tags can't:
+- Links: blocks that remember other blocks (storage controllers, flowers and pools, luminizers, witch altars, routing nodes, ritual stones, mirrors, relays) save
+  positions. When a structure starts or stops moving, positions inside it are moved along before the block loads, and partners outside are told. Which blocks: the block tag
+  `circles_cogs:carries_links` in the jar (368 ids). Create and its addons heal their own links, Thaumaturge moves its own mirrors; leave those out.
+- Pushing and pulling: tinkerer's magnets, interdiction torches, daffomills, relocators, spring launchers, jump pads, maw hoppers, stoves and chambers work in the structure's own directions.
+- Sending: spectranthemum, stardust lotus, luminizer rides, dislocator, mobilizer and witch mirror arrive at the block on the structure, not at its storage place 20 million blocks away.
+- Range checks: custom machines, telescopes, cash registers, cages, statues, watchers, urns and others measure through the structure.
+- Sparks, photo frames and sprinkler heads come along with their block: entity tag `circles_cogs:attached_to_block`.
+Weights (`kubejs/data/sable/tags/block/`): Sable weighs an unknown block as 1. 8,655 decorative blocks got a weight: chiseled variants weigh what their
+  base block weighs, wooden furniture 0.5, small decorations and wool 0.25. Ships built before 0.3.92 can be lighter or heavier than they were.
+Every push and teleport was compared with the same machine standing on the ground, on a structure turned by 90 degrees. All 155 kinds of block menu that open on the ground stay open on a structure.
+Void dimensions needed nothing: only the End and the Aether have open void, and both have Aeronautics' own sea.
+Known gaps: a flower in the world loses its pool when only the pool flies off. Not tested: two real players, long flights, taking apart a very large ship.
+
 ## Ice and Fire (0.3.89)
 
 - Ice and Fire Community Edition 2.2.4 with its libraries Uranus and Jupiter. The original has no 1.21.1 version. The Community Edition has everything except the myrmex.

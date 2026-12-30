@@ -1,0 +1,32 @@
+{
+ "values": [
+  {
+   "id": "xercapaint:easel",
+   "required": false
+  },
+  {
+   "id": "supplementaries:dispenser_minecart",
+   "required": false
+  },
+  {
+   "id": "lootr:lootr_minecart",
+   "required": false
+  },
+  {
+   "id": "railways:benchcart",
+   "required": false
+  },
+  {
+   "id": "railways:jukeboxcart",
+   "required": false
+  },
+  {
+   "id": "aromara:brazier_cart",
+   "required": false
+  },
+  {
+   "id": "botania:pool_minecart",
+   "required": false
+  }
+ ]
+}

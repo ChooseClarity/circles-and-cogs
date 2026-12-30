@@ -1,0 +1,16 @@
+{
+ "values": [
+  {
+   "id": "xercapaint:canvas",
+   "required": false
+  },
+  {
+   "id": "camerapture:picture_frame",
+   "required": false
+  },
+  {
+   "id": "lootr:item_frame",
+   "required": false
+  }
+ ]
+}
