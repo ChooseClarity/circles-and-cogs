@@ -1,0 +1,13 @@
+name = "IceAndFire Community Edition"
+filename = "IceAndFireCE-1.21.1-neoforge-2.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a2ad58b5b9ddc1645d0423e01a4b6c5ddea0bc5a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10680262
+project-id = 1040076

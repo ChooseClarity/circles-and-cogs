@@ -1,0 +1,59 @@
+{
+ "comment": "Dragonsteel has no EMC, so it always takes a dragon. Ice and Fire's own price list (24576 EMC for 768 EMC of iron and blood) doesn't load in 2.2.4 because of a duplicate entry; this keeps the loop shut if they fix it. Piles are worth their two nuggets.",
+ "values": {
+  "before": [
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragonsteel_fire_ingot",
+    "emc_value": "free"
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragonsteel_ice_ingot",
+    "emc_value": "free"
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragonsteel_lightning_ingot",
+    "emc_value": "free"
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:gold_pile",
+    "emc_value": 454
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:silver_pile",
+    "emc_value": 113
+   }
+  ],
+  "after": [
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragonsteel_fire_ingot",
+    "emc_value": "free"
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragonsteel_ice_ingot",
+    "emc_value": "free"
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragonsteel_lightning_ingot",
+    "emc_value": "free"
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:gold_pile",
+    "emc_value": 454
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:silver_pile",
+    "emc_value": 113
+   }
+  ]
+ }
+}

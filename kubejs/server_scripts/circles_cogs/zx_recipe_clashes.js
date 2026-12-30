@@ -97,4 +97,9 @@ ServerEvents.recipes(event => {
     event.remove({ id: `unusual_furniture:${wood}_ledge` })
     event.shaped(`unusual_furniture:${wood}_ledge`, ['S S', 'AAA'], { A: `minecraft:${wood}_slab`, S: 'minecraft:stick' }).id(`circles_cogs:clash/${wood}_ledge`)
   })
+
+  // Ice and Fire's copper tools and armor use the same grids as Create Stuff & Additions'. Only the latter stay.
+  ;['copper_sword', 'copper_pickaxe', 'copper_axe', 'copper_shovel', 'copper_hoe', 'armor_copper_metal_helmet', 'armor_copper_metal_chestplate', 'armor_copper_metal_leggings', 'armor_copper_metal_boots', 'furnace/copper_nugget', 'furnace/copper_nugget_blasting'].forEach(id => {
+    event.remove({ id: `iceandfire:${id}` })
+  })
 })

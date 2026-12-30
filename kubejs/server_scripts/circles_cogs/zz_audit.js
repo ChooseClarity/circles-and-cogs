@@ -11,7 +11,7 @@ let GATES = {
   'minecraft:raw_iron': [/^farm_and_charm:mincer\/raw_iron_from_deepslate_iron_ore$/, /^circles_cogs:ov\/foundry\//],
   'minecraft:raw_gold': [/^farm_and_charm:mincer\/raw_gold_from_deepslate_gold_ore$/, /^circles_cogs:ov\/foundry\//],
   'minecraft:raw_copper': [/^farm_and_charm:mincer\/raw_copper_from_copper_ore$/, /^circles_cogs:ov\/foundry\//],
-  'minecraft:cobblestone': [/^farm_and_charm:mincer\/cobblestone$/, /^circles_cogs:ov\/foundry\//],
+  'minecraft:cobblestone': [/^farm_and_charm:mincer\/cobblestone$/, /^circles_cogs:ov\/foundry\//, /^iceandfire:furnace\/frozen_cobblestone$/],
   'thaumaturge:crucible': [/^thaumaturge:dust_trigger\/cauldron_to_crucible$/, /^circles_cogs:ov\/foundry\//],
   'botania:runic_altar': [/^botania:runic_altar$/, /^botania:runic_altar_alt$/, /^circles_cogs:ov\/foundry\//],
   'create:precision_mechanism': [/^create:sequenced_assembly\/precision_mechanism$/, /^circles_cogs:research\/sure_mechanisms$/, /^circles_cogs:easing\/precision_elementium$/, /^circles_cogs:ov\/foundry\//],

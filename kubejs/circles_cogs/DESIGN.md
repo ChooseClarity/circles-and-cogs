@@ -1190,3 +1190,15 @@ Every block in the pack was placed with items in it and turned into a moving str
 - 89 of them dropped their contents and kept them too, so starting or stopping a ship duplicated items: ProjectE chests and condensers, Biomancy
   machines, millstones, item drains, Neo Vitae altars and more. They are in `kubejs/data/sable/tags/block/silent_assembly_removal.json`, which makes
   Sable take the old block away without its drops. New container mods need the same check.
+
+## Ice and Fire (0.3.89)
+
+- Ice and Fire Community Edition 2.2.4 with its libraries Uranus and Jupiter. The original has no 1.21.1 version. The Community Edition has everything except the myrmex.
+- `config/iceandfire/iaf-common.json`: dragons (wild and tamed), cyclopes and sea serpents break no blocks. `iaf-client.json`: its own title screen is off, ours stays.
+- Nests are further apart (`kubejs/data/iceandfire/worldgen/structure_set/`): roosts from a 15 to a 40 chunk grid, dragon caves from 18 to 48. The nearest roost was 1,231 and 2,478 blocks from spawn in two test worlds. Nothing dangerous generates within 1,000 blocks of spawn (the mod's own rule). Nests only appear in new chunks.
+- Its copper tools and armor had the same recipes as Create Stuff & Additions', so they are removed and hidden from JEI.
+- Dragonsteel has no EMC. The mod's own price list doesn't load in 2.2.4 (duplicate entry); if they fix it, dragonsteel would be worth 32 times its ingredients.
+- `mods/circles_cogs_serpents-1.0.0.jar`: a sea serpent on a Sable ship leaps toward the water instead of searching for a path (ryanhcode/sable#1588, a server hang). The hang never happened in our tests, but the biggest serpents got stuck on deck without the patch and leave within seconds with it. Source: project files, `new mods/sea serpent patch/`.
+- Forsaken Magic, Thaumaturgic Wonders and Create already had recipes waiting for this mod: dragon bone and dreadwood wand rods, dragonsteel wand caps, dragon heart smelters, silver from washing and crushing.
+- Pixie jars and hovels let their pixie out and kept it too when a Sable structure started moving, so they are in `silent_assembly_removal.json`.
+- Tested on the full pack: three grown dragons fought iron golems around a wooden and cobblestone building and changed none of 29,768 blocks (with the default settings all three broke blocks); no recipe clashes; dragons, armor and a roost looked at in the game client. Not tested: fighting, taming or riding as a player, the dragonforge. Dragons look right with Complementary shaders on in a smaller set of mods.

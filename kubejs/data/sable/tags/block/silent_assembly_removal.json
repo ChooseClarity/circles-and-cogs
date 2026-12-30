@@ -190,6 +190,58 @@
       "required": false
     },
     {
+      "id": "iceandfire:lectern",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie_house_birch",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie_house_dark_oak",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie_house_mushroom_brown",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie_house_mushroom_red",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie_house_oak",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie_house_spruce",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie_jar_0",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie_jar_1",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie_jar_2",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie_jar_3",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie_jar_4",
+      "required": false
+    },
+    {
+      "id": "iceandfire:pixie_jar_empty",
+      "required": false
+    },
+    {
       "id": "masterfulbotany:central_rune_holder",
       "required": false
     },

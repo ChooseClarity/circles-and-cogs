@@ -971,7 +971,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "fdaa48fa9f95f4b8cb642b2dbb2363f49731f3dfe4223d430f72d88e3db93103"
+hash = "26d24025f5c63e231397a6e3dab7f2e8e90ea272a91afba82a34e4460b9c858e"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1471,7 +1471,7 @@ hash = "bf69d417da9c4be69382bbb18b24c5dcf9ec7e55f414ae21c940cb9b7731423c"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zx_recipe_clashes.js"
-hash = "face71c2b8b1d03aec2d2e1e8f404851e6853050af94c008c7f5fb61edfbbcae"
+hash = "eb0f3cb66c606a3d35039d8be8ea39dd7054dd9b841d8c46caacf634aa9ee9da"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zy_saw_unique.js"
@@ -1479,7 +1479,7 @@ hash = "3098ef5a4be0b39bb5a11d857a9965afc53a9c3b89aab6c01eb6a0d1927a2fb2"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zz_audit.js"
-hash = "4db6a78559277688f148052bb02fc9814a92bb2a4f82fdd58716ff6561a232a4"
+hash = "5fdfd71554b34787f686b4bff19400095dee066e70bf4fea0dc5bc8cfac8fa39"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"
@@ -4394,4 +4394,47 @@ file = "kubejs/server_scripts/circles_cogs/field_notes.js"
 hash = "a9c381c5cd532b4420b6a8f38340b744c42a8393b058266ed2be8909ac1a0be2"
 [[files]]
 file = "kubejs/data/sable/tags/block/silent_assembly_removal.json"
-hash = "7eebccde217de1b310669a699d73596a085ef6f8f142217b9bb8d3321e3972f8"
+hash = "a310f3b62e49967dfe750fe64dcaaff676a802564ea4071ba89683729b81c087"
+
+[[files]]
+file = "config/iceandfire/iaf-client.json"
+hash = "139c77cbd5c106862de2543f2809de827b8293a0648ec0e786887285ee63ae27"
+
+[[files]]
+file = "config/iceandfire/iaf-common.json"
+hash = "2dceffb4aea9cd49667f60b7a674c2a4b5ecf926ec9a49f3e35ba1688b4beb9f"
+
+[[files]]
+file = "kubejs/client_scripts/circles_cogs/hidden_items.js"
+hash = "f18b530cc50f868e78c23681c93ab3ba104731eaeccf8d465cd4960a633ef6bf"
+
+[[files]]
+file = "kubejs/data/iceandfire/worldgen/structure_set/dragon_cave.json"
+hash = "247c3c0193451a9d4eaeac5bf11cdf56adfe5f095540e00d338c62e676d78666"
+
+[[files]]
+file = "kubejs/data/iceandfire/worldgen/structure_set/dragon_roost.json"
+hash = "60cd172f54271b4b370074c56a4be342753d9d57480c57dfbcdc9fd8345357cc"
+
+[[files]]
+file = "kubejs/data/projecte/pe_custom_conversions/zz_iceandfire_emc.json"
+hash = "43204d3c4125f711645aa00c8ac48ee9452d1f02b88583b54a6c50710d6ecf1d"
+
+[[files]]
+file = "mods/circles_cogs_serpents-1.0.0.jar"
+hash = "895245a98797d67fde23527234887b707724b6777ec4c7ede04311ac4a855e42"
+
+[[files]]
+file = "mods/iceandfire-ce.pw.toml"
+hash = "cc03b03546362f43408634ea3e212b503f665d9ac18b87b64ac5452a1a1e089b"
+metafile = true
+
+[[files]]
+file = "mods/jupiter.pw.toml"
+hash = "a3d803079f7cba47f9d6bf728198f2c335a13938ef50bbdaa3f7ae2457bef58d"
+metafile = true
+
+[[files]]
+file = "mods/uranus.pw.toml"
+hash = "e648a04b3c7922cabe24edae9473530fa9796aa3a4bfd82ae3de073110e33a50"
+metafile = true
