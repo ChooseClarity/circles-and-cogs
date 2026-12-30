@@ -1303,7 +1303,7 @@ Sophie couldn't make the manasteel hammer: the runic altar closed at the first r
 - Factory Controller (0.3.81) answers for packages at every block, which switched off our own unpacking at altars and kitchen machines. Ours is registered for the exact blocks again (`CreateLinkEvents.opens`).
 - Tested on the full pack server: all 153 altar recipes and 29 brews by hand in 8 and 6 orders, thrown items, and the hammer by hand and by package.
 
-## Mounted parts (0.3.100, circles_cogs_fittings 1.0.0)
+## Mounted parts (0.3.100, models and scenes in 0.3.101, circles_cogs_fittings 1.1.0)
 
 The ten parts of "Custom components" used to exist only in recipes. Using one on a face now mounts it there. Item ids, recipes and tiers are unchanged. Deployers and other fake players never mount a part, because machines craft with them.
 
@@ -1312,4 +1312,6 @@ The ten parts of "Custom components" used to exist only in recipes. Using one on
 - **Reach.** 2 blocks, plus 1 for each different other kind among the eight neighbours, up to 10.
 - **Jobs.** Hexwrought plate: 3 magic damage to monsters. Sanguine ingot: heals players half a heart, at most once a second however many there are. Skyforged frame: jump boost and slow falling. Vital gel: grows up to three plants a beat. Elven circuitry: puts items lying around into the inventory behind it. Void-laced core: no natural monster spawns within six times its reach; hordes, raids and spawners go on. Vis capacitor: holds a minute of turning. Glyphed plate: light, a redstone pulse, and a note. Its height above the cog picks the note from a pentatonic scale, the block behind picks the instrument like under a note block, and an empty hand hushes it.
 - **On moving structures** everything goes on working. The void-laced core asks Sable where it really is.
-- **Quests.** Off the Shelf, Wall Music, Good Company, The Whole Works, and one line in each part's own quest. Two Ponder scenes on every part.
+- **Quests.** Off the Shelf, Wall Music, Good Company, The Whole Works, and one line in each part's own quest.
+- **Models.** `gen/mesh.py` is a small modelling kit (boxes, prisms, balls, each face painted on a shared pixel-art sheet), `gen/parts.py` builds the ten parts from it and exports OBJ files. Pieces that never move are in the block model, the rest is drawn by the renderer. The items use the same models (`kubejs/assets/kubejs/models/item`), so quests and JEI show them too. Wheels follow the clock and odd positions turn the other way half a tooth on, so neighbours always mesh.
+- **Ponder.** Each part has a scene for its own job, then the two shared ones: driving a wall, and mixing kinds.

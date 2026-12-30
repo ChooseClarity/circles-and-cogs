@@ -975,7 +975,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "bb951d36577eae6d3fbeeba0ad2d5153b23d55fbbacc8794fd1ccdeebde5715a"
+hash = "fba7ea7c23c6c2e9e963788892ef7c7c03300ef61a947ae5c782dd56ae45aff5"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4536,5 +4536,45 @@ file = "mods/circles_cogs_serpents-1.1.0.jar"
 hash = "977bbd453ed6bb5bd7060698fb810ac30be667b83e0cef22d54c51a46e8f5d3e"
 
 [[files]]
-file = "mods/circles_cogs_fittings-1.0.0.jar"
-hash = "71070f9efd9682f09e37953e295e9673604e905c49777cb941c140109c9c6119"
+file = "kubejs/assets/kubejs/models/item/arcane_cog.json"
+hash = "086f054b65cf9bc10ae36472bda14bdcb3a32dfccba1fa6d3315bacc3a06f292"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/elven_circuit.json"
+hash = "bfd8636a4b1bf7291ad054c15a9de5c4eac03dd24f34dcf1a81bfe4397dbbb4a"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/glyphed_plate.json"
+hash = "66252449297de4e4d31c12136c4a099a91bd808c129787131ca238baa28f58e7"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/hex_plate.json"
+hash = "982557b18eb86cfd8a5800298b742b594686f81c92dbdb116e362ac95ae9659d"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/mana_gear.json"
+hash = "d09595732ec8b409cefdb69afb51cc2166ea1118d5cbbf59c28df053337ee399"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/sanguine_ingot.json"
+hash = "169ed5796f297eec50bb5bbc271ac33a031942692c157a38c220ec5ae899c392"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/skyforged_frame.json"
+hash = "642b3a80122f86752aed452f95615850ed181d20876969d406142c305dd59f2c"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/vis_capacitor.json"
+hash = "bc7f86cafabfec2ee466c37561254dcea33fc55fcd5477de9f0b70fb5cf59e43"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/vital_gel.json"
+hash = "fefdb131de363695416f77c2bfc2cc653e93b603221cb8893831372c03940c08"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/item/void_core.json"
+hash = "260d23a7e4a0d40d51c6701d10895f89bb759590303473138184e91e27fde962"
+
+[[files]]
+file = "mods/circles_cogs_fittings-1.1.0.jar"
+hash = "69a9b69a4de9549ff184738e1876580ebfcf23d7345528d5b6bd7c49f6af4b0c"
