@@ -1,0 +1,19 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.f_alf_pixie.title",
+  "column": 6,
+  "row": -12,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/f_alf_pixie.png"
+  ],
+  "meta": [
+    "hidden",
+    "hex"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.f_alf_pixie.stage_0"
+    }
+  ],
+  "complexity": 1
+}

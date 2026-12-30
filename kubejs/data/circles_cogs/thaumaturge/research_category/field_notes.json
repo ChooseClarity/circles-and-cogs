@@ -1,0 +1,33 @@
+{
+  "required_research": "thaumaturge:first_steps",
+  "formula": [
+    {
+      "aspect": "thaumaturge:sensus",
+      "amount": 20
+    },
+    {
+      "aspect": "thaumaturge:cognitio",
+      "amount": 20
+    },
+    {
+      "aspect": "thaumaturge:bestia",
+      "amount": 15
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 10
+    },
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 10
+    },
+    {
+      "aspect": "thaumaturge:motus",
+      "amount": 5
+    }
+  ],
+  "icon": "circles_cogs:textures/research/field_notes/tab.png",
+  "background": "circles_cogs:textures/research/field_notes/background.png",
+  "overlay_background": "circles_cogs:textures/research/field_notes/overlay.png",
+  "index": 8
+}

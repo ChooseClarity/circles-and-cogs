@@ -1,0 +1,19 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.f_golem.title",
+  "column": -2,
+  "row": 3,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/f_golem.png"
+  ],
+  "meta": [
+    "hidden",
+    "hex"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.f_golem.stage_0"
+    }
+  ],
+  "complexity": 1
+}

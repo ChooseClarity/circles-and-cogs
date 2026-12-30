@@ -1,0 +1,19 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.m_trade.title",
+  "column": 2,
+  "row": -1,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/m_trade.png"
+  ],
+  "meta": [
+    "hidden",
+    "round"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.m_trade.stage_0"
+    }
+  ],
+  "complexity": 1
+}

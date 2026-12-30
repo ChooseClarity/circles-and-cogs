@@ -1,0 +1,19 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.f_gravitite.title",
+  "column": -4,
+  "row": -8,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/f_gravitite.png"
+  ],
+  "meta": [
+    "hidden",
+    "hex"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.f_gravitite.stage_0"
+    }
+  ],
+  "complexity": 1
+}

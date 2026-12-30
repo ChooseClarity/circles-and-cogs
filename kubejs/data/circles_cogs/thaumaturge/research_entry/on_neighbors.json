@@ -1,0 +1,27 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.on_neighbors.title",
+  "parents": [
+    "circles_cogs:m_village",
+    "circles_cogs:m_trade",
+    "circles_cogs:f_iron_golem"
+  ],
+  "column": 0,
+  "row": 0,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/on_neighbors.png"
+  ],
+  "meta": [
+    "hidden",
+    "spiky"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.on_neighbors.stage_0",
+      "recipes": [
+        "circles_cogs:field_notes/on_neighbors"
+      ]
+    }
+  ],
+  "complexity": 1
+}

@@ -1,6 +1,6 @@
 // Discoveries for the pack's research: f_ keys come from thaumometer scans (data/circles_cogs/thaumaturge/scan),
 // m_ keys from the hidden advancements in data/circles_cogs/advancement/discovery.
-const CC_DEEDS = ["village", "above_clouds", "long_fall", "lightning", "level_30", "ghast", "lava", "rotten_flesh", "void_kill", "trade"]
+const CC_DEEDS = ["village", "above_clouds", "long_fall", "lightning", "ghast", "lava", "rotten_flesh", "void_kill", "trade"]
 // What the thaumometer noted before these keys existed also counts.
 const CC_SCANS = {
   "f_water_wheel": [
@@ -40,6 +40,10 @@ const CC_SCANS = {
   ],
   "f_blaze": [
     "entity/minecraft/blaze"
+  ],
+  "f_grindstone": [
+    "item/minecraft/grindstone",
+    "item/minecraft/grindstone"
   ],
   "f_amethyst": [
     "item/minecraft/budding_amethyst"
@@ -155,6 +159,94 @@ const CC_SCANS = {
     "item/minecraft/soul_lantern",
     "item/minecraft/soul_campfire",
     "item/minecraft/soul_fire"
+  ],
+  "f_golem": [
+    "entity/thaumaturge/golem"
+  ],
+  "f_conductor": [
+    "entity/railways/conductor"
+  ],
+  "f_copper_golem": [
+    "entity/friendsandfoes/copper_golem"
+  ],
+  "f_blaze_burner": [
+    "item/create/blaze_burner",
+    "item/create/lit_blaze_burner"
+  ],
+  "f_crab": [
+    "entity/friendsandfoes/crab"
+  ],
+  "f_alf_pixie": [
+    "entity/masterfulbotany/alf_pixie"
+  ],
+  "f_spawner": [
+    "item/minecraft/spawner"
+  ],
+  "f_dragon_egg": [
+    "item/minecraft/dragon_egg"
+  ],
+  "f_shrieker": [
+    "item/minecraft/sculk_shrieker"
+  ],
+  "f_piglin": [
+    "entity/minecraft/piglin"
+  ],
+  "f_frog": [
+    "entity/minecraft/frog"
+  ],
+  "f_axolotl": [
+    "entity/minecraft/axolotl"
+  ],
+  "f_strider": [
+    "entity/minecraft/strider"
+  ],
+  "f_phantom": [
+    "entity/minecraft/phantom"
+  ],
+  "f_enderman": [
+    "entity/minecraft/enderman"
+  ],
+  "f_shulker": [
+    "entity/minecraft/shulker"
+  ],
+  "f_sniffer": [
+    "entity/minecraft/sniffer"
+  ],
+  "f_moa": [
+    "entity/aether/moa"
+  ],
+  "f_aerbunny": [
+    "entity/aether/aerbunny"
+  ],
+  "f_zephyr": [
+    "entity/aether/zephyr"
+  ],
+  "f_aechor_plant": [
+    "entity/aether/aechor_plant"
+  ],
+  "f_mandrake": [
+    "entity/witchery/mandrake"
+  ],
+  "f_ent": [
+    "entity/witchery/ent"
+  ],
+  "f_owl": [
+    "entity/witchery/owl"
+  ],
+  "f_banshee": [
+    "entity/witchery/banshee"
+  ],
+  "f_maniac": [
+    "entity/the_deep_void/maniac"
+  ],
+  "f_masked_hunter": [
+    "entity/the_deep_void/masked_hunter"
+  ],
+  "f_shattered": [
+    "entity/deeperdarker/shattered"
+  ],
+  "f_stalker": [
+    "entity/deeperdarker/stalker"
   ]
 }
 const CC_RESEARCH = Java.loadClass('com.leclowndu93150.thaumaturge.content.research.ResearchManager')

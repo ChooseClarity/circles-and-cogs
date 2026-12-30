@@ -1,0 +1,19 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.f_bedrock.title",
+  "column": 5,
+  "row": 11,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/f_bedrock.png"
+  ],
+  "meta": [
+    "hidden",
+    "hex"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.f_bedrock.stage_0"
+    }
+  ],
+  "complexity": 1
+}

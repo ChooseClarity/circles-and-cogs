@@ -1,0 +1,27 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.on_flowers.title",
+  "parents": [
+    "circles_cogs:f_bee",
+    "circles_cogs:f_pure_daisy",
+    "circles_cogs:f_potato"
+  ],
+  "column": -10,
+  "row": -2,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/on_flowers.png"
+  ],
+  "meta": [
+    "hidden",
+    "spiky"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.on_flowers.stage_0",
+      "recipes": [
+        "circles_cogs:field_notes/on_flowers"
+      ]
+    }
+  ],
+  "complexity": 1
+}

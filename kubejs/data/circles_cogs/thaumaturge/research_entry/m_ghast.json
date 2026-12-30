@@ -1,0 +1,19 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.m_ghast.title",
+  "column": 13,
+  "row": 3,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/m_ghast.png"
+  ],
+  "meta": [
+    "hidden",
+    "round"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.m_ghast.stage_0"
+    }
+  ],
+  "complexity": 1
+}

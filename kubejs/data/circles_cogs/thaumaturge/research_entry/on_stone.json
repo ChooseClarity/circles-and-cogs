@@ -1,0 +1,27 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.on_stone.title",
+  "parents": [
+    "circles_cogs:f_redstone_ore",
+    "circles_cogs:f_magnetite",
+    "circles_cogs:f_amethyst"
+  ],
+  "column": 7,
+  "row": 9,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/on_stone.png"
+  ],
+  "meta": [
+    "hidden",
+    "spiky"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.on_stone.stage_0",
+      "recipes": [
+        "circles_cogs:field_notes/on_stone"
+      ]
+    }
+  ],
+  "complexity": 1
+}

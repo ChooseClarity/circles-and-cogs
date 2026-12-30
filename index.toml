@@ -115,7 +115,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/lang/en_us.json"
-hash = "c134618c672256816b9710d16e1e67f553289c358b316bb7562b47f7afd5c0bd"
+hash = "d945cd99754502c40e7cb492c31369b6bc6e3bc9280df9539a9a66f0fb4382e2"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/ponder/altar.nbt"
@@ -971,7 +971,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "3294413ecdb69c183c3120eb01932d21184b69a462d1e8a9f8fdfe3891f00560"
+hash = "8a14cc5b4f7ccdf5c86bf5c5545ffac2ef663a44980f6cc5190ebf6efea2eace"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -2867,7 +2867,7 @@ hash = "53de08d783daba50671535a43586e4c26e7f7082160efde0cfd5dd5c5edb70e6"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/liquid_memory.json"
-hash = "3df0e8329f15a2e0faf40084a01faec02a852a7b7ddfb91e37fcf5b3e96aadf4"
+hash = "1cd3fd0727104b54eec1f654b5e601bce66f47d8dea44957387daf1e1c0a8bff"
 
 [[files]]
 file = "kubejs/data/circles_cogs/thaumaturge/research_entry/loud_answers.json"
@@ -3020,10 +3020,6 @@ file = "kubejs/data/circles_cogs/advancement/discovery/lava.json"
 hash = "642694d3a9952e9b42e44af4f9d5a686f828a1e006955814fc9d23bdf79c01a9"
 
 [[files]]
-file = "kubejs/data/circles_cogs/advancement/discovery/level_30.json"
-hash = "b5acd2ac65702c7baee034afd3799108e1df2f1d5512135f7bf1861584218ff9"
-
-[[files]]
 file = "kubejs/data/circles_cogs/advancement/discovery/lightning.json"
 hash = "8baf4e4f023b321c5e6a92be98f1576e44009c6f5e08c3b4b491465897f3956c"
 
@@ -3058,10 +3054,6 @@ hash = "57ad7b4b667f8245048f2f279db8d1670e3a5e0fa8b5f7ac4b34482728eb42f4"
 [[files]]
 file = "kubejs/data/circles_cogs/function/discovery/lava.mcfunction"
 hash = "8c915c8f07647b006179e205f2aad1964aa1280a198de647b1a4bb0ad3368bf4"
-
-[[files]]
-file = "kubejs/data/circles_cogs/function/discovery/level_30.mcfunction"
-hash = "7d1e8b050c3487db05c4662a22da461acb24d35874b318764c0e1204a1b3b555"
 
 [[files]]
 file = "kubejs/data/circles_cogs/function/discovery/lightning.mcfunction"
@@ -3217,7 +3209,7 @@ hash = "e472a1109c94d37db6df02ec9eac12ddf9d377243d0140c0bacfef7fd50c9c80"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/research_discoveries.js"
-hash = "46b5448dc1c053ce11dab93cd148a5ec66df4839baa1c3a094b564c550c4f8c1"
+hash = "3941230adfeb2897a1ac203d1e17e2d569f4c500102757dfa13d0c2f57d1bd87"
 
 [[files]]
 file = "kubejs/client_scripts/circles_cogs/notely_key.js"
@@ -3288,3 +3280,1115 @@ metafile = true
 [[files]]
 file = "mods/circles_cogs_compat-0.1.41.jar"
 hash = "e330d2d4786ccb2e6fdca1829770bb8f5e7bb3729a90a88894c7e36a3e7b43c6"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/background.png"
+hash = "54a6579cccfd2399db2a46bfacf74dc844e3a5f99bd22986152ccc746716aef6"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_aechor_plant.png"
+hash = "770bc98437c758b85f2a56f95ab3792ddb4f8832b395aabfd017b40fa9054d1b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_aerbunny.png"
+hash = "67143d9292ba9aff2744a3b14932c0058b2ec45de01c8cee2739361bf1d0218f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_alf_pixie.png"
+hash = "db2299c824a6a9787a83ab5824f3f85ba0f03d50bb070bf9141abae1ab815a21"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_amethyst.png"
+hash = "f56efe2e9b3c4912c6060a7c19b29096d9b9dddcbdef31fbfc158802414244c0"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_axolotl.png"
+hash = "041cf199c8345a01d6c0e4ae717e664bd98a16e380ee6ad40840cdbc909e334f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_banshee.png"
+hash = "6d41f08132d363785d03a93e08a3a836a518ae2246e9cb6cd2085175b3f81db2"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_bat.png"
+hash = "1eb2d359e511e7e6f20f0f5479880e66518e352d4b3b392adb7e2aee59141be6"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_bedrock.png"
+hash = "0c35c229019443a34e264390ad5cd7236c13e87844fe95d6b4578193393c0661"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_bee.png"
+hash = "ae193b20738cdf68e20f746f641160f936132200b33bf0767fb694f01c4f59b3"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_blaze.png"
+hash = "43193ee3b3472fa77e28c7933591f759de1714988fe7c9d5028d22b359b0b122"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_blaze_burner.png"
+hash = "2c1bb381851d4b092486213924b6c6997dd0f0f05aa7f914b3fb5c7b8fb85bb5"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_cat.png"
+hash = "c356afe6329c2ef83efacedd6ac7e03bfa4cfe2756a80ede7b7cdc5500d6a71b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_conductor.png"
+hash = "8f0fca0c05bb418edb9ed1aa09ef3cb262d68e3eb25853e38251a0cd70429002"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_copper_golem.png"
+hash = "28ccd9b7d84cf12b4bfaaa212b20c448495847da76610c18b8bdc1f894702b59"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_crab.png"
+hash = "47ffb9219a33a9bea51b40d016b0487c8d894a23c1e9f866672252395002fbab"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_creeper.png"
+hash = "0cbe97c710c5be6211bf4bd1dae857a7d83125ae65167cd2f4a8bf2cdce3b201"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_deep_void.png"
+hash = "f82265edc2e2a02a9097b6f42c2460b9fcafd32b1f002346f0b9ef6bab70b153"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_dragon_egg.png"
+hash = "00c73a13922e8378a3380f769b8182508e9438e0deec2fec11207990cb828721"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_elven_portal.png"
+hash = "3e083c4db301535a9e85501812af02fbb9094afd262514eb812559338f70031b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_enderman.png"
+hash = "aab84f6dae0045276e44234e58aa95a6fabe80f63c7450a50367eeb702f7e51d"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_ent.png"
+hash = "52b4f13e6131b162a30f930ab4be57a76e82cf56f5231730c3c39567df8667b0"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_flying_cow.png"
+hash = "4ac0c623d6e13db5c85a21d5d8fc53d9edbaeb310f1099b4469d3365781ae5a8"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_frog.png"
+hash = "db2bd2e996df05ee778c62f80e32c16ee89d16d67ac0849f57a997e6a46c5044"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_golem.png"
+hash = "4cd848a5e0588c471b8e840c5cfee42379394dc2aa35b5986c52b69f947ba6bc"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_gravitite.png"
+hash = "5c668b347d159e13f6fe0deaffa1ebd37e08aeef417a0e2703298bf5c515b9ee"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_grindstone.png"
+hash = "c900801da024bc30d23639e53ff697fb17f1850b10f53975ab2329b172c7434b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_guardian.png"
+hash = "cca54b746b9be4ee30174a874b35bd543f765465b62b3f9e8068d35bc35b5df8"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_iron_golem.png"
+hash = "b45f6244d7d4852aed8c708eccb7ffd8efdac7b0b6cfbb99f2cda6e9e822e15a"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_lavendite.png"
+hash = "b5d1b9fca26a5d4d7fd84f21bf004df0f4c620ad4f6836c489b777314ab8f092"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_magma.png"
+hash = "14218f9b8d57a2228700388d95c7073d502c4aad6097bfac88defba171cff670"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_magnetite.png"
+hash = "5ffa0ba629acc12d1dca48c8fafa42b33057f4c7437f78e11c71ad1e430e9d80"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_mana_pool.png"
+hash = "9ab2bdf601711f9fd35d8b377a3519b4fd0bb92dc299e6331557422ed169cf5f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_mandrake.png"
+hash = "628c3ae57083c6070210e6c21d69844110d70ab71528f08e343d0f70cc090d5a"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_maniac.png"
+hash = "1d2f87e259136a5a9efc68d9860eb51d927f8f756d768fbacab0044a8458a90e"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_many_eyes.png"
+hash = "dc4bef4fe6e1a1d3a494f125902270ba3a3bbcca131ebcf439504d31ed19fb1b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_masked_hunter.png"
+hash = "9e335c22554870222bb3e771ba47f701d94d53f6800eddfe8184caa4e4cbedfd"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_moa.png"
+hash = "9ff2618fef4f35042991accdb3c33e830a2f429446aadad5c21217c2d9897e73"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_nether_portal.png"
+hash = "a38afaf447f9cfef8cdd6145c2afa696828fab31857bef1ffd284dad7e54607d"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_owl.png"
+hash = "899b546924f7c2a35e656f7b9475f2b9273f98a9eeac7263705783d400458d55"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_phantom.png"
+hash = "40abbf88a24ae2af0b3c8b458a11cc6e3f2cce36e5c014f35875f0de9629e50e"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_piglin.png"
+hash = "5ac2c06c598a543394b4127d1398b7d686452dbde01e7faddca34c919a27a08f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_pillager.png"
+hash = "76cb5681cc80445c10e747bdd93839dd1029a5978105d3231f613588ac955747"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_potato.png"
+hash = "63cb45e6d3f2f9ac5c55a427872ebc35e00049069cec82f932cadc9592575464"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_pure_daisy.png"
+hash = "cc8e7eddb9c917a43af4e323200e25b74dd02167b2f2cb8fdfb35438ca3a2bc6"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_redstone_ore.png"
+hash = "3ffd66e13e9b87e7ce27a823a219d2d25ba3d4af8c0ad83426acb0cc67bcee73"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_shattered.png"
+hash = "fce0f12948544bd3b4b325971cb1141e775dee68bea761d88758a5fbcf6c9e70"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_sheep.png"
+hash = "e7ff8526831b8fd33141be36955c7474f9df866354439560c4a1973d0aa71f79"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_shrieker.png"
+hash = "ba2f9cca778d14522683c28f3f99012f8f7c9722b30ad20219802c443c8e4178"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_shulker.png"
+hash = "fd4e91fa6fa911a2941888aabc132d44101babb2999a8a855fb39385c9897505"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_slime.png"
+hash = "1a31293e264d8082335c7f86ef2aff47f789a5e02beb4ac46c6213be90b550c0"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_sniffer.png"
+hash = "902adcb2ee1ddfb716225fb8a8d1941f901ee8335440c8ae2813ad2c7e2c040c"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_soul_fire.png"
+hash = "7f93ba7af34ce6012b9d695480efaaa8a4a23e6876a4634d52375c24026bb8d1"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_spawner.png"
+hash = "933fa96e6b2b604dc99d54ca0ce8cb53d366907693cc7f3d38fb83800dc8a9ac"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_spider.png"
+hash = "686fdbb3193c573ff85dfa07735fd556852bfb6e535feb00356e70274dc1403e"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_stalker.png"
+hash = "dc62653b2d37cd84357f5b4c0cffaa4a332c245092cdf7c2838a063d27912acf"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_strider.png"
+hash = "10d2416c9b5b84de23a0e7699d2db9506d9d09bca41d1c18f7e94138e6a0542b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_tadpole.png"
+hash = "561041a25d26124ff3ec09dfc3c6e53686e124ce906661a0685ba6406a7fc10a"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_warden.png"
+hash = "f14c08e43a99ed538f1f8ae6e99d883ad95ec279669c6a5b2e8b7a35522a8a5b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_water_wheel.png"
+hash = "2877012ffd42e29f11fe7de83eaa5690afd4891c1b714066f77547cccf75a807"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_witch.png"
+hash = "3ae31f164990a1651bd5dccea8cfbd6a966784a172184948291f006ca73f104f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_zephyr.png"
+hash = "06e49dca49360219e0feabba0fcafa5abed19677b474f4da7eb10c56dbf75e87"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/f_zombie_villager.png"
+hash = "28737934c6a15052d96611af203fb6f90862c9bc2f9adabd9fe20803bdd1c856"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_aechor_plant.png"
+hash = "4bbb397c9dea985b0b4a6506bcedd014cb689fffdeb552389eac9fafb476f506"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_aerbunny.png"
+hash = "0a82dbafe75b2ff2e3bb744afffa96b4e1442c69236d3f5621c297d55bb74054"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_alf_pixie.png"
+hash = "e6c64f705ea58903714043a16abcaddca1ba425549c68dac6c2a077ee6bd5eb5"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_amethyst.png"
+hash = "bd292d83492457bb206921d73cbfee29a3ab34be2fb1b347b7008116e0d6cfe0"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_axolotl.png"
+hash = "cd01403f31193da81c59692713083c4019f048ebe356eaef6c4aba5dde020bd6"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_banshee.png"
+hash = "6d3fc02aa602a7790d4f84e47ded7a8f9ccfb72d79d38fa1a3e05b8afc8f4d76"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_bat.png"
+hash = "fe0114f45db98c40f387cb1656823f7890654c2d729ebfbbf7bb17ca5c6a595c"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_bedrock.png"
+hash = "84568b831da036f2a4bf22dcacb0813e8aa98b81cca9c00866c0dad927f5b293"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_bee.png"
+hash = "36c9719c7e37d98d5947b0aad298acd1e86ddd56e396cc0f317c5f7a96f31614"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_blaze.png"
+hash = "b1321f06b079ce36bc326334a7d6a6c0fa301b9301ca84c3fb52a6c9acd4eb38"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_blaze_burner.png"
+hash = "e505c3a89e7e821311dfb3f475d18b5555e1b35c6366ca18ad67e70fa1e97e53"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_cat.png"
+hash = "c570908aeb27c4cce35a96f8f3ca37dd904573ea35a1355d81b6b4949e9841b5"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_conductor.png"
+hash = "d3ced7f3350745b534ab46792ca548ba158493861c5874763556f9e7a7a1211f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_copper_golem.png"
+hash = "e78739ece889ac44c5d159ea9324fb6ab28c9253fca8e2ba1a743a73247bc979"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_crab.png"
+hash = "05d9e5f6167fb0ce4a908db5beca830c210be6e7f2f5828aaf1815c3fe802a6e"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_creeper.png"
+hash = "980233127623551e61961116e3c48411e2ebfb70cf5168d9642b82c73e0efdd7"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_deep_void.png"
+hash = "62a7f5a45cedc907fe7bfb48bdb05492d3a0a8461cd6a2177c38c2b8fbc3cdf1"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_dragon_egg.png"
+hash = "02fde446116e96e9b912491d027d844425f64f878820e0a3b54451f7e0b7899f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_elven_portal.png"
+hash = "c3df77ec3bcbffc8788ab3c0119d1f7108b005e9b30d42a43c9fbefada91c39b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_enderman.png"
+hash = "bf3d7a471e1e829f74ccf61ccd6c7a81661f33df7ed9f0d7e2bf55e792ca7686"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_ent.png"
+hash = "8f478c03ecbd2457edc31e2a9af366a409fbafb829500d1d46985e092a3d4bd5"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_flying_cow.png"
+hash = "0790beb725ee5c25429996c2912300b1167834bd49c23a4479e6ba416b1399e1"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_frog.png"
+hash = "b343c58ddfbe1443864e32d67bfd885a213a02ab0b8b53e9c7340ab45ffec943"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_golem.png"
+hash = "e83a134781a8d91af1cd3b6281cd8d998d7c0093bba4ab9a24511f3ea05841c8"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_gravitite.png"
+hash = "0b06c8a10dc05beb1316e37d9f10ac8490cdef365f6e8b8a38a5a29edbb74341"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_grindstone.png"
+hash = "554d028648a3737a615478b692aada329a0ede0134a9ead6c15137cbfde03cf3"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_guardian.png"
+hash = "40584081288d30d14295d18f6760470b1ef4618d72bbffaffbe8f6c9fe30b6f3"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_iron_golem.png"
+hash = "cef5063feb25ac7da0bfcd063777304ed6c5d3a77aaea8f473847bd66bcf781c"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_lavendite.png"
+hash = "b7021d2f044d1cb90a6881ee6fde4e384394e2aa895389b8d9b07229d47c4704"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_magma.png"
+hash = "3fa50c2d021162d71c522f45042fe51fe1b5be30c27883c172d214f9d5db89af"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_magnetite.png"
+hash = "acbb2656bb597ca5e09bc55a2b7a1fa2fc62c292470fd07f367df8281c54bd9e"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_mana_pool.png"
+hash = "2e38778a9647d695a8afc8ef32d29111fa53c09e396a0b4120e3b95930923c81"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_mandrake.png"
+hash = "2931f4d775419b28ddbbfe710abd4c8deeafa0c58a91643cbbb43900f2291846"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_maniac.png"
+hash = "12015ff7e5749702d2302ac6ec219241d5c41e8a4b6c63a90ba2872314a88888"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_many_eyes.png"
+hash = "ea7244c02b2b7bcc3b1c40a156d999a439f44e8f83993bc9e9037e1d0989cf5b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_masked_hunter.png"
+hash = "4705d75d7f9dc69cd151c9f26675224b5c182281fb155bb255a02e6906ee84fe"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_moa.png"
+hash = "b76a826c396fbe85c5493db44f558f62e8a7a95072cdcc1f8920e97b68cbf770"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_nether_portal.png"
+hash = "bea0fa817d210af76278954e8432d98aec0fd851c25eaadac16db32850e74ba8"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_owl.png"
+hash = "76b2d000572eb6a7dc17729a0a0c2367476ab006791e6287bbf3474fdccdd77a"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_phantom.png"
+hash = "1bb3969470180b057edc18265811a7348683d6620e7f7b9ec79ba769e904b67b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_piglin.png"
+hash = "ac136d77df08a5225e6b17dd0c88f9e181ad65226a841e61aa54b05fc91b5508"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_pillager.png"
+hash = "cb6ae4dcdc6dd42d70c4dfbb1bb59c39e9902ddd38c7e4801775361e8bc7a68b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_potato.png"
+hash = "73363ed3b93828748f7bdca66f7408341a0e310f15bf088b7d6973fce7f1f17b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_pure_daisy.png"
+hash = "d990d00fd760177fe67f650ec2ab755025bd0d53742157881710b5fc5bc24eb4"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_redstone_ore.png"
+hash = "8a1fd116891e7a9bdb73fe3bdebf40382bc48a0025a1b5c1e9c5e88950455a5e"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_shattered.png"
+hash = "dfeb7e5238403a9d48ce75bc1da5a32cec75e601e93215d087605af731ddc925"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_sheep.png"
+hash = "7855ccf27611749563f415b990372e8ce914f6f86c9300acea03898cb31c5099"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_shrieker.png"
+hash = "064e8ce241936cb65a5315f8eefe2c42490cca54578736be2a1ea27ea56df7f2"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_shulker.png"
+hash = "69d58fa18369453e86298ecc8c5c538979b921e0279c0251e4ff2a8c2ae8719a"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_slime.png"
+hash = "4296f3a915cf821c08013beb22aba5c9df07478df6b7e7e2cd219b77f51bb848"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_sniffer.png"
+hash = "627808dce9217682110fa3ee059e99890195a01319b118ef2788e41c933035e6"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_soul_fire.png"
+hash = "b3bd77001d54f6c4d57616e6edc18d05263ff2317910b1a091cbcf6b771518fa"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_spawner.png"
+hash = "f0787a7e2d340b5e18fa6be24e70605a9ad57b4ebe74c5fb8325785ba4bc354e"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_spider.png"
+hash = "96b5defae1814495da45992c9c6bd863a1a342a469ee4473bd6203a80e88bb5f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_stalker.png"
+hash = "b1d0e754e018c0db1f5b1bd296c84111d77b2bbc91595f711e5992d75aeb33f6"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_strider.png"
+hash = "71d3b128a86bc1a4e3aa190e94b3c41584aeaec1ac9a5f8779fc316039b924be"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_tadpole.png"
+hash = "aa10e5a3d148986dabec5fd9f7ede2de2f0d2d1384ed83e948932a005265cf15"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_warden.png"
+hash = "78df0016b8c7b0c95dca2c0fcfd9f477cef28555865742846022e245a8487f29"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_water_wheel.png"
+hash = "2a2e6123733d868699d6648b35b3292e5b8a41abbb01d80acb53484bbcacea22"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_witch.png"
+hash = "1dd94b6a7e9273157bc7a800761ec9e04c2c2b4d3ddf465e9dd00c7ad6f46ac6"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_zephyr.png"
+hash = "26579113863526ce07862c39222de538c57a2817d8aa68159f9f9a32d7d07300"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/f_zombie_villager.png"
+hash = "398383c1629117b8b85899b91b096cb342bb83246b93b173dc2b4a5647fbe133"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/m_above_clouds.png"
+hash = "ba6b46bfa676743c7db49275cf0ed25b7b7d9c8749087354feb55e801ee18a0c"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/m_ghast.png"
+hash = "a1739fb2518bc6e3fe7258ca81d35205bdf72f046432c1ca4574cd9b2a6b2982"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/m_lava.png"
+hash = "47deb9ec948d4c4639e9be005b878e0b3604f7728a9a80c7c11984e9db9d23ab"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/m_lightning.png"
+hash = "240ac04b802d43930e743d5d0497e65fb09f3a025107dfbdd510180344f8525c"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/m_long_fall.png"
+hash = "87135050cfbe48179c8aea8f3761713d8918f253b594f36c2cd04c5289297df2"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/m_rotten_flesh.png"
+hash = "244d7d3aa4974c630a09f908f5914ad72fcc6edc930d5bc5e4fe85349a0e3bb5"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/m_trade.png"
+hash = "e32944cc4695265b699c5f6d39724278f49d7787ab0f6ec28439e572087e20f3"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/m_village.png"
+hash = "857b6931321a0cfd954176db2943bfc51178371a079f9100fa6aa84a05d031da"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/m_void_kill.png"
+hash = "9298141b2e98eb1268a46e07b8e010e6577046ca92d893c84dadbd748c08f3b9"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/on_changing.png"
+hash = "1cae3c2b95d741e1059ca59d9deb10ceafe860062ded41ab5867980f3cd54375"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/on_doors.png"
+hash = "445a350f013fea58d279bfe3816055b65a4f3a8182f1956167125d6cdf995f1c"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/on_falling.png"
+hash = "771e889ffa166c1ee698449cc6cbe6aa9ed8ea42f2045becd52f82d573dd0d47"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/on_flowers.png"
+hash = "f22faa73b54df5bb083a8e4b7c82f6dd6c7543fb0c88157b6f70aa7f93130281"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/on_grudges.png"
+hash = "4fe60bae47578dc9a9fb49ea6c1656a8fdbb890f238f7f96f4abd2da2b6abbde"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/on_listening.png"
+hash = "8ffa512019f9a054ad31738de20d84e93cecedfa705038fb32cea6570515e838"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/on_neighbors.png"
+hash = "86d0dd33495ab0c002015568f7b483d91cd86edc688af9809524df73695192e3"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/on_noise.png"
+hash = "03754995c2072ea6213e0b673b61ddd7de3e24b4b81692a598daba27e07d66ae"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/on_stone.png"
+hash = "d810ced63a5798235befb1c1f7746d8eb23ba39fd9af6935308f8b46e9713531"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/icon/on_water.png"
+hash = "5f33ff2920c32e1812e6a9d5580863447d9f347dc1786e7baab84c54fda53455"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/m_above_clouds.png"
+hash = "a459f8e5811d5204b23a669735dcbcfc19b37a61699f4d3a431d4cad3a579cdc"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/m_ghast.png"
+hash = "0956a92f45c1d24119eb49879117b9916980e9e7ce601ae01314680064bfc16e"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/m_lava.png"
+hash = "0084708f9af50c4d536ea7353bbbe9146d7d69edba32c131b9a12b5680c38cfd"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/m_lightning.png"
+hash = "c9af1ba44db61d19c5093da01a199fb8226b8dbfbb8c42926507bae03f97237c"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/m_long_fall.png"
+hash = "798d058a777be751994bf99aceb987c6a01c1116a230186463cd1c0b7580ef31"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/m_rotten_flesh.png"
+hash = "2d2f2b3067970cf3aacdaaac579c85a89b3cbcb3002a5aa888c99aec66d7f6f6"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/m_trade.png"
+hash = "9af2ab9bbd828200f0ac3b367d34cb47c979137b77c7e5edbe9d769b7869c793"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/m_village.png"
+hash = "a049ed7a1a40fcc6062783b968f4d6dc7ec49d20fb6dd9986fdf0f237b9b38f5"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/m_void_kill.png"
+hash = "9580887ecf218eada2afaba0478a44b2434db21f61b5a17f381e5c7053dc700f"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/on_changing.png"
+hash = "d2b6936e4d32dd63f261e350908b9821797d59c78db74ae773dca9ae273bc461"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/on_doors.png"
+hash = "069596bafef9762b2d917534a164abb10edf12231700cc0cb974356ec7db5e3c"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/on_falling.png"
+hash = "7cffeee9f3690121256e508239fddfcd1de10a3a212ad13db1689f86a1953d96"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/on_flowers.png"
+hash = "4613076fdbde680fedf55db784fae1838fc135c43e8339fdf5575b047104c46b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/on_grudges.png"
+hash = "5ad714e2acca624dad3ba02e4b55427ff75815ee59f09bd2c674525df2dace8d"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/on_listening.png"
+hash = "e08872efa77e56b411b01571d84cd80b1a5fa885f781803f3613629fe712b1d8"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/on_neighbors.png"
+hash = "c9ab46e4c8def74b102478071b14a9c01d6f7fb9c05bb78f0b14a8ab55721eb2"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/on_noise.png"
+hash = "0c58afb6fd3a17e8c604d004381a0319eaf3c7221eeec08d79117c0aa930c677"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/on_stone.png"
+hash = "ae500e76cb9b2ee304b99c1d10e73e3d572efa9e945f90bd43e969ae73194a51"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/on_water.png"
+hash = "9b4f2eecf10658dee3e3a1cf9c2a00c486709c648bbadac212b7af9178c3f4f6"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/overlay.png"
+hash = "d36802829908558b835b606b2357c131ee4b48761dc54075ebd233f4feb4ee8b"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/research/field_notes/tab.png"
+hash = "980233127623551e61961116e3c48411e2ebfb70cf5168d9642b82c73e0efdd7"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_category/field_notes.json"
+hash = "809f3a147e8f33e8d00be55fddf81c962e6439be489cac514d30d14071f1d599"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_aechor_plant.json"
+hash = "63df93decac9a1e3c3b94b93d9b4c37c8c1a3913f105d97d11e42889c08241e1"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_aerbunny.json"
+hash = "ca4e4889950ea316606511eb732d41d24f83fc348117c64bddcc18c07c6c3667"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_alf_pixie.json"
+hash = "f4a62bb97cb1b3ec39a24adc9077d139529d821b9f57864734168ac6a0b5be41"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_amethyst.json"
+hash = "5eb52d2102307a83a44c6de4563a0acbeba705647d9d13669f8dd8ae8e3d8efe"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_axolotl.json"
+hash = "6dabfd938d2d304985a12f217ee2954d021b1101b3ab64f6df064215a9dff010"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_banshee.json"
+hash = "f51fcbe4ae231fa7549bae6fd49f28523d2b21427f7b70fcc58ca5c395fdc0cb"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_bat.json"
+hash = "17f6514af5b880bf091dc04c4739eb2a18bd687429d32f4997d47538d18951ad"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_bedrock.json"
+hash = "86f5719ccfbcf4582bb1d6fcb257dfb79f3fac4c2dd8579947945e85a1e4b416"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_bee.json"
+hash = "0c7f33b7c2668b84e980e5cbc81b564dd0385d5ed6e820640c1ca69dae20bbbc"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_blaze.json"
+hash = "1e6e5e9ff68a48356da332e15787afd26ddff879b72a9fc879c8994aba610d18"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_blaze_burner.json"
+hash = "855e21312c57e871cea1b67de931ddf8599fa8348db09817c900d1ff12db0621"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_cat.json"
+hash = "01f3ed55de87f3f1b06b4d450e5acee37ac7a30fbc17a9c44a8cf5d5531130e8"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_conductor.json"
+hash = "2f3a2f97ea565fd1a8a08ef5d09fd30418815517c88aa16759b1b665eb542948"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_copper_golem.json"
+hash = "5cf3d00cc2b25095888c3287d0f9e229cebe7c79748bb932682659f198f76ecb"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_crab.json"
+hash = "52aa620702c32574a06a87dedc5541d57842d7bf4161c9d1544d3632c7a963ad"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_creeper.json"
+hash = "0091d868a8c44b65d4e896340f552e64a11c7d41749457e1bc68e9b675f17159"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_deep_void.json"
+hash = "f3ef2b0d03caf2405c9dbe14b9f22186db26a68a1657c0ad850d2af5b484b3a4"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_dragon_egg.json"
+hash = "e1457f1fb117cda89f9f450d3712b933d67d4b3cf00a74f253597a6f568548b9"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_elven_portal.json"
+hash = "0827d0e40fd04e514294dcda95f558f335a1add79482a987cbbb203176a807bf"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_enderman.json"
+hash = "9d26061e8baf07876f139ecd33b0f4c36c24d66bdbc2ea80657d821625325815"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_ent.json"
+hash = "f26bc7e84b85667042eb6efc67e82852d938ec6f4fa077bda4e7ab8224161e8f"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_flying_cow.json"
+hash = "84f240f46f18433f4041c870353c0bb193a21d20c1521d22c243e8741941771b"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_frog.json"
+hash = "b75d2ee934374f63900c0f8501339f95a571f3d6985d490a24130cd98b11612d"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_golem.json"
+hash = "a3c6fc766656464bfd33b4bc020caf22a57f6250419ee6ac972ed26cf869672a"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_gravitite.json"
+hash = "45e9805bd9febdd0d55acc9a5101cad7204983d204d434748fd120190877c0bc"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_grindstone.json"
+hash = "d84f187d192a366e843daa580fa3411f7c42f1434130ed8243383141d4df2537"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_guardian.json"
+hash = "5faae6f2686bf6723470e06ee576a1e8ce8130263c38ff0039ad873efe8c55bc"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_iron_golem.json"
+hash = "2e57a79e4c0e698ba04717347efc9ce26d15aa55808e55938e61b0786eb852a8"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_lavendite.json"
+hash = "6fd4cd216a57f0b1a089302913ccea69b1e9f2223118178feb7c0fe58a28e24e"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_magma.json"
+hash = "9371a59a48bb65ddad70c3d82f56670d2a0f231e289113a39afacde9411291ba"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_magnetite.json"
+hash = "3880593c26f2db2d9a95c3baa09a3a44d1cb9cecbb572ed9cf7920c5249ae621"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_mana_pool.json"
+hash = "9115caeda7dcede0a00fb5b35cbd4893e9891a73bc0e96191ddd1f4b8609a464"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_mandrake.json"
+hash = "e86f0d107bd1efdbb3fc0b4c03adc7ca58299cab4b01d3c070f423da125d66d6"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_maniac.json"
+hash = "67a3977413b47fe8a3da2a861494a12b959354fea9b9339dedbe3e681207d918"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_many_eyes.json"
+hash = "a6b581e0dde7b3f2081da4aef36e73a95a7a27389baab5b0d661632dbd8f0f3d"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_masked_hunter.json"
+hash = "dc4acf6797920e467ce730e64deda47633880f914718097a45d3ee5bfea52a63"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_moa.json"
+hash = "8093fc800fe4a86813465fe304d609c5ca1b1b56bb8d1a4bc2e625a709a3614a"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_nether_portal.json"
+hash = "445cbb33d1eb0984c7378f6f69f2f3b298a9470b302f7d45ac2f48c291e695f6"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_owl.json"
+hash = "6f660a8b1d1a6669bf30be014e0c5bc1bdb712390faf1b8448e1773aa903e5b8"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_phantom.json"
+hash = "f01d4927d636ac15d13ef4a842a8c48c15dcd905617a6f4d3264ee835609c961"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_piglin.json"
+hash = "104576ff1e0da180951980c82b2ac52040abeaf992e1f683bd91a342c6a915e8"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_pillager.json"
+hash = "d696cff3dbcf5fb128b672c7fdcaf5d92763b322f4ee1807f61bc85b207ac501"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_potato.json"
+hash = "d77df818d5fed69b2c877e12c2e842bb14aaf3fd57e4a122c0e098fd4497a3fd"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_pure_daisy.json"
+hash = "05c34e9f2a22b96d7da083922bd54b5ff3e07f400ba42546030dafe1f65aba36"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_redstone_ore.json"
+hash = "a14ff4f42ec4966e3bbdf72974ec434bcfade7d20f87cbf5d1e43345bb547750"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_shattered.json"
+hash = "3320c9782923c4caa17fe1161741dc01d9a5b9c9470741a176379734ff966793"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_sheep.json"
+hash = "8e124b3bb0b637c1984358b794f4c3ff0a3445b77d4b52e188dbf93a233daaa8"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_shrieker.json"
+hash = "77113867cf540af8c96c84c6c0eb095c02f294300f6b4d91f8bc25d1af74a14e"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_shulker.json"
+hash = "2beb2920e3b39517aeae0b0054f3811efbe4210bde31dac7616a410fb59b392e"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_slime.json"
+hash = "434ac22b524175b4bff9a08889d1a7f9aced42a2e9afcbf4ac0eef816cb7d6a4"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_sniffer.json"
+hash = "b362faaf7ddf23cec3fa02d521c7ccd06996b05fd78d406e7e36f7c121f14ebb"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_soul_fire.json"
+hash = "8cbdcb0866aa5f79a54e4d6f3775e28a16125805813b7ba2c36c986725f4842f"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_spawner.json"
+hash = "581a4918c219e128dca49153ae422f43e0655001000367fc50dae561168873e0"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_spider.json"
+hash = "67fdfc9ca3dcc8603c103ac3b200d26421aed119c700ddc7b70148bda237e504"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_stalker.json"
+hash = "08817002e128c7a3b355650ac8a2c7e1dd2ac6cfaacc52e212416a2f8be96c03"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_strider.json"
+hash = "1a4d3fafeaa59157cb1ecfa3b13dd8dbf43b61353643dc586df46a0027fc157c"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_tadpole.json"
+hash = "01ee76516a15973dee69f063935195ba4aa217919c69b91b239b765f3dad91b7"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_warden.json"
+hash = "ab61fb729eac98b0dce873e26031651a77a3d9838bdc509862d2ac14e784a5cd"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_water_wheel.json"
+hash = "73a5042420ae68317ac8d1899f82eab6501b046b61330fe440006ddad2b87c1c"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_witch.json"
+hash = "4432544b4e773a35bc116d10cff7cf55267a77c512ab2c82e459479c3a6605e2"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_zephyr.json"
+hash = "3c76c7c1f2ded650ea558c422665655316e7ba6a62310052b234dbc73f2fd00e"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/f_zombie_villager.json"
+hash = "4ec907cee634370c59a9c4da4f5d2c60426764cfd99915eaa2240b7c407a2aac"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/m_above_clouds.json"
+hash = "a1b909c0d97814ed488cc4fbb19216f4ab2147bb2a1d0ff15a4dd55870a7fa3f"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/m_ghast.json"
+hash = "96414f138475f1e54e0886fe0b0d313e7194a9b39fb9d67d0c93e9aadf3d6493"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/m_lava.json"
+hash = "396d833fb88c49a0d292c9579c6e4835e9e7536a919e58b74e1db6106330b0bc"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/m_lightning.json"
+hash = "315b55ffffce3426cc0e8f315386e3499f27ea8754c389a23844d73a965e8bb7"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/m_long_fall.json"
+hash = "935d57317cf2b36bf05bf1839f206e3a5fcfcc264533ee4f7d1163f8ed9db7b6"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/m_rotten_flesh.json"
+hash = "5cd85086e5e883912f93930d0c74b14765e90e37ebe29c95610b86223209ff75"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/m_trade.json"
+hash = "3a8a29e321fc7b6c4ad10640518207c7c4eec40238d6b1e914b970ab6fa3f0af"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/m_village.json"
+hash = "c8818d64f1fc08a5bcffd810cb3c843896625bdbca4a8765219f3c653f768d89"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/m_void_kill.json"
+hash = "dae39f03367d325f827b22a6963a50363bea6c464cebd73590085b78866fdeab"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/on_changing.json"
+hash = "09d6b35baeb119e34efa0b2713fb5219f255dcbca1f5fcb2484d9d853b1d325e"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/on_doors.json"
+hash = "38d15d68cf4ad775b970458275c786109ca8b81cf41a358a7bb3fbb67450a71f"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/on_falling.json"
+hash = "b2f995881ee33766d646302ce069fc7b9d451d27dedf433014f40317428a35ab"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/on_flowers.json"
+hash = "4d37473c7fb0b3e59beb30431ec0792b67b51aa28aa2df6e1e1a03463c571fea"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/on_grudges.json"
+hash = "ba7956c7c879af6c56674340e1d7535d322eae399445cd1965c05ca778a6c526"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/on_listening.json"
+hash = "d4fa102cb6a396a5545b191922334ffbf3b3a31d4e0b346250b945e5980b077e"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/on_neighbors.json"
+hash = "c2a79eb809222b1784bd08e0144999670673e6d04e872410986ca7dc575e1e31"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/on_noise.json"
+hash = "56e897da9cd321fd0142af76bc9128187b72a733952e60d69def8a127fe82906"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/on_stone.json"
+hash = "d3c3e37a0a33e1f583969f6b2f50583c4e811a67b817e431902e6b75c689cebc"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/research_entry/on_water.json"
+hash = "5ae3e784d4552856d7f74a141524192a6463743326cbcad5340c6d3cc7a2f12e"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_aechor_plant.json"
+hash = "5903959af10cb5e8a351d0f9a5d586b1f1c834775fb09f4c7ae80fb88de3d8eb"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_aerbunny.json"
+hash = "6bfd203de39ee2aa15d20b1e013150ebaccabcfc70b310c055000b46f0a76c61"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_alf_pixie.json"
+hash = "5e4329c50a85ac8d005aef1bcef84e3c2ff57bbf442483f2a23971b546ecc2d7"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_axolotl.json"
+hash = "23459ce7bf283b0945243b13ab5a0d25252302a7357b614730a435f04b894d60"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_banshee.json"
+hash = "cd745ad171cf7f8c54d454f0b9892948b37c620e042126e64e273dae2a586733"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_blaze_burner.json"
+hash = "370090f966a6b840fcc5446123369d35a50a103b6d0c017395724dbbf1bca817"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_conductor.json"
+hash = "92dfa3e53cf15408f43b469014109c3e0c472e3684ca7c16fdadf2480eb101fe"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_copper_golem.json"
+hash = "667941d5dddccc3db4e267955e54e6c6393db0609df24bed6ba62ddb266850fa"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_crab.json"
+hash = "df9b7fb94eb19050fa18990d12fdb75b76a54e36d84ab75be38409db43c8c936"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_dragon_egg.json"
+hash = "8402841c3c3654541ef483685e1bfc788efd0b034262914472e3e197e4d1f4ae"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_enderman.json"
+hash = "45057dd385ba0937fafee3fccc6a4c19b04315849c560b275b82c293a6f26eda"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_ent.json"
+hash = "3b5351bcd644929710e22b201eb038c776637745d5ab4775d20b61b536910454"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_frog.json"
+hash = "7fa508a8402d69ac01ff90f7bb2799686bd635d650075f31881ab8f475dcb512"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_golem.json"
+hash = "04f6fd5c6609cf7f1ab06d8849952bdf3b265e79b57c6183dffaa0cba46a4947"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_grindstone.json"
+hash = "03218cf46e7c2630db1c41a75c27e398f7b17c8c67612f914efca74398dbd395"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_mandrake.json"
+hash = "2a2080be7a552a42f186bfeb2e54aebdd40c49522b7249f6c0044727eda80201"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_maniac.json"
+hash = "302bd3f7b95ebdd33d1ed473503677429f902a879b1d281019c297c55a3006c2"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_masked_hunter.json"
+hash = "788983c90ce1d83de8d36d42eaae08c862c4e7d987772d103932464d26774fe3"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_moa.json"
+hash = "c32abdf9442d6da4632c77cfc3702a2170d129027bbfd03c3ba3700496669fe6"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_owl.json"
+hash = "01972bb22ba9ba3a048c8601add3be5f9aed8fbf445c1cf140e482b1f604cdb8"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_phantom.json"
+hash = "bd85ce71e350d40b96f8dd18a9246f615cb693f72f3fe3f721fa97e051f57181"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_piglin.json"
+hash = "2b0a532b20a19362a6e76cb38ab53f6ea25b81fc37efd95e683fb3cf722e1cb1"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_shattered.json"
+hash = "ed035536d9d0480200f3a172976317d027d25c7b1b091171441716da2e58a949"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_shrieker.json"
+hash = "d3c789acf692e7870b03838a1aaa90ef1365a28ab2bcbcac959feb0c44d88ace"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_shulker.json"
+hash = "0e114e9e505c4d421d957bcc4202d1e20b112a349c486f1d6446e17a241f6b28"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_sniffer.json"
+hash = "f3145c21458ab49044066754ef58e2ac583414398b3d95410690b5b8f1cb602a"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_spawner.json"
+hash = "306de527bea00ca801bcda07d4e543486801b6d2b0c32ebffbd4a9987611e38b"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_stalker.json"
+hash = "c51c540fdad7fdc5f94daa3f4a4b3c9a84f821951204319da7d15bf83e03d92c"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_strider.json"
+hash = "4efd23e5a583d9ef8dfdaf108e540639b98a888d88aac1c68648718d3137edc8"
+
+[[files]]
+file = "kubejs/data/circles_cogs/thaumaturge/scan/f_zephyr.json"
+hash = "bd292a779f728277982dee6ae5276986c3e11171840a585ad0f27cc8c8294494"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/field_notes.js"
+hash = "a9c381c5cd532b4420b6a8f38340b744c42a8393b058266ed2be8909ac1a0be2"

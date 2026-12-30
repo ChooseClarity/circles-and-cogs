@@ -1142,11 +1142,11 @@ Sophie asked for AE2-style craft requests in Create's stock link system. Create:
 - Each group is a list of item ids, made by a script from a dump of the running game. New items show ungrouped until it runs again (`jei groups` in the project files).
 
 ## Research discoveries (0.3.83)
-- 42 of the 71 entries also ask for a discovery: 32 thaumometer scans and 10 deeds. They sit in `required_research` of the first stage, so
+- 42 of the 71 entries also ask for a discovery: 33 thaumometer scans and 9 deeds. They sit in `required_research` of the first stage, so
   finished entries stay finished and recipe gates are unchanged.
 - Scans: `data/circles_cogs/thaumaturge/scan/f_*.json`. Deeds: hidden advancements in `advancement/discovery/`, whose reward function calls
-  `cc_discovery` from `research_discoveries.js` (KubeJS isn't told about advancements without a display). The key names matter: the
-  Thaumonomicon draws a flask for `f_` and a map for `m_`, and takes the tooltip from `research.circles_cogs.<key>.title`.
+  `cc_discovery` from `research_discoveries.js` (KubeJS isn't told about advancements without a display). Each key is
+  also a page in Field Notes, so the Thaumonomicon shows that page's icon and title as the requirement.
 - At login, scans the player had already made count. So do earlier trades, eaten rotten flesh and Return to Sender.
 - Rule for a target: it must be reachable with what the entry already asks for. Never scan something its own research unlocks.
 - A thaumometer reaches about 3 blocks, so no target is something that only flies high.
@@ -1171,3 +1171,16 @@ Sophie asked for AE2-style craft requests in Create's stock link system. Create:
 - Thaumaturgic Bases and Thaumaturgic Wonders now ship the item models we had patched in, so ours are gone.
 - Ichorium has a block: it's packed and cut like the other metals.
 - Tested on the full pack server: hordes and raids, the Create link machines, recipe clashes, EMC, every item the pack names. Then the full game: a world, the quest page, the cooking pot, JEI, and shaders on.
+
+## Field Notes (0.3.86)
+- A second tab. Every discovery key (`f_` scan, `m_` deed) is also a hidden research entry with the same id, so the scan or deed itself writes
+  the page: an ink drawing and a note. 71 finds, 29 of which no research asks for; nothing announces those.
+- Finds must have no `parents`, or the scan can't unlock them. Keys that players already had fill in their pages by themselves.
+- Ten pages (`on_*`) compare three finds and appear once all three are known. Each teaches a recipe for something that had none:
+  overgrowth seed, bell, frogspawn, sculk catalyst, budding amethyst, heavy core, creeper head, heart of the sea, ominous bottle and end
+  portal frame. Their inputs are worth at least as much EMC as the result.
+- On Doors can't skip the stronghold: one of its three finds is a shulker.
+- The drawings are the game's own models, captured in the client and inked by a script. Text and picture are joined without `<PAGE>`: the
+  picture fills the first page, and `<PAGE>` there would leave an empty one.
+- Cut from 0.3.83: reaching level 30 for Memory You Can Hold. It was only waiting. A grindstone replaces it.
+- `field_notes.js` (recipes), the entries and the pictures are generated: "research discoveries/field notes" in the project files.

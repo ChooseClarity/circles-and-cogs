@@ -1,0 +1,27 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.on_doors.title",
+  "parents": [
+    "circles_cogs:f_nether_portal",
+    "circles_cogs:f_elven_portal",
+    "circles_cogs:f_shulker"
+  ],
+  "column": 8,
+  "row": -9,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/on_doors.png"
+  ],
+  "meta": [
+    "hidden",
+    "spiky"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.on_doors.stage_0",
+      "recipes": [
+        "circles_cogs:field_notes/on_doors"
+      ]
+    }
+  ],
+  "complexity": 1
+}

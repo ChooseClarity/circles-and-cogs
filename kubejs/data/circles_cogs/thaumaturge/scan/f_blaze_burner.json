@@ -1,0 +1,7 @@
+{
+  "key": "circles_cogs:f_blaze_burner",
+  "blocks": [
+    "create:blaze_burner",
+    "create:lit_blaze_burner"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.on_falling.title",
+  "parents": [
+    "circles_cogs:m_long_fall",
+    "circles_cogs:m_above_clouds",
+    "circles_cogs:f_gravitite"
+  ],
+  "column": -2,
+  "row": -9,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/on_falling.png"
+  ],
+  "meta": [
+    "hidden",
+    "spiky"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.on_falling.stage_0",
+      "recipes": [
+        "circles_cogs:field_notes/on_falling"
+      ]
+    }
+  ],
+  "complexity": 1
+}

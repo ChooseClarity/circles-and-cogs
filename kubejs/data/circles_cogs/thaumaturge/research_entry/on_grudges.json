@@ -1,0 +1,27 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.on_grudges.title",
+  "parents": [
+    "circles_cogs:f_pillager",
+    "circles_cogs:f_witch",
+    "circles_cogs:f_piglin"
+  ],
+  "column": 17,
+  "row": -6,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/on_grudges.png"
+  ],
+  "meta": [
+    "hidden",
+    "spiky"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.on_grudges.stage_0",
+      "recipes": [
+        "circles_cogs:field_notes/on_grudges"
+      ]
+    }
+  ],
+  "complexity": 1
+}

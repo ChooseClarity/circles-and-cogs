@@ -1,0 +1,19 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.f_dragon_egg.title",
+  "column": 11,
+  "row": -12,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/f_dragon_egg.png"
+  ],
+  "meta": [
+    "hidden",
+    "hex"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.f_dragon_egg.stage_0"
+    }
+  ],
+  "complexity": 1
+}

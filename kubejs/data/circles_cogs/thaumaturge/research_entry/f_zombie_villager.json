@@ -1,0 +1,19 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.f_zombie_villager.title",
+  "column": -11,
+  "row": 6,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/f_zombie_villager.png"
+  ],
+  "meta": [
+    "hidden",
+    "hex"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.f_zombie_villager.stage_0"
+    }
+  ],
+  "complexity": 1
+}

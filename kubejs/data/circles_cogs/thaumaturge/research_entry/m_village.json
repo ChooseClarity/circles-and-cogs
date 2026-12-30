@@ -1,0 +1,19 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.m_village.title",
+  "column": -2,
+  "row": -1,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/m_village.png"
+  ],
+  "meta": [
+    "hidden",
+    "round"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.m_village.stage_0"
+    }
+  ],
+  "complexity": 1
+}

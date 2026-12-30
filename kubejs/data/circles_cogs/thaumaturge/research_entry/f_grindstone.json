@@ -1,0 +1,19 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.f_grindstone.title",
+  "column": 4,
+  "row": 0,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/f_grindstone.png"
+  ],
+  "meta": [
+    "hidden",
+    "hex"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.f_grindstone.stage_0"
+    }
+  ],
+  "complexity": 1
+}

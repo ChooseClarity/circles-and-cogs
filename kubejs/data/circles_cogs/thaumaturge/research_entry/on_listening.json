@@ -1,0 +1,27 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.on_listening.title",
+  "parents": [
+    "circles_cogs:f_bat",
+    "circles_cogs:f_shrieker",
+    "circles_cogs:f_warden"
+  ],
+  "column": 17,
+  "row": 9,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/on_listening.png"
+  ],
+  "meta": [
+    "hidden",
+    "spiky"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.on_listening.stage_0",
+      "recipes": [
+        "circles_cogs:field_notes/on_listening"
+      ]
+    }
+  ],
+  "complexity": 1
+}

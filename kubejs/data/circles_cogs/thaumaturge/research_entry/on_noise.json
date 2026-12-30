@@ -1,0 +1,27 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.on_noise.title",
+  "parents": [
+    "circles_cogs:f_creeper",
+    "circles_cogs:m_lightning",
+    "circles_cogs:m_ghast"
+  ],
+  "column": 11,
+  "row": 1,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/on_noise.png"
+  ],
+  "meta": [
+    "hidden",
+    "spiky"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.on_noise.stage_0",
+      "recipes": [
+        "circles_cogs:field_notes/on_noise"
+      ]
+    }
+  ],
+  "complexity": 1
+}

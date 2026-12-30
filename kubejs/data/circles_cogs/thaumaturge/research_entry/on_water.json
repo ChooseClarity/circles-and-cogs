@@ -1,0 +1,27 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.on_water.title",
+  "parents": [
+    "circles_cogs:f_water_wheel",
+    "circles_cogs:f_guardian",
+    "circles_cogs:f_axolotl"
+  ],
+  "column": -1,
+  "row": 9,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/on_water.png"
+  ],
+  "meta": [
+    "hidden",
+    "spiky"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.on_water.stage_0",
+      "recipes": [
+        "circles_cogs:field_notes/on_water"
+      ]
+    }
+  ],
+  "complexity": 1
+}

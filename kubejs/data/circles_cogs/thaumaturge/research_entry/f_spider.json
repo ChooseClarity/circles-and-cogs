@@ -1,0 +1,19 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.f_spider.title",
+  "column": 13,
+  "row": 9,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/f_spider.png"
+  ],
+  "meta": [
+    "hidden",
+    "hex"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.f_spider.stage_0"
+    }
+  ],
+  "complexity": 1
+}

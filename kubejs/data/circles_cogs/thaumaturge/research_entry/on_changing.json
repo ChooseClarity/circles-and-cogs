@@ -1,0 +1,27 @@
+{
+  "category": "circles_cogs:field_notes",
+  "name": "research.circles_cogs.on_changing.title",
+  "parents": [
+    "circles_cogs:f_tadpole",
+    "circles_cogs:f_zombie_villager",
+    "circles_cogs:f_slime"
+  ],
+  "column": -9,
+  "row": 7,
+  "icons": [
+    "circles_cogs:textures/research/field_notes/icon/on_changing.png"
+  ],
+  "meta": [
+    "hidden",
+    "spiky"
+  ],
+  "stages": [
+    {
+      "text": "research.circles_cogs.on_changing.stage_0",
+      "recipes": [
+        "circles_cogs:field_notes/on_changing"
+      ]
+    }
+  ],
+  "complexity": 1
+}
