@@ -1235,13 +1235,16 @@ Known gaps: a flower in the world loses its pool when only the pool flies off. N
 - Hippogryphs can be tamed as early as horses, so the mod's own flight stamina is on, set to 60 seconds in the air, a little less when climbing, then 10 seconds on the ground (Sophie's numbers, 0.3.98). `circles_cogs_serpents` 1.1.0 keeps the stamina bar when the server briefly stops sending the hippogryph, which happens over land that is still generating; without it the bar refilled in mid-air. Amphitheres and dragons have no limit.
 - Tested on the full pack server: the dragonforge makes dragonsteel from a tame dragon's breath and from a Wyrmheart Brazier, and the brazier uses up its hearts' fuel. A big dragon standing right against the aperture doesn't breathe on it; one 12 or 16 blocks away does.
 
-## Title screen (0.3.90, compat mod 0.1.42)
+## Title screen (0.3.90, relit in 0.3.103, compat mod 0.1.44)
 - Package `title`, mixin in `titlemixin`, config `circles_cogs_title.mixins.json`. The pictures are rendered in Blender ahead of time and lie in one file, `kubejs/assets/circles_cogs/title/island.bin`:
-  a JSON header, then JPEGs. Layers (premultiplied, alpha stacked below the picture): `sky`, `gear1/2`, `land`, `train`, `s0` to `s4` the island at the five stops, `t` the turns between them (30 steps each), `signs`.
-  Opaque: `w` the rippling water, `c` the light a chosen sign adds. `i` is the moving part of a stop (48 steps, 4 seconds).
-- Drawn live between the layers: stars, clouds, the train on the viaduct, clock hands (the player's own time), smoke, fireflies, words, logo and splash. Layers slide a little with the pointer.
+  a JSON header, then JPEGs. Layers (premultiplied, alpha stacked below the picture): `sky`, `land`, `s0` to `s4` the island at the five stops, `t` the turns between them (30 steps each), `signs`, `e` the express on the viaduct (480 frames, with whatever stands before it already cut out).
+  Opaque: `w` the rippling water, `c` the light a chosen sign adds. `i` is a running machine at a stop, one box each, 12 frames a second. `k` and `m3` are what covers the clock hands (trees, roofs, passing sails), drawn over them.
+- Drawn live between the layers: stars, clouds, clock hands on every face in sight (the player's own time), smoke, fireflies, words, logo and splash. Layers slide a little with the pointer.
 - The signs hang on a spring: they come down with the title screen and go up when another menu opens. They always fit the height of the window; the scene behind them fills it.
-- Frames are decoded on side threads, at most 30 are kept, and everything is let go five seconds after a world is entered.
+- One low sun behind the left hills lights everything, with the sky and the scene's own lamps. No light near the camera.
+- Machines never jump: gears have the same texels in all four quarters, so their loop has no seam (60 frames, the matrix 48). Before the island turns they run on quickly to the picture the turn starts with.
+- The express runs right to left only, every 110 seconds.
+- Frames are decoded on side threads, at most 48 MB of them are kept, and everything is let go five seconds after a world is entered.
 - The signs are invisible buttons that carry out the game's own ones, so keyboard and narrator work. Square icon buttons from any mod go in one row under the signs.
   Left out on purpose: Realms, the Aether's menu picker, the version lines.
 - Without `island.bin` the game shows its own title screen. The scene stands behind the world list, options and loading screens too. The accessibility setting for the panorama's speed slows or stops the idle motion.
@@ -1249,8 +1252,8 @@ Known gaps: a flower in the world loses its pool when only the pool flies off. N
 - Splash lines: `kubejs/assets/minecraft/texts/splashes.txt`. Other mods still add their own.
 - `kubejs/assets/minecraft/font/default.json` adds the narrow space that newer Java versions put before AM and PM; the game drew a box for it.
 
-## Pause menu (0.3.90, compat mod 0.1.42)
-- Same package: `DialPauseScreen` and `Dial`. Its parts are in `kubejs/assets/circles_cogs/title/dial.bin`, packed like the title scene, seen from the front without perspective: rim, runes, star, small cog, seven plates and their light, 60 frames of the matrix.
+## Pause menu (0.3.90, matrix in 0.3.103, compat mod 0.1.44)
+- Same package: `DialPauseScreen` and `Dial`. Its parts are in `kubejs/assets/circles_cogs/title/dial.bin`, packed like the title scene, seen from the front without perspective: rim, runes, star, small cog, seven plates and their light, 240 frames of the matrix, one full turn, so it never starts over.
 - The dial hangs over the paused world. The star points at the chosen plate, the rim turns one tooth per plate, motes run from the matrix to it.
 - Plates carry out the game's own buttons, plus Quests. The square icon buttons of other mods sit under the dial. Feedback and bug report links are left out.
 - Without `dial.bin` the game shows its own pause menu.

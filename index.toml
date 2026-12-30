@@ -975,7 +975,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "18510a5caa15f75aff1c549a15b004a6f6e0bf99818f8b9937a72bb1adc829b6"
+hash = "b33f000c9f9084c6d1c90ac7ecac098fb293ea366326c13570ba620f80a5d40d"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -3291,8 +3291,8 @@ hash = "486e63bcd7f32c632a67dc903cd42fc7ceb51045d525a08cafe7d081b420661e"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.43.jar"
-hash = "782b217b16e04c88fb8a7d0437fdc772aa723582891b5a99e5ff1b047b68db33"
+file = "mods/circles_cogs_compat-0.1.44.jar"
+hash = "72dce940997624416ebb7aa6494f10e45f8848c87f9c28c17626701cd5f53ab5"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/research/field_notes/background.png"
@@ -4450,11 +4450,11 @@ metafile = true
 
 [[files]]
 file = "kubejs/assets/circles_cogs/title/dial.bin"
-hash = "17e84f29fcadab30cb7779b1036d45b1614b48ee8adc3e75e3afbb89465f8441"
+hash = "c4fa1b780da62620121559a5fb0ec144a081d7a389b5b0c6002bd890c53a58ac"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/title/island.bin"
-hash = "b0cd1452c11e7cdf9e10acbee86b0eaf2cf1b7b8f34ca2bff61a5f72c54053d2"
+hash = "a41ab943964201e3d66f6209bf21a628b7dc0fe8ad81039657cf5dd0a966bd1b"
 
 [[files]]
 file = "kubejs/assets/minecraft/font/default.json"
