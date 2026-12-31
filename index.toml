@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "89408178a49b600694be742d4bdc5cd02e9ab6a00b06d227c44b8b13ec1d265d"
+hash = "1f7fe37ce286745dbabecc24ad0ae7088467ebec909c0b1dc683f8f09dc72dbf"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4999,5 +4999,5 @@ file = "kubejs/server_scripts/circles_cogs/stands.js"
 hash = "fb396ea8ae80114d307d6ab06a421b482acb47e8907761204bec266b917d3205"
 
 [[files]]
-file = "mods/circles_cogs_fittings-1.2.0.jar"
-hash = "6026140c6a67a634d9d742e7522fe9280251fa7ad6fbb1e30bb3cdb1727e6a0d"
+file = "mods/circles_cogs_fittings-1.2.1.jar"
+hash = "c9c37494cba05a887fbabd6d250d79da1792b0efc6a87afd72390807f93de277"

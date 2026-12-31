@@ -1334,14 +1334,14 @@ Sophie couldn't make the manasteel hammer: the runic altar closed at the first r
 - Factory Controller (0.3.81) answers for packages at every block, which switched off our own unpacking at altars and kitchen machines. Ours is registered for the exact blocks again (`CreateLinkEvents.opens`).
 - Tested on the full pack server: all 153 altar recipes and 29 brews by hand in 8 and 6 orders, thrown items, and the hammer by hand and by package.
 
-## Machines for the pack's parts (0.3.144, circles_cogs_fittings 1.2.0)
+## Machines for the pack's parts (0.3.144, circles_cogs_fittings 1.2.1)
 
 The ten parts of "Custom components" used to exist only in recipes. From 0.3.100 they could be mounted on walls, all driven by one cog. That looked wrong: ingots, plates and circuits are ingredients, turning went around corners with nothing to carry it, and mixing kinds for range put clashing things side by side. Now eight parts go into a machine of their own, and only the cog and the gear are placed as themselves. Item ids, recipes and tiers of the parts are unchanged. Recipes of the machines and of biomass: `stands.js`.
 
 What drives a machine has to be seen arriving. Everything reaches 10 blocks. No mixing bonus.
 
 - **Shaft.** Arcane cog: on a shaft's end, spins vis into the air, up to the place's base (0.4 per second at 256 RPM). Glyphonograph (glyphed plate): every 2560 / RPM ticks a note, light and a redstone pulse; the side tunes it, the block below picks the instrument. Updraft Gyre (skyforged frame): jump boost and slow falling.
-- **Mana.** Elven Collector (elven circuitry): stands on an inventory, 20 mana per stack, holds 10,000. Mana-tempered gear: two gears touched one after the other pass turning 1:1 over a stream, 10 mana per second each, up to 10 blocks. Unlike Botania's mana motor it makes no turning of its own.
+- **Mana.** Elven Collector (elven circuitry): stands on an inventory, 20 mana per stack, holds 10,000. Mana-tempered gear: two gears touched one after the other pass turning 1:1 over a stream, 10 mana per second each, up to 10 blocks. The stream is a row of Botania's own spreader bursts (`client/Stream.java`), flying the way the turning goes, faster and closer together at higher speed. Unlike Botania's mana motor it makes no turning of its own.
 - **Pumped.** Sanguine Altar (sanguine ingot): 25 mB of blood per half heart. Growing Vat (vital gel): 2 mB of liquid biomass per plant, up to three plants every half second.
 - **Vis, drawn from the air in threads**, never the last tenth of what the place should have. Vis Flywheel (vis capacitor): fills while its shaft line turns, then drives the line at half speed for up to a minute. It follows at half speed so the real drive can always take over again. Hex Totem (hexwrought plate): 3 magic damage a second to monsters, 0.05 vis each. Void Cage (void-laced core): no natural monster spawns within 60 blocks, 0.02 vis a second; hordes, raids and spawners go on.
 - **Parts already on walls** (`Fitting`) keep working as before, always with the full reach. Breaking one gives the part back. New ones can't be mounted.
