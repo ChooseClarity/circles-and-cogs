@@ -13,7 +13,7 @@ A Minecraft 1.21.1 NeoForge modpack for two, with about 260 mods. Cogs are Creat
 ## What the pack adds
 
 - **Rewritten recipes.** Many things leave the crafting table for a machine or a ritual, often one from another mod. JEI shows the current recipe for everything.
-- **A quest book on one page.** About 1,200 quests in 27 areas, linked by what their recipes need. It opens as a live graph with search, filters and color groups. Each player has their own progress, even in a shared party.
+- **A quest book on one page.** About 1,200 quests in 27 areas, linked by what their recipes need. It opens as a live graph with search, filters and color groups, and a finished quest lights up in the corner of the screen with the quests it opened. Each player has their own progress, even in a shared party.
 - **Orders.** 37 quests that ask for goods in bulk, from cobblestone to the Grand Orders, which each run through six or more mods. There is no final quest.
 - **The Great Cog.** A new world starts at a huge, rusted cogwheel in a ring of eight standing stones, one for each branch of the pack. Every stone wants something. What you bring mends the wheel tooth by tooth, and once all eight are lit it turns for good and asks for more. Its axle drives shafts, and after six rounds there is a door in it, with the land behind it in plain sight. An older world gets one when a player builds it.
 - **The Order Window.** Sixteen customers from all over the pack come to a counter and order what your factory can already make, for as long as you play. They pay in their own goods, bring presents once they know you, and have things to tell you.

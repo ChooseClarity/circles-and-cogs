@@ -1382,3 +1382,12 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - `Infinite.java` is the only class that touches the Infinite Dimensions mod. Without that mod the door stays shut.
 - Models are generated (`wheel.py`, OBJ). The Ponder scene is built in code, and its texts are taken from there into the language file.
 - Streams Reflowing's notice in the chat is off (`config/streamsreflowing.properties`, `welcomeMessage`), because it covered the first sight of the world.
+
+## Finishing a quest (0.3.111, mods/circles_cogs_spark)
+
+- FTB's grey "Task completed!" and "Quest completed!" boxes are taken off the screen (`ToastAddEvent`). Its other boxes (rewards, errors, chapters) stay.
+- One quest: it sits in a cog in the top right corner. Every task turns the cog a notch and fills its ring. When the last one is done the cog takes the color of the quest's area, and light runs to the quests that can be started now: up to four with names, the rest as dots. A small gold diamond means a reward is waiting.
+- Four or more at once: one small map with every finished quest at about its place in the book, lit one after the other, with the name of the biggest.
+- It says nothing in words except quest names. Areas and colors come from `quest_graph.json`.
+- The game's own advancement boxes keep the corner, the scene hangs below them. It also shows over open screens, because quests often finish while crafting.
+- Client only. `/ftbquests change_progress` does not trigger it, only real progress does.
