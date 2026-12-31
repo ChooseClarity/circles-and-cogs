@@ -1410,3 +1410,15 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - The ring holds the last nine worlds or so, always with the one the player came from.
 - Names: `dimension.<mod>.<id>` in the language files; the mod adds the missing ones. Infinite dimensions only have numbers, so each gets a name made from its number, the same for every player.
 - Client only. Planets are kept per world or server in `circles_cogs_worlds/` in the game folder. No setting and no gameplay effect.
+
+## The night sky (0.3.115, mods/circles_cogs_sky)
+
+- Every quest a player has finished is a star in the Overworld's night sky, at its place in the quest map, in its area's color, big quests with rays. The moon stands in the middle of the map, so all of it is up around midnight.
+- One thin line per star, to the nearest finished quest it came from. The more stars, the fainter the lines.
+- Quests finished by day fall into place one after another once it is dark and the player can see the sky. After logging in, everything is already in its place.
+- Through a spyglass the star in the middle shows its quest's name.
+- Drawn after the world and only where nothing else was drawn, so it works the same with shader packs. Rain, blindness and water hide it. Client only.
+
+## Where a new world starts (0.3.115, mods/circles_cogs_wheel 1.1.1)
+
+- A new world never starts within 160 blocks of Thaumaturge's tainted land: a tainted sheep killed a new player there within a minute. If the game picks such a place, the start moves to the nearest clean land (up to 4,096 blocks). Worlds that were already played don't change.

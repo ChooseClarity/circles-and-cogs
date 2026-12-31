@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "954ce2472a3e16c8d22b4f86caab01e9e36dab84a672d0ed7eb0df9cdb7d8379"
+hash = "06a1bda88ce0479e199f12cb175cf00bde70af4b1ef35b737b4b60f0cd57485b"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4882,10 +4882,6 @@ file = "kubejs/assets/minecraft/textures/gui/sprites/world_list/join_highlighted
 hash = "fe787ec4ba6b76142e76f9fbf0f4fdd7639023a6079aa6bd6ba3efd2e10e08f9"
 
 [[files]]
-file = "mods/circles_cogs_wheel-1.1.0.jar"
-hash = "cc6990ab23452d26d30dee716e2ca06d7a6e51f20f821da84fa7318b22843a68"
-
-[[files]]
 file = "mods/circles_cogs_spark-1.0.0.jar"
 hash = "308cc2c7aa35a1f6c2062913ba94a6ed2ea6a1440bf83dadabdac1570442393d"
 
@@ -4908,3 +4904,11 @@ hash = "743072503cf178de222696be30478d402d3a5910889d44e3b62da9f0c93526e6"
 [[files]]
 file = "mods/circles_cogs_worlds-1.0.0.jar"
 hash = "ce71668421f86b867b148a5669a6110e5a4c3aab813b46ffcd511e7ee047b46f"
+
+[[files]]
+file = "mods/circles_cogs_sky-1.0.0.jar"
+hash = "db63f607028e45656616fb0bfaf3cfa1c0bd5c6324c30a5e67725bba12125ceb"
+
+[[files]]
+file = "mods/circles_cogs_wheel-1.1.1.jar"
+hash = "8039efb1432ca2a950cbebb3a0104230200201c5ed335c2cd17f8494b5c858ca"

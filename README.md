@@ -21,6 +21,7 @@ A Minecraft 1.21.1 NeoForge modpack for two, with about 260 mods. Cogs are Creat
 - **Mounted parts.** The ten parts made for the pack's recipes go on walls, where a Create shaft drives them. Each does its own job, and mixing kinds makes them reach further.
 - **Life rings.** When you die you see your lives as the rings of a tree: how long each one lasted, where you spent it and the quests you finished in it.
 - **A planet for every world.** Arriving in a dimension, you see the land around you as a small turning planet beside the worlds you already know. Infinite dimensions get names of their own.
+- **Your own night sky.** Every quest you finish becomes a star, and the quest map its constellations. A spyglass tells you their names.
 - **Hordes.** 17 milestone quests each bring a themed horde at the next sundown, and each horde has its own trophy. After the last of them, new hordes keep coming every few days, each put together at random: mixed armies, a named leader, a plan of attack and one to three twists. Leaders who get away come back. The day before each of these, its army makes camp somewhere near your base, and beating a keeper there takes one twist away.
 - **Research.** The Thaumonomicon has a Circles & Cogs tab with 71 entries. 42 of them ask you to scan something or do something in the world. Everything you find goes into Field Notes, a second tab with 71 drawings and notes, and ten more pages for anyone who compares them.
 - **Ponder scenes.** Over 800 of them, for rites, rituals, infusions and machines whose mods have none.
