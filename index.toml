@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "d712152ca861b02bea612dfae8249330231ef95f5e2a210a893ede3feecc0c6e"
+hash = "1051e6408ceaddbdc6852685cfdd4c8928855e36ef4184ef264660243f94916b"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4882,10 +4882,6 @@ file = "kubejs/assets/circles_cogs/title/island_night.bin"
 hash = "743072503cf178de222696be30478d402d3a5910889d44e3b62da9f0c93526e6"
 
 [[files]]
-file = "mods/circles_cogs_sky-1.0.0.jar"
-hash = "db63f607028e45656616fb0bfaf3cfa1c0bd5c6324c30a5e67725bba12125ceb"
-
-[[files]]
 file = "mods/circles_cogs_wheel-1.1.1.jar"
 hash = "8039efb1432ca2a950cbebb3a0104230200201c5ed335c2cd17f8494b5c858ca"
 
@@ -4992,3 +4988,7 @@ hash = "c1902c7ad82aff3d339b8dc8a5ca9878de9bbaaa02a5807e9775059ce2591b83"
 [[files]]
 file = "mods/circles_cogs_lives-1.0.1.jar"
 hash = "ce0998ddb1ffc4413c89203da5ad02a4fdf809d8e581a3cacca49359217dd1b2"
+
+[[files]]
+file = "mods/circles_cogs_sky-1.1.0.jar"
+hash = "ff0cce8dade7c348a0e4b21a742d5a05512379197f796dce81e9038b986022c0"

@@ -1425,12 +1425,15 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - The cloakroom's rooms are not a world and show nothing.
 - Client only. Planets are kept per world or server in `circles_cogs_worlds/` in the game folder. No setting and no gameplay effect.
 
-## The night sky (0.3.115, mods/circles_cogs_sky)
+## The night sky (0.3.115, mods/circles_cogs_sky; quiet since 0.3.136)
 
-- Every quest a player has finished is a star in the Overworld's night sky, at its place in the quest map, in its area's color, big quests with rays. The moon stands in the middle of the map, so all of it is up around midnight.
-- One thin line per star, to the nearest finished quest it came from. The more stars, the fainter the lines.
+- Every quest a player has finished is a star in the Overworld's night sky. Each area of the quest map is one constellation with the shape it has on the map, in its area's color.
+- The constellations sit where they keep the sky even at every hour of the night and every stage of progress, also for a player who only does magic or only machines. The places are worked out from the quests when a world is joined, so they can shift when quests are added.
+- To the naked eye the stars are small points without lines or glow.
+- Through a spyglass the view opens to 62 degrees, closes in to 38 on a constellation, shows its lines, rays and name, and darkens the other stars. The star in the middle shows its quest's name. A block in the way leaves the spyglass as it always was.
+- A star has one thin line, to the nearest finished quest of its own area that it came from.
 - Quests finished by day fall into place one after another once it is dark and the player can see the sky. After logging in, everything is already in its place.
-- Through a spyglass the star in the middle shows its quest's name.
+- Stars are behind the moon. The sky leans with the moon's path when a shader pack tilts it (Complementary Unbound does, by 40 degrees).
 - Drawn after the world and only where nothing else was drawn, so it works the same with shader packs. Rain, blindness and water hide it. Client only.
 
 ## Where a new world starts (0.3.115, mods/circles_cogs_wheel 1.1.1)
