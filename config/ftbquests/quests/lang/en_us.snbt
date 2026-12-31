@@ -3534,4 +3534,16 @@
 	quest.714FB53033E701FB.title: "&4&lNothing Left to Give"
 	quest.714FB53033E701FB.quest_subtitle: "Gray, cold, hungry and unlucky"
 	quest.714FB53033E701FB.quest_desc: ["Live without all six things at once."]
+	quest.3B13975C747B9A5A.title: "&d&lIt Has Your Eyes"
+	quest.3B13975C747B9A5A.quest_subtitle: "And your arms, all five of them"
+	quest.3B13975C747B9A5A.quest_desc: ["Bio-forges are animals. Give hormone secretion to two of them within four blocks of each other, and they have a young one that takes after both. Parents who crafted a lot have better young. Eggs in a decomposer sometimes give hormone secretion."]
+	quest.55BA678C5EA43432.title: "&d&lThey Grow Up So Fast"
+	quest.55BA678C5EA43432.quest_subtitle: "It was only this big"
+	quest.55BA678C5EA43432.quest_desc: ["Feed a young bio-forge until it's grown. Every arm makes it craft faster and a bigger belly makes it eat less. Teeth sometimes save an ingredient. With each eye it finds what it needs a block farther away, and picks it up."]
+	quest.774E53F79ECD2EB6.title: "&5&lAll Hands"
+	quest.774E53F79ECD2EB6.quest_subtitle: "It could shuffle eight decks at once"
+	quest.774E53F79ECD2EB6.quest_desc: ["Raise a bio-forge with eight arms."]
+	quest.550FF1D56921729B.title: "&5&lLine of Descent"
+	quest.550FF1D56921729B.quest_subtitle: "Somebody has been keeping a family tree"
+	quest.550FF1D56921729B.quest_desc: ["Raise a bio-forge of the tenth generation."]
 }

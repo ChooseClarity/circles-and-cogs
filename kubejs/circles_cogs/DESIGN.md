@@ -1522,3 +1522,13 @@ A blood altar (Neo Vitae's Ara Vitae) also takes other things than blood. This i
   - Heartbeat: three hearts less. / 10 essence every 2 s.
 - Two people can leave things with the same altar, and the effects of luck, shadow and heartbeat add up.
 - Saved in the overworld's `circles_cogs_pawn` data. Machines (fake players) can't deal. Quests: What You Can Spare, Paid in Full, Joint Account (optional), Nothing Left to Give (optional). Ponder scene on the altar.
+
+## Raising bio-forges (0.3.126, mods/circles_cogs_brood)
+A bio-forge is an animal with a body of its own, which it passes on. The body is the only readout: no numbers anywhere, on purpose.
+- Every bio-forge, also those built earlier, has its own colors. Built ones have three arms, a middling belly, one eye and no teeth, and work exactly as before: 40 ticks for a craft, the recipe's nutrients.
+- Arms (2 to 8): 120 ticks divided by arms for a craft. Belly (0 to 6): nutrients x (1.2 - 0.1 x belly). Teeth (0 to 4): 5% each that an ingredient isn't used up. These three count when it works by itself; the belly also counts in its screen. Eyes (0 to 6): picks up what its recipe needs from that many blocks away. Never items it doesn't need, and food only below half.
+- Young: right-click two grown ones, at most 4 blocks apart, with hormone secretion. After a hug a young one stands on free ground between them, and the parents rest for 10 minutes. Each part comes from one parent and is one better in 30% of cases, up to 70% if the parents did 128 crafts since their last young, and one worse in 12%. Colors mix, and now and then a new one turns up.
+- A young one can't work. It eats a nutrient every two seconds and is grown after ten fed minutes. Fed by hand or by hopper.
+- An empty hand takes what it made. Sneak clicks stay free for Carry On. A name tag names it.
+- As an item it keeps its body and looks like it (`self` component).
+- Automation stays the compat mod's (0.3.39); `WorkMixin` changes only its time, food and waste. The model is drawn in code (`Body`), arms are springs with a wish. Quests: It Has Your Eyes, They Grow Up So Fast, All Hands and Line of Descent (optional). Two Ponder scenes.
