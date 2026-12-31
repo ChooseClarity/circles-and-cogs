@@ -1,5 +1,5 @@
 {
- "comment": "Dragonsteel has no EMC, so it always takes a dragon. Ice and Fire's own price list (24576 EMC for 768 EMC of iron and blood) doesn't load in 2.2.4 because of a duplicate entry; this keeps the loop shut if they fix it. Piles are worth their two nuggets.",
+ "comment": "Dragonsteel has no EMC, so it always takes a dragon. Ice and Fire's own price list (24576 EMC for 768 EMC of iron and blood) doesn't load in 2.2.4 because of a duplicate entry; this keeps the loop shut if they fix it. Piles are worth their two nuggets. Dragon meal and dragonforge bricks are free too, since a mixer and a press make them for less.",
  "values": {
   "before": [
    {
@@ -26,6 +26,26 @@
     "type": "projecte:item",
     "id": "iceandfire:silver_pile",
     "emc_value": 113
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragon_meal",
+    "emc_value": "free"
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragonforge_fire_brick",
+    "emc_value": "free"
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragonforge_ice_brick",
+    "emc_value": "free"
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragonforge_lightning_brick",
+    "emc_value": "free"
    }
   ],
   "after": [
@@ -53,6 +73,26 @@
     "type": "projecte:item",
     "id": "iceandfire:silver_pile",
     "emc_value": 113
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragon_meal",
+    "emc_value": "free"
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragonforge_fire_brick",
+    "emc_value": "free"
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragonforge_ice_brick",
+    "emc_value": "free"
+   },
+   {
+    "type": "projecte:item",
+    "id": "iceandfire:dragonforge_lightning_brick",
+    "emc_value": "free"
    }
   ]
  }

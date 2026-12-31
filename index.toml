@@ -38,7 +38,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "cba2e3fe2aa4c4b7399616e524329fd20388bda970dddc5cb8086b172c9fe424"
+hash = "82d0f0b38ee38df3ac82951f7c306d5c64bfbe7e36a663edb6adcb40c77b902a"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "bd3409d82c1292fa1e1d55171613429e09752261995bc26d3f5f86d9490819d7"
+hash = "4680b1918af6419e5adca50b88f969453bbb31acd1113af1bfe06dc4311172da"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1264,7 +1264,7 @@ hash = "e76c9e69bc5f1ce7540e57640d05b7475b90772c2e0fe91ccd345a733a4ed532"
 
 [[files]]
 file = "kubejs/data/create/data_maps/item/superheated_blaze_burner_fuels.json"
-hash = "92223ce1176aba855693119043df02e12fede7b09d71024523ef1eef0a888e3a"
+hash = "28e98b5af488288fd02cca2b8d4db416caf527ee29aac34de5d29e125327bde5"
 
 [[files]]
 file = "kubejs/data/create_thaumaturgy/thaumaturge/research_entry/pressure_crucible.json"
@@ -4437,7 +4437,7 @@ hash = "60cd172f54271b4b370074c56a4be342753d9d57480c57dfbcdc9fd8345357cc"
 
 [[files]]
 file = "kubejs/data/projecte/pe_custom_conversions/zz_iceandfire_emc.json"
-hash = "43204d3c4125f711645aa00c8ac48ee9452d1f02b88583b54a6c50710d6ecf1d"
+hash = "763ecc5754550189688f8b4986cf7dac2c933493db427cf58923757f73bb4273"
 
 [[files]]
 file = "mods/iceandfire-ce.pw.toml"
@@ -4540,10 +4540,6 @@ hash = "def284399ffe5cc6b032afdf4aae0052c84269647cfd178d24cde208d5cef07e"
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/raid_camp_looks.js"
 hash = "9638705a301917419885e0ceb4e6353b992e8c8aaa99f0289cc0744d598b02be"
-
-[[files]]
-file = "mods/circles_cogs_serpents-1.1.0.jar"
-hash = "977bbd453ed6bb5bd7060698fb810ac30be667b83e0cef22d54c51a46e8f5d3e"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/arcane_cog.json"
@@ -4924,3 +4920,15 @@ hash = "4b016df708c590c8ed8e3a84fbd87d9f226fd0ee7327e0a25211aeb42b7bdb37"
 [[files]]
 file = "mods/circles_cogs_halts-1.0.0.jar"
 hash = "94a6dcae8526283ec7f11e28d637b9b08ff16b00b23c3b625b3fb95c28cea2f7"
+
+[[files]]
+file = "kubejs/data/dndesires/tags/block/fan_processing_catalysts/freezing.json"
+hash = "5c6a46ee0d482bee2baefa4e233eeea13023ca1447d693488f105cd246735863"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/crossmod_beasts.js"
+hash = "4ce5814dd78c2e731ddd3b44cd7a0e8b4c58eb000451a99cdf5276fd783fbab3"
+
+[[files]]
+file = "mods/circles_cogs_serpents-1.2.0.jar"
+hash = "a89b056a90eb4ebbc9ecf668f48c83d44caaf9ec86330e1c3a2268ee254230cd"

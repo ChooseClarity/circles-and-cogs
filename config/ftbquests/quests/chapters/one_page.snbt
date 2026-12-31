@@ -38145,7 +38145,8 @@
 			x: 55.900d
 			y: -7.600d
 			size: 1.6d
-			dependencies: ["1531885CF8C93F4A"]
+			dependencies: ["1531885CF8C93F4A", "5771878C469DC9A3"]
+			dep_line_visibility: {"5771878C469DC9A3": false}
 			shape: "rsquare"
 			tasks: [
 				{ type: "advancement", advancement: "iceandfire:iceandfire/dragon_forge_core", criterion: "", id: "1A7D5A9E53A4C676" }

@@ -25,7 +25,7 @@ A Minecraft 1.21.1 NeoForge modpack for two, with about 260 mods. Cogs are Creat
 - **Your own night sky.** Every quest you finish becomes a star, and the quest map its constellations. A spyglass tells you their names.
 - **Hordes.** 17 milestone quests each bring a themed horde at the next sundown, and each horde has its own trophy. After the last of them, new hordes keep coming every few days, each put together at random: mixed armies, a named leader, a plan of attack and one to three twists. Leaders who get away come back. The day before each of these, its army makes camp somewhere near your base, and beating a keeper there takes one twist away.
 - **Research.** The Thaumonomicon has a Circles & Cogs tab with 71 entries. 42 of them ask you to scan something or do something in the world. Everything you find goes into Field Notes, a second tab with 71 drawings and notes, and ten more pages for anyone who compares them.
-- **Ponder scenes.** Over 800 of them, for rites, rituals, infusions and machines whose mods have none.
+- **Ponder scenes.** Over 800 of them, for rites, rituals, infusions, dragonforges and machines whose mods have none.
 - **Its own title screen.** An island in a lake that turns to a different place for each menu entry.
 - **Its own mod,** `circles_cogs_compat`. It holds the quest graph, bundles that go up to netherite, and fixes that let mods work together, such as mechanical arms on blood altars.
 

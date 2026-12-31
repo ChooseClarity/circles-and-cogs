@@ -1450,3 +1450,14 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - Taking the board down returns it with the town's name. It can only go back up within 40 blocks of where the town was founded. Meanwhile the town takes nothing.
 - The sails turn faster in rain and storms, and the clock shows the game's time.
 - For testing: `/halts found north|east|south|west` and `/halts deliver`.
+
+## Beasts in the pack's machines (0.3.118, crossmod_beasts.js and circles_cogs_serpents 1.2.0)
+
+- The dragonforge aperture takes a skyforged frame in its empty middle, so the Dragonforge quest now also follows Skyforged Frame. That is the only gate; everything else is a second road or a use for a drop.
+- Create: dragonforge bricks in a heated press (three scale blocks for four bricks, five by hand), dragon meal in a mixer (two for the price of one). Neither has EMC, or they would make some from nothing.
+- An item drain turns a bottle of dragon blood into 1,000 mB of essentia vitae and gives the bottle back. Scales and bottles make blood in the forge, so a tame dragon can feed a blood altar.
+- Fire dragon blood superheats a blaze burner for 4,800 ticks. A fan through dragon ice freezes in bulk.
+- The elves trade Ice and Fire's pixie dust for Botania's. A distillery makes spectral dust from ectoplasm and foul fume (before, only spectres dropped it). The decomposer takes dragon flesh.
+- Joy of Painting, Unusual Furniture and Tiny Flowers got nothing: they are decoration, and their own recipes are fine.
+- Ponder: 13 scenes in `BeastScenes`, using the compat mod's `Stage`. They carry the compat mod's namespace, so its captions need no language file.
+- Two traps the scenes point out: a dragonforge with iron but no blood burns the iron to ash, and a bottle used on the exact middle click of a dead dragon costs the heart and the egg.

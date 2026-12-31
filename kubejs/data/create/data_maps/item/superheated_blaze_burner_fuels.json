@@ -2,6 +2,9 @@
   "values": {
     "kubejs:captive_star": {
       "burn_time": 72000
+    },
+    "iceandfire:fire_dragon_blood": {
+      "burn_time": 4800
     }
   }
 }
