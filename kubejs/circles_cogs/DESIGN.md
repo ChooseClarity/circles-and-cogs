@@ -1433,6 +1433,7 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - The land around the player (132 blocks square, every third block, real heights and colors) is folded round a ball and swings to the front of a brass ring, among the worlds already seen. The first visit takes seven seconds and the planet spreads from where the player stands. Later visits are shorter, and nothing shows within five minutes of leaving a world.
 - Jade's box is off while the worlds or the things a blood altar offers are up (a small Jade plugin, `Looking`, in both jars).
 - One thing at a time (0.3.125): the world comes first, then the advancement boxes that came with it, with the finished quest below them. Before, all three played at once, part of it over the loading screen.
+- Under a roof (0.3.147) each cell takes the floor nearest in height to the cell before it, from the middle outwards, so the ground stays in one piece. Falling lava and water are looked through, solid rock is a low wall, and no liquid stands above its shore. Floating islands are thin slabs over a ball of sky.
 - It waits for the land to load and for older boxes to go. Being hurt ends it early. Under boss bars it moves down.
 - The ring holds the last nine worlds or so, always with the one the player came from.
 - Names: `dimension.<mod>.<id>` in the language files; the mod adds the missing ones. Infinite dimensions only have numbers, so each gets a name made from its number, the same for every player.
@@ -1521,6 +1522,7 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - Every caught thread winds around the matrix in its aspect's color and plays the next note of a tune. A missed thread starts the tune over. At the end the cocoon closes on the pedestal and runs out over the floor.
 - A matrix that does nothing on a click now answers. Pale threads lead to the offerings that are missing, shown as ghosts, and red ones to what doesn't belong. It only knows recipes the player has the research for, and says nothing when several fit equally badly.
 - An infusion that runs out of essentia hangs the aspects it still needs from the matrix.
+- Look (0.3.147): the matrix rises, bobs and turns while it works, so everything of ours follows it (`Weave.follow` repeats its renderer's math). Threads are straight, square lengths of yarn, the aspect's own icon hangs on the end, and caught ones are square windings that turn with the cubes. Nothing round.
 - Threads are kept in memory only. After a restart an infusion goes on with none.
 
 ## Thaumaturge's effects with shaders (0.3.122, mods/circles_cogs_aura, client only)

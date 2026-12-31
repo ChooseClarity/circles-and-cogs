@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "22a5a470bd9978d11f49e5f79f91ea5e161d9ec60b92b2b79d1458c19be4668f"
+hash = "de5a86f1cd91306abcb988b7d54c3c0b3a8cbf24cdfe590b1374f734ec371b1e"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "d1949a845db0d5e06f514badd4a48d453a45c6efbedc6bac05de47d806d0a168"
+hash = "b8dc8f3a7c0257c4dedb0935c965e69924891c08c957cc6fe02b6ff0aad02184"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4903,10 +4903,6 @@ file = "mods/circles_cogs_serpents-1.2.0.jar"
 hash = "a89b056a90eb4ebbc9ecf668f48c83d44caaf9ec86330e1c3a2268ee254230cd"
 
 [[files]]
-file = "mods/circles_cogs_threads-1.0.0.jar"
-hash = "08aa6bc6bf3e3ff6bff9f6720c745b47db8ec4aaa7fc90c6b9e228b63853d189"
-
-[[files]]
 file = "mods/circles_cogs_halts-1.0.1.jar"
 hash = "1614aee757b76839e183ea8f657e77900201bead8e231f237eb5b217457d110f"
 
@@ -4953,10 +4949,6 @@ hash = "873dc6a4f4142862191257c0831223a127b3f35115d7ba6269342d88f0b58305"
 [[files]]
 file = "mods/circles_cogs_compat-0.1.50.jar"
 hash = "fab2beda84ce937fb9dffe3fa81ffff97c7bc7b2564463beebeb57a1321b9c14"
-
-[[files]]
-file = "mods/circles_cogs_worlds-1.0.3.jar"
-hash = "3f13f0fd44b64f01a26dcb5a1bfbdbee82bbe7268a94cd77dd5c54f9923cf26f"
 
 [[files]]
 file = "mods/circles_cogs_cloakroom-1.0.1.jar"
@@ -5050,3 +5042,11 @@ hash = "eae9d96864d1dc57b9301e22787da850ac1d12c5d861bc3c3d0867d1bef51436"
 file = "mods/create-riftborne.pw.toml"
 hash = "916c82993fa45cf2025f62b57c4e4d023b335ab40f786336ec7eccb9fd3b9a9e"
 metafile = true
+
+[[files]]
+file = "mods/circles_cogs_threads-1.1.0.jar"
+hash = "70505d483ed346e891a8e19aa327c63e82209d436a6f439928b069fa1da1a8e2"
+
+[[files]]
+file = "mods/circles_cogs_worlds-1.0.4.jar"
+hash = "0c840927fb95c00f4cda27dc1a1b58f45468f0b2c5dea8dd48e67242cd964cd5"

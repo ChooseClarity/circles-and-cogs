@@ -2985,7 +2985,7 @@
 	quest.1F93B7C64042B458.quest_desc: ["The largest orb needs the highest altar tier and a crystal cluster on the altar."]
 	quest.11217FD7BCFBF728.title: "&dMana Tablet"
 	quest.11217FD7BCFBF728.quest_subtitle: "Mana to go"
-	quest.11217FD7BCFBF728.quest_desc: ["A mana tablet carries mana for your tools and trinkets. Drop it in a pool to fill it."]
+	quest.11217FD7BCFBF728.quest_desc: ["A mana tablet carries mana for your tools and trinkets. A new pool drains it. Sneak and right-click the pool with the wand of the forest to turn the flow around, then drop the tablet in to fill it."]
 	quest.13028A789758D606.title: "&dBands of Mana and Aura"
 	quest.13028A789758D606.quest_subtitle: "Put a ring on it"
 	quest.13028A789758D606.quest_desc: ["The band of mana is a tablet you can wear. The band of aura makes its own mana slowly."]
