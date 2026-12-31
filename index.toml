@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "d2281494f736c4df7623ff0e22945ab002b87baf4c3bca1f76c7db21bf0de600"
+hash = "0fdb85b3765d7b6cf6b62ef96cc6a2e71ba3190fc4b8c28c6676b46efff92679"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"

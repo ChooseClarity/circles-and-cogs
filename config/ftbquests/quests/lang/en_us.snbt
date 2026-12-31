@@ -2624,7 +2624,7 @@
 	quest.49FA2AD0D7CB7041.quest_subtitle: "Special delivery"
 	quest.49FA2AD0D7CB7041.quest_desc: ["[\"\", {\"text\": \"Frogports throw \"}, {\"text\": \"packages\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Packages are cardboard boxes that hold a mix of items and carry an address.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2E081EA69AB97BAC\"}}, {\"text\": \" along a chain conveyor, so the \"}, {\"text\": \"steel\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Steel is iron and coal mixed in a superheated basin.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6BF850A721AEF147\"}}, {\"text\": \" can come from anywhere on it.\"}]"]
 	quest.4DB748DFEB8D8F19.quest_subtitle: "Well soaked"
-	quest.4DB748DFEB8D8F19.quest_desc: ["[\"\", {\"text\": \"A \"}, {\"text\": \"mana\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The endoflame is a generating flower, which means it makes mana.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7ACDE44D282168CF\"}}, {\"text\": \" diamond costs far more mana than an iron ingot does. A diluted pool can't hold enough for one.\"}]"]
+	quest.4DB748DFEB8D8F19.quest_desc: ["[\"\", {\"text\": \"A \"}, {\"text\": \"mana\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The endoflame is a generating flower, which means it makes mana.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7ACDE44D282168CF\"}}, {\"text\": \" diamond costs far more mana than an iron ingot does. It takes everything a diluted pool can hold.\"}]"]
 	quest.31D0DA3E9EE51093.quest_subtitle: "Handle with ceremony"
 	quest.31D0DA3E9EE51093.quest_desc: ["[\"\", {\"text\": \"The \"}, {\"text\": \"terrestrial plate\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" fuses three infused items into \"}, {\"text\": \"terrasteel\", \"color\": \"gold\", \"bold\": true}, {\"text\": \". It takes half a million \"}, {\"text\": \"mana\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"The endoflame is a generating flower, which means it makes mana.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7ACDE44D282168CF\"}}, {\"text\": \" in one go, faster than a few flowers can supply.\"}]"]
 	quest.4DEBF64E5AD0140C.quest_subtitle: "Heavy green metal"
@@ -3036,7 +3036,7 @@
 	quest.1E581E9AA41FF896.quest_desc: ["Gaia spirits are what the Guardian leaves behind, eight or more at a time. Alloyed with terrasteel, they go into almost everything past this point."]
 	quest.1E3EE27298DFEF33.title: "&dFlügel Tiara"
 	quest.1E3EE27298DFEF33.quest_subtitle: "Bird brain"
-	quest.1E3EE27298DFEF33.quest_desc: ["The tiara lets you fly on mana for about half a minute, and then rests. Gliding with it costs nothing."]
+	quest.1E3EE27298DFEF33.quest_desc: ["The tiara lets you fly on mana for a minute, and then rests. Gliding with it costs nothing."]
 	quest.1BF9AE861468CE13.title: "&dLife Aggregator"
 	quest.1BF9AE861468CE13.quest_subtitle: "Handle with care"
 	quest.1BF9AE861468CE13.quest_desc: ["The life aggregator picks up one monster spawner and puts it down somewhere else."]
