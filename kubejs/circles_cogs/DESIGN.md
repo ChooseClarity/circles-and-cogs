@@ -1397,10 +1397,15 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - The game's own advancement boxes keep the corner, the scene hangs below them. It also shows over open screens, because quests often finish while crafting.
 - Client only. `/ftbquests change_progress` does not trigger it, only real progress does.
 
+## A new player's first seconds (0.3.132)
+
+- Nothing in the hand and nothing in chat when a new world opens on the Great Cog: the Deep Void's wiki book is off (`Deep Void Config.toml`, GiveWikiBook), and the Ice and Fire and Nether Exotics tabs don't announce themselves (`kubejs/data/*/advancement`). Check this after adding or updating mods.
+
 ## Dying (0.3.112, mods/circles_cogs_lives)
 
 - The red screen is gone. The camera lets go of the body and circles the grave; beside it stands a slice through a trunk with one ring for every life, the newest under the bark.
 - A ring is as thick as the life was long (by square root). Clockwise from the split it shows where the player was (each dimension has its own tint) and, as lights in the area's color, every quest finished in that life. The split is where each life ended.
+- The camera starts on the side with the most room and looks from higher up where something is in the way. Coming back into a world while dead shows the rings as well.
 - Pointing at a ring names the life, its length and its end; pointing at a light names the quest.
 - Kept on the server with the player (`circles_cogs_lives` in the part that survives a death): the last 48 lives, up to 400 quests each. The life a player was in when this arrived counts from its real start, without its earlier quests.
 - If the server sends nothing, the game's own death screen comes up, only without the red.

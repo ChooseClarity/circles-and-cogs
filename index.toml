@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "08bb859711adc48ba06c254d731c550a8efd43f5c5b0a6ae80107d28aba25614"
+hash = "a35cb77515d4ba268c262bc19c7b0b3cbe90a5ce83192c83d0c6603770b5532d"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4870,10 +4870,6 @@ file = "kubejs/assets/minecraft/textures/gui/sprites/world_list/join_highlighted
 hash = "fe787ec4ba6b76142e76f9fbf0f4fdd7639023a6079aa6bd6ba3efd2e10e08f9"
 
 [[files]]
-file = "mods/circles_cogs_lives-1.0.0.jar"
-hash = "7b9585de37b1fc074f0f1a84dd4ab64efe1f2f23a5794d27dfbc164fc0d71268"
-
-[[files]]
 file = "kubejs/assets/circles_cogs/title/island_dawn.bin"
 hash = "dbda4d5fbbc1a921c85a679c04812e2e2451ff24b4c9cbd5e851c31d0e76b20d"
 
@@ -4980,3 +4976,19 @@ hash = "3f13f0fd44b64f01a26dcb5a1bfbdbee82bbe7268a94cd77dd5c54f9923cf26f"
 [[files]]
 file = "mods/circles_cogs_cloakroom-1.0.1.jar"
 hash = "0445f9dde7fc77f9aa7d81e07221571c71a87d8d2e859352b7be2b6942d9fe23"
+
+[[files]]
+file = "config/Deep Void Config.toml"
+hash = "cce89312807bd93d91736b1f6498419f22e2a701fa3f0054bc526e0b97ea633b"
+
+[[files]]
+file = "kubejs/data/iceandfire/advancement/iceandfire/root.json"
+hash = "02df5004764f5b67c5d53dcc5f7e1cb84788949f79328e3c74effc9c3d0a3a96"
+
+[[files]]
+file = "kubejs/data/netherexotics/advancement/netherexotics_adv.json"
+hash = "c1902c7ad82aff3d339b8dc8a5ca9878de9bbaaa02a5807e9775059ce2591b83"
+
+[[files]]
+file = "mods/circles_cogs_lives-1.0.1.jar"
+hash = "ce0998ddb1ffc4413c89203da5ad02a4fdf809d8e581a3cacca49359217dd1b2"
