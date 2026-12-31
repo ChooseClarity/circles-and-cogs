@@ -38,7 +38,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "864086d0ebcf4669eb8d2f9c8525032c790387c6e98420b46c4d19a2d0bf2121"
+hash = "9d7f32d8666cc61d6f9c0dd286d3e0324edb4139959997bb46015b0fe9564562"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "90840e2e757014bc85318373acbeefe22a2217319a8dd1750551f2e89a663678"
+hash = "c72aee3034153a02cd1b680160d2806e46a0264b7bc7756a4b186e1485e07ba2"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -156,7 +156,7 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "0fc40e4f4ffc7e25363b768032a690d6a9f9da40989af61ddc2318e78b70e77d"
+hash = "04d1e76f8557b9cfe5fe3db02539dd763d3a28ddf2de70d62d6cab355e6b2020"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim.png"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "7e66c1ddbaa90c91de60f20d246b9bc0e002e4e8e78b649f6c90dc35d4aade3c"
+hash = "262d449a2cd925ce1e5fb702ec68f841201018d1ef24b332e2958f70e26c0ba3"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4948,3 +4948,7 @@ hash = "97242f0277f66973b01fd8c8fa0a5d7b5169c9ab3ed681e575d991195305ae83"
 [[files]]
 file = "mods/circles_cogs_reel-1.0.0.jar"
 hash = "cf92537c9cfdaaacf6e672e1a6fddbe38b327683a9fc6eafe11aa6914c5f9a96"
+
+[[files]]
+file = "mods/circles_cogs_pawn-1.0.0.jar"
+hash = "0174e450b7a8a9b802c692c86deec7bb7432f745eccf3d6f5cde398c5d9ccd3b"

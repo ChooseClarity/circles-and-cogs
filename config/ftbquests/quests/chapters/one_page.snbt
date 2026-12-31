@@ -38578,5 +38578,67 @@
 				{ type: "xp_levels", xp_levels: 15, id: "5D291E1023F27984" }
 			]
 		}
+		{
+			id: "74D6A17813F2F347"
+			x: 23.45d
+			y: -34.471d
+			size: 1.6d
+			icon: { count: 1, id: "neovitae:ara_vitae" }
+			dependencies: ["0D5C673247AC09D0"]
+			shape: "hexagon"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_pawn:gave", criterion: "", id: "34AEE0B0F12D6D48" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 10, id: "573E3EBFBB8306EC" }
+			]
+		}
+		{
+			id: "1566B55C50232F49"
+			x: 24.263d
+			y: -32.644d
+			size: 1.25d
+			icon: { count: 1, id: "minecraft:campfire" }
+			dependencies: ["74D6A17813F2F347"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_pawn:back", criterion: "", id: "745C6574CE8B3061" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 8, id: "193E71B265701E42" }
+			]
+		}
+		{
+			id: "3EA21018DF72481C"
+			x: 24.45d
+			y: -36.203d
+			size: 1.25d
+			icon: { count: 1, id: "minecraft:candle" }
+			dependencies: ["74D6A17813F2F347"]
+			shape: "circle"
+			optional: true
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_pawn:joint", criterion: "", id: "113ED23ADFA0E771" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 10, id: "121EC32AF2AA9589" }
+			]
+		}
+		{
+			id: "714FB53033E701FB"
+			x: 25.407d
+			y: -38.024d
+			size: 1.5d
+			icon: { count: 1, id: "minecraft:wither_rose" }
+			dependencies: ["1566B55C50232F49"]
+			shape: "gear"
+			optional: true
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_pawn:all", criterion: "", id: "3BBA6B22A2247ACA" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 25, id: "5B3485B492FF852E" }
+			]
+		}
 	]
 }

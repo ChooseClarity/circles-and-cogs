@@ -3522,4 +3522,16 @@
 	quest.1A9B18C2C72526C0.title: "&d&lIt Takes Two"
 	quest.1A9B18C2C72526C0.quest_subtitle: "Mind the ribbons"
 	quest.1A9B18C2C72526C0.quest_desc: ["Dance a rite with somebody else. Run in opposite directions and your ribbons braid."]
+	quest.74D6A17813F2F347.title: "&c&lWhat You Can Spare"
+	quest.74D6A17813F2F347.quest_subtitle: "It doesn't only want blood"
+	quest.74D6A17813F2F347.quest_desc: ["Sneak and right-click the altar with an empty hand, and it shows six other things of yours it would take: your warmth, your shadow, even your colors. It lends 2,000 life essence for each. You live without that thing, and the altar makes use of it, until you pay the essence back."]
+	quest.1566B55C50232F49.title: "&c&lPaid in Full"
+	quest.1566B55C50232F49.quest_subtitle: "You missed it"
+	quest.1566B55C50232F49.quest_desc: ["Fill the altar back up and buy back something you gave it."]
+	quest.3EA21018DF72481C.title: "&c&lJoint Account"
+	quest.3EA21018DF72481C.quest_subtitle: "For richer, for poorer"
+	quest.3EA21018DF72481C.quest_desc: ["One altar can hold things from two people, and each of them makes it better. Leave something with the same altar as somebody else."]
+	quest.714FB53033E701FB.title: "&4&lNothing Left to Give"
+	quest.714FB53033E701FB.quest_subtitle: "Gray, cold, hungry and unlucky"
+	quest.714FB53033E701FB.quest_desc: ["Live without all six things at once."]
 }

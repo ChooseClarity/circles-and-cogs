@@ -1504,3 +1504,17 @@ frame and with a profile from ALEX (Unbound on, big Create base).
   did reproduce, and hid the glow of the infusion matrix, stabilizers and our loose threads. They now use the program for glowing eyes and
   keep their own blending.
 - Recheck after updates of Thaumaturge or Iris.
+
+## What the altar takes: pawned things (0.3.124, mods/circles_cogs_pawn)
+A blood altar (Neo Vitae's Ara Vitae) also takes other things than blood. This is a choice about how to live for a while, on purpose not another thing to catch in time (infusions and rites are that).
+- Sneak and use the altar with an empty hand: six things of yours stand around it. Look at one and use: it goes to the altar, which lends 2,000 life essence (as much as five hearts on a bare altar), never more with runes. Use it again to pay 2,000 back from the altar and have it again. No timers.
+- Each thing lies with one altar at most. If the altar goes, everything returns to its owners, free of charge. Death changes nothing.
+- What the owner lives with, and what the altar does with it:
+  - Colors: everything is gray except red. / Flowers (at most 30) and crops grow within 6 blocks.
+  - Warmth: freezes slowly, by day a little, at night more, in snow or water until it hurts. Block light 11, fire, sun in a hot biome, the Nether, leather armor and fire resistance help. / Crafts twice as fast.
+  - Appetite: food fills half. / Eats food that lands on it, 15 essence for each point of hunger. Belts and droppers work.
+  - Luck: 1 ore or kill in 4 drops nothing. / 1 craft in 8 comes out twice (never unstackable results).
+  - Shadow: no shadow, and monsters see you from twice as far. / Strikes the nearest monster within 6 blocks for 2 damage every 1.5 s, for its essence. No drops for the player.
+  - Heartbeat: three hearts less. / 10 essence every 2 s.
+- Two people can leave things with the same altar, and the effects of luck, shadow and heartbeat add up.
+- Saved in the overworld's `circles_cogs_pawn` data. Machines (fake players) can't deal. Quests: What You Can Spare, Paid in Full, Joint Account (optional), Nothing Left to Give (optional). Ponder scene on the altar.
