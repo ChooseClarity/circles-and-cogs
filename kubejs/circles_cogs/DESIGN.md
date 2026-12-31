@@ -1446,6 +1446,7 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - A full order puts up a building on the next free plot along the street behind the board: 14 kinds, first the freight shed, every third a cottage, after one of each more of the common ones. Wood, stone and roofs come from the biome. It builds only while loaded, about 15 seconds each.
 - A plot is only used if everything on it is natural land. Whatever a player built is never cleared, paved or built over. A plot that is too steep, wet or built on is skipped for good.
 - In return: 1.3 times the EMC of the order in up to three goods that the town's buildings make, loaded onto the train as room allows, plus a loot crate every fourth building. Nothing a town sends is ever something a town wants.
+- Quest credit goes to the founder, to the owners of trains that call there, and since 0.3.121 to everyone who has been within 64 blocks of the board.
 - One named villager per building, 14 at most, and one iron golem with the fourth building.
 - Taking the board down returns it with the town's name. It can only go back up within 40 blocks of where the town was founded. Meanwhile the town takes nothing.
 - The sails turn faster in rain and storms, and the clock shows the game's time.
@@ -1467,7 +1468,7 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - Sneak and right-click something on a belt or depot with empty hands, and the camera rides along as that item: under presses, over saws, through millstones, basins, funnels and chutes, off the end of a belt. It turns into whatever the item turns into. Sneak again to get off. Getting hurt or being moved ends it too.
 - It only watches. The factory runs exactly as it would, nothing gets faster or cheaper, and the player's body stays where it stood.
 - A ticket shows everything the item has been and how its time went: gold moving, blue in a machine, red waiting, purple falling. After the ride the route stays in the air for a minute, with a light wherever the item stood still, bigger the longer it stood. Lights at one spot stack up.
-- The server follows the stack by its own object on the belt. When a machine replaces it, the nearest stack that wasn't there a tick ago is taken for it. Basins, saws, millstones, crushing wheels and chutes hand their work back, so it waits up to a minute at them. Anything else that takes the item ends the ride there.
+- The server follows the stack by its own object on the belt. When a machine replaces it, the nearest stack that wasn't there a tick ago is taken for it. Only a machine turns it into something else; if somebody takes the item away, the ride ends (0.3.121). Basins, saws, millstones, crushing wheels and chutes hand their work back, so it waits up to a minute at them. Anything else that takes the item ends the ride there.
 - Rides end 110 blocks from the player.
 
 ## Loose threads: infusions you have a hand in (0.3.119, mods/circles_cogs_threads)

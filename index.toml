@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "70729662299479516b7868c5eb04ccf09582e581eb9c054e20096bad148b8f17"
+hash = "e386af8319ca6b4da9b5cf669869eb3bdf138a2bc7680ff1e5c9066bd793660c"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4918,10 +4918,6 @@ file = "kubejs/server_scripts/circles_cogs/towns.js"
 hash = "4b016df708c590c8ed8e3a84fbd87d9f226fd0ee7327e0a25211aeb42b7bdb37"
 
 [[files]]
-file = "mods/circles_cogs_halts-1.0.0.jar"
-hash = "94a6dcae8526283ec7f11e28d637b9b08ff16b00b23c3b625b3fb95c28cea2f7"
-
-[[files]]
 file = "kubejs/data/dndesires/tags/block/fan_processing_catalysts/freezing.json"
 hash = "5c6a46ee0d482bee2baefa4e233eeea13023ca1447d693488f105cd246735863"
 
@@ -4938,5 +4934,9 @@ file = "mods/circles_cogs_threads-1.0.0.jar"
 hash = "08aa6bc6bf3e3ff6bff9f6720c745b47db8ec4aaa7fc90c6b9e228b63853d189"
 
 [[files]]
-file = "mods/circles_cogs_ride-1.0.0.jar"
-hash = "9bc9ea192403e4c35e9f61d9aab89de258eb139e63db8c46a4849b5b984ffde6"
+file = "mods/circles_cogs_halts-1.0.1.jar"
+hash = "1614aee757b76839e183ea8f657e77900201bead8e231f237eb5b217457d110f"
+
+[[files]]
+file = "mods/circles_cogs_ride-1.0.1.jar"
+hash = "97242f0277f66973b01fd8c8fa0a5d7b5169c9ab3ed681e575d991195305ae83"
