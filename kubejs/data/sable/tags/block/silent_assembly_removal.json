@@ -70,6 +70,10 @@
       "required": false
     },
     {
+      "id": "create_riftborne:item_slipgate",
+      "required": false
+    },
+    {
       "id": "create_thaumaturgy:pressure_crucible",
       "required": false
     },

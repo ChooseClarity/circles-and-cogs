@@ -38,7 +38,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "6f8b5fb49f5a92d4b0520db0316b184dbdea8923c070396bf3612e0792bb78ae"
+hash = "88d55b18dfd5a0e6120597d37e63962fb1afc1d81323c166bc0aa5f1e8a9dd0b"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "02185d2bfec9e9f48707e058b7937ad2d1086b1b68526b6355d0b006924bd3fa"
+hash = "22a5a470bd9978d11f49e5f79f91ea5e161d9ec60b92b2b79d1458c19be4668f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -156,7 +156,7 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "d95dddc842f67af0210f95b036bba2d095cb933027fb81b90f28a3d86a9a4a2c"
+hash = "a4b3cfca399927cd0aa7e7df1edeb3b6131a01a4704b2991da3b84e22581437b"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim.png"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "1f7fe37ce286745dbabecc24ad0ae7088467ebec909c0b1dc683f8f09dc72dbf"
+hash = "d1949a845db0d5e06f514badd4a48d453a45c6efbedc6bac05de47d806d0a168"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1284,7 +1284,7 @@ hash = "19d3dbed43563b5782eb200fd20c142f3c2323cb76eb771cb643a7efb4870cb4"
 
 [[files]]
 file = "kubejs/data/thaumaturge/data_maps/item/base_aspects.json"
-hash = "9f765d97d5d5a92f75fd65ae6cb81ae21df2907aadf29f24ad77ef9100db425b"
+hash = "b1385b6a0e6e268e65f56570593e40b655a33dcba66ac88c10cc56515b52ef5e"
 
 [[files]]
 file = "kubejs/data/thaumaturgicconcilium/neoforge/biome_modifier/spawn_burned_witch.json"
@@ -1332,7 +1332,7 @@ hash = "4ccac9d424c719c11d029d726829102ed2d17e4f68589a60cb2d3d6bec02efdf"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/boss_drops.js"
-hash = "dad8598aa1c8d1da03077e1ad632b178e303a7a9e2888e944293e60ae2c0eec8"
+hash = "bbf66341d369e1c0f3032e8d0c7f70924284d8a456b8ad812f39914cd80af421"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/capstone_gates.js"
@@ -1388,7 +1388,7 @@ hash = "2a3b410d60d65232957c53864d605254c4331fd3062e8002c91b59c454895763"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/endgame_orders.js"
-hash = "3d88db04f3e1b64c5110880bb10f13fa06cb50bf8cdd6ecedffbf8a6f8540633"
+hash = "ac0ba6d978c15581921ee9b0ee6325a1bfaa7800a63f25d319baae0caef2f570"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/endgame_products.js"
@@ -1448,7 +1448,7 @@ hash = "990c1baab3a0c1f02494db43e5e5942d97803b9324eea7e38cc23c07dcb31f34"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/projecte.js"
-hash = "bb516446993672a08b6d0f9e60f55668e69957c6147f0799771d3de57725a322"
+hash = "b48c940b5da08624cdee496a4649f0a5eaf33707c01e4cacdf03b5f724dfe971"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/tier1_gates.js"
@@ -1468,7 +1468,7 @@ hash = "55cf6e1cca243f25b04f9c04ac191b3b771b7009f0292167ed986d127595b440"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/tier5_gates.js"
-hash = "8e37d58bf5f25c9a8c07b0522633338833b27bac9f9ba99db19b1e98b8e3e53f"
+hash = "c0182bdff4e5ab5020400984e56515053c54832fa43b40512bbe6c02116c8e5e"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/trophies.js"
@@ -1834,10 +1834,6 @@ metafile = true
 [[files]]
 file = "mods/circles_cogs_frame-1.5.0.jar"
 hash = "55b387c334d53ed04c9ef702cf8acf1c5aa6c689fc47bc639f563c24dabdac3b"
-
-[[files]]
-file = "mods/circles_cogs_jei_groups-1.0.2.jar"
-hash = "603f2d3ad91239b55cbcc52ea4a211d04fa30ee495b024ad6a364bbb59f73a1d"
 
 [[files]]
 file = "mods/cloth-config.pw.toml"
@@ -4418,7 +4414,7 @@ file = "kubejs/server_scripts/circles_cogs/field_notes.js"
 hash = "a9c381c5cd532b4420b6a8f38340b744c42a8393b058266ed2be8909ac1a0be2"
 [[files]]
 file = "kubejs/data/sable/tags/block/silent_assembly_removal.json"
-hash = "a310f3b62e49967dfe750fe64dcaaff676a802564ea4071ba89683729b81c087"
+hash = "1b1927059352767bf5c210c07442422be621edb05670b0ee2b5ee4c174bf7199"
 
 [[files]]
 file = "config/iceandfire/iaf-client.json"
@@ -4888,7 +4884,7 @@ hash = "ba4d82265a5372ffd282caed4851b48bc4909b1c4b1c7d9e7f15bbbfb8614a72"
 
 [[files]]
 file = "config/circles_cogs_keys.json"
-hash = "fed72f6e283eac48d948ae6f621f7fd5eef1656c0e2ee36870b2f32f0ccf1cf2"
+hash = "27d61cf5a341db11cd1358f998a5ed7e60628d7e0a6320475c56a338c08980fa"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/towns.js"
@@ -4944,7 +4940,7 @@ hash = "2d863abef288948a75e707f6fd97cf3768147e1d766272dc74b3453c2261860e"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/moonwright.js"
-hash = "033274fe7641dd350e54aee2374a3661ee231669dc236c5fd86f5fc96767ca65"
+hash = "d73573010a56844bab819d72207c1b97deae584fc8b3985b4b798ef0d8253319"
 
 [[files]]
 file = "mods/circles_cogs_moons-1.0.1.jar"
@@ -5001,3 +4997,56 @@ hash = "fb396ea8ae80114d307d6ab06a421b482acb47e8907761204bec266b917d3205"
 [[files]]
 file = "mods/circles_cogs_fittings-1.2.1.jar"
 hash = "c9c37494cba05a887fbabd6d250d79da1792b0efc6a87afd72390807f93de277"
+
+[[files]]
+file = "config/create_riftborne-server.toml"
+hash = "c01f803cf5f21f9415f84b23f3b5e618f5c01d46fa3ae2af9b1024f47f308dab"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/caged_anomaly.png"
+hash = "4b2c0a6f57dfd05bb870d240076d0292f7caa14a1488b70f8bdd28d5039f8402"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/nexus.png"
+hash = "f9a1425a09a30ba2848ee65ae22956a7346d2d838e8834ca7734617754bd461a"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/rift_engine.png"
+hash = "3553849f9b9d5d940a1c3f2c178440e6e3b07d6324590e579b2b02fe6edb4345"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/rift_heart.png"
+hash = "4808298545cc10942a4e10d6cebc0b4d56675ab6db00f1ccd0f07fae17d1d9f4"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/textures/quests/art/the_rift.png"
+hash = "e7ad09755a21d8b4bca70f8a7f99de86bb08b87efeadee499a9dcf9a6c10494b"
+
+[[files]]
+file = "kubejs/assets/create_riftborne/lang/en_us.json"
+hash = "9fba9975ca5723adc4e96c4d14ce8c380a31b01d99434506bd0b6d5ff8477568"
+
+[[files]]
+file = "kubejs/data/circles_cogs/advancement/quests/moon_anchor.json"
+hash = "8ed892744f986a96fe789b5ba56faf20e46d47daf3e40520eac737f21af7f029"
+
+[[files]]
+file = "kubejs/data/circles_cogs/tags/block/carries_links.json"
+hash = "b8a543e1ec721202b86e5f75a1b891412f5094c2b8f17bc3b905fd119a6faf9d"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/riftborne.js"
+hash = "a498290a6dfa6635258bda4f8702bbe73e6dc7bc9cbef8b9193c13ecbf0b077a"
+
+[[files]]
+file = "kubejs/startup_scripts/circles_cogs/riftborne.js"
+hash = "dd4935286f40b22ab2e2dcece1dad0447bdc1e1aae1dafd598f3a8812a9c0ddb"
+
+[[files]]
+file = "mods/circles_cogs_jei_groups-1.0.3.jar"
+hash = "eae9d96864d1dc57b9301e22787da850ac1d12c5d861bc3c3d0867d1bef51436"
+
+[[files]]
+file = "mods/create-riftborne.pw.toml"
+hash = "916c82993fa45cf2025f62b57c4e4d023b335ab40f786336ec7eccb9fd3b9a9e"
+metafile = true

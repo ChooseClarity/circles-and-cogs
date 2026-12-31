@@ -3,6 +3,6 @@ ServerEvents.recipes(event => {
   event.custom({"type": "create:mechanical_crafting", "accept_mirrored": true, "category": "misc",
     "pattern": [" DSD ", "DLGLD", "SGCGS", "DLGLD", "BBBBB"],
     "key": {"C": {"item": "kubejs:captive_star"}, "S": {"item": "kubejs:bottled_sky"}, "L": {"item": "kubejs:living_solder"}, "D": {"item": "kubejs:dawnglass"},
-      "G": {"item": "minecraft:amethyst_block"}, "B": {"item": "create:brass_casing"}},
+      "G": {"item": "create_riftborne:gravity_field"}, "B": {"item": "create:brass_casing"}},
     "result": {"id": "circles_cogs_moons:moonwright", "count": 1}}).id("circles_cogs:moonwright")
 })

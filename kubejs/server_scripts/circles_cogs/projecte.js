@@ -161,7 +161,7 @@ ServerEvents.recipes(event => {
 
   // projecte:watch_of_flowing_time: forged by Create mechanical crafters
   event.remove({ id: 'projecte:watch_of_flowing_time' })
-  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": true, "category": "misc", "key": {"D": {"item": "projecte:dark_matter"}, "S": {"item": "kubejs:skyforged_frame"}, "V": {"item": "the_deep_void:void_matter"}, "C": {"item": "thaumaturgicwonders:timewinder"}}, "pattern": ["DSD", "VCV", "DSD"], "result": {"count": 1, "id": "projecte:watch_of_flowing_time"}}).id("circles_cogs:projecte/watch_of_flowing_time")
+  event.custom({"type": "create:mechanical_crafting", "accept_mirrored": true, "category": "misc", "key": {"D": {"item": "projecte:dark_matter"}, "S": {"item": "kubejs:skyforged_frame"}, "V": {"item": "create_riftborne:stasis_field"}, "C": {"item": "thaumaturgicwonders:timewinder"}}, "pattern": ["DSD", "VCV", "DSD"], "result": {"count": 1, "id": "projecte:watch_of_flowing_time"}}).id("circles_cogs:projecte/watch_of_flowing_time")
 
   // projecte:condenser_mk1: forged by Create mechanical crafters
   event.remove({ id: 'projecte:condenser_mk1' })
@@ -261,7 +261,7 @@ ServerEvents.recipes(event => {
 
   // projecte:void_ring: infused on a Thaumaturge infusion altar
   event.remove({ id: 'projecte:void_ring' })
-  event.custom({"type": "thaumaturge:infusion", "aspects": [{"amount": 48, "aspect": "thaumaturge:vacuos"}, {"amount": 32, "aspect": "thaumaturge:alienis"}, {"amount": 32, "aspect": "thaumaturge:permutatio"}], "catalyst": {"item": "projecte:black_hole_band"}, "components": [{"item": "projecte:gem_of_eternal_density"}, {"item": "projecte:red_matter"}, {"item": "projecte:red_matter"}, {"item": "thaumaturge:voidseer_charm"}, {"item": "the_deep_void:void_pendant"}], "instability": 7, "research": {"entry": "circles_cogs:artifacts"}, "result": {"count": 1, "id": "projecte:void_ring"}}).id("circles_cogs:projecte/void_ring")
+  event.custom({"type": "thaumaturge:infusion", "aspects": [{"amount": 48, "aspect": "thaumaturge:vacuos"}, {"amount": 32, "aspect": "thaumaturge:alienis"}, {"amount": 32, "aspect": "thaumaturge:permutatio"}], "catalyst": {"item": "projecte:black_hole_band"}, "components": [{"item": "projecte:gem_of_eternal_density"}, {"item": "projecte:red_matter"}, {"item": "projecte:red_matter"}, {"item": "thaumaturge:voidseer_charm"}, {"item": "the_deep_void:void_pendant"}, {"item": "create_riftborne:rift_heart"}], "instability": 7, "research": {"entry": "circles_cogs:artifacts"}, "result": {"count": 1, "id": "projecte:void_ring"}}).id("circles_cogs:projecte/void_ring")
 
   // projecte:arcana_ring: infused on a Thaumaturge infusion altar
   event.remove({ id: 'projecte:arcana_ring' })

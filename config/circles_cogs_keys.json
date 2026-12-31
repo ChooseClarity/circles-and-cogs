@@ -38,7 +38,10 @@
 {"key": "tfmg.keyinfo.transmission_shift_up", "from": ["key.keyboard.v"], "to": "key.keyboard.unknown"},
 {"key": "tfmg.keyinfo.transmission_shift_down", "from": ["key.keyboard.c"], "to": "key.keyboard.unknown"},
 {"key": "tfmg.keyinfo.custom_button", "from": ["key.keyboard.b"], "to": "key.keyboard.unknown"},
-{"key": "tfmg.keyinfo.engine_start", "from": ["key.keyboard.i"], "to": "key.keyboard.unknown"}
+{"key": "tfmg.keyinfo.engine_start", "from": ["key.keyboard.i"], "to": "key.keyboard.unknown"},
+{"key": "key.create_riftborne.call_skitter", "from": ["key.keyboard.r"], "to": "ALT key.keyboard.x"},
+{"key": "key.create_riftborne.skitter_hookup", "from": ["key.keyboard.g"], "to": "key.keyboard.z"},
+{"key": "key.create_riftborne.detach_tether", "from": ["key.keyboard.left.alt"], "to": "key.keyboard.z"}
 ],"when":{
 "key.forward": "walk",
 "key.back": "walk",
@@ -117,5 +120,8 @@
 "key.createfactorycontroller.place_component": "screen:factory controller, part in hand",
 "key.thaumaturge.toggle_hover": "wear:harness",
 "key.estrogen.dash": "drink:estrogen",
-"key.witchery.dismount": "ride:broom"
+"key.witchery.dismount": "ride:broom",
+"key.create_riftborne.skitter_hookup": "ride:skitter",
+"key.create_riftborne.dock_skitter": "ride:skitter",
+"key.create_riftborne.detach_tether": "fly:tether winch"
 }}

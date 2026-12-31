@@ -1,0 +1,13 @@
+{
+ "criteria": {
+  "placed": {
+   "trigger": "minecraft:placed_block",
+   "conditions": {
+    "location": [
+     { "condition": "minecraft:block_state_property", "block": "create_riftborne:rift_anchor" },
+     { "condition": "minecraft:location_check", "predicate": { "dimension": "circles_cogs_moons:moons" } }
+    ]
+   }
+  }
+ }
+}

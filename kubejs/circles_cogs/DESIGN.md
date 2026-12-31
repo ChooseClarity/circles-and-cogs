@@ -1599,3 +1599,18 @@ Sawmill fills the creative tabs whenever somebody joins, to sort its recipes. To
   `half`, about 14% more frames by calculation. Sophie could hardly tell them apart, so `half` is the default from `circles_cogs_frame` 1.5.0.
 - Casting depots went from 1.0% to 0.04%, Estrogen's and KubeJS's idle layers from 1.6% to 0.06%.
 - The backpack fix of 1.2.0 missed the main caller, the model's override list. `BackpackModelInfoMixin` covers it.
+
+## Create Riftborne (0.3.146)
+- Sits in the void tier. Noctite, the coils, the drives and the field blocks open after the End. The Rift Heart is an infusion around a Void-Laced Core, so the Rift Engine, the Skitter and the Nexus come after it.
+- `riftborne.js`: every machine takes one part of another mod that already does the same job (levitite hovers, gravitite falls sideways, amber holds still, a daffomill pushes, a mirror sends items, a waystone marks a place).
+  Resonance coils leave the press as `kubejs:quiet_coil` and are charged in the energiser.
+- The other way round: the Moonwright needs gravity fields, the transfinite altar and Mirror Gates need spatial lenses, the Watch of Flowing Time needs stasis fields, the Void Ring needs a Rift Heart, and void paper is pressed in stabilized phase fluid.
+  Nothing on the way to the Void-Laced Core may ever need a Riftborne part, or the order closes into a circle.
+- Nexus: the mod's own seven conversions overlap ProjectE and are gone. Ours make second copies of boss drops.
+- `config/create_riftborne-server.toml` holds only the block each dimension asks for; the game fills in the rest. `minecraft:barrier` closes a dimension to ships (Cloakroom, blood dungeon, dreams, mirrors, bedrock).
+  An anchor has to be placed by hand first, so no dimension opens early.
+- Item Slipgates duplicated their item when a ship started moving (`silent_assembly_removal.json`). New Age wires broke when their ship started moving; `kubejs/data/circles_cogs/tags/block/carries_links.json` adds the connector to the
+  blocks whose saved positions move along, and the wires then also survive jumps.
+- No EMC on purpose: noctite and everything after it has to be mined and made. Aspects are fixed for raw materials only.
+- Quests: area Phase Space, 18 quests, made by `riftborne/quests.py` in the project files.
+- Keys: calling the Skitter is Alt+X, unloading it Z, leaving the tether winch Z. Its own Left Alt would have let go of the winch on every Alt key.
