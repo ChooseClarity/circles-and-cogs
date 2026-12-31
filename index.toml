@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "9ac0ef4528c95d0185bab49e6eb25df38a8b2aed20321bbcacb765c3a18a7645"
+hash = "9bcb5318d5c60cc0daf7015ec0c8738294da2c998bdbb70879a5a6d9126d4556"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "5332ad65f379de412cf6553cfb428827749265b4b0b6622c34f52abfda99e091"
+hash = "c2834641b84c6e3fbed52b3cfde30bea62f0e91734486f51bda1f1bbe29de905"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4995,5 +4995,5 @@ file = "mods/circles_cogs_sky-1.1.0.jar"
 hash = "ff0cce8dade7c348a0e4b21a742d5a05512379197f796dce81e9038b986022c0"
 
 [[files]]
-file = "mods/circles_cogs_brood-1.1.0.jar"
-hash = "44ad613472d933ca6b02c3ddcf460f53405de5e26585c114e3320260578be89e"
+file = "mods/circles_cogs_brood-1.2.0.jar"
+hash = "1422c98fba0d1c7067e5bfe4f172b8d67af194f999eaa11f17fed0625f3a38a6"
