@@ -1272,6 +1272,7 @@ Known gaps: a flower in the world loses its pool when only the pool flies off. N
 - Changes apply at once. Language, resource packs and anything that reloads textures or the screen mode wait until the options are closed.
 - Two keys clash when key, modifier and context are the same; the contexts come from the key layout (see "Keys"). The game also counts Ctrl + click against a plain click; we don't.
 - Fullscreen Mode (0.3.139, compat mod 0.1.49) comes from Cubes Without Borders: Off, Exclusive, Borderless, Windowed. F11 goes to the last one used, borderless at first. It takes effect once the arrows have rested for 0.9 s, so the screen doesn't switch for every mode on the way. The search also finds a choice by its values.
+- On Windows the mod's Borderless covers the screen exactly, and on Sophie's NVIDIA card that behaved like exclusive fullscreen. Its Windowed is a pixel or two larger and works. `ScreenMode` (0.3.140, compat mod 0.1.50) gives Borderless that placement on Windows and shows the two as one choice. `-Dcircles_cogs.borderless=true` does the same on Linux, for tests.
 - Each player's mode is in `config/cwb.json`, which the pack doesn't ship. The mod's author asks not to have it modified with AI, so our side only talks to its Sodium setting.
 - No explaining texts, also none of Sodium's on hover. Only a clashing key names the others that use it.
 - The size follows the window, not the GUI scale.

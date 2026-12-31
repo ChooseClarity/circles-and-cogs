@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "284a9c03098ae1152ea5bfac06112bcdce7b256115e3b7d6ef6a9c9de66256fc"
+hash = "5332ad65f379de412cf6553cfb428827749265b4b0b6622c34f52abfda99e091"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4963,8 +4963,8 @@ file = "kubejs/server_scripts/circles_cogs/cloakroom.js"
 hash = "873dc6a4f4142862191257c0831223a127b3f35115d7ba6269342d88f0b58305"
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.49.jar"
-hash = "35b2dec107c47f545271c2c76f37fa36aace7b05b1a6f321fac5f4168f0f9844"
+file = "mods/circles_cogs_compat-0.1.50.jar"
+hash = "fab2beda84ce937fb9dffe3fa81ffff97c7bc7b2564463beebeb57a1321b9c14"
 
 [[files]]
 file = "mods/circles_cogs_worlds-1.0.3.jar"
