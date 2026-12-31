@@ -1402,3 +1402,11 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - Pointing at a ring names the life, its length and its end; pointing at a light names the quest.
 - Kept on the server with the player (`circles_cogs_lives` in the part that survives a death): the last 48 lives, up to 400 quests each. The life a player was in when this arrived counts from its real start, without its earlier quests.
 - If the server sends nothing, the game's own death screen comes up, only without the red.
+
+## Arriving in a dimension (0.3.114, mods/circles_cogs_worlds)
+
+- The land around the player (132 blocks square, every third block, real heights and colors) is folded round a ball and swings to the front of a brass ring, among the worlds already seen. The first visit takes seven seconds and the planet spreads from where the player stands. Later visits are shorter, and nothing shows within five minutes of leaving a world.
+- It waits for the land to load and for the game's own boxes to go. Being hurt ends it early. Under boss bars it moves down.
+- The ring holds the last nine worlds or so, always with the one the player came from.
+- Names: `dimension.<mod>.<id>` in the language files; the mod adds the missing ones. Infinite dimensions only have numbers, so each gets a name made from its number, the same for every player.
+- Client only. Planets are kept per world or server in `circles_cogs_worlds/` in the game folder. No setting and no gameplay effect.
