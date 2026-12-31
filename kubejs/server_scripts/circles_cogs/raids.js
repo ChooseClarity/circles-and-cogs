@@ -251,10 +251,8 @@ function ccRaidTarget(raid, fighters) {
   return { x: at[0], z: at[1], group: group }
 }
 
-// solid, dry ground about this far from the target, closer if the game only moves what is nearer (short view or simulation distance)
+// solid, dry ground about this far from the target
 function ccRaidGround(level, target, angle, distance) {
-  let list = level.server.playerList
-  distance = Math.min(distance, Math.max(24, Math.min(list.viewDistance, list.simulationDistance) * 16 - 12))
   for (let i = 0; i < 40; i++) {
     let a = angle + (Math.random() - 0.5) * (0.3 + i * 0.15), d = Math.max(20, distance - i)
     let x = Math.floor(target.x + Math.cos(a) * d), z = Math.floor(target.z + Math.sin(a) * d)

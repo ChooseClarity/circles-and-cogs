@@ -205,7 +205,7 @@ Gear moves the level one down or up to two up from the usual one. It is the bett
 
 Players within 96 blocks share one horde, 60% bigger per extra player. A new wave waits while more than 60 horde mobs are up. Quests need these kinds, so keep them in: horde zombie (15 in horde 1), elite and demolition zombie, brainy zombie, cultist knight, shattered, rotten corpse, gravekeeper, taint crawler.
 
-Hordes start about 70 blocks out, raids 50 to 64, but never farther than the game moves mobs: with a short view or simulation distance they start nearer (52 blocks at 4 chunks), or they would stand frozen where they appeared.
+Hordes start about 70 blocks out, raids 50 to 64, whatever the view distance (Sophie, 2026-12-31). Mobs only move inside the simulation distance, so a test game needs at least 6 chunks of both, or they stand frozen.
 
 Horde zombies break blocks at every level, only where a wall is in their way and mobs may grief: level I wooden doors, dirt, glass and the like, higher levels harder ones (blockBreakingTier in undeadnights_difficulty_config.json). A cobblestone wall holds the first horde, its wooden door does not. Played with a bot in full iron on Normal (0.3.133): from a doorway the first horde is won unhurt, in the open it kills in the second wave, two players in the open lose one of them there.
 

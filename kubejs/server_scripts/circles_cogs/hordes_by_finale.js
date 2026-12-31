@@ -256,13 +256,10 @@ function ccLevel(info, players) {
 }
 
 // solid, dry ground on the surface about 70 blocks out, closer if there is none (islands)
-// or if the game only moves what is nearer than that (short view or simulation distance)
 function ccGround(level, player, angle) {
-  let list = level.server.playerList
-  let far = Math.max(24, Math.min(72, Math.min(list.viewDistance, list.simulationDistance) * 16 - 12))
   for (let i = 0; i < 40; i++) {
     let a = angle + (Math.random() - 0.5) * (0.4 + i * 0.15)
-    let d = Math.max(12, far - i)
+    let d = 72 - i
     let x = Math.floor(player.x + Math.cos(a) * d), z = Math.floor(player.z + Math.sin(a) * d)
     let y = level.getHeight($CCHeight.MOTION_BLOCKING_NO_LEAVES, x, z)
     if (y <= level.minBuildHeight + 1) continue
