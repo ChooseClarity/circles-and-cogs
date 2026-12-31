@@ -1287,7 +1287,8 @@ Replaces FTB's Task Screens. Before: every order ended in a grey cube, nobody ha
 - Customers never leave on their own. No window means no orders, so it asks for nothing.
 - Each customer has eight story lines, told in order over the visits. Threads cross between customers.
 - Clicking with a tuned stock link: the window requests what the ticket asks from that network, never more than is missing.
-- Per world, not per player: visits, tastes and story. Per owner: which quest orders wait on the rail.
+- Per world, not per player: visits, tastes and story. Per window: the people who use it (whoever put it up, and everybody who has opened its ticket or handed something over). All their quest orders wait on the rail, and since 0.3.125 a delivery counts for each of them who has that quest open. Quest progress is separate per player, so before that only the owner could get theirs done.
+- Jade shows nothing on it (`config/jade/hide-blocks.json`): its box covered the customer.
 - Task Screens: recipes gone, screens already standing keep working.
 - Commands for tests: `/orders next POS CUSTOMER KIND`, `/orders visits CUSTOMER N`.
 - Source, generators and tests: project files, `order window/`.
@@ -1388,7 +1389,8 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 
 ## Finishing a quest (0.3.111, mods/circles_cogs_spark)
 
-- FTB's grey "Task completed!" and "Quest completed!" boxes are taken off the screen (`ToastAddEvent`). Its other boxes (rewards, errors, chapters) stay.
+- FTB's grey "Task completed!" and "Quest completed!" boxes are taken off the screen (`ToastAddEvent`). Its other boxes (rewards, errors, chapters) stay. The recipe book's "New Recipes Unlocked!" boxes are gone too (0.3.125): JEI does that job, and they came with nearly every new item.
+- It waits while a new dimension is arriving, and stays off the death screen.
 - One quest: it sits in a cog in the top right corner. Every task turns the cog a notch and fills its ring. When the last one is done the cog takes the color of the quest's area, and light runs to the quests that can be started now: up to four with names, the rest as dots. A small gold diamond means a reward is waiting.
 - Four or more at once: one small map with every finished quest at about its place in the book, lit one after the other, with the name of the biggest.
 - It says nothing in words except quest names. Areas and colors come from `quest_graph.json`.
@@ -1406,7 +1408,9 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 ## Arriving in a dimension (0.3.114, mods/circles_cogs_worlds)
 
 - The land around the player (132 blocks square, every third block, real heights and colors) is folded round a ball and swings to the front of a brass ring, among the worlds already seen. The first visit takes seven seconds and the planet spreads from where the player stands. Later visits are shorter, and nothing shows within five minutes of leaving a world.
-- It waits for the land to load and for the game's own boxes to go. Being hurt ends it early. Under boss bars it moves down.
+- Jade's box is off while the worlds or the things a blood altar offers are up (a small Jade plugin, `Looking`, in both jars).
+- One thing at a time (0.3.125): the world comes first, then the advancement boxes that came with it, with the finished quest below them. Before, all three played at once, part of it over the loading screen.
+- It waits for the land to load and for older boxes to go. Being hurt ends it early. Under boss bars it moves down.
 - The ring holds the last nine worlds or so, always with the one the player came from.
 - Names: `dimension.<mod>.<id>` in the language files; the mod adds the missing ones. Infinite dimensions only have numbers, so each gets a name made from its number, the same for every player.
 - Client only. Planets are kept per world or server in `circles_cogs_worlds/` in the game folder. No setting and no gameplay effect.

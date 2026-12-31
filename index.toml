@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "262d449a2cd925ce1e5fb702ec68f841201018d1ef24b332e2958f70e26c0ba3"
+hash = "cea79b0dcca5f781103a7a6f5eaeb38f2ab107352810e13be2fef0a842638f93"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4522,10 +4522,6 @@ file = "kubejs/startup_scripts/circles_cogs/mod_name.js"
 hash = "a111967f515eb4c86a3067f945750a94f9872adda79205ba38823affd70f3b5c"
 
 [[files]]
-file = "mods/circles_cogs_orders-1.0.0.jar"
-hash = "50393520a795e35166ab754520992dc56efeda4e8b4cf717fca54015033d6cb5"
-
-[[files]]
 file = "kubejs/data/circles_cogs/advancement/quests/dragonsteel_caps.json"
 hash = "7ba37f5ae706e89417e4445ca2e70cc07b3d087640e7996da814a53e0a8afdae"
 
@@ -4878,10 +4874,6 @@ file = "kubejs/assets/minecraft/textures/gui/sprites/world_list/join_highlighted
 hash = "fe787ec4ba6b76142e76f9fbf0f4fdd7639023a6079aa6bd6ba3efd2e10e08f9"
 
 [[files]]
-file = "mods/circles_cogs_spark-1.0.0.jar"
-hash = "308cc2c7aa35a1f6c2062913ba94a6ed2ea6a1440bf83dadabdac1570442393d"
-
-[[files]]
 file = "mods/circles_cogs_lives-1.0.0.jar"
 hash = "7b9585de37b1fc074f0f1a84dd4ab64efe1f2f23a5794d27dfbc164fc0d71268"
 
@@ -4896,10 +4888,6 @@ hash = "14d15087af3b4cec818270f1fe62a81f8f5ec44b8618b5868e8bf09284a4eee0"
 [[files]]
 file = "kubejs/assets/circles_cogs/title/island_night.bin"
 hash = "743072503cf178de222696be30478d402d3a5910889d44e3b62da9f0c93526e6"
-
-[[files]]
-file = "mods/circles_cogs_worlds-1.0.0.jar"
-hash = "ce71668421f86b867b148a5669a6110e5a4c3aab813b46ffcd511e7ee047b46f"
 
 [[files]]
 file = "mods/circles_cogs_sky-1.0.0.jar"
@@ -4950,5 +4938,21 @@ file = "mods/circles_cogs_reel-1.0.0.jar"
 hash = "cf92537c9cfdaaacf6e672e1a6fddbe38b327683a9fc6eafe11aa6914c5f9a96"
 
 [[files]]
-file = "mods/circles_cogs_pawn-1.0.0.jar"
-hash = "0174e450b7a8a9b802c692c86deec7bb7432f745eccf3d6f5cde398c5d9ccd3b"
+file = "config/jade/hide-blocks.json"
+hash = "6b07fe6a800f1d1bfb8d86326e1ca761c9657cba0174e380a217b9a001bd8f1d"
+
+[[files]]
+file = "mods/circles_cogs_orders-1.1.0.jar"
+hash = "60b4f11ee3446e247cae1744735b872bfe3a42c1da422941f3d8b9cddec2989f"
+
+[[files]]
+file = "mods/circles_cogs_pawn-1.0.1.jar"
+hash = "3c2bcbaad510d8c63bd1c0555b17e362c79b3069dc3288dcc77ffb2168c381d8"
+
+[[files]]
+file = "mods/circles_cogs_spark-1.0.1.jar"
+hash = "72bf8d1890448386fec5b9a53ca7ff7770743d4d2748252e1d97f5175a8011f4"
+
+[[files]]
+file = "mods/circles_cogs_worlds-1.0.2.jar"
+hash = "558b80d31a23a14f0e0d06c5f00f6832980e99baaeaab10ff99328f983e9ace9"
