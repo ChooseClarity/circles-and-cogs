@@ -10,6 +10,45 @@
 	}
 	id: "00460E953B9CE0DC"
 	images: [
+		{ id: "15A6B72A03C75F92", x: -50.600d, y: -4.000d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "14BF02305242E4E0", x: -52.800d, y: -5.200d, width: 2.1920d, height: 2.1920d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 15913834, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "1614A17888D31BB4", x: -55.100d, y: -6.800d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "186DB2D85051E030", x: -54.800d, y: -3.400d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "14E6239985D76EEF", x: -52.600d, y: -1.800d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "15E9C6A1E3D98035", x: -53.100d, y: -8.600d, width: 1.5000d, height: 1.5000d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "19F47C5933E9955E", x: -55.400d, y: -9.400d, width: 1.5000d, height: 1.5000d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "12D3D546958E08C6", x: -57.600d, y: -8.900d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "13E3F72FEF95ABF3", x: -56.800d, y: -1.400d, width: 1.5000d, height: 1.5000d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "18FA00D5D21860E5", x: -54.600d, y: -0.300d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "12B640D0A91E74FA", x: -58.000d, y: -5.200d, width: 3.2880d, height: 3.2880d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 15913834, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "1BCC9979D15AA890", x: -61.000d, y: -6.400d, width: 3.2880d, height: 3.2880d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "1E1D30BE4B51C48C", x: -63.200d, y: -5.000d, width: 2.1920d, height: 2.1920d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 5294320, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "15D0CD862FA57467", x: -62.000d, y: -3.100d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "1277D7DD5EB54A15", x: -59.600d, y: -2.800d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 15913834, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "1FC04C01BA306CF8", x: -64.000d, y: -1.400d, width: 2.1920d, height: 2.1920d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 15913834, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "13C550EB6245DDA4", x: -60.600d, y: -0.500d, width: 3.2880d, height: 3.2880d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "16593C7B77328797", x: -62.400d, y: 1.600d, width: 3.2880d, height: 3.2880d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 14721072, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
+		{ id: "1DFBE3691EA71276", x: -39.532d, y: -2.998d, width: 22.228d, height: 0.16d, rotation: -174.827d, image: "circles_cogs:textures/quests/line.png", color: 8023280, alpha: 110, order: -20, dev: false, corner: false, position_locked: true }
+		{
+			id: "12621DCA43186AA8"
+			x: -57.400d
+			y: -12.000d
+			width: 11.000d
+			height: 1.805d
+			rotation: 0.0d
+			image: "circles_cogs:textures/quests/blank.png"
+			color: 16777215
+			alpha: 255
+			order: 10
+			dev: false
+			corner: false
+			position_locked: true
+			text_on_image: true
+			text_shadow: true
+			text_inset: 0
+			text_h_align: "middle"
+			text_v_align: "middle"
+		}
 		{ id: "17BA5CCABAA736CA", x: 58.600d, y: -3.400d, width: 1.5000d, height: 1.5000d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "197267A2ED7DA05A", x: 62.600d, y: -3.300d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
 		{ id: "19C8789A96395982", x: 64.400d, y: -2.100d, width: 1.7810d, height: 1.7810d, rotation: 0.0d, image: "circles_cogs:textures/quests/halo.png", color: 11563248, alpha: 150, order: -10, dev: false, corner: false, position_locked: true }
@@ -14992,8 +15031,8 @@
 			x: -18.863d
 			y: 28.833d
 			size: 1.0d
-			dependencies: ["7311EADC8C89B553", "5B919A98A63BB0B1", "1206645E4096647B", "7B1846C87ED139F0", "3797CFA51FFF2C32", "024E73156B6A2BCD", "6CC1069B901BAB6A", "16D4A4AA3F2363E7"]
-			dep_line_visibility: {"7311EADC8C89B553": false, "5B919A98A63BB0B1": false, "1206645E4096647B": false, "7B1846C87ED139F0": false, "3797CFA51FFF2C32": false, "024E73156B6A2BCD": false, "6CC1069B901BAB6A": false, "16D4A4AA3F2363E7": false}
+			dependencies: ["7311EADC8C89B553", "5B919A98A63BB0B1", "1206645E4096647B", "7B1846C87ED139F0", "3797CFA51FFF2C32", "024E73156B6A2BCD", "6CC1069B901BAB6A", "16D4A4AA3F2363E7", "1CAF24204F850885"]
+			dep_line_visibility: {"7311EADC8C89B553": false, "5B919A98A63BB0B1": false, "1206645E4096647B": false, "7B1846C87ED139F0": false, "3797CFA51FFF2C32": false, "024E73156B6A2BCD": false, "6CC1069B901BAB6A": false, "16D4A4AA3F2363E7": false, "1CAF24204F850885": false}
 			shape: "hexagon"
 			tasks: [
 				{
@@ -33926,7 +33965,8 @@
 			x: -32.171d
 			y: -6.354d
 			size: 2.4d
-			dependencies: ["2B979F2C1FDBF24C"]
+			dependencies: ["2B979F2C1FDBF24C", "1CAF24204F850885"]
+			dep_line_visibility: {"1CAF24204F850885": false}
 			shape: "diamond"
 			tasks: [
 				{
@@ -37214,8 +37254,8 @@
 			x: -29.766d
 			y: -4.490d
 			size: 1.3d
-			dependencies: ["6BFA4706BFD67EED", "45556F6CC3FF3FDA", "5771878C469DC9A3"]
-			dep_line_visibility: {"45556F6CC3FF3FDA": false, "5771878C469DC9A3": false}
+			dependencies: ["6BFA4706BFD67EED", "45556F6CC3FF3FDA", "5771878C469DC9A3", "1E406A8BAB65EF59"]
+			dep_line_visibility: {"45556F6CC3FF3FDA": false, "5771878C469DC9A3": false, "1E406A8BAB65EF59": false}
 			shape: "circle"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "projecte:watch_of_flowing_time" }, count: 1L, id: "1FC7022DE3591D4B" }
@@ -37902,8 +37942,8 @@
 			x: -45.400d
 			y: -24.000d
 			size: 2.2d
-			dependencies: ["1F0C175806735BEF", "6F70A5AF428ED07E", "2F0307A59BE331E8", "297A31F65F7B151C", "6BB27F208A94059B", "080491AFA643294A"]
-			dep_line_visibility: {"6F70A5AF428ED07E": false, "2F0307A59BE331E8": false, "297A31F65F7B151C": false, "6BB27F208A94059B": false, "080491AFA643294A": false}
+			dependencies: ["1F0C175806735BEF", "6F70A5AF428ED07E", "2F0307A59BE331E8", "297A31F65F7B151C", "6BB27F208A94059B", "080491AFA643294A", "1DFDC554EC6E3FF9"]
+			dep_line_visibility: {"6F70A5AF428ED07E": false, "2F0307A59BE331E8": false, "297A31F65F7B151C": false, "6BB27F208A94059B": false, "080491AFA643294A": false, "1DFDC554EC6E3FF9": false}
 			rewards: [{"id": "1FFB4B55FDCFB76F", "type": "xp_levels", "xp_levels": 20}, {"id": "1A70FD8F61F44F77", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "travel_aids"}}, "count": 1}, {"id": "1E5DE8710B36B6B8", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "explorers_cache"}}, "count": 1}, {"id": "11CB3B81901A09CD", "type": "item", "item": {"id": "ftbquests:lootcrate", "count": 1, "components": {"ftbquests:loot_crate": "relic_coffer"}}, "count": 1}]
 			shape: "gear"
 			tasks: [{"id": "1AD2BB9053511BC4", "type": "item", "item": {"id": "kubejs:return_ticket", "count": 1}, "count": 64, "consume_items": true, "task_screen_only": true}]
@@ -38708,7 +38748,8 @@
 			y: -24.0d
 			size: 2.2d
 			icon: { count: 1, id: "circles_cogs_moons:moonwright" }
-			dependencies: ["1A37E01FB24BADC6", "1E1875D77B50CF7F", "188EC3440E964523", "15C0373558C6F523"]
+			dependencies: ["1A37E01FB24BADC6", "1E1875D77B50CF7F", "188EC3440E964523", "15C0373558C6F523", "19E501916849C740"]
+			dep_line_visibility: {"19E501916849C740": false}
 			shape: "hexagon"
 			tasks: [
 				{ type: "item", item: { count: 1, id: "circles_cogs_moons:moonwright" }, count: 1L, id: "55F7BDCC453512D7" }
@@ -38867,6 +38908,290 @@
 			]
 			rewards: [
 				{ type: "xp_levels", xp_levels: 8, id: "52F5CBFA1F0BEDEE" }
+			]
+		}
+		{
+			id: "1085117CBA30CC7E"
+			x: -50.600d
+			y: -4.000d
+			size: 1.3d
+			dependencies: ["464E69D570FFC763"]
+			dep_line_visibility: {"464E69D570FFC763": false}
+			shape: "circle"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "create_riftborne:raw_noctite" }, count: 1L, id: "138708C6A02EBCBD" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1C24E8FB07A5D17B" }
+			]
+		}
+		{
+			id: "1B28AB37C986B5DD"
+			x: -52.800d
+			y: -5.200d
+			size: 1.6d
+			dependencies: ["1085117CBA30CC7E"]
+			shape: "hexagon"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "create_riftborne:noctite_ingot" }, count: 1L, id: "108FCD1A1E65684E" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 8, id: "148B07A53DB92CE0" }
+			]
+		}
+		{
+			id: "1DFDC554EC6E3FF9"
+			x: -55.100d
+			y: -6.800d
+			size: 1.3d
+			dependencies: ["1B28AB37C986B5DD", "297A31F65F7B151C"]
+			dep_line_visibility: {"297A31F65F7B151C": false}
+			shape: "circle"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "create_riftborne:stabilized_phase_fluid_bucket" }, count: 1L, id: "131380C83451722A" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "17959A87C4131F8C" }
+			]
+		}
+		{
+			id: "1E63F7EA2DF7F8BF"
+			x: -54.800d
+			y: -3.400d
+			size: 1.3d
+			dependencies: ["1B28AB37C986B5DD", "5682ED0678550FDA"]
+			dep_line_visibility: {"5682ED0678550FDA": false}
+			shape: "circle"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "create_riftborne:resonance_coil" }, count: 1L, id: "1294982FDBEA6D6C" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "13AB0508F1DB8D98" }
+			]
+		}
+		{
+			id: "1CAF24204F850885"
+			x: -52.600d
+			y: -1.800d
+			size: 1.3d
+			dependencies: ["1B28AB37C986B5DD", "1AB46A36A9962018"]
+			dep_line_visibility: {"1AB46A36A9962018": false}
+			shape: "circle"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "create_riftborne:spatial_lens" }, count: 1L, id: "103881667B6FA728" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "125D5EEC64E1831F" }
+			]
+		}
+		{
+			id: "1D34B5008B841E29"
+			x: -53.100d
+			y: -8.600d
+			size: 1.0d
+			dependencies: ["1DFDC554EC6E3FF9", "1E63F7EA2DF7F8BF", "3BBB43F83CDF785C"]
+			dep_line_visibility: {"3BBB43F83CDF785C": false}
+			shape: "rsquare"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "create_riftborne:phase_drive" }, count: 1L, id: "1FDA3CA322F2FAE6" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "12B775339706DD83" }
+			]
+		}
+		{
+			id: "13CD481E9AD9ACD1"
+			x: -55.400d
+			y: -9.400d
+			size: 1.0d
+			dependencies: ["1DFDC554EC6E3FF9", "1E63F7EA2DF7F8BF", "3BBB43F83CDF785C", "439406969B70A07A"]
+			dep_line_visibility: {"3BBB43F83CDF785C": false, "439406969B70A07A": false}
+			shape: "rsquare"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "create_riftborne:hover_drive" }, count: 1L, id: "1CA9EB339A71A9CB" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "141558711A909D0F" }
+			]
+		}
+		{
+			id: "19E501916849C740"
+			x: -57.600d
+			y: -8.900d
+			size: 1.3d
+			dependencies: ["1DFDC554EC6E3FF9", "1E63F7EA2DF7F8BF", "3BBB43F83CDF785C", "7E9C41A8AB144B36"]
+			dep_line_visibility: {"3BBB43F83CDF785C": false, "7E9C41A8AB144B36": false}
+			shape: "rsquare"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "create_riftborne:gravity_field" }, count: 1L, id: "1A189CE12CAF9DC6" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1F4B3437642689EA" }
+			]
+		}
+		{
+			id: "1E406A8BAB65EF59"
+			x: -56.800d
+			y: -1.400d
+			size: 1.0d
+			dependencies: ["1DFDC554EC6E3FF9", "1E63F7EA2DF7F8BF", "1CAF24204F850885", "3BBB43F83CDF785C"]
+			dep_line_visibility: {"3BBB43F83CDF785C": false}
+			shape: "rsquare"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "create_riftborne:stasis_field" }, count: 1L, id: "13EF534410A8FF4A" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "141C82AAB4780294" }
+			]
+		}
+		{
+			id: "18FA982A10549B59"
+			x: -54.600d
+			y: -0.300d
+			size: 1.3d
+			dependencies: ["1CAF24204F850885", "1DFDC554EC6E3FF9", "1E63F7EA2DF7F8BF", "16D4A4AA3F2363E7"]
+			dep_line_visibility: {"16D4A4AA3F2363E7": false}
+			shape: "rsquare"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "create_riftborne:item_slipgate" }, count: 1L, id: "1FE790420113147C" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "12D521D6EFC60404" }
+			]
+		}
+		{
+			id: "16CE46156C993894"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/rift_heart.png" } }
+			icon_scale: 1.35d
+			x: -58.000d
+			y: -5.200d
+			size: 2.4d
+			dependencies: ["2B979F2C1FDBF24C", "1CAF24204F850885", "1DFDC554EC6E3FF9"]
+			dep_line_visibility: {"2B979F2C1FDBF24C": false}
+			shape: "hexagon"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "create_riftborne:rift_heart" }, count: 1L, id: "1E0092A10E5FF24E" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 15, id: "14FE7202271694BC" }
+				{ type: "item", item: { count: 1, id: "ftbquests:lootcrate", components: { "ftbquests:loot_crate": "relic_coffer" } }, count: 1, id: "10AC16FDC3EBD631" }
+			]
+		}
+		{
+			id: "1C34ADB2CB7A6372"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/rift_engine.png" } }
+			icon_scale: 1.35d
+			x: -61.000d
+			y: -6.400d
+			size: 2.4d
+			dependencies: ["16CE46156C993894", "1E63F7EA2DF7F8BF", "3BBB43F83CDF785C", "5771878C469DC9A3", "639C330DE9E6AB53"]
+			dep_line_visibility: {"3BBB43F83CDF785C": false, "5771878C469DC9A3": false, "639C330DE9E6AB53": false}
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "create_riftborne:first_jump", criterion: "", id: "13977051C5C3F3A8" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 15, id: "17C6E1AE10D52EBC" }
+				{ type: "item", item: { count: 1, id: "ftbquests:lootcrate", components: { "ftbquests:loot_crate": "relic_coffer" } }, count: 1, id: "1E6B68B3D79361DD" }
+			]
+		}
+		{
+			id: "171F2A8443BC6F45"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/the_rift.png" } }
+			icon_scale: 1.35d
+			x: -63.200d
+			y: -5.000d
+			size: 1.6d
+			dependencies: ["1C34ADB2CB7A6372"]
+			shape: "diamond"
+			tasks: [
+				{ type: "advancement", advancement: "create_riftborne:into_the_rift", criterion: "", id: "11DF45272FFC880A" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 8, id: "19EC7B414F343EBA" }
+			]
+		}
+		{
+			id: "1ADC657FFCD4E660"
+			x: -62.000d
+			y: -3.100d
+			size: 1.3d
+			dependencies: ["171F2A8443BC6F45"]
+			shape: "circle"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "create_riftborne:corrupted_shard" }, count: 1L, id: "19B089762BFB3ED3" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1F028C92DDF4683E" }
+			]
+		}
+		{
+			id: "18B4EA07022D0D4E"
+			icon: { count: 1, id: "create_riftborne:packed_skitter" }
+			x: -59.600d
+			y: -2.800d
+			size: 1.3d
+			dependencies: ["16CE46156C993894", "1F92AD5670FED267"]
+			dep_line_visibility: {"1F92AD5670FED267": false}
+			shape: "hexagon"
+			tasks: [
+				{ type: "advancement", advancement: "create_riftborne:new_best_friend", criterion: "", id: "1AAE12B824E6BDBA" }
+			]
+			rewards: [
+				{ type: "xp", xp: 100, id: "1221178FDDE82212" }
+			]
+		}
+		{
+			id: "14ECAA954D585790"
+			icon: { count: 1, id: "create_riftborne:rift_anchor" }
+			x: -64.000d
+			y: -1.400d
+			size: 1.6d
+			dependencies: ["1ADC657FFCD4E660", "77BC6D4502089823"]
+			dep_line_visibility: {"77BC6D4502089823": false}
+			shape: "hexagon"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs:quests/moon_anchor", criterion: "", id: "1061C4AC54DFE70C" }
+				{ type: "advancement", advancement: "create_riftborne:other_worlds", criterion: "", id: "1E45380D41343FB6" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 8, id: "1D157E75DA1E10FF" }
+			]
+		}
+		{
+			id: "140A9AF531241F46"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/caged_anomaly.png" } }
+			icon_scale: 1.35d
+			x: -60.600d
+			y: -0.500d
+			size: 2.4d
+			dependencies: ["1ADC657FFCD4E660", "515A6C1FB7E5E7CC"]
+			dep_line_visibility: {"515A6C1FB7E5E7CC": false}
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "create_riftborne:caged_anomaly", criterion: "", id: "15479E775D21FC93" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 15, id: "11E06A042533916D" }
+				{ type: "item", item: { count: 1, id: "ftbquests:lootcrate", components: { "ftbquests:loot_crate": "relic_coffer" } }, count: 1, id: "1C5C4AD4F094E455" }
+			]
+		}
+		{
+			id: "1BD5577DC5CFA979"
+			icon: { count: 1, id: "ftbquests:custom_icon", components: { "ftbquests:icon": "circles_cogs:textures/quests/art/nexus.png" } }
+			icon_scale: 1.35d
+			x: -62.400d
+			y: 1.600d
+			size: 2.4d
+			dependencies: ["140A9AF531241F46", "6BFA4706BFD67EED", "622088A70DF54052"]
+			dep_line_visibility: {"6BFA4706BFD67EED": false, "622088A70DF54052": false}
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "create_riftborne:something_from_nothing", criterion: "", id: "1F2C0E8C95A47422" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 15, id: "13D050B8E52E4F27" }
+				{ type: "item", item: { count: 1, id: "ftbquests:lootcrate", components: { "ftbquests:loot_crate": "relic_coffer" } }, count: 1, id: "1803F06ABCB8A29B" }
 			]
 		}
 	]

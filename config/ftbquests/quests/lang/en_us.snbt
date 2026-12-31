@@ -3579,4 +3579,59 @@
 	quest.794F89438BE408C1.title: "&d&lOff-Color"
 	quest.794F89438BE408C1.quest_subtitle: "Does it come in gangrene?"
 	quest.794F89438BE408C1.quest_desc: ["Use a dye on a bio-forge to change the color of its flesh. The flesh blocks it makes come out in that color, and its young inherit it."]
+	quest.1085117CBA30CC7E.title: "&dNoctite"
+	quest.1085117CBA30CC7E.quest_subtitle: "It bites"
+	quest.1085117CBA30CC7E.quest_desc: ["Noctite ore lies in patches on the surface of the End. The patches are far apart."]
+	quest.1B28AB37C986B5DD.title: "&eAnger Management"
+	quest.1B28AB37C986B5DD.quest_subtitle: "Count to ten"
+	quest.1B28AB37C986B5DD.quest_desc: ["Unstable noctite moves whoever carries it, a little at first and then a lot. A sturdy sheet calms it for good."]
+	quest.1DFDC554EC6E3FF9.title: "&dPhase Fluid"
+	quest.1DFDC554EC6E3FF9.quest_subtitle: "Do not shake"
+	quest.1DFDC554EC6E3FF9.quest_desc: ["Lava, chorus fruit and unstable noctite make a slurry, and an ender pearl settles it over a flame. It fuels every machine in this corner of the map."]
+	quest.1E63F7EA2DF7F8BF.title: "&dResonance Coils"
+	quest.1E63F7EA2DF7F8BF.quest_subtitle: "Hums in B flat"
+	quest.1E63F7EA2DF7F8BF.quest_desc: ["A coil comes out of the press quiet. The energiser wakes it up."]
+	quest.1CAF24204F850885.title: "&dSpatial Lens"
+	quest.1CAF24204F850885.quest_subtitle: "Closer than it appears"
+	quest.1CAF24204F850885.quest_desc: ["It is a warp lens in a noctite frame."]
+	quest.1D34B5008B841E29.title: "&6Phase Drive"
+	quest.1D34B5008B841E29.quest_subtitle: "Hold on to something"
+	quest.1D34B5008B841E29.quest_desc: ["It pushes a ship as long as it gets redstone, or in one burst per pulse. Whoever stands behind the nozzle gets blown away."]
+	quest.13CD481E9AD9ACD1.title: "&6Hover Drive"
+	quest.13CD481E9AD9ACD1.quest_subtitle: "Mind the gap"
+	quest.13CD481E9AD9ACD1.quest_desc: ["Hover drives hold a ship a few blocks above whatever is below it, including lava. One drive tips the ship over, so spread them out."]
+	quest.19E501916849C740.title: "&6Which Way Is Down"
+	quest.19E501916849C740.quest_subtitle: "Ask the floor"
+	quest.19E501916849C740.quest_desc: ["Everything near a gravity field falls toward the side it stands on. On a ship it can take the whole deck, and then you can fly upside down."]
+	quest.1E406A8BAB65EF59.title: "&6Hold Still"
+	quest.1E406A8BAB65EF59.quest_subtitle: "That means you"
+	quest.1E406A8BAB65EF59.quest_desc: ["Ships that drift into a stasis field hang there until you let them go. Put a spatial lens on top, and it catches mobs too."]
+	quest.18FA982A10549B59.title: "&6Slipgates"
+	quest.18FA982A10549B59.quest_subtitle: "Return to sender"
+	quest.18FA982A10549B59.quest_desc: ["Slipgates on the same frequency pass items, fluids or rotation to each other. With a corrupted shard they also reach other dimensions."]
+	quest.16CE46156C993894.title: "&e&lRift Heart"
+	quest.16CE46156C993894.quest_subtitle: "Still beating"
+	quest.16CE46156C993894.quest_desc: ["The infusion wraps a void-laced core in noctite."]
+	quest.1C34ADB2CB7A6372.title: "&6&lThe Rift Engine"
+	quest.1C34ADB2CB7A6372.quest_subtitle: "Pack everything"
+	quest.1C34ADB2CB7A6372.quest_desc: ["The engine teleports the whole ship, and everyone on it, to an anchor. It needs 256 RPM to charge, and the base shows where each block goes. Jumps give you phase blight, which phasing stew cures."]
+	quest.171F2A8443BC6F45.title: "&bWrong Turn"
+	quest.171F2A8443BC6F45.quest_subtitle: "Hot, hotter, gone"
+	quest.171F2A8443BC6F45.quest_desc: ["Above 8,000 °C the engine’s core can send a jump into the Rift instead. A fan blowing over lava heats it. The way home is on the console, and it takes fuel too."]
+	quest.1ADC657FFCD4E660.title: "&dCorrupted Shards"
+	quest.1ADC657FFCD4E660.quest_subtitle: "Grown wrong"
+	quest.1ADC657FFCD4E660.quest_desc: ["Shards grow in clusters in the Rift. One of them teaches the engine’s core to jump between dimensions, and each jump then uses up a block from the place you’re going to."]
+	quest.18B4EA07022D0D4E.title: "&eA Good Skitter"
+	quest.18B4EA07022D0D4E.quest_subtitle: "Does not need walking"
+	quest.18B4EA07022D0D4E.quest_desc: ["The Skitter carries you and your things on four legs. Tame it before you ride it, and give it a name."]
+	quest.14ECAA954D585790.title: "&eMoon Landing"
+	quest.14ECAA954D585790.quest_subtitle: "Park anywhere"
+	quest.14ECAA954D585790.quest_desc: ["Land a ship on one of your own moons. It needs an anchor up there, and the anchor needs rotation."]
+	quest.140A9AF531241F46.title: "&6&lThe Caged Anomaly"
+	quest.140A9AF531241F46.quest_subtitle: "Do not tap the glass"
+	quest.140A9AF531241F46.quest_desc: ["The unit turns an anomaly into rotation. Each level doubles its stress capacity. Ordinary fuel stops at level 5, and shulker cake goes on to 9."]
+	quest.1BD5577DC5CFA979.title: "&6&lThe Nexus"
+	quest.1BD5577DC5CFA979.quest_subtitle: "It is always hungry"
+	quest.1BD5577DC5CFA979.quest_desc: ["Two units at level 9 wake it up. It eats items, mobs and ships, and turns a few odd things into what bosses drop."]
+	image.12621DCA43186AA8.title: "&#7a6cf0&lPhase Space"
 }
