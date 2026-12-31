@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "de9fce364b7734c037abd81fa7631ec0dd55dc633dd41a3eedca46ad823df6fb"
+hash = "5d502f4340bb9f2db026efcc7d4a52c08ae94caa8114bec58a519ff4a8beef4c"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -3301,8 +3301,8 @@ hash = "486e63bcd7f32c632a67dc903cd42fc7ceb51045d525a08cafe7d081b420661e"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.45.jar"
-hash = "e6bab6edbb97fac669796bbc9727b6d870a288a26fd9f6892f0f98df95a339d2"
+file = "mods/circles_cogs_compat-0.1.46.jar"
+hash = "2e6d790a5b3652f8416b2c9ea15237cb954fad32f91f1f331dae9bb6d8c0243f"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/research/field_notes/background.png"
@@ -4608,3 +4608,279 @@ hash = "7055d3384ecea0d89b4e605c1aba51398e9b3efa06ef5a1ff204c6133dba9abb"
 [[files]]
 file = "mods/circles_cogs_crates-1.1.0.jar"
 hash = "c1175bea58bb92a212921f3ef36da823043208438c3966c666aaf4149d0f2eef"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/footer_separator.png"
+hash = "4073809cc7ffebb46cd64d2304211eda19e63236b2543929670e4ff43a919632"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/header_separator.png"
+hash = "af2d5a0105b23e8fed7d96339ad4ef1b546fc33f5358cbbac3b503a253af6bea"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/inworld_footer_separator.png"
+hash = "13ef5514cf1af576ee2c81cb9949864b3b6e8d05ba7116c6099790a3cb298233"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/inworld_header_separator.png"
+hash = "31bb589cea73702df45b031b37d145397ee3cdf78fe1ae739ae0fec94feb916e"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/inworld_menu_background.png"
+hash = "630fdb0c0dc34859f00fc56259af889f238fedcf3ae252f63fce399b96992025"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/inworld_menu_list_background.png"
+hash = "b30a3c00685eca41b19542c504d21aca71296e1130825d65ad288220504300d7"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/menu_background.png"
+hash = "630fdb0c0dc34859f00fc56259af889f238fedcf3ae252f63fce399b96992025"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/menu_list_background.png"
+hash = "b30a3c00685eca41b19542c504d21aca71296e1130825d65ad288220504300d7"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/tab_header_background.png"
+hash = "fac61e931a78d7863c6d6f02afe9ceb4cb8f66522dd0f33108d7f58b50114492"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/popup/background.png"
+hash = "df818d31891ce1821c9c55be8c53c448179dc7a163b6a0dac0ee8ba005495802"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/popup/background.png.mcmeta"
+hash = "7853fcc992a8191ec2175544ad433561a4a4327e4f94c914a30297dc9bc0bc49"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/server_list/join.png"
+hash = "ab93791eafbe2ffb4df1950b4ebec2ae09ac01711cb951f8eeba45fae76ff66b"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/server_list/join_highlighted.png"
+hash = "069b614f3a0c88b8183f4cef7fcef9a086d56f824774d37b6afb6b17bde6e27b"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/server_list/move_down.png"
+hash = "873c21226154e8ac827b3630ee783ad8be392032e1af8d4a30d71407452d4c30"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/server_list/move_down_highlighted.png"
+hash = "8ce797d9a4c011dcde77e1696ea90df5cd26af028a8d10a26d1f4c11e39920fb"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/server_list/move_up.png"
+hash = "e8fe06336cd7ec92e6d573068fd454c00577f6307b9eca1c6e014b49071d0133"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/server_list/move_up_highlighted.png"
+hash = "eddcd250fc0fcaf6ef6902477e21a18135126cef24a4d9d305c14ffa98fbb692"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/transferable_list/move_down.png"
+hash = "5704b9641dcda499fbd36ff85218e9c9950febc4d908288b5b52ad6b25611c27"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/transferable_list/move_down_highlighted.png"
+hash = "cac7b4a8d293f00da47d988068c221c37409690b37e4a89682f8729d0d063206"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/transferable_list/move_up.png"
+hash = "041d4dd8993f86e6ba0dc64ed19f82b5a6d183200bae603d79e587f916b6caaa"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/transferable_list/move_up_highlighted.png"
+hash = "eebdfa0f3b5e7d57efa434072a21d167afc5bded3ac4051b7040b2a5bc0d20cc"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/transferable_list/select.png"
+hash = "f743bd3bb24cd82bde459a363df6f882f04682bdcbc25ac6587b7dd84e8a7f1e"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/transferable_list/select_highlighted.png"
+hash = "b8e465242c9c4f17b71e73534c1034187a44f2b31fddb78491659d4bcb412236"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/transferable_list/unselect.png"
+hash = "d102f35f3082be6d08ffb54536204a7d36f3ef1c030ce9eb43ba1aff9574af16"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/transferable_list/unselect_highlighted.png"
+hash = "d91d13cdd82e6388cbcbe82be4453509ba996fc1cfa0871bceb6467c6f00ce2f"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button.png"
+hash = "4b706dfdb7a9f057d4bac2a9607690032cbe11c6de792995e3bd53547a0fb10c"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button.png.mcmeta"
+hash = "3b24d7d4328f07f3c9c2c532ccfff51122efcda409c73ff20a18f5e2bd8d6e9a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button_disabled.png"
+hash = "e67b5730652ceada239f7e1bc299067e12d34c3343465efc38affe7f85dba1ac"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button_disabled.png.mcmeta"
+hash = "3b24d7d4328f07f3c9c2c532ccfff51122efcda409c73ff20a18f5e2bd8d6e9a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png"
+hash = "7803f842abf20018151d409e9f0d42e089d31c9603f36023be32c31707f3af06"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/button_highlighted.png.mcmeta"
+hash = "3b24d7d4328f07f3c9c2c532ccfff51122efcda409c73ff20a18f5e2bd8d6e9a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/checkbox.png"
+hash = "dc7c286575ff773f5352917b0e9df2e593ada43d6af6ad42d5bc413f55f3945e"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/checkbox_highlighted.png"
+hash = "6bb98be641aae4e4e06e01d13d9ba07f25ae12efa05d9940e1b9d2e3de725f5a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/checkbox_selected.png"
+hash = "6b1d6b8f7e2ff6b6f8c6fa270df9515d0722c68bb45aeec0e72aaace1d401b21"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/checkbox_selected_highlighted.png"
+hash = "0651ee650c400e5247038596b85f8da75b9d8fd6f6722f7da162b684bc2a4701"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/cross_button.png"
+hash = "022e871c748394490c4325448fb2d41e2cd6b709fbddcc99efc6d22dba6854a8"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/cross_button_highlighted.png"
+hash = "cf0ef63eb6dc763e8ff52d4566b38e08170dba978d93e591a6fbd780a175cb3c"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/locked_button.png"
+hash = "bbecfb54c2091329ffba57002572eec4e52a01a529c7e9dec89524d5f4292994"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/locked_button_disabled.png"
+hash = "3d02b937665a62ebd9e3e92a0fd3bd7194d2dda0b83cf5fd3774e8bb73518ebe"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/locked_button_highlighted.png"
+hash = "7990028f6a7709d110152ba5da69b57730ff0298f5fdd5b087bae9b7b6092c0a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/scroller.png"
+hash = "457586c7afa6e1c79b23ec58dd86370ac56a7e2b4db73b4803817c0683efe233"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/scroller.png.mcmeta"
+hash = "a7a4213011b3f07a7bb8f5e81fec3dfe73fed925eff8b609ba8bbc193fa078a9"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/scroller_background.png"
+hash = "500d66934c60fe84dd94f10566628d8b31de3dcf008b20cdd4a9e6535bea04ba"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/scroller_background.png.mcmeta"
+hash = "a7a4213011b3f07a7bb8f5e81fec3dfe73fed925eff8b609ba8bbc193fa078a9"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider.png"
+hash = "a6a961ed2e33a2d204d926fa1f54576172075101c1ae92856552e4f783041d20"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider.png.mcmeta"
+hash = "3b24d7d4328f07f3c9c2c532ccfff51122efcda409c73ff20a18f5e2bd8d6e9a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle.png"
+hash = "df40a5069db5afa4afe36cecca2b8628ce0f566db5799de72036cee6f9a7d17a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle.png.mcmeta"
+hash = "157c69079af93eceb84b02ff418aa7525aab081d64122d8b2d254d1aef870bc8"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png"
+hash = "0145cd41938010b844c4d988f93b2083f6f4f9c3feaf4ab6857058a7432898b4"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_handle_highlighted.png.mcmeta"
+hash = "157c69079af93eceb84b02ff418aa7525aab081d64122d8b2d254d1aef870bc8"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png"
+hash = "3ec322efe01512cd64c7f92979ab718bfa6503507afd787c0761d980d3024e44"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/slider_highlighted.png.mcmeta"
+hash = "3b24d7d4328f07f3c9c2c532ccfff51122efcda409c73ff20a18f5e2bd8d6e9a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab.png"
+hash = "322e461a5ae77a5b16afb1d3d8f93f4b5df0cd2b1723341b7ae831fb84a8a41f"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab.png.mcmeta"
+hash = "90978f0b69270164a4e01a73de4fee089648e43660ba52993a6209642d7116a0"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab_highlighted.png"
+hash = "7f3d493e06f27aa9bc42f0f83a19a9c092e39a70783111b81333e51ca26eee00"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab_highlighted.png.mcmeta"
+hash = "90978f0b69270164a4e01a73de4fee089648e43660ba52993a6209642d7116a0"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab_selected.png"
+hash = "749747598dca33d04009c7197f71fd6239cb7f0c6528fd270e6e4917cc64bbdb"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab_selected.png.mcmeta"
+hash = "90978f0b69270164a4e01a73de4fee089648e43660ba52993a6209642d7116a0"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab_selected_highlighted.png"
+hash = "005ef4c7ff0398bfa01f735933f109b2305e55f3a5a65bd872c1725f513746d7"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/tab_selected_highlighted.png.mcmeta"
+hash = "90978f0b69270164a4e01a73de4fee089648e43660ba52993a6209642d7116a0"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/text_field.png"
+hash = "1d610cef425003f439261a97ca340a11dd535109cf7e430cb66af152ce927d36"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/text_field.png.mcmeta"
+hash = "3b24d7d4328f07f3c9c2c532ccfff51122efcda409c73ff20a18f5e2bd8d6e9a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png"
+hash = "a61a0365e3bc9fff9080f7247cc03ac11b112b1fbfe3481dcfd9322ceee7e2be"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/text_field_highlighted.png.mcmeta"
+hash = "3b24d7d4328f07f3c9c2c532ccfff51122efcda409c73ff20a18f5e2bd8d6e9a"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/unlocked_button.png"
+hash = "e95fd10a12ac53ca9536f8fa8f94c1bc10277c1732f5cda9cd0d21266a7dae54"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/unlocked_button_disabled.png"
+hash = "bd7c01b9eb124d17a1565222faf751da27c9d9600a90946177c71c686c487c99"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/widget/unlocked_button_highlighted.png"
+hash = "2c5e6edc76cea930fdb8a87f2cd7df2c87646c9b77cebaec05bec48f140e06c4"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/world_list/join.png"
+hash = "6520affadfd56cc270ea7b594a2fd4cc26da5a8a069154e353c0a1c45683d0e6"
+
+[[files]]
+file = "kubejs/assets/minecraft/textures/gui/sprites/world_list/join_highlighted.png"
+hash = "fe787ec4ba6b76142e76f9fbf0f4fdd7639023a6079aa6bd6ba3efd2e10e08f9"

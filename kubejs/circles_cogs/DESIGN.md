@@ -1267,6 +1267,13 @@ Known gaps: a flower in the world loses its pool when only the pool flies off. N
 - No explaining texts, also none of Sodium's on hover. Only a clashing key names the others that use it.
 - The size follows the window, not the GUI scale.
 
+## Loading screens and the game's own menus (0.3.109, compat mod 0.1.46)
+- `Dial.load` is the dial for waiting: starting, reloading, opening and saving a world, terrain, connecting. The ring fills with the progress, or runs round when the game doesn't know it. Mixins: `StartMixin` (NeoForge's start), `ReloadMixin`, `WorldLoadingMixin`, `TerrainLoadingMixin`, `MessageMixin`, `ConnectingMixin`. Without `dial.bin` the game's own screens stay.
+- `Film` reads straight from the `kubejs/assets` folder while the game starts, because KubeJS isn't loaded yet then.
+- The window before the mods load can only be red or black. `TitleEvents.dusk` picks black once (`darkMojangStudiosBackground`) and leaves `config/circles_cogs_start.txt` as a marker, so a player's later choice stays.
+- Buttons, fields, sliders, tabs and lists: sprites in `kubejs/assets/minecraft/textures/gui`, drawn by `skin.py`. They also reach other mods' screens that use the game's buttons. KubeJS assets don't override a mod's own files, so Iris gets its look by `ShaderPlateMixin` and `ShaderButtonMixin`.
+- `MessageBoxMixin` and `ListChoiceMixin` replace the last black boxes.
+
 ## Order Window (0.3.93, circles_cogs_orders 1.0.0)
 Replaces FTB's Task Screens. Before: every order ended in a grey cube, nobody had asked for the goods, and a finished line had no more purpose.
 - Own jar, `circles_cogs_orders`. 3 wide, 3 high, 2 deep. One block (bottom middle, front) holds the block entity, any side takes items, fluid and energy.
