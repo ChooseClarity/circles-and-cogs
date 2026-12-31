@@ -1271,6 +1271,8 @@ Known gaps: a flower in the world loses its pool when only the pool flies off. N
 - `Lines` opens the game's own option screens unseen and works through their buttons, so options that mods add to those screens turn up by themselves. With Sodium, the Video page shows Sodium's settings and those other mods register with it, and Iris's shader list opens from the top.
 - Changes apply at once. Language, resource packs and anything that reloads textures or the screen mode wait until the options are closed.
 - Two keys clash when key, modifier and context are the same; the contexts come from the key layout (see "Keys"). The game also counts Ctrl + click against a plain click; we don't.
+- Fullscreen Mode (0.3.139, compat mod 0.1.49) comes from Cubes Without Borders: Off, Exclusive, Borderless, Windowed. F11 goes to the last one used, borderless at first. It takes effect once the arrows have rested for 0.9 s, so the screen doesn't switch for every mode on the way. The search also finds a choice by its values.
+- Each player's mode is in `config/cwb.json`, which the pack doesn't ship. The mod's author asks not to have it modified with AI, so our side only talks to its Sodium setting.
 - No explaining texts, also none of Sodium's on hover. Only a clashing key names the others that use it.
 - The size follows the window, not the GUI scale.
 

@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "e33ed84d2f3103662347c091adce7a3b7a6a3c6b7a550b75c0e494963026fb9c"
+hash = "284a9c03098ae1152ea5bfac06112bcdce7b256115e3b7d6ef6a9c9de66256fc"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -2072,6 +2072,11 @@ metafile = true
 [[files]]
 file = "mods/createthaumaturgy.pw.toml"
 hash = "1d8c2a685fd1e8acd0ee2be24d717b680df707ce4d9149e5f0d7dfc1eec88190"
+metafile = true
+
+[[files]]
+file = "mods/cubes-without-borders.pw.toml"
+hash = "f2e9c81da9c163c2092c5d1b42c85a2e2765b795d5b208da029e155a9b941dc0"
 metafile = true
 
 [[files]]
@@ -4958,8 +4963,8 @@ file = "kubejs/server_scripts/circles_cogs/cloakroom.js"
 hash = "873dc6a4f4142862191257c0831223a127b3f35115d7ba6269342d88f0b58305"
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.48.jar"
-hash = "bb830fab3ec69c1dc7e4cbd71383c3145c542391196bc63dc4e8f61ef7341a26"
+file = "mods/circles_cogs_compat-0.1.49.jar"
+hash = "35b2dec107c47f545271c2c76f37fa36aace7b05b1a6f321fac5f4168f0f9844"
 
 [[files]]
 file = "mods/circles_cogs_worlds-1.0.3.jar"
