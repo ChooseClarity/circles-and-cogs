@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "4dfebab45690228ae34ebf1260d2f89dfcd956409cdc8a0807cd834da9367e88"
+hash = "de9fce364b7734c037abd81fa7631ec0dd55dc633dd41a3eedca46ad823df6fb"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4546,10 +4546,6 @@ file = "kubejs/server_scripts/circles_cogs/raid_camp_looks.js"
 hash = "9638705a301917419885e0ceb4e6353b992e8c8aaa99f0289cc0744d598b02be"
 
 [[files]]
-file = "mods/circles_cogs_crates-1.0.0.jar"
-hash = "c91c1adba3ce78893c99f6b53b77993e441529a78c434c9592c1abe4f0e14eb8"
-
-[[files]]
 file = "mods/circles_cogs_serpents-1.1.0.jar"
 hash = "977bbd453ed6bb5bd7060698fb810ac30be667b83e0cef22d54c51a46e8f5d3e"
 
@@ -4608,3 +4604,7 @@ hash = "f26d4c07b687399dd155fc6f4662f50580bd67a62c724c67db7f30316050ba7c"
 [[files]]
 file = "mods/circles_cogs_wheel-1.0.0.jar"
 hash = "7055d3384ecea0d89b4e605c1aba51398e9b3efa06ef5a1ff204c6133dba9abb"
+
+[[files]]
+file = "mods/circles_cogs_crates-1.1.0.jar"
+hash = "c1175bea58bb92a212921f3ef36da823043208438c3966c666aaf4149d0f2eef"

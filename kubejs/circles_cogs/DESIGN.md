@@ -1304,6 +1304,7 @@ Replaces FTB's Task Screens. Before: every order ended in a grey cube, nobody ha
 - The crate item has no EMC: one price for all six kinds was wrong either way. JEI still lists the odds of the reward tables, which is only part of what a crate can hold.
 - Torches, bread, beef, walls and iron bars are out of the tables.
 - `/crates pack KIND` lists what a crate would hold now, `/crates click POS SLOT` clicks one.
+- JEI (0.3.108): our own page instead of FTB's, which only knew a crate's table. The server packs 4,000 of each crate away from its main thread, with the same code a real crate uses (`Packer.Pool.draw`), and sends the player what lay in them and how often. So the list grows with the quests that are done, and the odds are never written by hand.
 
 ## The runic altar and the brewery stay open (0.3.99, compat mod 0.1.43)
 Sophie couldn't make the manasteel hammer: the runic altar closed at the first recipe that matched, so 2 ingots were shears for good. 23 altar recipes and 3 brews could get stuck that way, 10 of them in every order.
@@ -1359,7 +1360,7 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - Only for Complementary packs, because only those were checked. In the cloud the average frame took about 30% less processor time, but
   frames alternate between long and short, so whether it feels smoother has to be judged on a real PC.
 
-## The Great Cog (0.3.106, mods/circles_cogs_wheel)
+## The Great Cog (0.3.107, mods/circles_cogs_wheel)
 
 - What it is for: a new world used to look like any other until the first horde. Now a new player wakes up facing something that belongs to this pack, and its first wish can be met in ten minutes. It hands out no conveniences (levels, and one crate per full circle), and it never ends.
 - Placement: at the very first start of a normal overworld (game time 0, not flat, structures on). `Site.find` compares terrain heights within 72 blocks of the spawn and takes the flattest dry spot, `Site.prepare` levels it and fells the trees, then the spawn moves to its south side, looking north. **A world that has been played is never touched.** There a player crafts the Great Cog and uses it on flat ground; it refuses and names the block that is in the way.
