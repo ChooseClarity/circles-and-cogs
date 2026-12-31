@@ -1480,3 +1480,16 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - A matrix that does nothing on a click now answers. Pale threads lead to the offerings that are missing, shown as ghosts, and red ones to what doesn't belong. It only knows recipes the player has the research for, and says nothing when several fit equally badly.
 - An infusion that runs out of essentia hangs the aspects it still needs from the matrix.
 - Threads are kept in memory only. After a restart an infusion goes on with none.
+
+## Thaumaturge's effects with shaders (0.3.122, mods/circles_cogs_aura, client only)
+- Nodes, wisps, obelisks and other effects were missing with shaders on Sophie's PC. The cloud never reproduced it: there they show even
+  without this mod. All missing effects shared one step that visible ones (nitor) don't use: Thaumaturge drew them over the finished
+  picture (`LateWorldRenderQueue`, `AFTER_LEVEL`). `LateQueueMixin` and `ManagersMixin` move them into the pack's own frame.
+- `IrisCompatMixin`: one failed call used to switch Thaumaturge's Iris support off until a restart. In a test that hid wisps. Failures are
+  now logged once ("Thaumaturge's Iris link failed") and support stays on.
+- `Starfield`: a pack can't run the mod's star shader, so obelisks, eldritch portals, holes and flux rifts use textures looked up by the
+  direction from the eye. Without shaders the mod's own shader still runs.
+- `GlowMixin`, `ShardMixin`, `PackShaderMixin`: on blocks, Iris gave added light the program for solid blocks, where it got lost. This one
+  did reproduce, and hid the glow of the infusion matrix, stabilizers and our loose threads. They now use the program for glowing eyes and
+  keep their own blending.
+- Recheck after updates of Thaumaturge or Iris.

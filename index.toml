@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "e386af8319ca6b4da9b5cf669869eb3bdf138a2bc7680ff1e5c9066bd793660c"
+hash = "53f457594c939c8db81a603d7458ae7bb7dc7bdc4daf5bfaf3fc8e96965ee7c3"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -3295,6 +3295,10 @@ metafile = true
 file = "mods/icys-lib.pw.toml"
 hash = "486e63bcd7f32c632a67dc903cd42fc7ceb51045d525a08cafe7d081b420661e"
 metafile = true
+
+[[files]]
+file = "mods/circles_cogs_aura-1.0.0.jar"
+hash = "a7bccd2b90de0e2cce697e55e87066ad1a83b22f8075cf9531ff2cba268c8dc0"
 
 [[files]]
 file = "mods/circles_cogs_compat-0.1.47.jar"
