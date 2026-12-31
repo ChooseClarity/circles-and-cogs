@@ -2288,7 +2288,7 @@
 	quest.7A387A80C8320C3C.quest_subtitle: "Smells like a funeral"
 	quest.7A387A80C8320C3C.quest_desc: ["A brazier burns ingredients to affect the dead nearby. A censer spreads a brew as smoke."]
 	quest.3D1D4D4B2533327C.quest_subtitle: "Stay inside the lines"
-	quest.3D1D4D4B2533327C.quest_desc: ["[\"\", {\"text\": \"A \"}, {\"text\": \"rite\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" is a circle of chalk with a golden glyph in the middle. Different rites need different sizes and colors of circle.\"}]"]
+	quest.3D1D4D4B2533327C.quest_desc: ["[\"\", {\"text\": \"A \"}, {\"text\": \"rite\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" is a circle of chalk with a golden glyph in the middle. Different rites need different sizes and colors of circle. If a rite won't start, the golden glyph shows which marks or offerings are missing.\"}]"]
 	quest.4562AE9775520EAD.quest_subtitle: "The one in the middle"
 	quest.4562AE9775520EAD.quest_desc: ["[\"\", {\"text\": \"Golden chalk draws the center of every \"}, {\"text\": \"rite\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"A rite is a circle of chalk with a golden glyph in the middle.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3D1D4D4B2533327C\"}}, {\"text\": \". You need only one glyph for each circle.\"}]"]
 	quest.3902766C7F7B3201.quest_subtitle: "Two more colors"
@@ -3513,4 +3513,13 @@
 	quest.760EB7D8B1B3EBCD.title: "&6&lGrand Tour"
 	quest.760EB7D8B1B3EBCD.quest_subtitle: "You have changed"
 	quest.760EB7D8B1B3EBCD.quest_desc: ["Be turned into something five times in a single ride. That takes a line whose machines feed each other, with nobody carrying anything in between."]
+	quest.300A026CFCC607F6.title: "&d&lThe Reel"
+	quest.300A026CFCC607F6.quest_subtitle: "One step per mark"
+	quest.300A026CFCC607F6.quest_desc: ["Once a rite has taken its offerings, run around the circle and step on every chalk mark. A rite that was danced costs half the altar power. Marks go out again after a while, so don't stop halfway. In an otherwhere circle, your echo dances on the other side."]
+	quest.5FDF533DA5930A21.title: "&5&lJumping Your Shadow"
+	quest.5FDF533DA5930A21.quest_subtitle: "It started it"
+	quest.5FDF533DA5930A21.quest_desc: ["In an infernal circle your own shadow runs at you, the other way around, and puts out the marks it steps on. Jump over it. Dance a whole infernal rite without being caught once."]
+	quest.1A9B18C2C72526C0.title: "&d&lIt Takes Two"
+	quest.1A9B18C2C72526C0.quest_subtitle: "Mind the ribbons"
+	quest.1A9B18C2C72526C0.quest_desc: ["Dance a rite with somebody else. Run in opposite directions and your ribbons braid."]
 }

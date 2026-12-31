@@ -1471,6 +1471,17 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - The server follows the stack by its own object on the belt. When a machine replaces it, the nearest stack that wasn't there a tick ago is taken for it. Only a machine turns it into something else; if somebody takes the item away, the ride ends (0.3.121). Basins, saws, millstones, crushing wheels and chutes hand their work back, so it waits up to a minute at them. Anything else that takes the item ends the ride there.
 - Rides end 110 blocks from the player.
 
+## The reel: rites you dance (0.3.123, mods/circles_cogs_reel)
+
+- A Witchery rite was up to 68 chalk marks and one click. Now, once the offerings are taken, the rite waits for its circle to be danced. Stepping on a mark lights it and plays the next note of a jig. The dancer holds a ribbon that winds around a pole of light over the golden glyph, as high as the circle is lit. Rings are danced from the inside out.
+- A lit mark goes out after 2 seconds plus 0.3 per mark in its ring, so walking is enough and stopping isn't.
+- A danced rite costs half its altar power (the cost at the start of its output, not the cost per second). The full amount must still be there to start it.
+- White chalk: just the dance. Otherwhere chalk: every step also lights the mark across the circle, and the dancer's echo runs there with a second ribbon. Infernal chalk: the dancer's shadow comes the other way and puts out marks. Jump over it and it is gone for 1.5 seconds. Run into it and the last six marks go out.
+- Anybody within 14 blocks can join. Everyone who stepped on a mark gets the quests.
+- Nobody has to dance. After ten seconds without a new mark, on a second click on the golden glyph, or with nobody near, the rite goes on at full price, as Witchery made it. A rite started by a deployer never waits.
+- A rite that won't start used to only hiss. Now rings of light mark the missing chalk, red ones the wrong chalk, and the missing offerings float as ghosts. If those are right, one line says what else is: altar power, moon, weather, sacrifice, cat. It guesses the rite from the offerings, so without any it says nothing.
+- The dance is kept in memory only. After a restart the rite goes on without it.
+
 ## Loose threads: infusions you have a hand in (0.3.119, mods/circles_cogs_threads)
 
 - Infusion was one click and then waiting for luck. Now, while somebody is within 9 blocks of a running infusion, threads of its essentia slip out of the matrix every two to four seconds, at most three at a time. A click on the loose end catches it: 1.5 stability back and one essentia less to pay. Missing one costs nothing.

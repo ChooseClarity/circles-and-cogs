@@ -38532,5 +38532,51 @@
 				{ type: "xp_levels", xp_levels: 20, id: "560858DA95BAC9CA" }
 			]
 		}
+		{
+			id: "300A026CFCC607F6"
+			x: -1.818d
+			y: -47.713d
+			size: 1.5d
+			icon: { count: 1, id: "witchery:ritual_chalk" }
+			dependencies: ["3D1D4D4B2533327C"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_reel:danced", criterion: "", id: "5C83A46F48F43A98" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 10, id: "30BD32AB1EBE1369" }
+			]
+		}
+		{
+			id: "5FDF533DA5930A21"
+			x: -0.2d
+			y: -48.889d
+			size: 1.5d
+			icon: { count: 1, id: "witchery:infernal_chalk" }
+			dependencies: ["300A026CFCC607F6", "3902766C7F7B3201"]
+			shape: "gear"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_reel:leapt", criterion: "", id: "10F3F8F74F817A1D" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 20, id: "7B5B17E1B4140064" }
+			]
+		}
+		{
+			id: "1A9B18C2C72526C0"
+			x: -0.767d
+			y: -50.947d
+			size: 1.25d
+			icon: { count: 1, id: "witchery:golden_thread" }
+			dependencies: ["300A026CFCC607F6"]
+			shape: "circle"
+			optional: true
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_reel:together", criterion: "", id: "7C31E12529C6C8CF" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 15, id: "5D291E1023F27984" }
+			]
+		}
 	]
 }
