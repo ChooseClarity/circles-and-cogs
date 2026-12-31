@@ -1167,7 +1167,7 @@ Sophie asked for AE2-style craft requests in Create's stock link system. Create:
 - Added: Cool Rain Reforged with its Sable add-on, Leaves Be Gone, Unusual Furniture, Furniture Mods x Create/Sable, Joy of Painting, Notely,
   and Tiny Flowers for Biomes O' Plenty, Meadow and HerbalBrews.
 - Unusual Furniture's ledge used the same recipe as Valhelsia's stool in 10 woods. The ledge now has its sticks on top (`zx_recipe_clashes.js`).
-- N already opens the Thaumonomicon, so Notely opens with Ctrl+N unless a player has picked a key (`notely_key.js`).
+- N already opens the Thaumonomicon, so Notely opens with Ctrl+N (see "Keys").
 - Two tiny flowers belong to a newer Biomes O' Plenty and had no texture. They are switched off in `kubejs/data/biomesoplenty`.
 - Paintings with Dragons is left out on purpose: its author allows modpacks only within CurseForge.
 - Tested on the full server and in the full game: sitting on a turning contraption, the easel, notes, leaf decay. Furniture also looked at with shaders on.
@@ -1266,7 +1266,7 @@ Known gaps: a flower in the world loses its pool when only the pool flies off. N
 - One screen instead of a dozen: ten pages on the left, their settings on the right, one search through all of them (Ctrl+F, or just type).
 - `Lines` opens the game's own option screens unseen and works through their buttons, so options that mods add to those screens turn up by themselves. With Sodium, the Video page shows Sodium's settings and those other mods register with it, and Iris's shader list opens from the top.
 - Changes apply at once. Language, resource packs and anything that reloads textures or the screen mode wait until the options are closed.
-- Two keys clash when key, modifier and context are the same. The game also counts Ctrl + click against a plain click; we don't.
+- Two keys clash when key, modifier and context are the same; the contexts come from the key layout (see "Keys"). The game also counts Ctrl + click against a plain click; we don't.
 - No explaining texts, also none of Sodium's on hover. Only a clashing key names the others that use it.
 - The size follows the window, not the GUI scale.
 
@@ -1422,3 +1422,18 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 ## Where a new world starts (0.3.115, mods/circles_cogs_wheel 1.1.1)
 
 - A new world never starts within 160 blocks of Thaumaturge's tainted land: a tainted sheep killed a new player there within a minute. If the game picks such a place, the start moves to the nearest clean land (up to 4,096 blocks). Worlds that were already played don't change.
+
+## Keys (circles_cogs_keys 1.0.0, client only)
+- `config/circles_cogs_keys.json` is the pack's key layout: `moves` (key, where it was, where it goes) and `when` (what each key needs to do anything).
+  Both come from `layout.py` in the project's "keybinds" folder.
+- The new place becomes the key's default, so "reset" in the options leads there too. `options.txt` names every key, also untouched ones, so a key
+  still on its old default is moved once, noted in `local/circles_cogs/keys_moved.txt`. A key the player chose stays, and so does one whose new
+  place the player already uses for something else.
+- Rules of the layout: a key that always does something has its letter to itself. Keys that need different things (in hand, ridden, looked at) may
+  share one. Second actions go on Alt, not Ctrl or Shift: those are held while sprinting and sneaking, and would swallow the letter's first action.
+- Never put anything on Ctrl or Shift + H: the wand reads both itself. Never give a modifier to Supplementaries' quiver, Easy Villagers' or Trade
+  Cycling's keys: they ignore it.
+- `when` only decides what the key page marks. "game" always acts, two things under "wear:" can meet, other different words can't.
+- Alt alone opens Create's wheel near a toolbox. An Alt key of the layout closes it again and still works.
+- TFMG registers four keys and uses none of them, so they have no key.
+- Quest texts name a key with a `keybind` component, never with a letter.

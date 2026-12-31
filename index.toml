@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "6070fce4cd513ab15083c286a0785cfc79c459942c322bfc6a2ae4123c3c4609"
+hash = "a9522aa0c98973a730bab4e494d29cec4cfeb771f7c3498eca7c4d4410ea5f81"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "06a1bda88ce0479e199f12cb175cf00bde70af4b1ef35b737b4b60f0cd57485b"
+hash = "1e8c402a357af95489702c495871efd90a6f995c36816d0ef45c5e1dea532f5c"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -3235,10 +3235,6 @@ file = "kubejs/server_scripts/circles_cogs/research_discoveries.js"
 hash = "3941230adfeb2897a1ac203d1e17e2d569f4c500102757dfa13d0c2f57d1bd87"
 
 [[files]]
-file = "kubejs/client_scripts/circles_cogs/notely_key.js"
-hash = "0060e1392529f4bd825cad06a66315b546af390f1f3c86484587541ec0ee0e64"
-
-[[files]]
 file = "kubejs/data/biomesoplenty/tiny_flowers/tiny_flower/maple_leaf_litter.json"
 hash = "c42e104999dcc9b4dbf32c13315ea263746ef91f3bf6a938888f5a2772f87ba8"
 
@@ -4912,3 +4908,11 @@ hash = "db63f607028e45656616fb0bfaf3cfa1c0bd5c6324c30a5e67725bba12125ceb"
 [[files]]
 file = "mods/circles_cogs_wheel-1.1.1.jar"
 hash = "8039efb1432ca2a950cbebb3a0104230200201c5ed335c2cd17f8494b5c858ca"
+
+[[files]]
+file = "mods/circles_cogs_keys-1.0.0.jar"
+hash = "ba4d82265a5372ffd282caed4851b48bc4909b1c4b1c7d9e7f15bbbfb8614a72"
+
+[[files]]
+file = "config/circles_cogs_keys.json"
+hash = "fed72f6e283eac48d948ae6f621f7fd5eef1656c0e2ee36870b2f32f0ccf1cf2"
