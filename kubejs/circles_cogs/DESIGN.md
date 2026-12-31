@@ -1367,7 +1367,7 @@ frame and with a profile from ALEX (Unbound on, big Create base).
   out for the size they are given.
 - Checked: glowing, dream blocks, backpacks, menus, five window sizes, shaders off and on, Nether, End, 12 resizes with level memory.
 
-## Performance: shadows every second frame (0.3.105, off by default)
+## Performance: shadows every second frame (0.3.105; the default since 0.3.135)
 - `/shadowpace half` (back with `/shadowpace full`, kept in `config/circles_cogs_frame.txt`, not part of the pack). `ShadowPace` in
   `circles_cogs_frame` 1.4.0, mixins `PacePipelineMixin` and `PaceShadowMixin`.
 - Every second frame keeps the shadow map and the colored light's voxels of the frame before and moves the map's matrix along with the
@@ -1572,3 +1572,9 @@ What the late relics are for: 133 late quests ended in a tool or ring that was m
 
 ## Joining a dedicated server (0.3.129, compat mod 0.1.48)
 Sawmill fills the creative tabs whenever somebody joins, to sort its recipes. Together with Tiny Flowers that failed on a dedicated server and everybody was turned away with "Invalid player data"; worlds hosted from the game were fine. `SawmillServerOrderMixin` leaves Sawmill's recipes in their own order there.
+
+## Performance: measured on ALEX (0.3.135)
+- One minute each in Sophie's base, Unbound and FSR on. Share of the drawing thread's active work spent on shadows: 25% at `full`, 15% at
+  `half`, about 14% more frames by calculation. Sophie could hardly tell them apart, so `half` is the default from `circles_cogs_frame` 1.5.0.
+- Casting depots went from 1.0% to 0.04%, Estrogen's and KubeJS's idle layers from 1.6% to 0.06%.
+- The backpack fix of 1.2.0 missed the main caller, the model's override list. `BackpackModelInfoMixin` covers it.
