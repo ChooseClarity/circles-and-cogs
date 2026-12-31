@@ -1433,10 +1433,10 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 
 ## Arriving in a dimension (0.3.114, mods/circles_cogs_worlds)
 
-- The land around the player (132 blocks square, every third block, real heights and colors) is folded round a ball and swings to the front of a brass ring, among the worlds already seen. The first visit takes seven seconds and the planet spreads from where the player stands. Later visits are shorter, and nothing shows within five minutes of leaving a world.
+- The land around the player (132 blocks square, every third block) is rebuilt in miniature out of its own blocks, with their real textures, and swings to the front of a brass ring, among the worlds already seen. The cut sides show what lies below: dirt, then rock. A land with a bottom becomes a ball; one with nothing below it (the End, the Aether) becomes a single floating island, the one the player stands on or nearest to, and a cloud only where there is no island (since 0.3.148). The first visit takes seven seconds and the blocks drop into place from where the player stands. Later visits are shorter, and nothing shows within five minutes of leaving a world. Worlds seen before 0.3.148 keep plain colors until the next visit.
 - Jade's box is off while the worlds or the things a blood altar offers are up (a small Jade plugin, `Looking`, in both jars).
 - One thing at a time (0.3.125): the world comes first, then the advancement boxes that came with it, with the finished quest below them. Before, all three played at once, part of it over the loading screen.
-- Under a roof (0.3.147) each cell takes the floor nearest in height to the cell before it, from the middle outwards, so the ground stays in one piece. Falling lava and water are looked through, solid rock is a low wall, and no liquid stands above its shore. Floating islands are thin slabs over a ball of sky.
+- Under a roof (0.3.147) each cell takes the floor nearest in height to the cell before it, from the middle outwards, so the ground stays in one piece. Falling lava and water are looked through, solid rock is a low wall, and no liquid stands above its shore.
 - It waits for the land to load and for older boxes to go. Being hurt ends it early. Under boss bars it moves down.
 - The ring holds the last nine worlds or so, always with the one the player came from.
 - Names: `dimension.<mod>.<id>` in the language files; the mod adds the missing ones. Infinite dimensions only have numbers, so each gets a name made from its number, the same for every player.
