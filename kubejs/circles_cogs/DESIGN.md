@@ -1536,7 +1536,7 @@ A blood altar (Neo Vitae's Ara Vitae) also takes other things than blood. This i
 - Two people can leave things with the same altar, and the effects of luck, shadow and heartbeat add up.
 - Saved in the overworld's `circles_cogs_pawn` data. Machines (fake players) can't deal. Quests: What You Can Spare, Paid in Full, Joint Account (optional), Nothing Left to Give (optional). Ponder scene on the altar.
 
-## Raising bio-forges (0.3.126, mods/circles_cogs_brood)
+## Raising bio-forges (0.3.126, mods/circles_cogs_brood; new look and colors since 0.3.137)
 A bio-forge is an animal with a body of its own, which it passes on. The body is the only readout: no numbers anywhere, on purpose.
 - Every bio-forge, also those built earlier, has its own colors. Built ones have three arms, a middling belly, one eye and no teeth, and work exactly as before: 40 ticks for a craft, the recipe's nutrients.
 - Arms (2 to 8): 120 ticks divided by arms for a craft. Belly (0 to 6): nutrients x (1.2 - 0.1 x belly). Teeth (0 to 4): 5% each that an ingredient isn't used up. These three count when it works by itself; the belly also counts in its screen. Eyes (0 to 6): picks up what its recipe needs from that many blocks away. Never items it doesn't need, and food only below half.
@@ -1545,6 +1545,9 @@ A bio-forge is an animal with a body of its own, which it passes on. The body is
 - An empty hand takes what it made. Sneak clicks stay free for Carry On. A name tag names it.
 - As an item it keeps its body and looks like it (`self` component).
 - Automation stays the compat mod's (0.3.39); `WorkMixin` changes only its time, food and waste. The model is drawn in code (`Body`), arms are springs with a wish. Quests: It Has Your Eyes, They Grow Up So Fast, All Hands and Line of Descent (optional). Two Ponder scenes.
+- Look: Biomancy's own kind of creepy, but somebody to grow fond of. Slumped flesh with ribs around the gut, bone teeth, wet uneven eyes whose pupils widen near a player, thin arms with bony hands on the ground, and one hand that reaches for whoever stands close. The heart beats faster with company.
+- Ten strains of flesh (`Strain`): Biomancy's own plus jaundiced, bilious, gangrenous, drowned, cyanotic, bruised and livid, and the rare pallid and necrotic. Any dye turns a forge into the nearest one, white and black into the rare two. Young inherit the color.
+- Colored flesh blocks (`Flesh`): 25 of Biomancy's building blocks in the nine other strains. A forge makes them in its own color, by hand and by itself. Textures, models and recipes come from `gen/blocks.py`, the JEI groups (one per color, in the same jar) from `gen/groups.py`. Quest: Off-Color.
 
 ## Moons of your own (0.3.127, mods/circles_cogs_moons)
 What a factory is for once everything is made. There is no last moon and no reward at the end, on purpose.

@@ -38854,5 +38854,20 @@
 				{ type: "xp_levels", xp_levels: 60, id: "7EEB82469323B47C" }
 			]
 		}
+		{
+			id: "794F89438BE408C1"
+			x: -14.9d
+			y: -28.686d
+			size: 1.4d
+			icon: { count: 1, id: "circles_cogs_brood:drowned_chiseled_flesh" }
+			dependencies: ["4E4436F0EC50DC12"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_brood:color", criterion: "", id: "314C5CAF2E784059" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 8, id: "52F5CBFA1F0BEDEE" }
+			]
+		}
 	]
 }

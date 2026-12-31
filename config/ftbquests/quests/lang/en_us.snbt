@@ -3576,4 +3576,7 @@
 	quest.5D33ED0C47A097A5.title: "&5Held Over"
 	quest.5D33ED0C47A097A5.quest_subtitle: "By popular demand"
 	quest.5D33ED0C47A097A5.quest_desc: ["Get through 25 rooms in one evening."]
+	quest.794F89438BE408C1.title: "&d&lOff-Color"
+	quest.794F89438BE408C1.quest_subtitle: "Does it come in gangrene?"
+	quest.794F89438BE408C1.quest_desc: ["Use a dye on a bio-forge to change the color of its flesh. The flesh blocks it makes come out in that color, and its young inherit it."]
 }
