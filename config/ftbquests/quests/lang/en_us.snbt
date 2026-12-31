@@ -3489,4 +3489,16 @@
 	quest.1EAE889C27E6CF6B.title: "&5&lThrough the Wheel"
 	quest.1EAE889C27E6CF6B.quest_subtitle: "Mind the step"
 	quest.1EAE889C27E6CF6B.quest_desc: ["After six full circles the whole wheel is void metal, and there is land behind it. Step through. A small wheel on the far side leads back.", "", "Throw something in, and the wheel turns to the land that belongs to it. A book is read first, and a transfinite key opens its own."]
+	quest.719243CF0A20D575.title: "&a&lA Place on the Map"
+	quest.719243CF0A20D575.quest_subtitle: "Population: a board"
+	quest.719243CF0A20D575.quest_desc: ["Put a Freight Board at least 500 blocks from home. Whoever moves there builds the town, if you bring the materials."]
+	quest.5082942916E53BF4.title: "&6&lFirst Freight"
+	quest.5082942916E53BF4.quest_subtitle: "Mind the parcels"
+	quest.5082942916E53BF4.quest_desc: ["The town takes what is on its board, but only off a train standing at a station within 48 blocks. A full order puts up a building, and the train goes home with goods in return."]
+	quest.596C3ADC53D3B8BB.title: "&6&lBoomtown"
+	quest.596C3ADC53D3B8BB.quest_subtitle: "There goes the neighbourhood"
+	quest.596C3ADC53D3B8BB.quest_desc: ["Grow a town to ten buildings. A train on a schedule does most of the work."]
+	quest.3DE7FC9911DC9AB3.title: "&e&lEnd of the Line"
+	quest.3DE7FC9911DC9AB3.quest_subtitle: "It has its own rush hour"
+	quest.3DE7FC9911DC9AB3.quest_desc: ["Twenty-five buildings in one town. It still wants more bricks."]
 }

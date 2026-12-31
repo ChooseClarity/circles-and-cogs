@@ -38411,5 +38411,65 @@
 				{ type: "xp_levels", xp_levels: 40, id: "76BEE455138544F0" }
 			]
 		}
+		{
+			id: "719243CF0A20D575"
+			x: 52.497d
+			y: 18.37d
+			size: 2.0d
+			icon: { count: 1, id: "circles_cogs_halts:freight_board" }
+			dependencies: ["70B8DCB441D566CF"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_halts:founded", criterion: "", id: "575DFC0D3246EAAB" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 15, id: "1B188A9B29D6E592" }
+			]
+		}
+		{
+			id: "5082942916E53BF4"
+			x: 50.636d
+			y: 19.722d
+			size: 1.5d
+			icon: { count: 1, id: "create:item_vault" }
+			dependencies: ["719243CF0A20D575"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_halts:freight", criterion: "", id: "7FB6AB9C9229718F" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 15, id: "3C8B3F1F7A4C2015" }
+			]
+		}
+		{
+			id: "596C3ADC53D3B8BB"
+			x: 48.336d
+			y: 19.722d
+			size: 2.0d
+			icon: { count: 1, id: "minecraft:bell" }
+			dependencies: ["5082942916E53BF4", "1206645E4096647B"]
+			shape: "gear"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_halts:boom", criterion: "", id: "174351060BF37830" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 40, id: "3ABC13511EA64524" }
+			]
+		}
+		{
+			id: "3DE7FC9911DC9AB3"
+			x: 46.233d
+			y: 18.194d
+			size: 2.0d
+			icon: { count: 1, id: "minecraft:clock" }
+			dependencies: ["596C3ADC53D3B8BB"]
+			shape: "rsquare"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_halts:city", criterion: "", id: "5A483BFBDB4C1B37" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 60, id: "1AF8E95665D5A24B" }
+			]
+		}
 	]
 }
