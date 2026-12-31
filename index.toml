@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "900ca8c70d75efafe786563f354da90ff58759df5d612679ddd01b4ca244a290"
+hash = "d2281494f736c4df7623ff0e22945ab002b87baf4c3bca1f76c7db21bf0de600"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "9640b9b9088740ad0f0670e5b8e14da866a5970391300aeaf2c2edcd29d0c115"
+hash = "08bb859711adc48ba06c254d731c550a8efd43f5c5b0a6ae80107d28aba25614"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4970,13 +4970,13 @@ file = "kubejs/server_scripts/circles_cogs/cloakroom.js"
 hash = "873dc6a4f4142862191257c0831223a127b3f35115d7ba6269342d88f0b58305"
 
 [[files]]
-file = "mods/circles_cogs_cloakroom-1.0.0.jar"
-hash = "713fae8bccb392a3be0c951326107d95d54b8ad681a0385443dca2e37e429530"
-
-[[files]]
 file = "mods/circles_cogs_compat-0.1.48.jar"
 hash = "bb830fab3ec69c1dc7e4cbd71383c3145c542391196bc63dc4e8f61ef7341a26"
 
 [[files]]
 file = "mods/circles_cogs_worlds-1.0.3.jar"
 hash = "3f13f0fd44b64f01a26dcb5a1bfbdbee82bbe7268a94cd77dd5c54f9923cf26f"
+
+[[files]]
+file = "mods/circles_cogs_cloakroom-1.0.1.jar"
+hash = "0445f9dde7fc77f9aa7d81e07221571c71a87d8d2e859352b7be2b6942d9fe23"

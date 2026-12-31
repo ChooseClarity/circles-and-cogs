@@ -1551,14 +1551,15 @@ What a factory is for once everything is made. There is no last moon and no rewa
 What the late relics are for: 133 late quests ended in a tool or ring that was made once and put in a chest. None were cut, because one good relic is a quest of its own. Now each finished one is also a card in a deck. It has no last room, on purpose.
 - An empty hand on the `cloakroom` hands in everything: items, armor, curios, levels, effects, food. The worn armor hangs on the rack meanwhile. The rooms lie in the dimension `circles_cogs_cloakroom:rooms`, one row for each rack in use. Whoever uses the same rack meanwhile joins, and gets as many picks as the others had.
 - Everybody gets a stone sword, a stone pickaxe and 6 bread, and before each room takes one of three relics off the hooks. A relic is in the deck if anyone in there has finished a quest that asks for it (`Relics`, about 50, plus 10 plain things that are always in). They come with what they need: mana, fuel, ammunition.
-- Nine kinds of room (`Rooms`), each possible with only the first three things: a long jump never goes up. Every tenth room has a boss. The walls can't be broken. With depth, monsters get 7% more health and 3.5% more damage a room, and rooms get longer up to about 24.
-- Falling costs three hearts and puts you back at the door. Between rooms you get four hearts and some food.
+- Nine kinds of room (`Rooms`), each possible with only the first three things: a long jump never goes up. Every tenth room has a boss. The walls can't be broken. With depth, monsters get 5% more health and 2% more damage a room, and rooms get longer up to about 24.
+- Falling costs three hearts and puts you back at the door. There is no lava and nothing else that kills without a warning. In a locked room the last monsters glow after a minute. Between rooms you get four hearts and some food.
 - Every third room earns a crate. Out of hearts: home with half of them. The rack between the rooms takes you home with all.
 - `Locker` writes what was handed in to disk before taking it, and gives it back on leaving, on death, and at the next login after a crash or logging out. What is lent (component `lent`) disappears outside.
 - In there, items don't count for quests or advancements, and quest rewards can't be claimed (they would be lost with the rest).
 - New relics: add a line to `Relics` with everything the thing needs to work. Nothing that stores items, brings you home or holds EMC to keep.
 - Quests: Check Your Coat, Right Where You Left It, A Good Hand, Top of the Bill, Held Over (optional).
+- After changing a room, walk it: `Bot.java` in the project's `cloakroom` folder jumps, swims, digs and fights through one with real key presses.
 - For tests: `/cloakroom room KIND DEPTH`, `take 0-2`, `see Z`, `next`, `home`, `state`, `relics`.
 
 ## Joining a dedicated server (0.3.129, compat mod 0.1.48)
-Sawmill fills the creative tabs whenever somebody joins, to sort its recipes. Since Tiny Flowers came with its add-ons, that failed on a dedicated server and everybody was turned away with "Invalid player data"; worlds hosted from the game were fine. `SawmillServerOrderMixin` leaves Sawmill's recipes in their own order there.
+Sawmill fills the creative tabs whenever somebody joins, to sort its recipes. Together with Tiny Flowers that failed on a dedicated server and everybody was turned away with "Invalid player data"; worlds hosted from the game were fine. `SawmillServerOrderMixin` leaves Sawmill's recipes in their own order there.
