@@ -1235,13 +1235,16 @@ Known gaps: a flower in the world loses its pool when only the pool flies off. N
 - Hippogryphs can be tamed as early as horses, so the mod's own flight stamina is on, set to 60 seconds in the air, a little less when climbing, then 10 seconds on the ground (Sophie's numbers, 0.3.98). `circles_cogs_serpents` 1.1.0 keeps the stamina bar when the server briefly stops sending the hippogryph, which happens over land that is still generating; without it the bar refilled in mid-air. Amphitheres and dragons have no limit.
 - Tested on the full pack server: the dragonforge makes dragonsteel from a tame dragon's breath and from a Wyrmheart Brazier, and the brazier uses up its hearts' fuel. A big dragon standing right against the aperture doesn't breathe on it; one 12 or 16 blocks away does.
 
-## Title screen (0.3.90, relit in 0.3.103, compat mod 0.1.44)
+## Title screen (0.3.90, relit in 0.3.103, day and night in 0.3.113, compat mod 0.1.47)
 - Package `title`, mixin in `titlemixin`, config `circles_cogs_title.mixins.json`. The pictures are rendered in Blender ahead of time and lie in one file, `kubejs/assets/circles_cogs/title/island.bin`:
   a JSON header, then JPEGs. Layers (premultiplied, alpha stacked below the picture): `sky`, `land`, `s0` to `s4` the island at the five stops, `t` the turns between them (30 steps each), `signs`, `e` the express on the viaduct (480 frames, with whatever stands before it already cut out).
   Opaque: `w` the rippling water, `c` the light a chosen sign adds. `i` is a running machine at a stop, one box each, 12 frames a second. `k` and `m3` are what covers the clock hands (trees, roofs, passing sails), drawn over them.
 - Drawn live between the layers: stars, clouds, clock hands on every face in sight (the player's own time), smoke, fireflies, words, logo and splash. Layers slide a little with the pointer.
 - The signs hang on a spring: they come down with the title screen and go up when another menu opens. They always fit the height of the window; the scene behind them fills it.
-- One low sun behind the left hills lights everything, with the sky and the scene's own lamps. No light near the camera.
+- Day and night (0.3.113, compat mod 0.1.47): the scene follows the player's clock. `island.bin` is dusk; `island_day.bin`, `island_dawn.bin` and `island_night.bin` hold the same frames under the same names in another light. `Hours` picks the two lights and how far one is into the other (48 steps); `Film` mixes them while decoding, so usually only one file is in memory, two around sunrise and sunset. A missing file falls back to dusk.
+  Sunrise and sunset follow the season at 41 degrees north (or south, by time zone); there is no position to go by. The moon is drawn live with its real phase, and crosses from right to left between sunset and sunrise.
+  For tests: `-Dcirclescogs.hour=16.5 -Dcirclescogs.speed=60` as Java arguments start at that hour and run that much faster.
+- In the dusk light one low sun behind the left hills lights everything, with the sky and the scene's own lamps. No light near the camera.
 - Machines never jump: gears have the same texels in all four quarters, so their loop has no seam (60 frames, the matrix 48). Before the island turns they run on quickly to the picture the turn starts with.
 - The express runs right to left only, every 110 seconds.
 - Frames are decoded on side threads, at most 48 MB of them are kept, and everything is let go five seconds after a world is entered.

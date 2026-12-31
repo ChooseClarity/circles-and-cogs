@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "ac8c20fea2f5ea853ff4fe0c6c8158c9beda652b0289a3cbf55edb7f2f892470"
+hash = "a956944df9b97a59b4544973425e81be8bf96fc26e04a90e0ca3db2596d85790"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -3301,8 +3301,8 @@ hash = "486e63bcd7f32c632a67dc903cd42fc7ceb51045d525a08cafe7d081b420661e"
 metafile = true
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.46.jar"
-hash = "2e6d790a5b3652f8416b2c9ea15237cb954fad32f91f1f331dae9bb6d8c0243f"
+file = "mods/circles_cogs_compat-0.1.47.jar"
+hash = "043a37d6300b865a3fcd9a5176d4923e89097d28bdd8d4fcc6eef52e070e0600"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/research/field_notes/background.png"
@@ -4468,7 +4468,7 @@ hash = "c4fa1b780da62620121559a5fb0ec144a081d7a389b5b0c6002bd890c53a58ac"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/title/island.bin"
-hash = "a41ab943964201e3d66f6209bf21a628b7dc0fe8ad81039657cf5dd0a966bd1b"
+hash = "f00d20d23d7814b463bf8155c45610fbef0f2e78f76a4ea4f3486dfbcc62c5ee"
 
 [[files]]
 file = "kubejs/assets/minecraft/font/default.json"
@@ -4892,3 +4892,15 @@ hash = "308cc2c7aa35a1f6c2062913ba94a6ed2ea6a1440bf83dadabdac1570442393d"
 [[files]]
 file = "mods/circles_cogs_lives-1.0.0.jar"
 hash = "7b9585de37b1fc074f0f1a84dd4ab64efe1f2f23a5794d27dfbc164fc0d71268"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/title/island_dawn.bin"
+hash = "dbda4d5fbbc1a921c85a679c04812e2e2451ff24b4c9cbd5e851c31d0e76b20d"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/title/island_day.bin"
+hash = "14d15087af3b4cec818270f1fe62a81f8f5ec44b8618b5868e8bf09284a4eee0"
+
+[[files]]
+file = "kubejs/assets/circles_cogs/title/island_night.bin"
+hash = "743072503cf178de222696be30478d402d3a5910889d44e3b62da9f0c93526e6"
