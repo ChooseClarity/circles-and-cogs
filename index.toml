@@ -108,7 +108,7 @@ hash = "3d2a37e3f293aedf9dba0984967263d5a91bfb5122576a41801cee8f14b77ee8"
 
 [[files]]
 file = "config/undeadnights_difficulty_config.json"
-hash = "b9059691d8692dbb2f606d5bddd38801c9c92fec835abc8a43e1dff9f48b5377"
+hash = "7a448c60f27f6b818690cd58a9a6214bfa394f848f13a505e029fad273fca493"
 
 [[files]]
 file = "config/undeadnights_horde_mobs_config.json"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "a35cb77515d4ba268c262bc19c7b0b3cbe90a5ce83192c83d0c6603770b5532d"
+hash = "6e7f6e1bf45267849bd0aa435243060de269ff148538215e4a21fb1db58b896d"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -1396,7 +1396,7 @@ hash = "251de412babd16e471af799d6d55c84083b4d2d7413ba939f49fa8232af2a03d"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/hordes_by_finale.js"
-hash = "a02d071da708b171268c489e917ec430b5ff59c1089885da1ca37388d1588a8d"
+hash = "74c6b1ce7e539c10a82f0b28dd590e74f75833918f7e6f95c6fc8438708bffbc"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/levitite.js"
@@ -3014,7 +3014,7 @@ hash = "755b612e8f41fb5e215a966f0517424284a0876736187d01bf4e373cb01ccd82"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/raids.js"
-hash = "32b1babbe10155208ed695b3db685a264e61de22bda9c84f8c6a697c0a12c11e"
+hash = "f1b7a2ae5bb6a2e220fae12f4e72d258c9ecb8dd7fd2e016f5783f449b5464da"
 
 [[files]]
 file = "config/createfactorycontroller-client.toml"

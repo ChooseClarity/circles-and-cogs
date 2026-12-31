@@ -47,7 +47,7 @@
         "vanillaZombiesBurnInTheSun": true,
         "hordeZombiesAreFasterOnWater": false,
         "hordeMobsCanClimbEachOther": true,
-        "blockBreaking": false,
+        "blockBreaking": true,
         "blockBreakingTier": 1,
         "hordeMobsClimbStrength": 1.0
       },
