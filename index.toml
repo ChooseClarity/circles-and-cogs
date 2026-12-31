@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "de5a86f1cd91306abcb988b7d54c3c0b3a8cbf24cdfe590b1374f734ec371b1e"
+hash = "aa1ce7a7b670d5410b8ff17c7269ae317566bb1a0decb654bef79ca61b67d385"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "1d30e01bb4165f5d0d4c99a22cd41c8d5daca0e0c88d1257d3d7e336b0067ea2"
+hash = "b0f61abde2f6c53978d6a13ca5f8aa2755a2d652122a3bb963d87c2c6bb7b39c"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4939,10 +4939,6 @@ file = "kubejs/server_scripts/circles_cogs/moonwright.js"
 hash = "d73573010a56844bab819d72207c1b97deae584fc8b3985b4b798ef0d8253319"
 
 [[files]]
-file = "mods/circles_cogs_moons-1.0.1.jar"
-hash = "79b6a2825c3575c9c2fb48977beb7a55f5449784b3929de64b8ba1d9bb34a278"
-
-[[files]]
 file = "kubejs/server_scripts/circles_cogs/cloakroom.js"
 hash = "873dc6a4f4142862191257c0831223a127b3f35115d7ba6269342d88f0b58305"
 
@@ -5050,3 +5046,7 @@ hash = "70505d483ed346e891a8e19aa327c63e82209d436a6f439928b069fa1da1a8e2"
 [[files]]
 file = "mods/circles_cogs_worlds-1.1.0.jar"
 hash = "8c87bda20b547768938f00e7d4419af8cae3640446595343ce88473225d9a1c7"
+
+[[files]]
+file = "mods/circles_cogs_moons-1.1.0.jar"
+hash = "58001bba6ab529c8fe2d350f2765c8a562976f14190a2748daf0a48a7a4e0124"

@@ -3554,7 +3554,7 @@
 	quest.3EF6C98D9D5CB8FA.quest_desc: ["A moon of 64 blocks can carry you. Right-click the Moonwright with an empty hand to go there. Saplings and flowers put in are planted on it, if it has soil."]
 	quest.7D1E4B3D10C8FFC2.title: "&eWhat Goes Up"
 	quest.7D1E4B3D10C8FFC2.quest_subtitle: "Mind your head"
-	quest.7D1E4B3D10C8FFC2.quest_desc: ["Jump off your moon. Whatever falls off comes down at its Moonwright, you included."]
+	quest.7D1E4B3D10C8FFC2.quest_desc: ["Down on a moon is toward its middle, so you can walk all the way around it. To come home, look at the world in its sky and jump. Whatever you throw at the world comes down at the Moonwright too."]
 	quest.756303555F242A3E.title: "&6&lA Giant Leap"
 	quest.756303555F242A3E.quest_subtitle: "You can see your house from here"
 	quest.756303555F242A3E.quest_desc: ["Grow a moon to 10,000 blocks. The bigger it is, the larger it hangs in the sky, with everything you built on it."]
