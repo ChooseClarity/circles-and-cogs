@@ -25,7 +25,8 @@ ServerEvents.recipes(event => {
       { item: 'create:railway_casing' },
       { item: 'thaumaturge:plate_void' },
       { tag: 'c:plates/brass' },
-      { item: 'infinity:star_of_lang' }
+      { item: 'infinity:star_of_lang' },
+      { item: 'create_riftborne:spatial_lens' }
     ],
     aspects: [
       { aspect: 'thaumaturge:motus', amount: 50 },
