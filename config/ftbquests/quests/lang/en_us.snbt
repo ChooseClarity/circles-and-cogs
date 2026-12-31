@@ -2718,7 +2718,7 @@
 	quest.2B979F2C1FDBF24C.quest_subtitle: "Everything, all at once"
 	quest.2B979F2C1FDBF24C.quest_desc: ["[\"\", {\"text\": \"The void core takes six of the hardest things you've made and puts them in one \"}, {\"text\": \"infusion\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"Infusion changes an item on the center pedestal, using the items around it and essentia from nearby jars.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6EA312692806736D\"}}, {\"text\": \". Check your altar's stability before you start.\"}]", "Mounted and driven, it stops monsters from spawning a long way around."]
 	quest.4E988BBE678C8F74.quest_subtitle: "Infinite, technically"
-	quest.4E988BBE678C8F74.quest_desc: ["The transfinite altar leads into the Infinity dimensions. Each one is generated from what you throw in the portal, so no guide covers them."]
+	quest.4E988BBE678C8F74.quest_desc: ["The transfinite altar leads into the Infinity dimensions. Each one is generated from what you throw in the portal, so no guide covers them. The Great Cog leads there too, after six full circles."]
 	quest.45CA03097CD51C5D.quest_subtitle: "A garden of nothing"
 	quest.45CA03097CD51C5D.quest_desc: ["A void seed that's been infused with plant life grows more of itself on farmland. It's slow."]
 	quest.1012B2860CD36506.quest_subtitle: "Everything you've got"
@@ -3482,8 +3482,11 @@
 	quest.3A9430DF6605CF85.quest_desc: ["Eight standing stones around a rusted wheel each want something, and it starts with cobblestone and bread. Give one stone all it asks for.", "", "An older world has no wheel until you craft one and set it on flat ground."]
 	quest.74BA9CA1577CD57A.title: "&6&lFull Circle"
 	quest.74BA9CA1577CD57A.quest_subtitle: "Then it asks again"
-	quest.74BA9CA1577CD57A.quest_desc: ["Light all eight stones. Each one belongs to a branch of the pack, so this takes a bit of everything. After that the wheel turns for good, and every stone wants something harder."]
+	quest.74BA9CA1577CD57A.quest_desc: ["Light all eight stones. Each one belongs to a branch of the pack, so this takes a bit of everything. After that the wheel turns for good and its axle drives shafts, and every stone wants something harder."]
 	quest.59ABA9DF148C8DDA.title: "&6&lThird Time Around"
 	quest.59ABA9DF148C8DDA.quest_subtitle: "Still counting"
 	quest.59ABA9DF148C8DDA.quest_desc: ["Bring the wheel around three times."]
+	quest.1EAE889C27E6CF6B.title: "&5&lThrough the Wheel"
+	quest.1EAE889C27E6CF6B.quest_subtitle: "Mind the step"
+	quest.1EAE889C27E6CF6B.quest_desc: ["After six full circles the whole wheel is void metal, and there is land behind it. Step through. A small wheel on the far side leads back.", "", "Throw something in, and the wheel turns to the land that belongs to it. A book is read first, and a transfinite key opens its own."]
 }

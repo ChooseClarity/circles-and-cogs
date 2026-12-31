@@ -38396,5 +38396,20 @@
 				{ type: "xp_levels", xp_levels: 40, id: "1E37DC7CD4B1EBF6" }
 			]
 		}
+		{
+			id: "1EAE889C27E6CF6B"
+			x: 10.282d
+			y: 9.562d
+			size: 2.4d
+			icon: { count: 1, id: "circles_cogs_wheel:great_cog" }
+			dependencies: ["59ABA9DF148C8DDA"]
+			shape: "diamond"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_wheel:through", criterion: "", id: "7BBD07615D9E9A3B" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 40, id: "76BEE455138544F0" }
+			]
+		}
 	]
 }

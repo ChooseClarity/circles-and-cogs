@@ -38,7 +38,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "1415316cd09d2611551e7b81afb4dd0fdc0d2bbc93dfd94685dbb422cd0786f7"
+hash = "d52164172a8aca06cd3292f01b9b9140b9523ea410683d870622d90782006864"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "ee1c2e491c60a4e6ae9a543ff03442019a6c11149773cf76dbc5b474843f4ce6"
+hash = "6070fce4cd513ab15083c286a0785cfc79c459942c322bfc6a2ae4123c3c4609"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -156,7 +156,7 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "0c06f8431b031055edd147eb05f854a45fa7aa4dcf84595e08cbc1cfd44b3545"
+hash = "49fe7e0cd320a57c3d9558aff001dd2547c96b07c3f4353a15d2107f72295bd8"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim.png"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "5d502f4340bb9f2db026efcc7d4a52c08ae94caa8114bec58a519ff4a8beef4c"
+hash = "ff87d172a8fbde0b6897d708b3f3eea75efd32004bcbce92bdb34bcd0cd97980"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4602,10 +4602,6 @@ file = "kubejs/server_scripts/circles_cogs/great_cog.js"
 hash = "f26d4c07b687399dd155fc6f4662f50580bd67a62c724c67db7f30316050ba7c"
 
 [[files]]
-file = "mods/circles_cogs_wheel-1.0.0.jar"
-hash = "7055d3384ecea0d89b4e605c1aba51398e9b3efa06ef5a1ff204c6133dba9abb"
-
-[[files]]
 file = "mods/circles_cogs_crates-1.1.0.jar"
 hash = "c1175bea58bb92a212921f3ef36da823043208438c3966c666aaf4149d0f2eef"
 
@@ -4884,3 +4880,7 @@ hash = "6520affadfd56cc270ea7b594a2fd4cc26da5a8a069154e353c0a1c45683d0e6"
 [[files]]
 file = "kubejs/assets/minecraft/textures/gui/sprites/world_list/join_highlighted.png"
 hash = "fe787ec4ba6b76142e76f9fbf0f4fdd7639023a6079aa6bd6ba3efd2e10e08f9"
+
+[[files]]
+file = "mods/circles_cogs_wheel-1.1.0.jar"
+hash = "cc6990ab23452d26d30dee716e2ca06d7a6e51f20f821da84fa7318b22843a68"
