@@ -1385,7 +1385,7 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - Parts: `hub` (the axle, holds all progress, drawn as the whole wheel), `rim` (invisible, solid), `stone` (three blocks each, `stone` 0 to 7). Stones and rim cannot be broken. Breaking the hub with a pickaxe takes everything along; the item keeps the progress. No contraption or physics assembler takes any of it along (`create:non_movable`, `simulated:non_movable`).
 - Offerings: by hand, or any item transport into a stone. A comparator reads a stone from 0 to 15. Lists are in `Asks.java`, one per stone and one entry per circle: building, machines, thaumaturgy, botany, kitchen, blood, guns, journeys. When a list is used up its entries come back in random order and in larger numbers, up to seven times.
 - What shows: an eighth of the wheel per stone, plated in the next metal of rust, copper, brass, blue, blood, gold, void; a ray on the ground per lit stone; rings on the ground after the first and second circle and a star after the third. From the first circle on the wheel turns, faster with each one.
-- The axle (0.3.110): the hub is a Create generator. A shaft fits on either end, 512 SU per full circle (one large water wheel each), 16 RPM, then 32 from the third circle and 64 from the sixth.
+- The axle (0.3.110): the hub is a Create generator. A shaft fits on either end until the front opens, then only on the back (north), 512 SU per full circle (one large water wheel each), 16 RPM, then 32 from the third circle and 64 from the sixth.
 - The door (0.3.110): **"fully repaired" means void metal, after six full circles** (`Door.OPEN`). The sixth round asks for a void core, which is also what the transfinite altar costs, so the Infinity dimensions stay at tier 5. Before that a skin of light grows in from the rim, a sixth per circle.
 - Where it leads: first to a land taken from the wheel's seed. A thing thrown in by a player turns the wheel to the land of that item (a book: by its text, a transfinite key: its own) and lies there on arrival. Things from machines never turn it, they only pass. Known lands are remembered in the hub (`Fars`), also when it is broken and set up elsewhere.
 - What one sees in it is the real land: `Door.ready` has 9 by 11 chunks made around the arrival point, `View` reads the outline and the map colors of 13 rows of blocks from them, once to the north and once to the south, and `DoorView` projects those rows onto the door from where the player stands. The picture is taken when a land is opened, not live; only daylight follows.
@@ -1393,6 +1393,14 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - `Infinite.java` is the only class that touches the Infinite Dimensions mod. Without that mod the door stays shut.
 - Models are generated (`wheel.py`, OBJ). The Ponder scene is built in code, and its texts are taken from there into the language file.
 - Streams Reflowing's notice in the chat is off (`config/streamsreflowing.properties`, `welcomeMessage`), because it covered the first sight of the world.
+
+## The Great Cog as a gateway (circles_cogs_wheel 1.2.0)
+
+- After the sixth circle the front (south) opens once, in nine seconds (`Door.STOP` to `Door.END`, sounds in `Door.cue`): the wheel stops, its jewels slide out to the rim, the heart leaves the axle, the spokes fold back, a shutter closes behind them, then the arch, the doorstep and the light. It waits until a player is within 40 blocks. The time is not kept in the item, so a wheel opens again wherever it is set up, and wheels from before 1.2.0 open the first time somebody comes near.
+- One goes in from the front only (`Door.watch`), and always comes out of the front of the other wheel. The small wheel's front is its north side, so nobody has to be turned round. The back is solid (`plate`) and carries the shaft (`HubBlock.OPEN`).
+- The ground: nothing needs it. The doorstep (`step`) belongs to the wheel, and the lower rim turns solid wherever the ground below was dug away (`Door.bare`). Breaking a floating wheel leaves no dirt in the air.
+- The stones mend in the same steps as their eighth of the wheel: broken, strapped with copper, whole with brass, then framed in blue, blood, gold and void.
+- Models: `wheel.py` has `fights`, which lists faces lying in one plane. Run `python3 wheel.py` after every change; the casings round the gems flickered because two of them shared their sides. What it still lists for the gate and the rusted wheel is hidden inside.
 
 ## Finishing a quest (0.3.111, mods/circles_cogs_spark)
 

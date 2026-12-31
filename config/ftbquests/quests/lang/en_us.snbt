@@ -3488,7 +3488,7 @@
 	quest.59ABA9DF148C8DDA.quest_desc: ["Bring the wheel around three times."]
 	quest.1EAE889C27E6CF6B.title: "&5&lThrough the Wheel"
 	quest.1EAE889C27E6CF6B.quest_subtitle: "Mind the step"
-	quest.1EAE889C27E6CF6B.quest_desc: ["After six full circles the whole wheel is void metal, and there is land behind it. Step through. A small wheel on the far side leads back.", "", "Throw something in, and the wheel turns to the land that belongs to it. A book is read first, and a transfinite key opens its own."]
+	quest.1EAE889C27E6CF6B.quest_desc: ["After six full circles the front of the wheel opens. Step through. A small wheel on the far side leads back.", "", "Throw something in, and the wheel turns to the land that belongs to it. A book is read first, and a transfinite key opens its own."]
 	quest.719243CF0A20D575.title: "&a&lA Place on the Map"
 	quest.719243CF0A20D575.quest_subtitle: "Population: a board"
 	quest.719243CF0A20D575.quest_desc: ["Put a Freight Board at least 500 blocks from home. Whoever moves there builds the town, if you bring the materials."]

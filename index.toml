@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "9bcb5318d5c60cc0daf7015ec0c8738294da2c998bdbb70879a5a6d9126d4556"
+hash = "c466f2acb03ac5dea305875ebf85738dfca75537f62e1e28951b139de7a9ee7e"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "884598ee5dfbbe5acacd88d1f534a499b0917c820aa7714f5c47bd4bf90ff181"
+hash = "c0006cead5ae317f05f2281094dde6202d00f2e4a6e62e1215cf653d80f34833"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4887,10 +4887,6 @@ file = "kubejs/assets/circles_cogs/title/island_night.bin"
 hash = "743072503cf178de222696be30478d402d3a5910889d44e3b62da9f0c93526e6"
 
 [[files]]
-file = "mods/circles_cogs_wheel-1.1.1.jar"
-hash = "8039efb1432ca2a950cbebb3a0104230200201c5ed335c2cd17f8494b5c858ca"
-
-[[files]]
 file = "mods/circles_cogs_keys-1.0.0.jar"
 hash = "ba4d82265a5372ffd282caed4851b48bc4909b1c4b1c7d9e7f15bbbfb8614a72"
 
@@ -4997,3 +4993,7 @@ hash = "ff0cce8dade7c348a0e4b21a742d5a05512379197f796dce81e9038b986022c0"
 [[files]]
 file = "mods/circles_cogs_brood-1.2.1.jar"
 hash = "dbcff6f819ac4b5eb5c6676e2848db90cd9441273cf92ecde6c884c77254e729"
+
+[[files]]
+file = "mods/circles_cogs_wheel-1.2.0.jar"
+hash = "65b4910a54105a18f494be2c061060118eb6a299603ab696faff20406ed50a85"
