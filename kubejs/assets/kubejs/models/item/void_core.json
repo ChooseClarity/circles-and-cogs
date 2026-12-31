@@ -1,1 +1,1 @@
-{"parent":"circles_cogs_fittings:item/void_core"}
+{"parent":"minecraft:item/generated","textures":{"layer0":"kubejs:item/void_core"}}

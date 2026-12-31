@@ -1,1 +1,1 @@
-{"parent":"circles_cogs_fittings:item/elven_circuit"}
+{"parent":"minecraft:item/generated","textures":{"layer0":"kubejs:item/elven_circuit"}}

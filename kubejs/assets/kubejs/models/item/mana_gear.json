@@ -1,1 +1,1 @@
-{"parent":"circles_cogs_fittings:item/mana_gear"}
+{"parent":"minecraft:item/generated","textures":{"layer0":"kubejs:item/mana_gear"}}

@@ -1,1 +1,1 @@
-{"parent":"circles_cogs_fittings:item/arcane_cog"}
+{"parent":"minecraft:item/generated","textures":{"layer0":"kubejs:item/arcane_cog"}}

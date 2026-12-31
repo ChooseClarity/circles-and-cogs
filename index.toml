@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "85858226051018f606412e5d54e02fc3997159f84c849f755bf9ade589dab859"
+hash = "e33ed84d2f3103662347c091adce7a3b7a6a3c6b7a550b75c0e494963026fb9c"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4539,43 +4539,43 @@ hash = "9638705a301917419885e0ceb4e6353b992e8c8aaa99f0289cc0744d598b02be"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/arcane_cog.json"
-hash = "086f054b65cf9bc10ae36472bda14bdcb3a32dfccba1fa6d3315bacc3a06f292"
+hash = "50c4cf4e7f23b3807fc961d44fa77dc03370a0af677c3ccca67c038fbe2c49ef"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/elven_circuit.json"
-hash = "bfd8636a4b1bf7291ad054c15a9de5c4eac03dd24f34dcf1a81bfe4397dbbb4a"
+hash = "1c0219003568f762c63b83be34721b40aef1defe0e61d5aa53c2b8569e130ec7"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/glyphed_plate.json"
-hash = "66252449297de4e4d31c12136c4a099a91bd808c129787131ca238baa28f58e7"
+hash = "2f725b693b7562dc38f2784973fd884e1530de40fdfe2933b4b555ffeac2df35"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/hex_plate.json"
-hash = "982557b18eb86cfd8a5800298b742b594686f81c92dbdb116e362ac95ae9659d"
+hash = "3a1a7964aafb0c915c5f1e78d99f93309cf04532cd4290037f671cd8757e68fd"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/mana_gear.json"
-hash = "d09595732ec8b409cefdb69afb51cc2166ea1118d5cbbf59c28df053337ee399"
+hash = "3faef8c323f05ebdce373e2ad9cd2e25f78266fe60eace94088ceb4b59098c0b"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/sanguine_ingot.json"
-hash = "169ed5796f297eec50bb5bbc271ac33a031942692c157a38c220ec5ae899c392"
+hash = "08ac614ebf566e45536d901feebdd3f2e84a0aa15695489a5e2b971a14688a22"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/skyforged_frame.json"
-hash = "642b3a80122f86752aed452f95615850ed181d20876969d406142c305dd59f2c"
+hash = "0d372749c0540192d67822df7779b9c0c8bce065ea28b25efd0d50551458638c"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/vis_capacitor.json"
-hash = "bc7f86cafabfec2ee466c37561254dcea33fc55fcd5477de9f0b70fb5cf59e43"
+hash = "b7e2111d34f106cd65ce6e7cec99c668cfc871dbfa79dcbf4df4ff170254b0fc"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/vital_gel.json"
-hash = "fefdb131de363695416f77c2bfc2cc653e93b603221cb8893831372c03940c08"
+hash = "bcb127652bf1de32f40deb0a27252d282c85b00328dbc9ea5a8d86eb570ba6c0"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/item/void_core.json"
-hash = "260d23a7e4a0d40d51c6701d10895f89bb759590303473138184e91e27fde962"
+hash = "cfec0247ef5d8eea8828722a1b1dfcdb2e16554f4e72a84092923a9e9d487123"
 
 [[files]]
 file = "mods/circles_cogs_fittings-1.1.0.jar"

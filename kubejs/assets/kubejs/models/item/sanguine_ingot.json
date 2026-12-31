@@ -1,1 +1,1 @@
-{"parent":"circles_cogs_fittings:item/sanguine_ingot"}
+{"parent":"minecraft:item/generated","textures":{"layer0":"kubejs:item/sanguine_ingot"}}

@@ -1,1 +1,1 @@
-{"parent":"circles_cogs_fittings:item/vital_gel"}
+{"parent":"minecraft:item/generated","textures":{"layer0":"kubejs:item/vital_gel"}}
