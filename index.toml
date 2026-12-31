@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "5259f97b761fe3a0ff9c32c34284dcdb72c249e44de7a2c72a714f73fadc1194"
+hash = "0f995c57778d54c357abb762b64e1bbb03dd7462642d4e01c4e81f0b336e2f2c"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4970,5 +4970,5 @@ file = "kubejs/server_scripts/circles_cogs/moonwright.js"
 hash = "033274fe7641dd350e54aee2374a3661ee231669dc236c5fd86f5fc96767ca65"
 
 [[files]]
-file = "mods/circles_cogs_moons-1.0.0.jar"
-hash = "818a63eafa763ffa9b295bde63de43c0d5a5c1b6fd24fd29ad20a34fbba7dc72"
+file = "mods/circles_cogs_moons-1.0.1.jar"
+hash = "79b6a2825c3575c9c2fb48977beb7a55f5449784b3929de64b8ba1d9bb34a278"
