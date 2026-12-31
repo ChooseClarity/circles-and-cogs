@@ -38702,5 +38702,81 @@
 				{ type: "xp_levels", xp_levels: 30, id: "39C20FFB15F1DAF1" }
 			]
 		}
+		{
+			id: "77BC6D4502089823"
+			x: -33.4d
+			y: -24.0d
+			size: 2.2d
+			icon: { count: 1, id: "circles_cogs_moons:moonwright" }
+			dependencies: ["1A37E01FB24BADC6", "1E1875D77B50CF7F", "188EC3440E964523", "15C0373558C6F523"]
+			shape: "hexagon"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "circles_cogs_moons:moonwright" }, count: 1L, id: "55F7BDCC453512D7" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 30, id: "5377DA9D415C73A1" }
+			]
+		}
+		{
+			id: "3EF6C98D9D5CB8FA"
+			x: -35.9d
+			y: -24.0d
+			size: 1.6d
+			icon: { count: 1, id: "minecraft:grass_block" }
+			dependencies: ["77BC6D4502089823"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_moons:there", criterion: "", id: "5666505D2EE8F043" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 15, id: "1E9A5D4A7B136BE4" }
+			]
+		}
+		{
+			id: "7D1E4B3D10C8FFC2"
+			x: -36.518d
+			y: -22.098d
+			size: 1.3d
+			icon: { count: 1, id: "minecraft:feather" }
+			dependencies: ["3EF6C98D9D5CB8FA"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_moons:back", criterion: "", id: "5490AABD6236CF88" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 10, id: "71009F211309839D" }
+			]
+		}
+		{
+			id: "756303555F242A3E"
+			x: -35.649d
+			y: -26.387d
+			size: 2d
+			icon: { count: 1, id: "minecraft:end_stone" }
+			dependencies: ["3EF6C98D9D5CB8FA"]
+			shape: "gear"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_moons:big", criterion: "", id: "521B6D739975CE75" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 50, id: "384313BDAB6E752F" }
+			]
+		}
+		{
+			id: "5BEB15F22200F240"
+			x: -35.193d
+			y: -20.674d
+			size: 1.5d
+			icon: { count: 1, id: "minecraft:magenta_glazed_terracotta" }
+			dependencies: ["3EF6C98D9D5CB8FA"]
+			shape: "circle"
+			optional: true
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_moons:kinds", criterion: "", id: "569ABDE522D2C728" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 30, id: "58BA46B99E888BB6" }
+			]
+		}
 	]
 }

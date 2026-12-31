@@ -38,7 +38,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "16b1da1b634fea794f6a4d49477a1e69d48e7b448ebdf1100ee489dc5e84c6b5"
+hash = "4af6aa8abe0ce92a7fd1a36e2fffea9448d58e271230d481a70ddcd95dbc639d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "f41f7750fdcb563a40b08adcf18695b933960c17f1187826163cc4ff6eafa0b5"
+hash = "52d9c0698fd653904236719a80d9a504d9f4b4b4a2f5760d8cdb48d066f5f313"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -156,7 +156,7 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "e6e1384796574e780a86cf8beabddb0d98a8a6bd8caf48e9d148da6e33d278b1"
+hash = "c9b1829678929a4644e40ef59a5be656ca388d5e65bee45ea98dc57442b6dc93"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim.png"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "28b21bc311a06423eddf1377331642c70f8764093ffe885a8d1bd971a6403f1f"
+hash = "5259f97b761fe3a0ff9c32c34284dcdb72c249e44de7a2c72a714f73fadc1194"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4960,3 +4960,15 @@ hash = "558b80d31a23a14f0e0d06c5f00f6832980e99baaeaab10ff99328f983e9ace9"
 [[files]]
 file = "mods/circles_cogs_brood-1.0.0.jar"
 hash = "3ef39a5aba218399d80171cc121d15cec5a1073036d4379be75bfe40304e5cd8"
+
+[[files]]
+file = "kubejs/data/projecte/pe_custom_conversions/zzz_circles_cogs_moons.json"
+hash = "2d863abef288948a75e707f6fd97cf3768147e1d766272dc74b3453c2261860e"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/moonwright.js"
+hash = "033274fe7641dd350e54aee2374a3661ee231669dc236c5fd86f5fc96767ca65"
+
+[[files]]
+file = "mods/circles_cogs_moons-1.0.0.jar"
+hash = "818a63eafa763ffa9b295bde63de43c0d5a5c1b6fd24fd29ad20a34fbba7dc72"

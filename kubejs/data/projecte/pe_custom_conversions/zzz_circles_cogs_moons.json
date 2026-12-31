@@ -1,0 +1,12 @@
+{
+ "comment": "Every Moonwright is a moon of its own.",
+ "values": {
+  "before": [
+   {
+    "type": "projecte:item",
+    "id": "circles_cogs_moons:moonwright",
+    "emc_value": "free"
+   }
+  ]
+ }
+}

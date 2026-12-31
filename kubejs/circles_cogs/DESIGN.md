@@ -1532,3 +1532,15 @@ A bio-forge is an animal with a body of its own, which it passes on. The body is
 - An empty hand takes what it made. Sneak clicks stay free for Carry On. A name tag names it.
 - As an item it keeps its body and looks like it (`self` component).
 - Automation stays the compat mod's (0.3.39); `WorkMixin` changes only its time, food and waste. The model is drawn in code (`Body`), arms are springs with a wish. Quests: It Has Your Eyes, They Grow Up So Fast, All Hands and Line of Descent (optional). Two Ponder scenes.
+
+## Moons of your own (0.3.127, mods/circles_cogs_moons)
+What a factory is for once everything is made. There is no last moon and no reward at the end, on purpose.
+- The Moonwright (`moonwright`, made from Captive Star, Bottled Sky, Living Solder and Dawnglass) makes one moon each. It keeps its moon when it is moved. Losing it leaves the moon in the sky.
+- One full block put in is one block of the moon, never more, so nothing can be copied. By hand, or by anything that inserts items. No block entities, nothing unbreakable. Saplings, flowers and other bushes get planted on top where they can stand; up to 64 wait for soil.
+- `Order`: places go from the middle outward in layers, with hills that grow along. Up to 160 blocks a tick, radius up to about 60 (roughly a million blocks). Full after that: then it's time for another one. Blocks land only in free places, so buildings stay.
+- All moons lie in the dimension `circles_cogs_moons:moons`, 1024 blocks apart at height 128. Void, always day under a black sky, sheep, chickens, rabbits and foxes on grass, no monsters. Players weigh 38% there and take no fall damage.
+- An empty hand on the Moonwright goes up, from 64 blocks. Whatever falls off a moon comes down at its Moonwright, unhurt: that is the way home, and a way to send things.
+- `View`: the outermost block in 864 directions, read from the real moon every two seconds while it grows and every 30 while somebody is there. The stand and the sky draw that, so what is built up there shows from down here. Everyone sees every moon in the Overworld's night, larger the more blocks it has; on a moon you see the others and the world below.
+- The sky is drawn after the level, only where nothing else is, as the quest stars are. Shader packs put their own clouds into the moons' sky.
+- Quests: One Small Step, Ground Control, What Goes Up, A Giant Leap (10,000 blocks), A Bit of Everything (64 kinds, optional). Credit goes to everybody who used that Moonwright. No EMC.
+- For tests: `/moons`, `/moons feed ID ITEM COUNT`.

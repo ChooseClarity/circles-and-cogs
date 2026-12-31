@@ -3546,4 +3546,19 @@
 	quest.550FF1D56921729B.title: "&5&lLine of Descent"
 	quest.550FF1D56921729B.quest_subtitle: "Somebody has been keeping a family tree"
 	quest.550FF1D56921729B.quest_desc: ["Raise a bio-forge of the tenth generation."]
+	quest.77BC6D4502089823.title: "&e&lOne Small Step"
+	quest.77BC6D4502089823.quest_subtitle: "Batteries and moon not included"
+	quest.77BC6D4502089823.quest_desc: ["The Moonwright makes moons. Every full block you put in, by hand or by machine, becomes one block of a real moon. It grows from the inside out, so what goes in last ends up on top. At night it hangs in the sky for everyone."]
+	quest.3EF6C98D9D5CB8FA.title: "&eGround Control"
+	quest.3EF6C98D9D5CB8FA.quest_subtitle: "The view is worth the bricks"
+	quest.3EF6C98D9D5CB8FA.quest_desc: ["A moon of 64 blocks can carry you. Right-click the Moonwright with an empty hand to go there. Saplings and flowers put in are planted on it, if it has soil."]
+	quest.7D1E4B3D10C8FFC2.title: "&eWhat Goes Up"
+	quest.7D1E4B3D10C8FFC2.quest_subtitle: "Mind your head"
+	quest.7D1E4B3D10C8FFC2.quest_desc: ["Jump off your moon. Whatever falls off comes down at its Moonwright, you included."]
+	quest.756303555F242A3E.title: "&6&lA Giant Leap"
+	quest.756303555F242A3E.quest_subtitle: "You can see your house from here"
+	quest.756303555F242A3E.quest_desc: ["Grow a moon to 10,000 blocks. The bigger it is, the larger it hangs in the sky, with everything you built on it."]
+	quest.5BEB15F22200F240.title: "&6A Bit of Everything"
+	quest.5BEB15F22200F240.quest_subtitle: "Definitely not made of cheese"
+	quest.5BEB15F22200F240.quest_desc: ["Make one moon out of 64 different blocks."]
 }
