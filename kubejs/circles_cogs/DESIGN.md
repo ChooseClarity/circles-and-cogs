@@ -1462,6 +1462,14 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - Ponder: 13 scenes in `BeastScenes`, using the compat mod's `Stage`. They carry the compat mod's namespace, so its captions need no language file.
 - Two traps the scenes point out: a dragonforge with iron but no blood burns the iron to ash, and a bottle used on the exact middle click of a dead dragon costs the heart and the egg.
 
+## The ride: going through your own factory (0.3.120, mods/circles_cogs_ride)
+
+- Sneak and right-click something on a belt or depot with empty hands, and the camera rides along as that item: under presses, over saws, through millstones, basins, funnels and chutes, off the end of a belt. It turns into whatever the item turns into. Sneak again to get off. Getting hurt or being moved ends it too.
+- It only watches. The factory runs exactly as it would, nothing gets faster or cheaper, and the player's body stays where it stood.
+- A ticket shows everything the item has been and how its time went: gold moving, blue in a machine, red waiting, purple falling. After the ride the route stays in the air for a minute, with a light wherever the item stood still, bigger the longer it stood. Lights at one spot stack up.
+- The server follows the stack by its own object on the belt. When a machine replaces it, the nearest stack that wasn't there a tick ago is taken for it. Basins, saws, millstones, crushing wheels and chutes hand their work back, so it waits up to a minute at them. Anything else that takes the item ends the ride there.
+- Rides end 110 blocks from the player.
+
 ## Loose threads: infusions you have a hand in (0.3.119, mods/circles_cogs_threads)
 
 - Infusion was one click and then waiting for luck. Now, while somebody is within 9 blocks of a running infusion, threads of its essentia slip out of the matrix every two to four seconds, at most three at a time. A click on the loose end catches it: 1.5 stability back and one essentia less to pay. Missing one costs nothing.

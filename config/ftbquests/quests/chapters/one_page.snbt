@@ -38502,5 +38502,35 @@
 				{ type: "xp_levels", xp_levels: 30, id: "353B2077064B7DAE" }
 			]
 		}
+		{
+			id: "52C1B5491E3BF004"
+			x: 13.701d
+			y: -2.421d
+			size: 1.5d
+			icon: { count: 1, id: "create:belt_connector" }
+			dependencies: ["7E041A387FB11FC2"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_ride:ride", criterion: "", id: "1AADDC59575187EB" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 5, id: "56490391056408AD" }
+			]
+		}
+		{
+			id: "760EB7D8B1B3EBCD"
+			x: 12.867d
+			y: 0.147d
+			size: 1.5d
+			icon: { count: 1, id: "create:goggles" }
+			dependencies: ["52C1B5491E3BF004"]
+			shape: "gear"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_ride:grand", criterion: "", id: "5D0F479C3AFF1576" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 20, id: "560858DA95BAC9CA" }
+			]
+		}
 	]
 }

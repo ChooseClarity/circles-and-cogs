@@ -3507,4 +3507,10 @@
 	quest.7A6EBD9CDF8C93B0.title: "&5&lNothing Slips"
 	quest.7A6EBD9CDF8C93B0.quest_subtitle: "Eight out of eight"
 	quest.7A6EBD9CDF8C93B0.quest_desc: ["Finish an infusion without missing a single thread. It has to be a long one, with eight catches or more. Infusions with a lot of essentia take the longest."]
+	quest.52C1B5491E3BF004.title: "&6&lRide Along"
+	quest.52C1B5491E3BF004.quest_subtitle: "Keep your arms inside the belt"
+	quest.52C1B5491E3BF004.quest_desc: ["Sneak and right-click an item on a belt or depot with empty hands, and you ride along as that item. Get turned into something else by a machine on the way. When you get off, the route shows where you were worked on in blue and where you had to wait in red."]
+	quest.760EB7D8B1B3EBCD.title: "&6&lGrand Tour"
+	quest.760EB7D8B1B3EBCD.quest_subtitle: "You have changed"
+	quest.760EB7D8B1B3EBCD.quest_desc: ["Be turned into something five times in a single ride. That takes a line whose machines feed each other, with nobody carrying anything in between."]
 }
