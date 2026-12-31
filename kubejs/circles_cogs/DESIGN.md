@@ -1334,18 +1334,21 @@ Sophie couldn't make the manasteel hammer: the runic altar closed at the first r
 - Factory Controller (0.3.81) answers for packages at every block, which switched off our own unpacking at altars and kitchen machines. Ours is registered for the exact blocks again (`CreateLinkEvents.opens`).
 - Tested on the full pack server: all 153 altar recipes and 29 brews by hand in 8 and 6 orders, thrown items, and the hammer by hand and by package.
 
-## Mounted parts (0.3.100, models and scenes in 0.3.101, circles_cogs_fittings 1.1.0)
+## Machines for the pack's parts (0.3.144, circles_cogs_fittings 1.2.0)
 
-The ten parts of "Custom components" used to exist only in recipes. Using one on a face now mounts it there. Item ids, recipes and tiers are unchanged. Deployers and other fake players never mount a part, because machines craft with them.
+The ten parts of "Custom components" used to exist only in recipes. From 0.3.100 they could be mounted on walls, all driven by one cog. That looked wrong: ingots, plates and circuits are ingredients, turning went around corners with nothing to carry it, and mixing kinds for range put clashing things side by side. Now eight parts go into a machine of their own, and only the cog and the gear are placed as themselves. Item ids, recipes and tiers of the parts are unchanged. Recipes of the machines and of biomass: `stands.js`.
 
-- **Drive.** An arcane cog takes rotation from a shaft behind it and drives every part joined to it side by side on the same wall, 96 at most. A mana-tempered gear carries the drive around inner and outer corners. The cog costs 1 stress plus 0.5 per part. With several cogs on one train the fastest leads, then the nearest.
-- **Beat.** Every 2560 / RPM ticks, between 10 and 160. A beat leaves the cog and needs two ticks per part, so distance sets the rhythm.
-- **Reach.** 2 blocks, plus 1 for each different other kind among the eight neighbours, up to 10.
-- **Jobs.** Hexwrought plate: 3 magic damage to monsters. Sanguine ingot: heals players half a heart, at most once a second however many there are. Skyforged frame: jump boost and slow falling. Vital gel: grows up to three plants a beat. Elven circuitry: puts items lying around into the inventory behind it. Void-laced core: no natural monster spawns within six times its reach; hordes, raids and spawners go on. Vis capacitor: holds a minute of turning. Glyphed plate: light, a redstone pulse, and a note. Its height above the cog picks the note from a pentatonic scale, the block behind picks the instrument like under a note block, and an empty hand hushes it.
-- **On moving structures** everything goes on working. The void-laced core asks Sable where it really is.
-- **Quests.** Off the Shelf, Wall Music, Good Company, The Whole Works, and one line in each part's own quest.
-- **Models.** `gen/mesh.py` is a small modelling kit (boxes, prisms, balls, each face painted on a shared pixel-art sheet), `gen/parts.py` builds the ten parts from it and exports OBJ files. Pieces that never move are in the block model, the rest is drawn by the renderer. As items they are the flat pictures again since 0.3.138, so an incomplete part and the finished one look alike (`kubejs/assets/kubejs/models/item`). Wheels follow the clock and odd positions turn the other way half a tooth on, so neighbours always mesh.
-- **Ponder.** Each part has a scene for its own job, then the two shared ones: driving a wall, and mixing kinds.
+What drives a machine has to be seen arriving. Everything reaches 10 blocks. No mixing bonus.
+
+- **Shaft.** Arcane cog: on a shaft's end, spins vis into the air, up to the place's base (0.4 per second at 256 RPM). Glyphonograph (glyphed plate): every 2560 / RPM ticks a note, light and a redstone pulse; the side tunes it, the block below picks the instrument. Updraft Gyre (skyforged frame): jump boost and slow falling.
+- **Mana.** Elven Collector (elven circuitry): stands on an inventory, 20 mana per stack, holds 10,000. Mana-tempered gear: two gears touched one after the other pass turning 1:1 over a stream, 10 mana per second each, up to 10 blocks. Unlike Botania's mana motor it makes no turning of its own.
+- **Pumped.** Sanguine Altar (sanguine ingot): 25 mB of blood per half heart. Growing Vat (vital gel): 2 mB of liquid biomass per plant, up to three plants every half second.
+- **Vis, drawn from the air in threads**, never the last tenth of what the place should have. Vis Flywheel (vis capacitor): fills while its shaft line turns, then drives the line at half speed for up to a minute. It follows at half speed so the real drive can always take over again. Hex Totem (hexwrought plate): 3 magic damage a second to monsters, 0.05 vis each. Void Cage (void-laced core): no natural monster spawns within 60 blocks, 0.02 vis a second; hordes, raids and spawners go on.
+- **Parts already on walls** (`Fitting`) keep working as before, always with the full reach. Breaking one gives the part back. New ones can't be mounted.
+- **Automation.** Parts, fluids and mana go in from any side by funnel, pipe and spreader. A comparator reads how full a stand is.
+- **Quests.** Off the Shelf, Off the Record (four notes together), Good Company (two gears over a stream), The Whole Works (all ten jobs), and one line in each part's own quest.
+- **Models.** `gen/kit.py`, `stands.py`, `stands2.py`: straight boxes, 16 pixels per block, bases from the textures of the mod a part belongs to, the part itself in the colors of its flat picture. Moving pieces are separate models drawn by the renderers.
+- **Ponder.** One scene per part, shown for the part and for its machine.
 
 ## Performance: work nobody sees in a frame (0.3.102)
 Own mod `circles_cogs_frame` (package `com.circlescogs.frame`), kept apart from the compat mod. Found by counting every OpenGL call of a

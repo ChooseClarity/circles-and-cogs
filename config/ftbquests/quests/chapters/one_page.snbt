@@ -38327,11 +38327,11 @@
 			x: 13.016d
 			y: 18.949d
 			size: 1.0d
-			icon: { count: 1, id: "kubejs:elven_circuit" }
-			dependencies: ["5D92049F013C5514"]
+			icon: { count: 1, id: "kubejs:mana_gear" }
+			dependencies: ["5D92049F013C5514", "604EF1C2E6DB34DC"]
 			shape: "square"
 			tasks: [
-				{ type: "advancement", advancement: "circles_cogs_fittings:mosaic", criterion: "", id: "10329A35A6B93749" }
+				{ type: "advancement", advancement: "circles_cogs_fittings:mana_gear", criterion: "", id: "10329A35A6B93749" }
 			]
 			rewards: [
 				{ type: "xp_levels", xp_levels: 20, id: "1176A5B3DC3751B7" }

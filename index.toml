@@ -38,7 +38,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "90d40e1004cfc1995275ce9bf9336603b04f7e1810972248e14e283d58571b74"
+hash = "6f8b5fb49f5a92d4b0520db0316b184dbdea8923c070396bf3612e0792bb78ae"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "c466f2acb03ac5dea305875ebf85738dfca75537f62e1e28951b139de7a9ee7e"
+hash = "02185d2bfec9e9f48707e058b7937ad2d1086b1b68526b6355d0b006924bd3fa"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "c0006cead5ae317f05f2281094dde6202d00f2e4a6e62e1215cf653d80f34833"
+hash = "89408178a49b600694be742d4bdc5cd02e9ab6a00b06d227c44b8b13ec1d265d"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4583,10 +4583,6 @@ file = "kubejs/assets/kubejs/models/item/void_core.json"
 hash = "cfec0247ef5d8eea8828722a1b1dfcdb2e16554f4e72a84092923a9e9d487123"
 
 [[files]]
-file = "mods/circles_cogs_fittings-1.1.0.jar"
-hash = "69a9b69a4de9549ff184738e1876580ebfcf23d7345528d5b6bd7c49f6af4b0c"
-
-[[files]]
 file = "config/streamsreflowing.properties"
 hash = "4021b1e31cdc5dc6dcdee68a0e8c4eb2ab637a7063fed341166cd97de5da4f93"
 
@@ -4997,3 +4993,11 @@ hash = "dbcff6f819ac4b5eb5c6676e2848db90cd9441273cf92ecde6c884c77254e729"
 [[files]]
 file = "mods/circles_cogs_wheel-1.2.0.jar"
 hash = "65b4910a54105a18f494be2c061060118eb6a299603ab696faff20406ed50a85"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/stands.js"
+hash = "fb396ea8ae80114d307d6ab06a421b482acb47e8907761204bec266b917d3205"
+
+[[files]]
+file = "mods/circles_cogs_fittings-1.2.0.jar"
+hash = "6026140c6a67a634d9d742e7522fe9280251fa7ad6fbb1e30bb3cdb1727e6a0d"
