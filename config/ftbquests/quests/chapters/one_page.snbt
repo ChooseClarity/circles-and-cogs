@@ -38778,5 +38778,81 @@
 				{ type: "xp_levels", xp_levels: 30, id: "58BA46B99E888BB6" }
 			]
 		}
+		{
+			id: "14B82AA78681F321"
+			x: -22.349d
+			y: -8.429d
+			size: 2.0d
+			icon: { count: 1, id: "circles_cogs_cloakroom:cloakroom" }
+			dependencies: ["16D4A4AA3F2363E7", "590BFAB9F5F6ED8C"]
+			shape: "hexagon"
+			tasks: [
+				{ type: "item", item: { count: 1, id: "circles_cogs_cloakroom:cloakroom" }, count: 1L, id: "505189314B70243D" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 15, id: "1E57DF16BF05D8A9" }
+			]
+		}
+		{
+			id: "1DBE0439EEB927D0"
+			x: -25.531d
+			y: -8.763d
+			size: 1.4d
+			icon: { count: 1, id: "minecraft:leather_chestplate" }
+			dependencies: ["14B82AA78681F321"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_cloakroom:back", criterion: "", id: "7EFEE85248F43A6F" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 10, id: "5940EF9BC978A3C1" }
+			]
+		}
+		{
+			id: "58C538F379D5579C"
+			x: -27.719d
+			y: -8.533d
+			size: 1.5d
+			icon: { count: 1, id: "minecraft:wind_charge" }
+			dependencies: ["1DBE0439EEB927D0"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_cloakroom:five", criterion: "", id: "55ED51FE576D39A4" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 20, id: "18BC79B4B5C36827" }
+			]
+		}
+		{
+			id: "1132EF7112618623"
+			x: -29.871d
+			y: -8.99d
+			size: 1.8d
+			icon: { count: 1, id: "minecraft:totem_of_undying" }
+			dependencies: ["58C538F379D5579C"]
+			shape: "gear"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_cloakroom:ten", criterion: "", id: "34C326AC6A5D1E63" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 40, id: "3F7F1EA177282D39" }
+			]
+		}
+		{
+			id: "5D33ED0C47A097A5"
+			x: -33.971d
+			y: -8.99d
+			size: 1.5d
+			icon: { count: 1, id: "minecraft:clock" }
+			dependencies: ["1132EF7112618623"]
+			shape: "circle"
+			optional: true
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_cloakroom:twenty_five", criterion: "", id: "36D4E87255A6CE15" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 60, id: "7EEB82469323B47C" }
+			]
+		}
 	]
 }

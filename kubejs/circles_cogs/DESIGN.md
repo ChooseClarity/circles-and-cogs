@@ -1413,6 +1413,7 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - It waits for the land to load and for older boxes to go. Being hurt ends it early. Under boss bars it moves down.
 - The ring holds the last nine worlds or so, always with the one the player came from.
 - Names: `dimension.<mod>.<id>` in the language files; the mod adds the missing ones. Infinite dimensions only have numbers, so each gets a name made from its number, the same for every player.
+- The cloakroom's rooms are not a world and show nothing.
 - Client only. Planets are kept per world or server in `circles_cogs_worlds/` in the game folder. No setting and no gameplay effect.
 
 ## The night sky (0.3.115, mods/circles_cogs_sky)
@@ -1545,3 +1546,19 @@ What a factory is for once everything is made. There is no last moon and no rewa
 - The sky is drawn after the level, only where nothing else is, as the quest stars are. Shader packs put their own clouds into the moons' sky.
 - Quests: One Small Step, Ground Control, What Goes Up, A Giant Leap (10,000 blocks), A Bit of Everything (64 kinds, optional). Credit goes to everybody who used that Moonwright. No EMC.
 - For tests: `/moons`, `/moons feed ID ITEM COUNT`.
+
+## The Cloakroom (0.3.129, mods/circles_cogs_cloakroom)
+What the late relics are for: 133 late quests ended in a tool or ring that was made once and put in a chest. None were cut, because one good relic is a quest of its own. Now each finished one is also a card in a deck. It has no last room, on purpose.
+- An empty hand on the `cloakroom` hands in everything: items, armor, curios, levels, effects, food. The worn armor hangs on the rack meanwhile. The rooms lie in the dimension `circles_cogs_cloakroom:rooms`, one row for each rack in use. Whoever uses the same rack meanwhile joins, and gets as many picks as the others had.
+- Everybody gets a stone sword, a stone pickaxe and 6 bread, and before each room takes one of three relics off the hooks. A relic is in the deck if anyone in there has finished a quest that asks for it (`Relics`, about 50, plus 10 plain things that are always in). They come with what they need: mana, fuel, ammunition.
+- Nine kinds of room (`Rooms`), each possible with only the first three things: a long jump never goes up. Every tenth room has a boss. The walls can't be broken. With depth, monsters get 7% more health and 3.5% more damage a room, and rooms get longer up to about 24.
+- Falling costs three hearts and puts you back at the door. Between rooms you get four hearts and some food.
+- Every third room earns a crate. Out of hearts: home with half of them. The rack between the rooms takes you home with all.
+- `Locker` writes what was handed in to disk before taking it, and gives it back on leaving, on death, and at the next login after a crash or logging out. What is lent (component `lent`) disappears outside.
+- In there, items don't count for quests or advancements, and quest rewards can't be claimed (they would be lost with the rest).
+- New relics: add a line to `Relics` with everything the thing needs to work. Nothing that stores items, brings you home or holds EMC to keep.
+- Quests: Check Your Coat, Right Where You Left It, A Good Hand, Top of the Bill, Held Over (optional).
+- For tests: `/cloakroom room KIND DEPTH`, `take 0-2`, `see Z`, `next`, `home`, `state`, `relics`.
+
+## Joining a dedicated server (0.3.129, compat mod 0.1.48)
+Sawmill fills the creative tabs whenever somebody joins, to sort its recipes. Since Tiny Flowers came with its add-ons, that failed on a dedicated server and everybody was turned away with "Invalid player data"; worlds hosted from the game were fine. `SawmillServerOrderMixin` leaves Sawmill's recipes in their own order there.

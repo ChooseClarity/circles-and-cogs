@@ -38,7 +38,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "4af6aa8abe0ce92a7fd1a36e2fffea9448d58e271230d481a70ddcd95dbc639d"
+hash = "e3e386adeac5456c20dd92a1d968f414d4ee431fc3b66b0c1bf54803af161ad3"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -46,7 +46,7 @@ hash = "ddfb63a006feb976771f532f1862c153fc609da7421bf00b2b7669b17bea91c8"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "52d9c0698fd653904236719a80d9a504d9f4b4b4a2f5760d8cdb48d066f5f313"
+hash = "900ca8c70d75efafe786563f354da90ff58759df5d612679ddd01b4ca244a290"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/alchemists_pouch.snbt"
@@ -156,7 +156,7 @@ hash = "4924ffcbb84ac3205bd7f0b570ff471233bb165f2fdd0027739fd03b65d22842"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/quest_graph.json"
-hash = "c9b1829678929a4644e40ef59a5be656ca388d5e65bee45ea98dc57442b6dc93"
+hash = "04d077b6bb832f0980429c645cbafecc155689642af38dbef03f75dddc0a8ea8"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/textures/quests/art/alfheim.png"
@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "0f995c57778d54c357abb762b64e1bbb03dd7462642d4e01c4e81f0b336e2f2c"
+hash = "9640b9b9088740ad0f0670e5b8e14da866a5970391300aeaf2c2edcd29d0c115"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -3301,10 +3301,6 @@ file = "mods/circles_cogs_aura-1.0.0.jar"
 hash = "a7bccd2b90de0e2cce697e55e87066ad1a83b22f8075cf9531ff2cba268c8dc0"
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.47.jar"
-hash = "043a37d6300b865a3fcd9a5176d4923e89097d28bdd8d4fcc6eef52e070e0600"
-
-[[files]]
 file = "kubejs/assets/circles_cogs/textures/research/field_notes/background.png"
 hash = "54a6579cccfd2399db2a46bfacf74dc844e3a5f99bd22986152ccc746716aef6"
 
@@ -4954,10 +4950,6 @@ file = "mods/circles_cogs_spark-1.0.1.jar"
 hash = "72bf8d1890448386fec5b9a53ca7ff7770743d4d2748252e1d97f5175a8011f4"
 
 [[files]]
-file = "mods/circles_cogs_worlds-1.0.2.jar"
-hash = "558b80d31a23a14f0e0d06c5f00f6832980e99baaeaab10ff99328f983e9ace9"
-
-[[files]]
 file = "mods/circles_cogs_brood-1.0.0.jar"
 hash = "3ef39a5aba218399d80171cc121d15cec5a1073036d4379be75bfe40304e5cd8"
 
@@ -4972,3 +4964,19 @@ hash = "033274fe7641dd350e54aee2374a3661ee231669dc236c5fd86f5fc96767ca65"
 [[files]]
 file = "mods/circles_cogs_moons-1.0.1.jar"
 hash = "79b6a2825c3575c9c2fb48977beb7a55f5449784b3929de64b8ba1d9bb34a278"
+
+[[files]]
+file = "kubejs/server_scripts/circles_cogs/cloakroom.js"
+hash = "873dc6a4f4142862191257c0831223a127b3f35115d7ba6269342d88f0b58305"
+
+[[files]]
+file = "mods/circles_cogs_cloakroom-1.0.0.jar"
+hash = "713fae8bccb392a3be0c951326107d95d54b8ad681a0385443dca2e37e429530"
+
+[[files]]
+file = "mods/circles_cogs_compat-0.1.48.jar"
+hash = "bb830fab3ec69c1dc7e4cbd71383c3145c542391196bc63dc4e8f61ef7341a26"
+
+[[files]]
+file = "mods/circles_cogs_worlds-1.0.3.jar"
+hash = "3f13f0fd44b64f01a26dcb5a1bfbdbee82bbe7268a94cd77dd5c54f9923cf26f"

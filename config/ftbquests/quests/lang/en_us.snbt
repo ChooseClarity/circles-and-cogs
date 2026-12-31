@@ -3561,4 +3561,19 @@
 	quest.5BEB15F22200F240.title: "&6A Bit of Everything"
 	quest.5BEB15F22200F240.quest_subtitle: "Definitely not made of cheese"
 	quest.5BEB15F22200F240.quest_desc: ["Make one moon out of 64 different blocks."]
+	quest.14B82AA78681F321.title: "&e&lCheck Your Coat"
+	quest.14B82AA78681F321.quest_subtitle: "Please keep your ticket"
+	quest.14B82AA78681F321.quest_desc: ["The cloakroom keeps everything you carry and lets you into the rooms behind it. Before every room you choose one of three relics to borrow. The relics come from quests that you, or anyone in there with you, have finished."]
+	quest.1DBE0439EEB927D0.title: "&eRight Where You Left It"
+	quest.1DBE0439EEB927D0.quest_subtitle: "Hat, gloves, everything"
+	quest.1DBE0439EEB927D0.quest_desc: ["Go through at least one room and come home. Your coat hangs between the rooms, and taking it ends the evening. Every third room earns a crate. If you run out of hearts, you're sent home with half of them."]
+	quest.58C538F379D5579C.title: "&dA Good Hand"
+	quest.58C538F379D5579C.quest_subtitle: "Now play it"
+	quest.58C538F379D5579C.quest_desc: ["Get through five rooms in one evening. What you borrow stays with you until you go home."]
+	quest.1132EF7112618623.title: "&6&lTop of the Bill"
+	quest.1132EF7112618623.quest_subtitle: "No understudies"
+	quest.1132EF7112618623.quest_desc: ["Every tenth room belongs to somebody. Get past the first one."]
+	quest.5D33ED0C47A097A5.title: "&5Held Over"
+	quest.5D33ED0C47A097A5.quest_subtitle: "By popular demand"
+	quest.5D33ED0C47A097A5.quest_desc: ["Get through 25 rooms in one evening."]
 }
