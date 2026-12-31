@@ -1239,11 +1239,13 @@ Known gaps: a flower in the world loses its pool when only the pool flies off. N
 - Hippogryphs can be tamed as early as horses, so the mod's own flight stamina is on, set to 60 seconds in the air, a little less when climbing, then 10 seconds on the ground (Sophie's numbers, 0.3.98). `circles_cogs_serpents` 1.1.0 keeps the stamina bar when the server briefly stops sending the hippogryph, which happens over land that is still generating; without it the bar refilled in mid-air. Amphitheres and dragons have no limit.
 - Tested on the full pack server: the dragonforge makes dragonsteel from a tame dragon's breath and from a Wyrmheart Brazier, and the brazier uses up its hearts' fuel. A big dragon standing right against the aperture doesn't breathe on it; one 12 or 16 blocks away does.
 
-## Title screen (0.3.90, relit in 0.3.103, day and night in 0.3.113, compat mod 0.1.47)
+## Title screen (0.3.90, relit in 0.3.103, day and night in 0.3.113, rebuilt in the game's own style in 0.3.148, compat mod 0.1.51)
 - Package `title`, mixin in `titlemixin`, config `circles_cogs_title.mixins.json`. The pictures are rendered in Blender ahead of time and lie in one file, `kubejs/assets/circles_cogs/title/island.bin`:
   a JSON header, then JPEGs. Layers (premultiplied, alpha stacked below the picture): `sky`, `land`, `s0` to `s4` the island at the five stops, `t` the turns between them (30 steps each), `signs`, `e` the express on the viaduct (480 frames, with whatever stands before it already cut out).
-  Opaque: `w` the rippling water, `c` the light a chosen sign adds. `i` is a running machine at a stop, one box each, 12 frames a second. `k` and `m3` are what covers the clock hands (trees, roofs, passing sails), drawn over them.
+  Opaque: `w` the rippling water,  `i` is a running machine at a stop, one box each, 12 frames a second. `k` and `m3` are what covers the clock hands (trees, roofs, passing sails), drawn over them.
 - Drawn live between the layers: stars, clouds, clock hands on every face in sight (the player's own time), smoke, fireflies, words, logo and splash. Layers slide a little with the pointer.
+- The entries are item frames (0.3.148): `signs` holds all five at rest, `c0` to `c4` one chosen (a layer, at `rows`), `g0_00` to `g4_47` its item moving (at `cells`, 16 frames a second). Items are fitted to their frame over the whole movement.
+- Style: 16 pixels a block everywhere, 64 to a unit on the entries so their pixels match the letters. Hard edges, no bevels; round things have eight sides and gears are boxes turned in steps, like Create's. Metal is drawn plates with a dark outline and a lit edge. Buildings are made of full, half and quarter blocks (`arch.py`).
 - The signs hang on a spring: they come down with the title screen and go up when another menu opens. They always fit the height of the window; the scene behind them fills it.
 - Day and night (0.3.113, compat mod 0.1.47): the scene follows the player's clock. `island.bin` is dusk; `island_day.bin`, `island_dawn.bin` and `island_night.bin` hold the same frames under the same names in another light. `Hours` picks the two lights and how far one is into the other (48 steps); `Film` mixes them while decoding, so usually only one file is in memory, two around sunrise and sunset. A missing file falls back to dusk.
   Sunrise and sunset follow the season at 41 degrees north (or south, by time zone); there is no position to go by. The moon is drawn live with its real phase, and crosses from right to left between sunset and sunrise.
@@ -1254,6 +1256,7 @@ Known gaps: a flower in the world loses its pool when only the pool flies off. N
 - Frames are decoded on side threads, at most 48 MB of them are kept, and everything is let go five seconds after a world is entered.
 - The signs are invisible buttons that carry out the game's own ones, so keyboard and narrator work. Square icon buttons from any mod go in one row under the signs.
   Left out on purpose: Realms, the Aether's menu picker, the version lines.
+- Outside a world one menu fades into the next in a quarter of a second (`Crossfade`, 0.3.148): the old menu's last picture lies over the new one and thins out. Clicks are never held back. The options menu keeps the old picture up until its own are read.
 - Without `island.bin` the game shows its own title screen. The scene stands behind the world list, options and loading screens too. The accessibility setting for the panorama's speed slows or stops the idle motion.
 - The place must not look like a skyblock: the island turns in a lake, with land all round.
 - Splash lines: `kubejs/assets/minecraft/texts/splashes.txt`. Other mods still add their own.

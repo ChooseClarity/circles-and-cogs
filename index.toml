@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "b8dc8f3a7c0257c4dedb0935c965e69924891c08c957cc6fe02b6ff0aad02184"
+hash = "10b81306b38c181c96185f15481f5d6488c77dff6c16bcf85ca89276eb0c6839"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -4465,7 +4465,7 @@ hash = "c4fa1b780da62620121559a5fb0ec144a081d7a389b5b0c6002bd890c53a58ac"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/title/island.bin"
-hash = "f00d20d23d7814b463bf8155c45610fbef0f2e78f76a4ea4f3486dfbcc62c5ee"
+hash = "a0f4bba1803788d3838cbd73c208d1dfc97535bdce6a7f38402ef77196e4d594"
 
 [[files]]
 file = "kubejs/assets/minecraft/font/default.json"
@@ -4868,15 +4868,15 @@ hash = "fe787ec4ba6b76142e76f9fbf0f4fdd7639023a6079aa6bd6ba3efd2e10e08f9"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/title/island_dawn.bin"
-hash = "dbda4d5fbbc1a921c85a679c04812e2e2451ff24b4c9cbd5e851c31d0e76b20d"
+hash = "c75215731f37b52cc2b877afe16ff1e020063a2d23e8724017c0a068a01024c7"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/title/island_day.bin"
-hash = "14d15087af3b4cec818270f1fe62a81f8f5ec44b8618b5868e8bf09284a4eee0"
+hash = "5e1b34d12f4c33ee2161e651ea2abec03d9979d6b948a74b1e20ba304a28efdd"
 
 [[files]]
 file = "kubejs/assets/circles_cogs/title/island_night.bin"
-hash = "743072503cf178de222696be30478d402d3a5910889d44e3b62da9f0c93526e6"
+hash = "118afcd4018b8c8866c5a913090f7894efad31a74d8156e481ae265bce2a576c"
 
 [[files]]
 file = "mods/circles_cogs_keys-1.0.0.jar"
@@ -4947,8 +4947,8 @@ file = "kubejs/server_scripts/circles_cogs/cloakroom.js"
 hash = "873dc6a4f4142862191257c0831223a127b3f35115d7ba6269342d88f0b58305"
 
 [[files]]
-file = "mods/circles_cogs_compat-0.1.50.jar"
-hash = "fab2beda84ce937fb9dffe3fa81ffff97c7bc7b2564463beebeb57a1321b9c14"
+file = "mods/circles_cogs_compat-0.1.51.jar"
+hash = "4347554cd7cd71f3159528155f09718a6cc70c8ebcc196e4ed86603ad070e3ff"
 
 [[files]]
 file = "mods/circles_cogs_cloakroom-1.0.1.jar"
