@@ -1461,3 +1461,13 @@ frame and with a profile from ALEX (Unbound on, big Create base).
 - Joy of Painting, Unusual Furniture and Tiny Flowers got nothing: they are decoration, and their own recipes are fine.
 - Ponder: 13 scenes in `BeastScenes`, using the compat mod's `Stage`. They carry the compat mod's namespace, so its captions need no language file.
 - Two traps the scenes point out: a dragonforge with iron but no blood burns the iron to ash, and a bottle used on the exact middle click of a dead dragon costs the heart and the egg.
+
+## Loose threads: infusions you have a hand in (0.3.119, mods/circles_cogs_threads)
+
+- Infusion was one click and then waiting for luck. Now, while somebody is within 9 blocks of a running infusion, threads of its essentia slip out of the matrix every two to four seconds, at most three at a time. A click on the loose end catches it: 1.5 stability back and one essentia less to pay. Missing one costs nothing.
+- An accident (Thaumaturge's own instability event, at its own odds) comes as a red thread first and only happens if nobody catches it within 75 ticks. Catching it gives 5 stability. There is one red thread at a time, so what would go wrong meanwhile doesn't.
+- With nobody near, an infusion runs exactly as Thaumaturge made it, so automated altars gain and lose nothing.
+- Every caught thread winds around the matrix in its aspect's color and plays the next note of a tune. A missed thread starts the tune over. At the end the cocoon closes on the pedestal and runs out over the floor.
+- A matrix that does nothing on a click now answers. Pale threads lead to the offerings that are missing, shown as ghosts, and red ones to what doesn't belong. It only knows recipes the player has the research for, and says nothing when several fit equally badly.
+- An infusion that runs out of essentia hangs the aspects it still needs from the matrix.
+- Threads are kept in memory only. After a restart an infusion goes on with none.

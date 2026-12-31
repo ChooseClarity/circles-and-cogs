@@ -38472,5 +38472,35 @@
 				{ type: "xp_levels", xp_levels: 60, id: "1AF8E95665D5A24B" }
 			]
 		}
+		{
+			id: "73A02A5EB1A53630"
+			x: -17.029d
+			y: 20.234d
+			size: 1.5d
+			icon: { count: 1, id: "minecraft:string" }
+			dependencies: ["6EA312692806736D"]
+			shape: "circle"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_threads:caught", criterion: "", id: "301AF87A807A56AF" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 10, id: "3367BB728C8983F0" }
+			]
+		}
+		{
+			id: "7A6EBD9CDF8C93B0"
+			x: -13.648d
+			y: 20.589d
+			size: 1.5d
+			icon: { count: 1, id: "thaumaturge:fabric" }
+			dependencies: ["73A02A5EB1A53630"]
+			shape: "gear"
+			tasks: [
+				{ type: "advancement", advancement: "circles_cogs_threads:whole", criterion: "", id: "7548718309D1A3B7" }
+			]
+			rewards: [
+				{ type: "xp_levels", xp_levels: 30, id: "353B2077064B7DAE" }
+			]
+		}
 	]
 }
