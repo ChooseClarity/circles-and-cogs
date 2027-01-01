@@ -1623,3 +1623,9 @@ Sawmill fills the creative tabs whenever somebody joins, to sort its recipes. To
 - No EMC on purpose: noctite and everything after it has to be mined and made. Aspects are fixed for raw materials only.
 - Quests: area Phase Space, 18 quests, made by `riftborne/quests.py` in the project files.
 - Keys: calling the Skitter is Alt+X, unloading it Z, leaving the tether winch Z. Its own Left Alt would have let go of the winch on every Alt key.
+
+## Clear sky in the Aether (0.3.152, mods/circles_cogs_sky 1.2.0, client only)
+
+- The Aether shares the Overworld's weather, but nothing can fall there. Complementary draws rain in a place without rainfall as a sandstorm, so Overworld rain filled the Aether with thick tan fog.
+- `ClearAether` sets the client's rain and thunder to 0 before every frame in the Aether. The server's weather is not touched, and deserts keep their sandstorms.
+- Sophie likes the idea of fog in the Aether during rain, only not the yellow tint. An own fog there is for later; this class is the place to start.
