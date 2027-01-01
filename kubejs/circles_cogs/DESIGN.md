@@ -1637,3 +1637,11 @@ Sawmill fills the creative tabs whenever somebody joins, to sort its recipes. To
 - Gate: golden aercloud comes only from the Aether.
 - A fan keeps processing what it made while a recipe takes it. So healing stone now starts from mossy holystone, and quicksoil glass is smelted from quicksoil. Never add an enchanting recipe whose input is the output of one of these lines.
 - Ambrosium shard EMC went from 64 to 4, so washed cobblestone is no EMC pump.
+
+## Trades and drops in JEI for everyone (0.3.157, mods/circles_cogs_ledger)
+
+- Just Enough Resources reads loot tables and trades from the running world, which only the host has. A guest saw 545 mobs without a single drop, empty chests, and only the trades of plain Minecraft.
+- When a player joins, and after every `/reload`, the server reads both once, packs them (about 18 KB) and sends them before JEI starts. Small mixins hand them to JER and to the Trading Floor's own trade page.
+- The host gets the trades this way too: JER stops reading a villager's level at the first trade that gives nothing, such as a map, and lost 144 of 975 trades.
+- While trades are read, looking for structures and biomes finds nothing on that thread, so that trades for maps don't search the world or use up map numbers. Maps are therefore not listed.
+- A trade that picks a random item shows one example, the same for both players.

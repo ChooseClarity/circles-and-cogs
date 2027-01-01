@@ -980,7 +980,7 @@ hash = "212b922887520460891d72f69ec8af2e9925f4fda8dfba6e8464d2a0cb114993"
 
 [[files]]
 file = "kubejs/circles_cogs/DESIGN.md"
-hash = "477a886d69f88a14d0d679e502ea877500ca3c6ad5681fec2581eadd7f95a65c"
+hash = "47834f79627bd335b37ac866a76e3830409f6a3d830b5d3bdd120a9cdae39dcf"
 
 [[files]]
 file = "kubejs/circles_cogs/aspect_values.csv"
@@ -5078,3 +5078,6 @@ hash = "0e69878d8335cc3d5937f3853951caa6ce893898e5607a20d049f30e09572a64"
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/aether_lines.js"
 hash = "ff4cb878a219b3289be3e5bc765961fda7a00ecff47f7e0ceac412cc9582c45a"
+[[files]]
+file = "mods/circles_cogs_ledger-1.0.0.jar"
+hash = "a867d51570b2caf07a2c15fb978b20af814ad07a9b08639d049e2d3af4fbf529"
