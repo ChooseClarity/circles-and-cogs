@@ -1,0 +1,128 @@
+{
+ "values": [
+  {
+   "id": "animalgarden_capybara:capybara",
+   "required": false
+  },
+  {
+   "id": "animalgarden_mouse:mouse",
+   "required": false
+  },
+  {
+   "id": "animalgarden_northerncardinal:northerncardinal",
+   "required": false
+  },
+  {
+   "id": "animalgarden_bongo:bongo",
+   "required": false
+  },
+  {
+   "id": "animalgarden_bison:bison",
+   "required": false
+  },
+  {
+   "id": "animalgarden_vicuna:vicuna",
+   "required": false
+  },
+  {
+   "id": "animalgarden_springhare:springhare",
+   "required": false
+  },
+  {
+   "id": "animalgarden_platypus:platypus",
+   "required": false
+  },
+  {
+   "id": "animalgarden_porcupine:porcupine",
+   "required": false
+  },
+  {
+   "id": "animalgarden_prairiedog:prairiedog",
+   "required": false
+  },
+  {
+   "id": "animalgarden_pinkfairyarmadillo:pinkfairyarmadillo",
+   "required": false
+  },
+  {
+   "id": "animalgarden_meerkat:meerkat",
+   "required": false
+  },
+  {
+   "id": "animalgarden_redpanda:redpanda",
+   "required": false
+  },
+  {
+   "id": "animalgarden_redpanda:himalayan_redpanda",
+   "required": false
+  },
+  {
+   "id": "animalgarden_butterflies:butterfly",
+   "required": false
+  },
+  {
+   "id": "meadow:wooly_cow",
+   "required": false
+  },
+  {
+   "id": "meadow:water_buffalo",
+   "required": false
+  },
+  {
+   "id": "friendsandfoes:moobloom",
+   "required": false
+  },
+  {
+   "id": "friendsandfoes:crab",
+   "required": false
+  },
+  {
+   "id": "friendsandfoes:penguin",
+   "required": false
+  },
+  {
+   "id": "minecraft:mooshroom",
+   "required": false
+  },
+  {
+   "id": "minecraft:rabbit",
+   "required": false
+  },
+  {
+   "id": "minecraft:parrot",
+   "required": false
+  },
+  {
+   "id": "minecraft:llama",
+   "required": false
+  },
+  {
+   "id": "minecraft:panda",
+   "required": false
+  },
+  {
+   "id": "minecraft:armadillo",
+   "required": false
+  },
+  {
+   "id": "minecraft:turtle",
+   "required": false
+  },
+  {
+   "id": "minecraft:frog",
+   "required": false
+  },
+  {
+   "id": "minecraft:cat",
+   "required": false
+  },
+  {
+   "id": "minecraft:bee",
+   "required": false
+  },
+  {
+   "id": "minecraft:camel",
+   "required": false
+  }
+ ]
+}

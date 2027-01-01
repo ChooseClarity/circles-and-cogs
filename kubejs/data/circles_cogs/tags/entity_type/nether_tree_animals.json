@@ -1,0 +1,12 @@
+{
+ "values": [
+  {
+   "id": "minecraft:strider",
+   "required": false
+  },
+  {
+   "id": "netherexotics:moloch",
+   "required": false
+  }
+ ]
+}
