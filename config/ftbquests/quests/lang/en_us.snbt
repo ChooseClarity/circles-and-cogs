@@ -2614,7 +2614,7 @@
 	quest.3BBB43F83CDF785C.quest_subtitle: "Now it's a vehicle"
 	quest.3BBB43F83CDF785C.quest_desc: ["A physics assembler turns a glued structure into a real moving object. It falls, floats, and tips over according to its weight."]
 	quest.439406969B70A07A.quest_subtitle: "Up is the default"
-	quest.439406969B70A07A.quest_desc: ["[\"\", {\"text\": \"Levitite\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" holds a structure up without any engine. Build in too much and you won't be able to come down.\"}]"]
+	quest.439406969B70A07A.quest_desc: ["[\"\", {\"text\": \"Levitite\", \"color\": \"gold\", \"bold\": true}, {\"text\": \" holds a structure up without any engine. Build in too much and you won't be able to come down.\"}]", "", "A fan blowing through golden aercloud runs the Aether altar's recipes in bulk: cobblestone comes out as holystone and sand as quicksoil. Washed holystone now and then leaves ambrosium. That is the blend's Aether share on a factory line."]
 	quest.7417CEB036EF6476.quest_subtitle: "Wind, homemade"
 	quest.7417CEB036EF6476.quest_desc: ["[\"\", {\"text\": \"A propeller bearing turns sails into thrust. Thrust grows with \"}, {\"text\": \"RPM\", \"underlined\": true, \"color\": \"aqua\", \"hoverEvent\": {\"action\": \"show_text\", \"contents\": \"RPM is how fast something turns.\"}, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"15AD4BF3790E1D9D\"}}, {\"text\": \" and with the number of sails.\"}]"]
 	quest.5B16A0DC4327EC99.quest_subtitle: "Christen it something nice"

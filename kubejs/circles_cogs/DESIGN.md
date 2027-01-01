@@ -1629,3 +1629,11 @@ Sawmill fills the creative tabs whenever somebody joins, to sort its recipes. To
 - The Aether shares the Overworld's weather, but nothing can fall there. Complementary draws rain in a place without rainfall as a sandstorm, so Overworld rain filled the Aether with thick tan fog.
 - `ClearAether` sets the client's rain and thunder to 0 before every frame in the Aether. The server's weather is not touched, and deserts keep their sandstorms.
 - Sophie likes the idea of fog in the Aether during rain, only not the yellow tint. An own fog there is for later; this class is the place to start.
+
+## Aether lines (0.3.155)
+
+- Sophie wants Aether materials made on a factory line, for levitite above all. `aether_lines.js`.
+- Bulk enchanting (Create: Dragons Plus, fan through golden aercloud): cobblestone to holystone, sand to quicksoil, dirt to Aether dirt. Bulk washing holystone gives an ambrosium shard one time in four.
+- Gate: golden aercloud comes only from the Aether.
+- A fan keeps processing what it made while a recipe takes it. So healing stone now starts from mossy holystone, and quicksoil glass is smelted from quicksoil. Never add an enchanting recipe whose input is the output of one of these lines.
+- Ambrosium shard EMC went from 64 to 4, so washed cobblestone is no EMC pump.

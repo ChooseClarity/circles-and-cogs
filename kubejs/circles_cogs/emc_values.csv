@@ -56,9 +56,9 @@ aether:aether_grass_block,Aether Grass Block,1,recipe: aether:swet_ball_aether_d
 aether:aether_portal_frame,Aether Portal Frame,1024,judgement (rarity fallback)
 aether:agility_cape,Agility Cape,1024,judgement (rarity fallback)
 aether:altar,Altar,520,recipe: aether:altar
-aether:ambrosium_block,Block of Ambrosium,576,recipe: aether:ambrosium_block
-aether:ambrosium_shard,Ambrosium Shard,64,judgement (set by hand)
-aether:ambrosium_torch,Ambrosium Torch,17,recipe: aether:ambrosium_torch
+aether:ambrosium_block,Block of Ambrosium,36,recipe: aether:ambrosium_block
+aether:ambrosium_shard,Ambrosium Shard,4,judgement (one in four washed holystone)
+aether:ambrosium_torch,Ambrosium Torch,2,recipe: aether:ambrosium_torch
 aether:angelic_stairs,Angelic Stairs,1,recipe: aether:angelic_stairs_from_angelic_stone_stonecutting
 aether:angelic_stone,Angelic Stone,1,judgement (loop with no entry)
 aether:angelic_wall,Angelic Wall,1,recipe: aether:angelic_wall_from_angelic_stone_stonecutting
@@ -142,7 +142,7 @@ aether:icestone,Icestone,16,judgement (raw material)
 aether:icestone_slab,Icestone Slab,8,recipe: aether:icestone_slab
 aether:icestone_stairs,Icestone Stairs,16,recipe: aether:icestone_stairs_from_icestone_stonecutting
 aether:icestone_wall,Icestone Wall,16,recipe: aether:icestone_wall_from_icestone_stonecutting
-aether:incubator,Incubator,2342,recipe: circles_cogs:crossmod3/incubator_bioforge
+aether:incubator,Incubator,2102,recipe: circles_cogs:crossmod3/incubator_bioforge
 aether:invisibility_cloak,Invisibility Cloak,1024,judgement (rarity fallback)
 aether:iron_bubble,Iron Bubble,8192,judgement (raw material)
 aether:iron_gloves,Iron Gloves,606,recipe: circles_cogs:ov/magic/sky/aether_iron_gloves
@@ -412,7 +412,7 @@ automagia:siren_lure,Siren's Lure,9028,recipe: automagia:arcane/siren_lure
 automagia:sky_rune,Runed Holystone,16,recipe: automagia:arcane/sky_rune
 automagia:sky_rune_beast,Runed Holystone (Beast),1134,recipe: automagia:arcane/sky_rune_beast
 automagia:sky_rune_rock,Runed Holystone (Rock),112,recipe: automagia:arcane/sky_rune_rock
-automagia:skymind,Skymind,2161,recipe: automagia:infusion/skymind
+automagia:skymind,Skymind,2101,recipe: automagia:infusion/skymind
 automagia:sliver_aer,Sliver of Air,17,recipe: automagia:arcane/sliver_aer
 automagia:sliver_aqua,Sliver of Water,17,recipe: automagia:arcane/sliver_aqua
 automagia:sliver_ignis,Sliver of Fire,17,recipe: automagia:arcane/sliver_ignis
