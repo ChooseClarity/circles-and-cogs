@@ -5050,3 +5050,15 @@ hash = "8c87bda20b547768938f00e7d4419af8cae3640446595343ce88473225d9a1c7"
 [[files]]
 file = "mods/circles_cogs_moons-1.1.1.jar"
 hash = "e307372baa66e919d284156394a2d68650fe35b3cd4c2d5933e820beaa15d230"
+
+[[files]]
+file = "mods/circles_cogs_orchard-1.0.0.jar"
+hash = "3b14613a55329eeb72fd5e00294653ec7bbab7248f05e413ffb781e456c0b5be"
+
+[[files]]
+file = "kubejs/data/circles_cogs/tags/entity_type/peaceful_tree.json"
+hash = "c76283fc955baf4be1d1441c3450b81bf5bd37a0f0ddd3020015831ab2b30dc8"
+
+[[files]]
+file = "kubejs/data/circles_cogs/tags/entity_type/peaceful_tree_rare.json"
+hash = "2c34dac3c178c25cbd890fb54a09507caca522a0b4a2fdba2cd4caccd947deb1"

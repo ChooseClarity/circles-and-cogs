@@ -1,0 +1,20 @@
+{
+ "values": [
+  {
+   "id": "minecraft:horse",
+   "required": false
+  },
+  {
+   "id": "icys-better-horses:przewalski_horse",
+   "required": false
+  },
+  {
+   "id": "icys-better-horses:tarpan_horse",
+   "required": false
+  },
+  {
+   "id": "icys-better-horses:giganteus_horse",
+   "required": false
+  }
+ ]
+}
