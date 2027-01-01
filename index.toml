@@ -38,7 +38,7 @@ hash = "2a5c4defbea60cd484ced87d6e31c3534028e5398cdb306d3bbc4602469f4de6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/one_page.snbt"
-hash = "88d55b18dfd5a0e6120597d37e63962fb1afc1d81323c166bc0aa5f1e8a9dd0b"
+hash = "b903d88df3d25c622122678a410f00adf925744fd57031bcc39e385fd6249173"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1360,7 +1360,7 @@ hash = "43ef71f6bc9c55b3221fa795652f3f2f19d7fb7408ac574014c47df71ebb051b"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/consumers_t4.js"
-hash = "91db9b0cfdb69ab3f118c845a190092b21aa2534858402724679fde12b46c68c"
+hash = "76e759d562574d16e24596518222e0bbd4aed1835e820c476a72cf7a25c18e98"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/consumers_t5.js"
@@ -1488,7 +1488,7 @@ hash = "3098ef5a4be0b39bb5a11d857a9965afc53a9c3b89aab6c01eb6a0d1927a2fb2"
 
 [[files]]
 file = "kubejs/server_scripts/circles_cogs/zz_audit.js"
-hash = "5fdfd71554b34787f686b4bff19400095dee066e70bf4fea0dc5bc8cfac8fa39"
+hash = "9ab70f2e54200bfb32d09153aba0695bfacd885a40f92071faeaeb4a35fdcd21"
 
 [[files]]
 file = "kubejs/server_scripts/main.js"

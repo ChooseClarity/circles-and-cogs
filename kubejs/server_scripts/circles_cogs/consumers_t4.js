@@ -78,9 +78,9 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'botania:corporea_index' })
   event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "kubejs:elven_circuit"}, {"item": "minecraft:ender_eye"}, {"item": "botania:corporea_spark"}], "output": [{"count": 1, "id": "botania:corporea_index"}]}).id("circles_cogs:wrapped/corporea_index_elven_trade")
 
-  // elven_circuit -> botania:natura_pylon (re-made as botania:elven_trade)
+  // botania:natura_pylon: crafted, not traded. The elven portal needs two of them, so it can't ask for anything from Alfheim.
   event.remove({ id: 'botania:natura_pylon' })
-  event.custom({"type": "botania:elven_trade", "ingredients": [{"item": "kubejs:elven_circuit"}, {"item": "botania:mana_pylon"}, {"item": "minecraft:ender_eye"}], "output": [{"count": 1, "id": "botania:natura_pylon"}]}).id("circles_cogs:wrapped/natura_pylon_elven_trade")
+  event.custom({"type": "minecraft:crafting_shaped", "category": "misc", "key": {"T": {"tag": "botania:terrasteel_nuggets"}, "C": {"item": "create_new_age:copper_circuit"}, "P": {"item": "botania:mana_pylon"}, "E": {"item": "minecraft:ender_eye"}}, "pattern": [" T ", "CPC", " E "], "result": {"count": 1, "id": "botania:natura_pylon"}}).id("circles_cogs:wrapped/natura_pylon_crafting")
 
   // elven_circuit -> create_new_age:shaped/reinforced_energiser (re-made as masterfulbotany:infuser)
   event.remove({ id: 'create_new_age:shaped/reinforced_energiser' })

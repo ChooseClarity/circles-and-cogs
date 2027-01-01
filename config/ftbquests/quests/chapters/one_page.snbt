@@ -5175,7 +5175,7 @@
 			x: 31.078d
 			y: 28.885d
 			size: 3.0d
-			dependencies: ["2E403EB58EE6C6BB", "1B61AD02932585F6"]
+			dependencies: ["2E403EB58EE6C6BB", "1B61AD02932585F6", "2F8FF517DE71DC8B"]
 			dep_line_visibility: {"2E403EB58EE6C6BB": false}
 			shape: "gear"
 			min_width: 300
@@ -27967,7 +27967,8 @@
 			x: 32.528d
 			y: 32.913d
 			size: 1.0d
-			dependencies: ["5A440961B9CBA561"]
+			dependencies: ["1B61AD02932585F6", "2E403EB58EE6C6BB"]
+			dep_line_visibility: {"2E403EB58EE6C6BB": false}
 			shape: "circle"
 			tasks: [
 				{
